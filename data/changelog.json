@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.22.2",
+    "date": "2026-12-16",
+    "entries": {
+      "es": [
+        {
+          "type": "corregido",
+          "description": "Decreto 104/2018 (equidad e inclusión): se incorpora el texto completo del artículo 24, que figuraba por error como no relativo a conservatorios. Su apartado 2 prevé adaptaciones en las pruebas de acceso a las enseñanzas de régimen especial para las personas con necesidades específicas de apoyo educativo, sin modificar los contenidos básicos que se evalúan."
+        },
+        {
+          "type": "corregido",
+          "description": "Decreto 104/2018: los botones «Ver en DOGV» y «PDF oficial» llevan ahora a la publicación correcta (signatura 2018/7822)."
+        }
+      ],
+      "va": [
+        {
+          "type": "corregit",
+          "description": "Decret 104/2018 (equitat i inclusió): s’hi incorpora el text complet de l’article 24, que figurava per error com a no relatiu a conservatoris. L’apartat 2 preveu adaptacions en les proves d’accés als ensenyaments de règim especial per a les persones amb necessitats específiques de suport educatiu, sense modificar els continguts bàsics que s’avaluen."
+        },
+        {
+          "type": "corregit",
+          "description": "Decret 104/2018: els botons «Veure en DOGV» i «PDF oficial» porten ara a la publicació correcta (signatura 2018/7822)."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.22.1",
     "date": "2026-11-27",
     "entries": {
