@@ -20,7 +20,7 @@
     "comissio de coordinacio pedagogica",
     "coordinacion pedagogica"
   ],
-  "updatedAt": "2026-08-19",
+  "updatedAt": "2026-12-16",
   "refs": [
     {
       "law": "decreto-57-2020",
@@ -199,6 +199,16 @@
         "va": "17f65390"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-9",
+      "apartado": "2",
+      "hash": {
+        "es": "05423ae9",
+        "va": "ed653acb"
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "discarded": [

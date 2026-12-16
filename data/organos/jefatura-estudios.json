@@ -21,7 +21,7 @@
     "prefectura d'estudis",
     "cap d'estudis"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-16",
   "refs": [
     {
       "law": "circular-1-2026-ausencias",
@@ -406,6 +406,16 @@
         "es": "Al hacer los horarios, reserva a quien forme parte de la URC el día acordado para sus actuaciones",
         "va": "En fer els horaris, reserva a qui forme part de la URC el dia acordat per a les seues actuacions"
       }
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-9-1",
+      "apartado": "6",
+      "hash": {
+        "es": "aa853d47",
+        "va": "c5b75685"
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "discarded": [

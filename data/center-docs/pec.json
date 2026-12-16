@@ -1264,6 +1264,12 @@
       "article": "anexo-1-tipo-iii-conservatorios",
       "apartado": "proyecto-educativo",
       "reason": "Encabezado de la lista de conservatorios; se cita la sección entera"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "preambulo",
+      "apartado": "0",
+      "reason": "El preámbulo recuerda el art. 4.5 de la Orden 20/2019 (mecanismos de detección en el proyecto educativo); la regla está en esa orden"
     }
   ],
   "parts": [

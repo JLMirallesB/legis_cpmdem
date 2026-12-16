@@ -1110,6 +1110,19 @@
       "article": "anexo-1",
       "apartado": "0",
       "reason": "Tabla de actuaciones habituales de la Inspección: no atribuye funciones a las coordinaciones del centro"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "items": [
+        "preambulo#0",
+        "apartado-4#0",
+        "apartado-5-11#2.a",
+        "apartado-9-1#6",
+        "da-2#2",
+        "da-2#3.c",
+        "da-2#4"
+      ],
+      "reason": "Coordinación de las agrupaciones de orientación de zona o reuniones de coordinación de los equipos, no las coordinaciones del centro"
     }
   ],
   "titleTerms": [

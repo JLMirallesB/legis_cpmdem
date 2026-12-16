@@ -349,6 +349,12 @@
       "article": "anexo-1-tipo-iii-conservatorios",
       "apartado": "proyecto-educativo",
       "reason": "Ítem de la lista de comprobación del PEC del conservatorio: solo comprueba que el PEC lo recoge; está en la ficha del PEC (ítem 70, plan de orientación y acción tutorial)"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "preambulo",
+      "apartado": "0",
+      "reason": "Mención en el preámbulo (línea estratégica de la orientación y la acción tutorial): no regula el plan"
     }
   ],
   "related": [

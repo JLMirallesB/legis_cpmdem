@@ -1,5 +1,39 @@
 [
   {
+    "version": "2.23.0",
+    "date": "2026-12-16",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Resolución de 23 de diciembre de 2021, de la directora general de Inclusión Educativa (DOGV), con las instrucciones para detectar, identificar y registrar en ITACA 3 las necesidades específicas de apoyo educativo y las de compensación de desigualdades: quién hace cada paso (tutoría, equipo educativo, orientación y dirección), qué documentación acredita cada situación, qué medidas autoriza la Administración y cómo puede la familia pedir la revisión del informe. Es una norma general, que no menciona las enseñanzas de régimen especial; los apartados exclusivos de Educación Infantil, de las unidades específicas y de la matrícula fuera de plazo en régimen general remiten al PDF oficial."
+        },
+        {
+          "type": "actualizado",
+          "description": "Orden 20/2019 (respuesta educativa para la inclusión): su análisis jurídico enlaza la nueva resolución, que declara modificado el procedimiento del artículo 46."
+        },
+        {
+          "type": "actualizado",
+          "description": "Órganos y cargos: 31 referencias nuevas a esta resolución en las fichas de tutoría, equipos docentes, equipo directivo, dirección, secretaría, jefatura de estudios y comisión de coordinación pedagógica."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Resolució de 23 de desembre de 2021, de la directora general d'Inclusió Educativa (DOGV), amb les instruccions per a detectar, identificar i registrar en ITACA 3 les necessitats específiques de suport educatiu i les de compensació de desigualtats: qui fa cada pas (tutoria, equip educatiu, orientació i direcció), quina documentació acredita cada situació, quines mesures autoritza l'Administració i com pot la família demanar la revisió de l'informe. És una norma general, que no menciona els ensenyaments de règim especial; els apartats exclusius d'Educació Infantil, de les unitats específiques i de la matrícula fora de termini en règim general remeten al PDF oficial."
+        },
+        {
+          "type": "actualitzat",
+          "description": "Ordre 20/2019 (resposta educativa per a la inclusió): la seua anàlisi jurídica enllaça la nova resolució, que declara modificat el procediment de l'article 46."
+        },
+        {
+          "type": "actualitzat",
+          "description": "Òrgans i càrrecs: 31 referències noves a aquesta resolució en les fitxes de tutoria, equips docents, equip directiu, direcció, secretaria, prefectura d'estudis i comissió de coordinació pedagògica."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.22.2",
     "date": "2026-12-16",
     "entries": {

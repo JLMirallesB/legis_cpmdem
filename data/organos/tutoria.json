@@ -22,7 +22,7 @@
     "tutores y tutoras",
     "professorat tutor"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-16",
   "refs": [
     {
       "law": "decreto-156-2007",
@@ -336,6 +336,76 @@
         "va": "8540f435"
       },
       "checkedAt": "2026-11-02"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-1",
+      "apartado": "1",
+      "hash": {
+        "es": "7280821b",
+        "va": "3bc583dc"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-2",
+      "apartado": "1",
+      "hash": {
+        "es": "c7f3b187",
+        "va": "74cf1b49"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-2",
+      "apartado": "3",
+      "hash": {
+        "es": "cc7c9ba9",
+        "va": "9cb836a2"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-4",
+      "apartado": "1.a",
+      "hash": {
+        "es": "37a3424f",
+        "va": "0aded61b"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-10",
+      "apartado": "3",
+      "hash": {
+        "es": "88ccc963",
+        "va": "85c5706c"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-11",
+      "apartado": "2.d",
+      "hash": {
+        "es": "f42b57bf",
+        "va": "48b55f7c"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-13",
+      "apartado": "1",
+      "hash": {
+        "es": "ae247cff",
+        "va": "37f24759"
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "discarded": [
@@ -547,6 +617,15 @@
       "article": "anexo-1-tipo-iii-conservatorios",
       "apartado": "proyecto-educativo",
       "reason": "Ítem de la lista de comprobación del PEC del conservatorio: solo comprueba que el PEC lo recoge; está en la ficha del PEC (ítem 76, asignación de tutorías); no atribuye funciones"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "items": [
+        "preambulo#0",
+        "apartado-4-4#4",
+        "apartado-5-9#1"
+      ],
+      "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
     }
   ],
   "titleTerms": [

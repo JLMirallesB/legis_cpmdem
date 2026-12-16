@@ -254,6 +254,13 @@
       "notes": "59 arts (6 caps, secciones en caps IV y VI) + 10 DA + 1 DT + 1 DD + 3 DF. Arts 22-29, 31-36 marcados como no relevantes para conservatorios. Bilingüe DOGV. Desarrolla Decreto 104/2018."
     },
     {
+      "slug": "resolucion-23-12-2021-identificacion-neae",
+      "title": "Resolución 23/12/2021 - Detección e identificación de NEAE y compensación de desigualdades",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "Resolución de la directora general de Inclusión Educativa (DOGV 9245, 29.12.2021). 17 resuelvos (3 bloques, con subapartados) + 6 DA + DD + 2 DF. Bilingüe DOGV. Recortada: 4.1, 4.2, 4.5, 4.6, 4.8, 4.9, 6, 8.4, 8.5, 8.6 y 15.1 llevan la nota de no relativo (escolarización en Infantil, matrícula fuera de plazo de régimen general, unidades específicas); 4.3, 4.4 y 4.7 se conservan porque el resuelvo quinto remite a ellos, y el décimo porque declara modificado el procedimiento del art. 46 de la Orden 20/2019. Erratas del DOGV: el castellano numera «Quart» el resuelvo cuarto (corregido en el título) y el grupo de disposiciones finales sale como «IV». Vigencia comprobada el 16/12/2026 por citas en normas de 2026 y sin derogación localizada; no se pudo ver el análisis jurídico del DOGV."
+    },
+    {
       "slug": "resolucion-inicio-curso-2026-2027",
       "title": "Resolución 29/07/2026 - Instrucciones inicio de curso 2026-2027",
       "status": "ingested",

@@ -28,7 +28,7 @@
     "director o directora",
     "directora o director"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-16",
   "refs": [
     {
       "law": "circular-1-2025-permisos",
@@ -1318,6 +1318,116 @@
         "es": "82b29542",
         "va": "a4b1b80f"
       }
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-7",
+      "apartado": "1.b",
+      "hash": {
+        "es": "898ce976",
+        "va": "0d324f73"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-8",
+      "apartado": "1",
+      "hash": {
+        "es": "c06a3215",
+        "va": "810268a4"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-8",
+      "apartado": "2",
+      "hash": {
+        "es": "a41a04f1",
+        "va": "62b2321a"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-8",
+      "apartado": "3",
+      "hash": {
+        "es": "515ad625",
+        "va": "2da227ec"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-11",
+      "apartado": "2",
+      "hash": {
+        "es": "7bdd6895",
+        "va": "603f0116"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-13",
+      "apartado": "3",
+      "hash": {
+        "es": "369f742e",
+        "va": "236b29e7"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-17",
+      "apartado": "1",
+      "hash": {
+        "es": "4a2133e6",
+        "va": "a4b772b7"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "da-2",
+      "apartado": "2",
+      "hash": {
+        "es": "414ed38b",
+        "va": "39abf08b"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "da-2",
+      "apartado": "4",
+      "hash": {
+        "es": "ea6bb61d",
+        "va": "fb05cf5b"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "da-2",
+      "apartado": "5.c",
+      "hash": {
+        "es": "cde401ca",
+        "va": "399af1dc"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "da-2",
+      "apartado": "6",
+      "hash": {
+        "es": "5f622c76",
+        "va": "4d75655d"
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "discarded": [
@@ -1950,6 +2060,21 @@
       "article": "art-3",
       "apartado": "0",
       "reason": "Actuación de la Inspección ante las incidencias que comunica la dirección"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-4-3",
+      "apartado": "6",
+      "reason": "Dirección del centro de educación especial o especializado, no la del conservatorio"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "items": [
+        "apartado-11#4",
+        "apartado-13#4",
+        "apartado-17#2"
+      ],
+      "reason": "Colaboración de los equipos y departamentos de orientación con la dirección: el deber es suyo; el de la dirección está en 11.2, 13.3 y 17.1"
     }
   ],
   "titleTerms": [

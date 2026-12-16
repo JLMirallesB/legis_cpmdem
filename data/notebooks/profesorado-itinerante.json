@@ -259,6 +259,14 @@
       "article": "anexo-6-1",
       "apartado": "3",
       "reason": "Instrucciones del curso 25-26, sustituidas por las de 26-27, que ya están en el cuaderno"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "items": [
+        "apartado-14#1.a",
+        "apartado-16#1"
+      ],
+      "reason": "Itinerancia de las familias del alumnado, no del profesorado"
     }
   ]
 }

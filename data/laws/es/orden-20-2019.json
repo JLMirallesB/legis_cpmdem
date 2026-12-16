@@ -674,7 +674,18 @@
       }
     ],
     "priorAffectations": [],
-    "posteriorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "resolucion-23-12-2021-identificacion-neae",
+        "title": "Resolución de 23 de diciembre de 2021 (detección e identificación de necesidades)",
+        "type": "modifica",
+        "articles": [
+          "art-46"
+        ],
+        "date": "2021-12-29",
+        "description": "Concreta los procedimientos de detección, evaluación, informe y registro en ITACA 3. Su resuelvo décimo declara modificado el procedimiento del artículo 46, sin darle nueva redacción."
+      }
+    ],
     "derogations": [],
     "concordances": [
       {

@@ -674,7 +674,18 @@
       }
     ],
     "priorAffectations": [],
-    "posteriorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "resolucion-23-12-2021-identificacion-neae",
+        "title": "Resolució de 23 de desembre de 2021 (detecció i identificació de necessitats)",
+        "type": "modifica",
+        "articles": [
+          "art-46"
+        ],
+        "date": "2021-12-29",
+        "description": "Concreta els procediments de detecció, avaluació, informe i registre en ITACA 3. El seu resolc desé declara modificat el procediment de l'article 46, sense donar-li nova redacció."
+      }
+    ],
     "derogations": [],
     "concordances": [
       {
