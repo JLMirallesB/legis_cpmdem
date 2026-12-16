@@ -20,7 +20,15 @@
     "profesorado tutor",
     "tutor o tutora",
     "tutores y tutoras",
-    "professorat tutor"
+    "professorat tutor",
+    "tutora o el tutor",
+    "tutor o la tutora",
+    "tutora o tutor",
+    "persona tutora",
+    "personal tutor",
+    "tutoras y los tutores",
+    "tutoras o los tutores",
+    "tutoras y tutores"
   ],
   "updatedAt": "2026-12-16",
   "refs": [
@@ -406,6 +414,269 @@
         "va": "37f24759"
       },
       "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-4",
+      "apartado": "6",
+      "hash": {
+        "es": "2a6be839",
+        "va": "43bad799"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-4",
+      "apartado": "7",
+      "hash": {
+        "es": "bb13197b",
+        "va": "927c528e"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-4",
+      "apartado": "8",
+      "subtree": true,
+      "hash": {
+        "es": "34fcbd0a",
+        "va": "1f523444"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-6",
+      "apartado": "1",
+      "hash": {
+        "es": "66c61afc",
+        "va": "5837ad55"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-9",
+      "apartado": "1",
+      "hash": {
+        "es": "7c57b2dc",
+        "va": "45bc45f7"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-9",
+      "apartado": "2",
+      "hash": {
+        "es": "bf157d65",
+        "va": "4d547488"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-9",
+      "apartado": "4",
+      "hash": {
+        "es": "19c194f5",
+        "va": "9e71a5ab"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-11",
+      "apartado": "3",
+      "hash": {
+        "es": "6b46b500",
+        "va": "38064b33"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-11",
+      "apartado": "11.2.2.a",
+      "hash": {
+        "es": "795e4cbd",
+        "va": "387b8a8b"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-14",
+      "apartado": "4",
+      "hash": {
+        "es": "edf69460",
+        "va": "b0600572"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-15",
+      "apartado": "3",
+      "hash": {
+        "es": "9f1df4ce",
+        "va": "047441ef"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-16",
+      "apartado": "3",
+      "hash": {
+        "es": "6f89db65",
+        "va": "7a3b93e9"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-37",
+      "apartado": "7.a",
+      "note": "En conservatorios, la Circular 1/2025 concreta el procedimiento: la solicitud se dirige a la dirección del centro",
+      "hash": {
+        "es": "10a73eb9",
+        "va": "1fa8fc6c"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-38",
+      "apartado": "5",
+      "hash": {
+        "es": "467b1c28",
+        "va": "292d8b06"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-41",
+      "apartado": "7",
+      "hash": {
+        "es": "ae0f6705",
+        "va": "020ba80e"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-41",
+      "apartado": "8",
+      "hash": {
+        "es": "a7349f17",
+        "va": "e7579311"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-56",
+      "apartado": "1",
+      "hash": {
+        "es": "6a8e6d1c",
+        "va": "23fa1291"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-59",
+      "apartado": "2",
+      "hash": {
+        "es": "537f510f",
+        "va": "13fc1ab2"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-59",
+      "apartado": "3",
+      "subtree": true,
+      "hash": {
+        "es": "6152a74c",
+        "va": "1a80c0c4"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "art-14",
+      "apartado": "1.b",
+      "hash": {
+        "es": "beb3542b",
+        "va": "04501749"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "art-14",
+      "apartado": "1.c",
+      "hash": {
+        "es": "2376da95",
+        "va": "5aaf4900"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "art-14",
+      "apartado": "1.d",
+      "hash": {
+        "es": "a3b81121",
+        "va": "cf32bb9e"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "art-14",
+      "apartado": "2",
+      "hash": {
+        "es": "653497c9",
+        "va": "390a10dd"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "circular-1-2025",
+      "article": "art-2",
+      "note": "Flexibilización por altas capacidades: la tutoría formaliza la solicitud, a propuesta del equipo docente",
+      "hash": {
+        "es": "d38e22ef",
+        "va": "1f04ed36"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "circular-1-2025",
+      "article": "art-3",
+      "note": "Flexibilización por competencia o precocidad extraordinaria: la tutoría formaliza la solicitud, a propuesta del equipo docente",
+      "hash": {
+        "es": "c34bb839",
+        "va": "b162e329"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "decreto-57-2020",
+      "article": "art-26",
+      "apartado": "1",
+      "hash": {
+        "es": "469b87e0",
+        "va": "e955ae9d"
+      },
+      "checkedAt": "2026-12-16"
     }
   ],
   "discarded": [
@@ -449,10 +720,6 @@
     {
       "law": "decreto-104-2018",
       "items": [
-        "art-14#1.b",
-        "art-14#1.c",
-        "art-14#1.d",
-        "art-14#2",
         "art-15#2.f",
         "art-29#6",
         "art-29#7",
@@ -520,7 +787,6 @@
       "items": [
         "art-39#4",
         "art-46#1.b",
-        "art-56#1",
         "art-58#3.b"
       ],
       "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
@@ -626,6 +892,83 @@
         "apartado-5-9#1"
       ],
       "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
+    },
+    {
+      "law": "orden-20-2019",
+      "items": [
+        "art-6#4",
+        "art-41#5",
+        "art-42#1.j"
+      ],
+      "reason": "El deber es de la orientación educativa o del personal especializado de apoyo, que se coordina con la tutoría o la informa"
+    },
+    {
+      "law": "orden-20-2019",
+      "items": [
+        "art-20#3.a",
+        "art-20#4"
+      ],
+      "reason": "Adaptación curricular individual significativa: medida de la enseñanza obligatoria (art. 20.1), no de las enseñanzas de música y danza"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-30",
+      "apartado": "5",
+      "reason": "Permanencia de un año más en la enseñanza obligatoria y el Bachillerato (art. 30.1), no en las enseñanzas de música y danza"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-50",
+      "apartado": "2",
+      "reason": "Escolarización combinada con un centro de Educación Especial, no del conservatorio"
+    },
+    {
+      "law": "orden-20-2019",
+      "article": "art-54",
+      "apartado": "4",
+      "reason": "Orientación del alumnado de Educación Secundaria Obligatoria; el deber es del departamento de orientación"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "anexo",
+      "apartado": "caracter-sumativo-y-progresivo",
+      "reason": "Cuadro resumen de los niveles de respuesta: la coordinación de la tutoría está regulada en el art. 14"
+    },
+    {
+      "law": "decreto-104-2018",
+      "article": "art-29",
+      "apartado": "9.f",
+      "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
+    },
+    {
+      "law": "decreto-108-2022",
+      "article": "art-50",
+      "apartado": "3.a",
+      "reason": "Título de Bachillerato: no regula la tutoría del conservatorio"
+    },
+    {
+      "law": "resolucion-20-12-2024-agresiones",
+      "article": "anexo-1-sec-5",
+      "apartado": "2",
+      "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
+    },
+    {
+      "law": "resolucion-23-12-2021-identificacion-neae",
+      "article": "apartado-5-11",
+      "apartado": "2.b",
+      "reason": "El deber es del equipo o departamento de orientación, que informa a la tutoría"
+    },
+    {
+      "law": "resolucion-inicio-curso-2025-2026",
+      "article": "anexo-8-3",
+      "apartado": "8.3.3.4",
+      "reason": "Curso vencido; las instrucciones 2026-2027 (8.3.2.8) encargan esta información al centro"
+    },
+    {
+      "law": "resolucion-inicio-curso-2025-2026",
+      "article": "anexo-8-4",
+      "apartado": "4.a",
+      "reason": "Curso vencido; el procedimiento vigente es el de la Circular 1/2025, citada en la ficha"
     }
   ],
   "titleTerms": [
@@ -635,6 +978,10 @@
   ],
   "exclude": [
     "tutoria personalizada",
-    "plan de accion tutorial"
+    "plan de accion tutorial",
+    "tutores legales",
+    "tutoras legales",
+    "tutora legal",
+    "tutor legal"
   ]
 }

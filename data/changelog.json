@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.23.1",
+    "date": "2026-12-16",
+    "entries": {
+      "es": [
+        {
+          "type": "corregido",
+          "description": "Órganos y cargos, ficha de la tutoría: faltaban las funciones que le atribuyen la Orden 20/2019 y el Decreto 104/2018 en la respuesta educativa para la inclusión (coordinar al equipo educativo, solicitar la evaluación sociopsicopedagógica, dejar constancia en el plan de actuación personalizado, coordinar la atención domiciliaria…) y las de la Circular 1/2025 sobre flexibilización. La búsqueda interna no reconocía «la tutora o el tutor» ni «la persona tutora». Son 26 referencias nuevas."
+        }
+      ],
+      "va": [
+        {
+          "type": "corregit",
+          "description": "Òrgans i càrrecs, fitxa de la tutoria: faltaven les funcions que li atribuïxen l'Orde 20/2019 i el Decret 104/2018 en la resposta educativa per a la inclusió (coordinar l'equip educatiu, sol·licitar l'avaluació sociopsicopedagògica, deixar constància en el pla d'actuació personalitzat, coordinar l'atenció domiciliària…) i les de la Circular 1/2025 sobre flexibilització. La busca interna no reconeixia «la tutora o el tutor» ni «la persona tutora». Són 26 referències noves."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.23.0",
     "date": "2026-12-16",
     "entries": {
