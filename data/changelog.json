@@ -1,5 +1,47 @@
 [
   {
+    "version": "2.24.0",
+    "date": "2026-12-17",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Instrucción de 17 de diciembre de 2026, de la Secretaría Autonómica de Educación, que aplica desde el 1 de enero de 2027 la jornada de 35 horas del personal docente. En los cuerpos con 18 horas lectivas, entre ellos Música y Artes Escénicas: 18 lectivas y 7 complementarias de cómputo semanal (25 horas fijas), 3 complementarias de cómputo mensual, que se computan por meses naturales, y 7 de libre disposición. Los horarios no se vuelven a grabar en ITACA: la dirección firma una diligencia según el modelo del anexo, que se puede descargar en PDF, y la incorpora a la PGA hasta el 5 de febrero de 2027. Vale solo para el curso 2026-2027. Aún no está publicada en el DOGV ni en la web de la Conselleria, así que de momento no tiene enlace oficial."
+        },
+        {
+          "type": "nuevo",
+          "description": "Acuerdo de 27 de noviembre de 2026, del Consell (DOGV), que ratifica el acuerdo de la Mesa Sectorial de Educación: jornada docente de 35 horas semanales desde el 1 de enero de 2027, con 28 de dedicación al centro y 7 de libre disposición, y anuncia el decreto que regulará la jornada y el horario del personal docente. Es el primer acuerdo del repositorio, con su propio tipo de norma."
+        },
+        {
+          "type": "actualizado",
+          "description": "Instrucciones de inicio de curso 2026-2027 de los conservatorios: el apartado 6.1.1 lleva una nota que avisa de que, desde el 1 de enero de 2027, sus referencias a la jornada de 37 horas y 30 minutos quedan sustituidas por la nueva instrucción, y el análisis jurídico recoge la afectación."
+        },
+        {
+          "type": "actualizado",
+          "description": "Documentos de centro y órganos: la ficha de la PGA recoge el procedimiento para modificarla durante el curso con la diligencia; las de dirección, claustro y consejo escolar, quién la firma y a quién se informa."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Instrucció de 17 de desembre de 2026, de la Secretaria Autonòmica d'Educació, que aplica des de l'1 de gener de 2027 la jornada de 35 hores del personal docent. En els cossos amb 18 hores lectives, entre els quals Música i Arts Escèniques: 18 lectives i 7 complementàries de còmput setmanal (25 hores fixes), 3 complementàries de còmput mensual, que es computen per mesos naturals, i 7 de lliure disposició. Els horaris no es tornen a registrar en ITACA: la direcció firma una diligència segons el model de l'annex, que es pot descarregar en PDF, i la incorpora a la PGA fins al 5 de febrer de 2027. Només val per al curs 2026-2027. Encara no està publicada en el DOGV ni en el web de la Conselleria, així que de moment no té enllaç oficial."
+        },
+        {
+          "type": "nou",
+          "description": "Acord de 27 de novembre de 2026, del Consell (DOGV), que ratifica l'acord de la Mesa Sectorial d'Educació: jornada docent de 35 hores setmanals des de l'1 de gener de 2027, amb 28 de dedicació al centre i 7 de lliure disposició, i anuncia el decret que regularà la jornada i l'horari del personal docent. És el primer acord del repositori, amb un tipus de norma propi."
+        },
+        {
+          "type": "actualitzat",
+          "description": "Instruccions d'inici de curs 2026-2027 dels conservatoris: l'apartat 6.1.1 porta una nota que avisa que, des de l'1 de gener de 2027, les seues referències a la jornada de 37 hores i 30 minuts queden substituïdes per la nova instrucció, i l'anàlisi jurídica arreplega l'afectació."
+        },
+        {
+          "type": "actualitzat",
+          "description": "Documents de centre i òrgans: la fitxa de la PGA arreplega el procediment per a modificar-la durant el curs amb la diligència; les de direcció, claustre i consell escolar, qui la firma i a qui se n'informa."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.23.1",
     "date": "2026-12-16",
     "entries": {

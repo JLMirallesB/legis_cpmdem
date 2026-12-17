@@ -21,7 +21,7 @@
     "claustre de professorat",
     "claustre"
   ],
-  "updatedAt": "2026-08-19",
+  "updatedAt": "2026-12-17",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -468,6 +468,20 @@
         "va": "5343588a"
       },
       "checkedAt": "2026-11-02"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "3",
+      "note": {
+        "es": "La dirección le informa, en la primera sesión después de firmarla, de la diligencia que adapta los horarios del profesorado de la PGA a la jornada de 35 horas",
+        "va": "La direcció li n’informa, en la primera sessió després de firmar-la, de la diligència que adapta els horaris del professorat de la PGA a la jornada de 35 hores"
+      },
+      "hash": {
+        "es": "02099dd6",
+        "va": "4550c4ee"
+      },
+      "checkedAt": "2026-12-17"
     }
   ],
   "discarded": [

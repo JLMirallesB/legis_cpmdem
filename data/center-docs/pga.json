@@ -19,7 +19,7 @@
     "programacio general anual",
     "pga"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-17",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -621,6 +621,55 @@
         "es": "100aee5e",
         "va": "4c439949"
       }
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "1",
+      "hash": {
+        "es": "1d959a25",
+        "va": "ed81b728"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "2",
+      "hash": {
+        "es": "b7e86a3a",
+        "va": "a4cb6253"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "3",
+      "hash": {
+        "es": "02099dd6",
+        "va": "4550c4ee"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "4",
+      "hash": {
+        "es": "fcf1ae80",
+        "va": "41e60d9a"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "anexo-1",
+      "hash": {
+        "es": "340c9fc1",
+        "va": "c8f0e90e"
+      },
+      "checkedAt": "2026-12-17"
     }
   ],
   "discarded": [
@@ -829,6 +878,18 @@
       "article": "anexo-2",
       "apartado": "actuaciones-habituales-con-una-participa",
       "reason": "Cronograma de las actuaciones habituales; la supervisión de la PGA se cita en el anexo I (HAB31)"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "preambulo",
+      "apartado": "antecedentes",
+      "reason": "Preámbulo: encuadre, no regulación"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-1",
+      "apartado": "1",
+      "reason": "Objeto de la instrucción: mención de pasada; el procedimiento de modificación de la PGA está en la instrucción sexta"
     }
   ]
 }

@@ -42,6 +42,7 @@ const TYPE_LABELS_ES: Record<LawType, string> = {
   circular: 'Circular',
   instrucciones: 'Instrucciones',
   documento: 'Documento',
+  acuerdo: 'Acuerdo',
   correccion_errores: 'Corrección de errores',
 };
 

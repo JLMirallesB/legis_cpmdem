@@ -383,6 +383,25 @@ const versionsHtml = (node.versions ?? []).map(v => ({ versionId: v.versionId, h
     color: var(--color-primary);
   }
 
+  /* Nota editorial de Legis CPMDEM dentro del texto de una norma: no es texto
+     publicado, así que se separa visualmente del articulado. */
+  .article-text :global(.editor-note) {
+    margin: 0.6em 0 1em;
+    padding: 0.7em 1em;
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-left: 4px solid #d69e2e;
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--color-text);
+  }
+
+  .article-text :global(.editor-note strong) {
+    color: #975a16;
+  }
+
   .article-text :global(.content-image) {
     margin: var(--space-md) 0;
     text-align: center;

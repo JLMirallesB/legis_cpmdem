@@ -22,6 +22,7 @@
 
 ## Renderizado del contenido (`src/lib/content-renderer.ts`, `ArticleContent.astro`)
 - Formato admitido en `content`: `\n\n` separa bloques (cada uno un `<p>`); `\n` simple es `<br>` dentro del párrafo; `**texto**` es `<strong>`, o `.content-heading` si ocupa el bloque entero; un bloque que empieza por `|` y lleva `|---` es una tabla (`**…**` en una celda → `<strong>`); `![alt](url)` es una figura.
+- Nota editorial dentro del texto de una norma (no es texto publicado): un bloque propio que empieza por `[Nota de Legis CPMDEM: ` y acaba en `]`, igual en es y va. Se pinta como recuadro ámbar (`.editor-note`). Úsala cuando otra norma cambia un apartado sin darle texto nuevo (p. ej. «se entienden sustituidas las referencias…»): así no se inventa una versión. Primer caso: el 6.1.1 de `resolucion-inicio-curso-2026-2027` (jornada de 35 horas).
 - El HTML entra con `set:html`, que no recibe el atributo `data-astro-cid-*` de los estilos con ámbito de Astro: los selectores del contenido van con `:global()` (`.article-text :global(p)`). Si un estilo nuevo «no se ve», es esto.
 - Tablas: sin `width: 100%` (se centran con `margin: auto`), sin `white-space: nowrap` en `th`, y el envoltorio `.table-wrapper` con `max-width: 100%` y `overflow-x: auto`.
 - Los encabezados de grupo de disposiciones («Disposiciones adicionales»…) no van en los JSON: los genera `src/lib/disposition-groups.ts` al renderizar, en el contenido y en la barra lateral.
@@ -90,7 +91,7 @@ Cada ley debe incluir las 4 propiedades siguientes (definidas en `src/lib/types.
 ## Leyes ingresadas
 Consultar siempre `data/metadata/law-registry.json` para la lista actualizada. No mantener lista duplicada aquí.
 
-Tipos de norma ingresados hasta ahora: `decreto`, `orden`, `ley_organica`, `ley`, `real_decreto`, `resolucion`, `instrucciones`. Pendientes: `correccion_errores`.
+Tipos de norma ingresados hasta ahora: `decreto`, `orden`, `ley_organica`, `ley`, `real_decreto`, `resolucion`, `instrucciones`, `real_decreto_ley`, `circular`, `documento`, `acuerdo` (acuerdos del Consell publicados en el DOGV). Pendientes: `correccion_errores`.
 
 ### Resoluciones
 - Las resoluciones pueden tener estructuras muy variadas (con artículos, con apartado único + anexo, u otras formas). NO asumir una estructura fija.

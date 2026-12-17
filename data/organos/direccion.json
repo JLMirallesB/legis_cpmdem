@@ -28,7 +28,7 @@
     "director o directora",
     "directora o director"
   ],
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "refs": [
     {
       "law": "circular-1-2025-permisos",
@@ -1428,6 +1428,39 @@
         "va": "4d75655d"
       },
       "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "2",
+      "hash": {
+        "es": "b7e86a3a",
+        "va": "a4cb6253"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "3",
+      "hash": {
+        "es": "02099dd6",
+        "va": "4550c4ee"
+      },
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "acuerdo-27-11-2026-jornada-35-horas",
+      "article": "anexo-1",
+      "note": {
+        "es": "Apartado cuarto: adapta los horarios individuales del profesorado a la jornada de 35 horas con efectos del 1 de enero de 2027",
+        "va": "Apartat quart: adapta els horaris individuals del professorat a la jornada de 35 hores amb efectes de l’1 de gener de 2027"
+      },
+      "hash": {
+        "es": "5e2543fc",
+        "va": "e5f9e42e"
+      },
+      "checkedAt": "2026-12-17"
     }
   ],
   "discarded": [
@@ -2075,6 +2108,14 @@
         "apartado-17#2"
       ],
       "reason": "Colaboración de los equipos y departamentos de orientación con la dirección: el deber es suyo; el de la dirección está en 11.2, 13.3 y 17.1"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "items": [
+        "anexo-1#0",
+        "anexo-1#5"
+      ],
+      "reason": "Modelo de diligencia: el deber de la dirección de firmarla e incorporarla a la PGA está en la instrucción sexta (6.2 y 6.3)"
     }
   ],
   "titleTerms": [

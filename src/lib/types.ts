@@ -13,6 +13,7 @@ export type LawType =
   | 'circular'
   | 'instrucciones'
   | 'documento'
+  | 'acuerdo'
   | 'correccion_errores';
 
 export type VigencyStatus =

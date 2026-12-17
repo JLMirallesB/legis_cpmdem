@@ -74,6 +74,11 @@ export function renderBlock(block: string): string {
   if (imgMatch) {
     return `<figure class="content-image"><img src="${imgMatch[2]}" alt="${imgMatch[1]}" loading="lazy"><figcaption>${imgMatch[1]}</figcaption></figure>`;
   }
+  // Nota editorial del repositorio, no texto de la norma: «[Nota de Legis CPMDEM: …]»
+  const noteMatch = block.match(/^\[(Nota de Legis CPMDEM):\s*([\s\S]*)\]$/);
+  if (noteMatch) {
+    return `<aside class="editor-note"><strong>${noteMatch[1]}:</strong> ${renderInline(noteMatch[2].replace(/\n/g, '<br>'))}</aside>`;
+  }
   // A block that is entirely bold = section sub-heading
   if (block.startsWith('**') && block.endsWith('**') && !block.slice(2, -2).includes('**')) {
     return `<p class="content-heading">${renderInline(block.slice(2, -2))}</p>`;

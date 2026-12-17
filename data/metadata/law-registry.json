@@ -798,6 +798,20 @@
       "status": "ingested",
       "category": "profesorado",
       "notes": "Real decreto-ley estatal (BOE 293, 25/11/2026; en vigor el 26/11/2026; pendiente de convalidación por el Congreso). Nueva redacción de los arts. 48 y 49 del TREBEP y de los arts. 34.8, 37.3, 37.6, 48.4 y 48.5 del ET; modifica también el art. 177 LGSS y el 61.2 de la Ley 55/2003 (esta última, no relativa a conservatorios). Solo en castellano. No modifica expresamente ninguna norma ingestada: el D. 234/2022 y la Circular 1/2025 remiten al TREBEP o quedan por debajo de su nuevo mínimo (concordancias en ambos sentidos)."
+    },
+    {
+      "slug": "acuerdo-27-11-2026-jornada-35-horas",
+      "title": "Acuerdo del Consell 27/11/2026 - Jornada de 35 horas del personal docente",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "Acuerdo del Consell (DOGV 10505, 01/12/2026, signatura 2026/37704). Primer acuerdo ingestado: nuevo tipo de norma acuerdo. Implanta la jornada de 35 horas en la Administración de la Generalitat y ratifica los acuerdos de las mesas sectoriales de Educación (30/06/2026, anexo I) y de Sanidad (20/11/2026, anexo II). Íntegros el preámbulo (salvo los dos párrafos de sanidad), los apartados segundo, cuarto y quinto y el anexo I: jornada docente de 35 horas semanales desde el 1/1/2027, 28 de dedicación al centro y 7 de libre disposición, parte proporcional para reducciones y tiempo parcial, y encargo de adaptar el decreto de jornada y horario docente. El apartado primero (Función Pública), el tercero y el anexo II (Sanidad) remiten al PDF. General, autonómico, permanente."
+    },
+    {
+      "slug": "instruccion-sae-jornada-35-horas-2026-2027",
+      "title": "Instrucción SAE 17/12/2026 - Jornada de 35 horas del personal docente (curso 2026-2027)",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "Instrucción de la Secretaría Autonómica de Educación firmada el 17/12/2026 (CSV KUUE1K3M:TISM1JAG:9RS5CINM). A fecha de ingesta no está publicada en el DOGV ni en ceice.gva.es: sin enlace oficial, hay que añadirlo cuando aparezca. Aplica el Acuerdo del Consell de 27/11/2026 en el curso 2026-2027: 35 horas desde el 1/1/2027; en los cuerpos con 18 lectivas (Música y Artes Escénicas incluido), 18 lectivas + 7 complementarias semanales + 3 de cómputo mensual (por meses naturales) + 7 de libre disposición. No se regraban los horarios en ITACA: diligencia de la dirección incorporada a la PGA hasta el 5/2/2027. Sustituye las referencias a la jornada del apartado 6.1.1 de la resolucion-inicio-curso-2026-2027 (instrucción séptima). Preámbulo, diez instrucciones y anexo (modelo de diligencia); la tercera (maestros de infantil, primaria y educación especial) remite al PDF. Efectos del 1/1/2027 al final del curso 2026-2027. El título valenciano trae la errata «procedimient» del original. General, autonómica, anual (26-27)."
     }
   ]
 }

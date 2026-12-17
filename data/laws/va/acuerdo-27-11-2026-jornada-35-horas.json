@@ -1,0 +1,125 @@
+{
+  "id": "acuerdo-27-11-2026-jornada-35-horas",
+  "slug": "acuerdo-27-11-2026-jornada-35-horas",
+  "type": "acuerdo",
+  "number": "27/11/2026",
+  "date": "2026-11-27",
+  "publishedIn": {
+    "source": "DOGV",
+    "number": "10505",
+    "date": "2026-12-01",
+    "url": "https://dogv.gva.es/va/resultat-dogv?signatura=2026/37704",
+    "pdfUrl": "https://dogv.gva.es/datos/2026/12/01/pdf/2026_37704_va.pdf"
+  },
+  "title": "Acord de 27 de novembre de 2026, del Consell, per a la implantació de la jornada general i la d'especial dedicació del personal empleat públic de l'Administració de la Generalitat",
+  "titleShort": "Acord del Consell 27/11/2026 - Jornada de 35 hores del personal docent",
+  "category": "profesorado",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigent",
+    "effectiveDate": "2027-01-01"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "L'article 47 del text refós de la Llei de l'Estatut bàsic de l'empleat públic, aprovat pel Reial decret legislatiu 5/2015, de 30 d'octubre (d'ara en avant, TREBEP), habilita cada administració pública per a establir la jornada general i les especials de treball dels seus funcionaris públics.\n\nLa disposició addicional cent quaranta-quatrena de la Llei 6/2018, de 3 de juliol, de pressupostos generals de l'Estat per a 2018, norma de caràcter bàsic, permet que cada administració pública puga establir en els seus calendaris laborals, prèvia negociació col·lectiva, altres jornades ordinàries de treball distintes de l'establida amb caràcter general [...], sempre que això no afecte el compliment de l'objectiu que la temporalitat en l'ocupació pública no supere el 8 % de les places de naturalesa estructural.\n\nL'Acord de 25 d'abril de 2024, de la Mesa General de Negociació I, ratificat pel Consell el 7 de maig de 2024, arreplega en l'apartat 5.d) que en els termes de la Llei de pressupostos generals de l'Estat i de la Generalitat, cada mesa sectorial negociarà l'aplicació de les 35 hores en el seu àmbit i les seues corresponents adaptacions i, en compliment d'este acord, la Mesa General de Negociació I, en la seua reunió de 24 d'abril de 2026, adopta al seu torn l'acord d'instar cada mesa sectorial a iniciar la negociació de l'aplicació d'esta jornada en el seu respectiu àmbit, així com de les adaptacions organitzatives necessàries.\n\nEn l'àmbit del sector del personal gestionat per la Direcció General de Funció pública, la Mesa Sectorial de Funció Pública va adoptar l'Acord de 14 de setembre de 2026 sobre el règim de jornada del personal empleat públic de l'Administració de la Generalitat, ratificat pel Consell en la reunió de 25 de setembre i publicat en el Diari Oficial de la Generalitat Valenciana número 10461, de data 29 de setembre de 2026.\n\nEste acord preveu, en l'apartat segon, que serà el Consell qui acorde la implantació de la jornada general de trenta-cinc hores i la jornada d'especial dedicació de trenta-set hores i trenta minuts, en els termes i amb els requisits que establix la disposició addicional 144 de la Llei 6/2018, de pressupostos generals de l'Estat per a 2018, moment en el qual entraran en vigor totes les referències a estes jornades que arreplega el Decret 42/2019, de 22 de març, del Consell, de regulació de les condicions de treball del personal funcionari de l'Administració de la Generalitat.\n\nPer la seua part, en l'àmbit del sector del personal docent, la Mesa Sectorial d'Educació, en la reunió celebrada el 30 de juny de 2026, va adoptar un acord pel qual s'establix que la jornada del personal docent a jornada completa serà de 35 hores setmanals amb efectes de l'1 de gener de 2027, en els termes que este establix, el qual requerix, per a la seua validesa i eficàcia, la seua ratificació pel Consell segons l'article 38.3 del TREBEP.\n\n[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]\n\nEn conseqüència, a proposta del conseller d'Economia, Hisenda i Administració Pública, de la consellera d'Educació, Cultura i Universitats i del conseller de Sanitat, el Consell, prèvia deliberació,\n\n**ACORDA**"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Primer",
+      "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Segon",
+      "content": "Ratificar l'Acord de la Mesa Sectorial d'Educació de data 30 de juny de 2026, pel qual s'establix que la jornada del personal docent a jornada completa serà de 35 hores setmanals amb efectes de l'1 de gener de 2027 i la seua distribució, que figura com annex I."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Tercer",
+      "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Quart",
+      "content": "De conformitat amb el que establix la normativa estatal bàsica, l'establiment de les jornades indicades en el present acord no afectarà el compliment de l'objectiu de reducció de la temporalitat en l'ocupació pública."
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Quint",
+      "content": "El present acord es remetrà per a la seua publicació en el Diari Oficial de la Generalitat Valenciana."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-1",
+      "title": "Annex I. Acord de la Mesa Sectorial d'Educació pel qual s'establix la jornada setmanal de 35 hores del personal docent no universitari dependent de la conselleria amb competències en matèria d'educació",
+      "content": "Reunides a València, el 30 de juny de 2026, en l'àmbit de la Mesa Sectorial d'Educació, la representació de l'Administració de la Generalitat i la de les organitzacions sindicals, a l'empara de l'article 38 del Reial decret legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut bàsic de l'empleat públic (TREBEP),\n\n**MANIFESTEN**\n\nL'article 47 del TREBEP encarrega a cada administració pública fixar la jornada general i les jornades especials del seu personal funcionari.\n\nL'article 37.1.m) inclou la jornada entre les matèries que s'han de negociar. La disposició addicional cent quaranta-quatrena de la Llei 6/2018, de 3 de juliol, de pressupostos generals de l'Estat per a l'any 2018, en la redacció que en va fer la Llei 31/2022, de 23 de desembre, establix amb caràcter bàsic una jornada setmanal general de 37 hores i mitja. Al mateix temps, permet que cada administració fixe, prèvia negociació col·lectiva, una jornada ordinària distinta, sempre que no comprometa l'objectiu de temporalitat en l'ocupació pública.\n\nL'Acord de 25 d'abril de 2024, de la Mesa General de Negociació I, ratificat pel Consell el 7 de maig de 2024, preveu en l'apartat 4.A.5.d) que cada mesa sectorial negocie l'aplicació de les 35 hores en el seu àmbit. En compliment d'eixe acord, la Mesa General de Negociació I va acordar el 24 d'abril de 2026 demanar a les meses sectorials que obriren eixa negociació, amb l'objectiu que la nova jornada entrara en vigor l'1 de gener de 2027.\n\nLa jornada del personal docent té una estructura pròpia i distingix les hores de dedicació al centre (lectives i complementàries) de les hores de lliure disposició.\n\nEsta mesura s'ha negociat entre l'Administració i les organitzacions sindicals presents en la Mesa Sectorial d'Educació i compta amb l'informe favorable de la Direcció General de Pressupostos. Per tot això, es formalitza el present\n\n**ACORD**\n\n**Primer. Àmbit d'aplicació**\n\nEste acord s'aplica al personal funcionari de carrera, en pràctiques i interí dels cossos docents no universitaris que preveu la disposició addicional sèptima de la Llei orgànica 2/2006, de 3 de maig, d'educació, que treballa en centres i servicis educatius públics dependents de la conselleria amb competències en matèria d'educació.\n\n**Segon. Jornada setmanal**\n\n1. La jornada del personal docent a jornada completa serà de 35 hores setmanals. Les seues retribucions no es reduiran per això.\n\n2. El personal amb reducció de jornada reconeguda, o que ocupe un lloc a temps parcial, farà la part proporcional que li corresponga.\n\n**Tercer. Distribució de la jornada**\n\nDe les 35 hores setmanals, 28 es dedicaran a les activitats del centre (hores lectives i complementàries) i 7 seran de lliure disposició.\n\n**Quart. Adaptació dels horaris**\n\nLa direcció de cada centre adaptarà els horaris individuals del professorat a este acord amb efectes d'1 de gener de 2027.\n\n**Quint. Adaptació normativa**\n\nLa conselleria amb competències en matèria d'educació tramitarà els canvis necessaris en la normativa reglamentària sobre jornada i horari del personal docent per a incorporar el que s'ha negociat.\n\n**Sext. Entrada en vigor**\n\nLes mesures d'este acord entren en vigor l'1 de gener de 2027.\n\n**Sèptim. Validesa i eficàcia**\n\nUna vegada ratificat pel Consell, este acord serà vàlid, eficaç i directament aplicable, de conformitat amb l'article 38.3 del TREBEP. Això no impedix que, a efectes formals, calga modificar després la normativa reglamentària que corresponga.\n\n**Octau. Publicitat**\n\nUna vegada ratificat pel Consell, l'acord es remetrà al Diari Oficial de la Generalitat Valenciana per a la seua publicació."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-2",
+      "title": "Annex II. Acord de la Mesa Sectorial de Sanitat pel qual s'establix la jornada setmanal de 35 hores del personal estatutari d'institucions sanitàries del Sistema Valencià de Salut dependents de la conselleria amb competències en matèria de sanitat",
+      "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Reial decret legislatiu 5/2015, de 30 d'octubre, text refós de la Llei de l'Estatut bàsic de l'empleat públic",
+        "articles": [
+          "art-38",
+          "art-47"
+        ],
+        "relationship": "habilitante"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [],
+    "derogations": [],
+    "concordances": [
+      {
+        "lawId": "instruccion-sae-jornada-35-horas-2026-2027",
+        "title": "Instrucció SAE de 17/12/2026 - Jornada de 35 hores del personal docent",
+        "description": "L'aplica en el curs 2026-2027: en els cossos amb 18 hores lectives, entre els quals Música i Arts Escèniques, 18 lectives i 7 complementàries de còmput setmanal, 3 de còmput mensual i 7 de lliure disposició. Només val fins al final d'eixe curs; el repartiment de les 28 hores des del curs 2027-2028 el fixarà el decret de jornada i horari del personal docent que anuncia l'annex I (apartat quint)."
+      },
+      {
+        "lawId": "resolucion-inicio-curso-2026-2027",
+        "title": "Resolució de 29 de juliol de 2026 - Instruccions d'inici de curs 2026-2027 en els conservatoris",
+        "description": "Instruccions d'inici de curs dels conservatoris: la jornada de 37 hores i 30 minuts del seu apartat 6.1.1 queda substituïda des de l'1 de gener de 2027."
+      },
+      {
+        "lawId": "orden-44-2012",
+        "title": "Orde 44/2012 - Professorat que presta servicis en més d'un centre",
+        "description": "Professorat itinerant i amb lloc compartit: farà en cada centre la part proporcional de les hores complementàries (art. 4.6)."
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "València",
+    "date": "2026-11-27",
+    "signatories": [
+      {
+        "name": "José Luis Díez Climent",
+        "role": "Conseller secretari"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "autonomico",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

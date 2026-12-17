@@ -18,7 +18,7 @@
     "consejo escolar",
     "consell escolar"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-17",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -814,6 +814,20 @@
         "es": "Su acuerdo favorable es documentación obligatoria de la solicitud de autorización de la videovigilancia",
         "va": "El seu acord favorable és documentació obligatòria de la sol·licitud d’autorització de la videovigilància"
       }
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-6",
+      "apartado": "3",
+      "note": {
+        "es": "La dirección le informa, en la primera sesión después de firmarla, de la diligencia que adapta los horarios del profesorado de la PGA a la jornada de 35 horas",
+        "va": "La direcció li n’informa, en la primera sessió després de firmar-la, de la diligència que adapta els horaris del professorat de la PGA a la jornada de 35 hores"
+      },
+      "hash": {
+        "es": "02099dd6",
+        "va": "4550c4ee"
+      },
+      "checkedAt": "2026-12-17"
     }
   ],
   "discarded": [
@@ -1224,6 +1238,18 @@
       "article": "anexo-2-k",
       "apartado": "0",
       "reason": "Cuestionario o criterios de la supervisión económica: comprueban documentos de gestión, pero no atribuyen funciones nuevas al órgano (están en la Orden de 1995)"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "art-10",
+      "apartado": "0",
+      "reason": "Difusión de la instrucción: deber de la dirección, sin atribuir nada al consejo escolar"
+    },
+    {
+      "law": "instruccion-sae-jornada-35-horas-2026-2027",
+      "article": "anexo-1",
+      "apartado": "5",
+      "reason": "Horarios en ITACA y ARTIC: no trata del consejo escolar"
     }
   ],
   "titleTerms": [
