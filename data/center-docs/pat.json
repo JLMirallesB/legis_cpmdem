@@ -23,6 +23,20 @@
   "updatedAt": "2026-11-23",
   "refs": [
     {
+      "law": "ley-organica-2-2006",
+      "article": "da-25",
+      "apartado": "2",
+      "note": {
+        "es": "Ha de incorporar medidas para desarrollar la igualdad efectiva entre hombres y mujeres",
+        "va": "Ha d’incorporar mesures per a desenvolupar la igualtat efectiva entre dones i hòmens"
+      },
+      "hash": {
+        "es": "a97b54ac",
+        "va": "04458ab0"
+      },
+      "checkedAt": "2026-12-24"
+    },
+    {
       "law": "decreto-193-2025",
       "article": "art-19",
       "note": "El artículo que lo nombra y remite a la norma orgánica",

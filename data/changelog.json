@@ -1,5 +1,55 @@
 [
   {
+    "version": "2.25.2",
+    "date": "2026-12-24",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "LOE (Ley Orgánica 2/2006): el texto vigente en castellano se rehace desde el BOE y se añaden 25 artículos y disposiciones que faltaban, entre ellos el 122 bis. El historial recoge ahora cada redacción con su fecha, incluida la de la LOMCE de 2013. En valenciano se usan los textos oficiales del BOE."
+        },
+        {
+          "type": "correccion",
+          "description": "LOMLOE (Ley Orgánica 3/2020): se corrigen los párrafos partidos y la disposición adicional undécima recoge su redacción de 2022. La versión en valenciano, que estaba en castellano, usa el suplemento oficial del BOE en catalán."
+        },
+        {
+          "type": "correccion",
+          "description": "En ambas leyes, lo añadido por la Ley Orgánica 3/2022 aparece en castellano también en la versión en valenciano, con una nota que lo advierte."
+        },
+        {
+          "type": "correccion",
+          "description": "Fichas del Proyecto educativo, el PAT, el Plan de convivencia y Dirección: se añaden las disposiciones adicionales 25 y 44 de la LOE que les afectan."
+        },
+        {
+          "type": "correccion",
+          "description": "Ley 1/2024: se corrige la fecha de entrada en vigor (28 de junio de 2024)."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "LOE (Llei Orgànica 2/2006): el text vigent en castellà es refà des del BOE i s'afigen 25 articles i disposicions que faltaven, entre ells el 122 bis. L'historial recull ara cada redacció amb la seua data, inclosa la de la LOMCE de 2013. En valencià s'usen els textos oficials del BOE."
+        },
+        {
+          "type": "correccio",
+          "description": "LOMLOE (Llei Orgànica 3/2020): es corregixen els paràgrafs partits i la disposició addicional onzena recull la seua redacció de 2022. La versió en valencià, que estava en castellà, usa el suplement oficial del BOE en català."
+        },
+        {
+          "type": "correccio",
+          "description": "En les dos lleis, el que va afegir la Llei Orgànica 3/2022 apareix en castellà també en la versió en valencià, amb una nota que ho advertix."
+        },
+        {
+          "type": "correccio",
+          "description": "Fitxes del Projecte educatiu, el PAT, el Pla de convivència i Direcció: s'afigen les disposicions addicionals 25 i 44 de la LOE que els afecten."
+        },
+        {
+          "type": "correccio",
+          "description": "Llei 1/2024: es corregix la data d'entrada en vigor (28 de juny de 2024)."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.25.1",
     "date": "2026-12-24",
     "entries": {

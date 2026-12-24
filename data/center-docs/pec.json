@@ -32,7 +32,7 @@
       "note": "El artículo que define el PEC",
       "hash": {
         "es": "0893ee8c",
-        "va": "0893ee8c"
+        "va": "8dd6b036"
       },
       "checkedAt": "2026-08-19"
     },
@@ -43,7 +43,7 @@
       "note": "La autonomía para elaborarlo y aprobarlo",
       "hash": {
         "es": "b83b89ca",
-        "va": "b83b89ca"
+        "va": "9342ce48"
       },
       "checkedAt": "2026-08-19"
     },
@@ -53,7 +53,7 @@
       "apartado": "c",
       "hash": {
         "es": "cb267b74",
-        "va": "cb267b74"
+        "va": "c214b372"
       },
       "checkedAt": "2026-08-19",
       "effect": "parametro",
@@ -72,7 +72,7 @@
       },
       "hash": {
         "es": "687fa58c",
-        "va": "687fa58c"
+        "va": "2f88f19d"
       },
       "checkedAt": "2026-08-19",
       "effect": "vincula"
@@ -564,6 +564,20 @@
       },
       "checkedAt": "2026-08-19",
       "part": "curriculo"
+    },
+    {
+      "law": "ley-organica-2-2006",
+      "article": "da-25",
+      "apartado": "3",
+      "note": {
+        "es": "Debe incluir y justificar las medidas para favorecer y formar en igualdad",
+        "va": "Ha d’incloure i justificar les mesures per a afavorir la igualtat i formar-hi"
+      },
+      "hash": {
+        "es": "39c46262",
+        "va": "f59f547b"
+      },
+      "checkedAt": "2026-12-24"
     },
     {
       "law": "decreto-57-2020",

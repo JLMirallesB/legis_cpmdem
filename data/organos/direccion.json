@@ -211,7 +211,7 @@
       "apartado": "1.a",
       "hash": {
         "es": "99f8921f",
-        "va": "99f8921f"
+        "va": "be089105"
       },
       "checkedAt": "2026-08-19"
     },
@@ -230,7 +230,7 @@
       "article": "art-132",
       "hash": {
         "es": "365e6d9b",
-        "va": "365e6d9b"
+        "va": "4fbb34db"
       },
       "checkedAt": "2026-08-19"
     },
@@ -238,8 +238,8 @@
       "law": "ley-organica-2-2006",
       "article": "art-133",
       "hash": {
-        "es": "4d217bac",
-        "va": "6e7f7ca5"
+        "es": "5ecaa03e",
+        "va": "0d5e2292"
       },
       "checkedAt": "2026-08-19"
     },
@@ -249,7 +249,7 @@
       "apartado": "4",
       "hash": {
         "es": "4c47db76",
-        "va": "4c47db76"
+        "va": "347a504f"
       },
       "checkedAt": "2026-08-19"
     },
@@ -259,7 +259,7 @@
       "apartado": "2",
       "hash": {
         "es": "4ced6b3e",
-        "va": "4ced6b3e"
+        "va": "5cf57df7"
       },
       "checkedAt": "2026-08-19"
     },
@@ -836,7 +836,7 @@
       "apartado": "d",
       "hash": {
         "es": "c4389f7d",
-        "va": "c4389f7d"
+        "va": "d38474ff"
       },
       "checkedAt": "2026-08-19"
     },
@@ -856,7 +856,7 @@
       "apartado": "2",
       "hash": {
         "es": "b9bcb936",
-        "va": "b9bcb936"
+        "va": "9c86fe51"
       },
       "checkedAt": "2026-08-19"
     },
@@ -866,7 +866,7 @@
       "apartado": "3",
       "hash": {
         "es": "2fe79c6a",
-        "va": "2fe79c6a"
+        "va": "a13d2424"
       },
       "checkedAt": "2026-08-19"
     },
@@ -876,7 +876,7 @@
       "apartado": "4",
       "hash": {
         "es": "d1fde3db",
-        "va": "d1fde3db"
+        "va": "eebedfbf"
       },
       "checkedAt": "2026-08-19"
     },
@@ -886,7 +886,7 @@
       "apartado": "5",
       "hash": {
         "es": "48a19316",
-        "va": "48a19316"
+        "va": "63a17414"
       },
       "checkedAt": "2026-08-19"
     },
@@ -896,7 +896,7 @@
       "apartado": "1",
       "hash": {
         "es": "7d84a1b4",
-        "va": "7d84a1b4"
+        "va": "7737eb79"
       },
       "checkedAt": "2026-08-19"
     },
@@ -906,7 +906,7 @@
       "apartado": "3",
       "hash": {
         "es": "f86cb857",
-        "va": "f86cb857"
+        "va": "280aae55"
       },
       "checkedAt": "2026-08-19"
     },
@@ -916,7 +916,7 @@
       "apartado": "6",
       "hash": {
         "es": "dc407a03",
-        "va": "dc407a03"
+        "va": "b271675c"
       },
       "checkedAt": "2026-08-19"
     },
@@ -926,7 +926,7 @@
       "apartado": "1",
       "hash": {
         "es": "6d5c812d",
-        "va": "6d5c812d"
+        "va": "87591101"
       },
       "checkedAt": "2026-08-19"
     },
@@ -936,9 +936,23 @@
       "apartado": "0",
       "hash": {
         "es": "c348c143",
-        "va": "c348c143"
+        "va": "090fd3d2"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "ley-organica-2-2006",
+      "article": "da-44",
+      "apartado": "0",
+      "note": {
+        "es": "Las acreditaciones de dirección anteriores a la LOMLOE equivalen a la certificación del programa de formación",
+        "va": "Les acreditacions de direcció anteriors a la LOMLOE equivalen a la certificació del programa de formació"
+      },
+      "hash": {
+        "es": "ccc91712",
+        "va": "94870149"
+      },
+      "checkedAt": "2026-12-24"
     },
     {
       "law": "decreto-93-2016",
@@ -2140,6 +2154,13 @@
       "article": "art-11",
       "apartado": "2",
       "reason": "La nota editorial remite a la Orden 8/2026, donde está la función de designar tribunales"
+    },
+    {
+      "law": "ley-organica-2-2006",
+      "items": [
+        "da-12#4.c"
+      ],
+      "reason": "Acceso al cuerpo de inspectores: haber ejercido la dirección es un mérito, no una función del cargo"
     }
   ],
   "titleTerms": [

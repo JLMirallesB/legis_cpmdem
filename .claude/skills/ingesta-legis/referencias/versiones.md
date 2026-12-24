@@ -38,3 +38,8 @@
 - En una cadena v1→v2→v3, la vigente acumula **todas** las intermedias: si la ley nueva solo toca el apartado 3, los apartados 1 y 2 conservan el texto de v2, no el de v1. (Fallo real: el art-14 del D.158/2007 perdió en v3 el Cant Valencià que el D.90/2015 había añadido al 1.b.)
 - Los **anexos** también llevan `versions[]` cuando una norma los modifica (anexos II y III del D.159/2007, por la DF 4.ª del D.57/2020).
 - El texto de cada versión sale del PDF de la norma modificadora, nunca del JSON existente: el art-8 del D.158/2007 tuvo en v2 un texto de procedencia desconocida.
+
+## Leyes del BOE con muchas reformas: reconstruirlas desde la API de consolidados
+- `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/{BOE-A-…}/texto` (cabecera `Accept: application/xml`) da cada precepto con **todas** sus redacciones, la norma que las introdujo (`id_norma`) y su fecha de vigencia. Con eso, `versions[]` sale completo y literal. (24/12/2026: la LOE tenía 29 textos vigentes que no coincidían con el BOE, 25 preceptos sin recoger y casi ningún cambio de la LOMCE de 2013.)
+- El BOE no publica el consolidado en valenciano. Se compone por párrafos: lo que no cambia, del texto valenciano original; lo que cambia, del suplemento en catalán o valenciano de la ley modificadora (`https://www.boe.es/boe_catalan/dias/AAAA/MM/DD/pdfs/{id}-C.pdf`, o `boe_valenciano` y `-V`), aplicando sus correcciones de errores. Si no hay suplemento, queda en castellano con una nota editorial.
+- En los suplementos, el inicio de párrafo se distingue por la posición horizontal (`pdftotext -bbox`); un corte de línea en «l-l» es «l·l».

@@ -618,6 +618,41 @@
       "article": "anexo-1",
       "apartado": "0",
       "reason": "HAB29: plantillas de centros integrados de FP, no de enseñanzas artísticas"
+    },
+    {
+      "law": "ley-organica-2-2006",
+      "items": [
+        "art-50#2"
+      ],
+      "reason": "Título de Bachiller desde las enseñanzas profesionales: es titulación, no coordinación entre centros"
+    },
+    {
+      "law": "ley-organica-2-2006",
+      "items": [
+        "art-53#4",
+        "art-107#2",
+        "art-111#1",
+        "art-118#5",
+        "art-135#1"
+      ],
+      "reason": "Formación profesional, artes plásticas o denominación de centros: los «centros integrados» que cita son los de formación profesional"
+    },
+    {
+      "law": "ley-organica-3-2020",
+      "items": [
+        "art-unico#31.3",
+        "art-unico#33.4",
+        "art-unico#33.5",
+        "art-unico#36.1",
+        "art-unico#38",
+        "art-unico#38.5",
+        "art-unico#38.6",
+        "art-unico#42",
+        "art-unico#48.c",
+        "art-unico#56.4~2",
+        "art-unico#72.1"
+      ],
+      "reason": "Texto modificativo ya incorporado a la LOE; trata de formación profesional, artes plásticas o dirección, no de la coordinación entre conservatorios y secundaria"
     }
   ]
 }
