@@ -1,5 +1,39 @@
 [
   {
+    "version": "2.24.1",
+    "date": "2026-12-24",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "Decretos 158/2007 y 159/2007 (Música): el anexo I, con el currículo de cada asignatura, se ha rehecho a partir del DOGV en los dos idiomas. Había asignaturas con texto de otras. Hay apartados nuevos para los instrumentos de cuerda (profesionales), viento madera y viento metal (elementales) y los criterios de evaluación comunes de los instrumentos, y en valenciano se han recuperado Conjunt y Cor."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 90/2015 (Cant Valencià): el anexo II se divide por asignaturas y ya no tiene rótulos falsos ni nombres pegados al texto."
+        },
+        {
+          "type": "correccion",
+          "description": "Versión en valenciano de los Decretos 148/2014 (Dolçaina), 109/2011 y 90/2015: varios párrafos del anexo y de las disposiciones no eran literales y ahora siguen el DOGV. En los Decretos 158/2007 y 159/2007 se han quitado cabeceras de página del DOGV intercaladas en cinco artículos."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "Decrets 158/2007 i 159/2007 (Música): l'annex I, amb el currículum de cada assignatura, s'ha refet a partir del DOGV en els dos idiomes. Hi havia assignatures amb text d'altres. Hi ha apartats nous per als instruments de corda (professionals), vent fusta i vent metall (elementals) i els criteris d'avaluació comuns dels instruments, i en valencià s'han recuperat Conjunt i Cor."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 90/2015 (Cant Valencià): l'annex II es dividix per assignatures i ja no té rètols falsos ni noms apegats al text."
+        },
+        {
+          "type": "correccio",
+          "description": "Versió en valencià dels Decrets 148/2014 (Dolçaina), 109/2011 i 90/2015: diversos paràgrafs de l'annex i de les disposicions no eren literals i ara seguixen el DOGV. En els Decrets 158/2007 i 159/2007 s'han llevat capçaleres de pàgina del DOGV intercalades en cinc articles."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.24.0",
     "date": "2026-12-17",
     "entries": {
