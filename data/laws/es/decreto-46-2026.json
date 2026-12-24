@@ -120,6 +120,19 @@
         "date": "2026-04-03"
       },
       {
+        "lawId": "decreto-157-2007",
+        "title": "Decreto 157/2007 - Currículo EE de danza",
+        "type": "modifica",
+        "articles": [
+          "art-7",
+          "art-8",
+          "art-9",
+          "art-12",
+          "art-18"
+        ],
+        "date": "2026-04-03"
+      },
+      {
         "lawId": "decreto-158-2007",
         "title": "Decreto 158/2007 - Currículo EEPP de música",
         "type": "modifica",

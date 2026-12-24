@@ -728,36 +728,6 @@
     },
     {
       "law": "decreto-156-2007",
-      "article": "art-10",
-      "apartado": "3",
-      "effect": "parametro",
-      "note": {
-        "es": "La prueba de acceso de danza se ajusta a su concreción curricular",
-        "va": "La prova d’accés de dansa s’ajusta a la seua concreció curricular"
-      },
-      "hash": {
-        "es": "388d11e5",
-        "va": "58fee99d"
-      },
-      "checkedAt": "2026-10-18"
-    },
-    {
-      "law": "decreto-158-2007",
-      "article": "art-10",
-      "apartado": "3",
-      "effect": "parametro",
-      "note": {
-        "es": "La prueba de acceso de música se ajusta a su concreción curricular",
-        "va": "La prova d’accés de música s’ajusta a la seua concreció curricular"
-      },
-      "hash": {
-        "es": "fe95a4e7",
-        "va": "1a8a572d"
-      },
-      "checkedAt": "2026-10-18"
-    },
-    {
-      "law": "decreto-156-2007",
       "article": "art-16",
       "apartado": "3",
       "effect": "parametro",
@@ -1270,6 +1240,18 @@
       "article": "preambulo",
       "apartado": "0",
       "reason": "El preámbulo recuerda el art. 4.5 de la Orden 20/2019 (mecanismos de detección en el proyecto educativo); la regla está en esa orden"
+    },
+    {
+      "law": "decreto-156-2007",
+      "article": "art-10",
+      "apartado": "3",
+      "reason": "Desde el Decreto 138/2014 la prueba de acceso se ajusta a la normativa vigente, ya no a la concreción curricular del proyecto educativo"
+    },
+    {
+      "law": "decreto-158-2007",
+      "article": "art-10",
+      "apartado": "3",
+      "reason": "Desde el Decreto 138/2014 la prueba de acceso se ajusta a la normativa vigente, ya no a la concreción curricular del proyecto educativo"
     }
   ],
   "parts": [

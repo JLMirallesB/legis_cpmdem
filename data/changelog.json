@@ -1,5 +1,47 @@
 [
   {
+    "version": "2.25.0",
+    "date": "2026-12-24",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Decreto 138/2014 (idiomas C1 y C2), hoy derogado: se recogen solo las disposiciones que modificaron los currículos de Música y Danza; el resto remite al PDF oficial."
+        },
+        {
+          "type": "correccion",
+          "description": "Decretos 156/2007, 157/2007, 158/2007 y 159/2007: los artículos sobre pruebas de acceso, tribunales y premio profesional incorporan la redacción de 2014, que faltaba. En los Decretos 156/2007 y 158/2007, unas notas remiten a las Órdenes 8/2026 y 4/2026, que regulan hoy esas materias."
+        },
+        {
+          "type": "correccion",
+          "description": "Decretos 157/2007 y 159/2007: el artículo 9 vigente recupera los apartados 4 y 5, que no se mostraban."
+        },
+        {
+          "type": "correccion",
+          "description": "Ficha del Proyecto educativo: se retiran dos citas sobre la prueba de acceso que ya no eran válidas con la redacción de 2014."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Decret 138/2014 (idiomes C1 i C2), hui derogat: es recullen només les disposicions que van modificar els currículums de Música i Dansa; la resta remet al PDF oficial."
+        },
+        {
+          "type": "correccio",
+          "description": "Decrets 156/2007, 157/2007, 158/2007 i 159/2007: els articles sobre proves d'accés, tribunals i premi professional incorporen la redacció de 2014, que faltava. En els Decrets 156/2007 i 158/2007, unes notes remeten a les Ordes 8/2026 i 4/2026, que regulen hui eixes matèries."
+        },
+        {
+          "type": "correccio",
+          "description": "Decrets 157/2007 i 159/2007: l'article 9 vigent recupera els apartats 4 i 5, que no es mostraven."
+        },
+        {
+          "type": "correccio",
+          "description": "Fitxa del Projecte educatiu: es retiren dos cites sobre la prova d'accés que ja no eren vàlides amb la redacció de 2014."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.24.2",
     "date": "2026-12-24",
     "entries": {

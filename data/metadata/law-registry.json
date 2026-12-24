@@ -812,6 +812,13 @@
       "status": "ingested",
       "category": "profesorado",
       "notes": "Instrucción de la Secretaría Autonómica de Educación firmada el 17/12/2026 (CSV KUUE1K3M:TISM1JAG:9RS5CINM). A fecha de ingesta no está publicada en el DOGV ni en ceice.gva.es: sin enlace oficial, hay que añadirlo cuando aparezca. Aplica el Acuerdo del Consell de 27/11/2026 en el curso 2026-2027: 35 horas desde el 1/1/2027; en los cuerpos con 18 lectivas (Música y Artes Escénicas incluido), 18 lectivas + 7 complementarias semanales + 3 de cómputo mensual (por meses naturales) + 7 de libre disposición. No se regraban los horarios en ITACA: diligencia de la dirección incorporada a la PGA hasta el 5/2/2027. Sustituye las referencias a la jornada del apartado 6.1.1 de la resolucion-inicio-curso-2026-2027 (instrucción séptima). Preámbulo, diez instrucciones y anexo (modelo de diligencia); la tercera (maestros de infantil, primaria y educación especial) remite al PDF. Efectos del 1/1/2027 al final del curso 2026-2027. El título valenciano trae la errata «procedimient» del original. General, autonómica, anual (26-27)."
+    },
+    {
+      "slug": "decreto-138-2014",
+      "title": "Decreto 138/2014 - Idiomas C1 y C2 (modifica D.156-159/2007)",
+      "status": "ingested",
+      "category": "leyes_modificadoras",
+      "notes": "Ingesta parcial: solo DF 6.ª a 9.ª, que modifican D.156/2007 (arts. 9, 10, 12, 26), D.157/2007 (art. 9), D.158/2007 (arts. 9, 10, 11, 25) y D.159/2007 (art. 9). El resto (idiomas) remite al PDF. Derogado por el D.242/2019 (no ingestado)."
     }
   ]
 }
