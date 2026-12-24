@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.24.2",
+    "date": "2026-12-24",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "Decreto 156/2007 (enseñanzas profesionales de Danza): el anexo I, con el currículo, se ha rehecho a partir del DOGV en los dos idiomas. Ahora hay un apartado por asignatura dentro de cada especialidad, además de las comunes y las optativas."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 157/2007 (enseñanzas elementales de Danza), versión en valenciano: se añade el anexo I, que faltaba. Se reproduce en castellano, porque el DOGV lo publicó solo en esa lengua, con una nota que lo explica."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "Decret 156/2007 (ensenyances professionals de Dansa): l'annex I, amb el currículum, s'ha refet a partir del DOGV en els dos idiomes. Ara hi ha un apartat per assignatura dins de cada especialitat, a més de les comunes i les optatives."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 157/2007 (ensenyances elementals de Dansa), versió en valencià: s'afig l'annex I, que faltava. Es reproduïx en castellà, perquè el DOGV el va publicar només en eixa llengua, amb una nota que ho explica."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.24.1",
     "date": "2026-12-24",
     "entries": {

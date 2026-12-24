@@ -797,12 +797,18 @@
     {
       "law": "decreto-156-2007",
       "items": [
-        "anexo-1-danza-clasica#d",
-        "anexo-1-danza-clasica#g",
-        "anexo-1-danza-clasica#h",
-        "anexo-1-danza-contemporanea#d",
-        "anexo-1-danza-espanola#d",
-        "anexo-1-danza-espanola#3.e"
+        "anexo-1-danza-clasica-danza-clasica#2",
+        "anexo-1-danza-clasica-danza-clasica#3.g",
+        "anexo-1-danza-clasica-puntas#3.d",
+        "anexo-1-danza-clasica-tecnica-especifica-para-varones#3.d",
+        "anexo-1-danza-clasica-repertorio-mujeres#1.c",
+        "anexo-1-danza-clasica-repertorio-varones#1.d",
+        "anexo-1-danza-clasica-danza-contemporanea#2",
+        "anexo-1-danza-contemporanea-danza-clasica#2",
+        "anexo-1-danza-contemporanea-danza-clasica#3.b",
+        "anexo-1-danza-espanola-danza-clasica#2",
+        "anexo-1-danza-espanola-danza-clasica#3.b",
+        "anexo-1-danza-espanola-danza-contemporanea#2"
       ],
       "reason": "Menciones incidentales: la norma nombra la figura sin atribuirle nada"
     },
