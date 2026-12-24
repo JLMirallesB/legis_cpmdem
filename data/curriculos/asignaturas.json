@@ -1,0 +1,1252 @@
+{
+  "descripcion": "Índice de los apartados de los anexos de currículo: su identificador en cada idioma y los bloques que llevan. Lo usa npm run validate. Al ingestar o cambiar un anexo, actualizarlo aquí.",
+  "leyes": {
+    "decreto-156-2007": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1"
+        },
+        {
+          "es": "anexo-1-introduccion",
+          "va": "anexo-1-introduccion",
+          "bloques": [
+            "introduccion"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes",
+          "va": "anexo-1-comunes"
+        },
+        {
+          "es": "anexo-1-comunes-musica",
+          "va": "anexo-1-comunes-musica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes-analisis-musical",
+          "va": "anexo-1-comunes-analisi-musical",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes-anatomia-y-biomecanica-aplicada-a-la-danza",
+          "va": "anexo-1-comunes-anatomia-i-biomecanica-aplicada-a-la-dansa",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes-interpretacion",
+          "va": "anexo-1-comunes-interpretacio",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes-maquillaje",
+          "va": "anexo-1-comunes-maquillatge",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-comunes-origen-y-evolucion-de-la-danza",
+          "va": "anexo-1-comunes-origen-i-evolucio-de-la-dansa",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco",
+          "va": "anexo-1-ball-flamenc"
+        },
+        {
+          "es": "anexo-1-baile-flamenco-tecnicas-basicas-de-danza",
+          "va": "anexo-1-ball-flamenc-tecniques-basiques-de-dansa",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-danza-espanola",
+          "va": "anexo-1-ball-flamenc-dansa-espanyola",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-baile-flamenco",
+          "va": "anexo-1-ball-flamenc-ball-flamenc",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-tecnicas-basicas-del-flamenco",
+          "va": "anexo-1-ball-flamenc-tecniques-basiques-del-flamenc",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-estudio-del-cante-de-acompanamiento",
+          "va": "anexo-1-ball-flamenc-estudi-del-cant-d-acompanyament",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-estudio-de-la-guitarra-de-acompanamiento",
+          "va": "anexo-1-ball-flamenc-estudi-de-la-guitarra-d-acompanyament",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-taller-coreografico",
+          "va": "anexo-1-ball-flamenc-taller-coreografic",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-baile-flamenco-origen-y-evolucion-del-flamenco",
+          "va": "anexo-1-ball-flamenc-origen-i-evolucio-del-flamenc",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica",
+          "va": "anexo-1-dansa-classica"
+        },
+        {
+          "es": "anexo-1-danza-clasica-danza-clasica",
+          "va": "anexo-1-dansa-classica-dansa-classica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-puntas",
+          "va": "anexo-1-dansa-classica-puntes",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-tecnica-especifica-para-varones",
+          "va": "anexo-1-dansa-classica-tecnica-especifica-per-a-barons",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-repertorio-mujeres",
+          "va": "anexo-1-dansa-classica-repertori-dones",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-repertorio-varones",
+          "va": "anexo-1-dansa-classica-repertori-barons",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-danza-contemporanea",
+          "va": "anexo-1-dansa-classica-dansa-contemporania",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-taller-coreografico",
+          "va": "anexo-1-dansa-classica-taller-coreografic",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-clasica-historia-de-la-danza-clasica",
+          "va": "anexo-1-dansa-classica-historia-de-la-dansa-classica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea",
+          "va": "anexo-1-dansa-contemporania"
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-danza-clasica",
+          "va": "anexo-1-dansa-contemporania-dansa-classica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-improvisacion",
+          "va": "anexo-1-dansa-contemporania-improvisacio",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-tecnicas-de-danza-contemporanea",
+          "va": "anexo-1-dansa-contemporania-tecniques-de-dansa-contemporania",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-body-contact",
+          "va": "anexo-1-dansa-contemporania-body-contact",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-composicion-coreografica",
+          "va": "anexo-1-dansa-contemporania-composicio-coreografica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-contemporanea-historia-de-la-danza-contemporanea",
+          "va": "anexo-1-dansa-contemporania-historia-de-la-dansa-contemporania",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola",
+          "va": "anexo-1-dansa-espanyola"
+        },
+        {
+          "es": "anexo-1-danza-espanola-danza-clasica",
+          "va": "anexo-1-dansa-espanyola-dansa-classica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-escuela-bolera",
+          "va": "anexo-1-dansa-espanyola-escola-bolera",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-danza-estilizada",
+          "va": "anexo-1-dansa-espanyola-dansa-estilitzada",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-flamenco",
+          "va": "anexo-1-dansa-espanyola-flamenc",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-tecnica-de-zapato",
+          "va": "anexo-1-dansa-espanyola-tecnica-de-sabata",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-folklore",
+          "va": "anexo-1-dansa-espanyola-folklore",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-taller-coreografico",
+          "va": "anexo-1-dansa-espanyola-taller-coreografic",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-danza-contemporanea",
+          "va": "anexo-1-dansa-espanyola-dansa-contemporania",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-danza-espanola-historia-de-la-danza-espanola",
+          "va": "anexo-1-dansa-espanyola-historia-de-la-dansa-espanyola",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-optativas",
+          "va": "anexo-1-optativas"
+        },
+        {
+          "es": "anexo-1-optativas-introduccion",
+          "va": "anexo-1-optativas-introduccion"
+        },
+        {
+          "es": "anexo-1-optativas-iniciacion-a-la-pedagogia-de-la-danza",
+          "va": "anexo-1-optativas-iniciacio-a-la-pedagogia-de-la-dansa"
+        },
+        {
+          "es": "anexo-1-optativas-percusion-aplicada-a-la-danza",
+          "va": "anexo-1-optativas-percussio-aplicada-a-la-dansa"
+        },
+        {
+          "es": "anexo-1-optativas-creatividad-y-danza",
+          "va": "anexo-1-optativas-creativitat-i-dansa"
+        },
+        {
+          "es": "anexo-1-optativas-cultura-audiovisual",
+          "va": "anexo-1-optativas-cultura-audiovisual"
+        },
+        {
+          "es": "anexo-1-optativas-nuevas-tecnologias-aplicadas-a-la-danza",
+          "va": "anexo-1-optativas-noves-tecnologies-aplicades-a-la-dansa"
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        },
+        {
+          "es": "anexo-3",
+          "va": "anexo-3"
+        }
+      ],
+      "repeticionesAdmitidas": [
+        {
+          "apartados": [
+            "anexo-1-baile-flamenco-origen-y-evolucion-del-flamenco",
+            "anexo-1-danza-clasica-historia-de-la-danza-clasica",
+            "anexo-1-danza-contemporanea-historia-de-la-danza-contemporanea",
+            "anexo-1-danza-espanola-historia-de-la-danza-espanola"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "7591af71",
+            "c430b353"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-danza-contemporanea-danza-clasica",
+            "anexo-1-danza-espanola-danza-clasica"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "32fba532",
+            "9ab0282a",
+            "3d0f1786",
+            "98fc4bdb",
+            "ddc7f059"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-danza-clasica-historia-de-la-danza-clasica",
+            "anexo-1-danza-contemporanea-historia-de-la-danza-contemporanea",
+            "anexo-1-danza-espanola-historia-de-la-danza-espanola"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "2915325c"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-danza-contemporanea-historia-de-la-danza-contemporanea",
+            "anexo-1-danza-espanola-historia-de-la-danza-espanola"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "377f14bf"
+          ]
+        }
+      ]
+    },
+    "decreto-157-2007": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1"
+        },
+        {
+          "es": "anexo-1-danza-academica",
+          "va": "anexo-1-danza-academica",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-1-folklore",
+          "va": "anexo-1-folklore",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-1-expresion-musical-y-ritmica",
+          "va": "anexo-1-expresion-musical-y-ritmica",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-1-tecnica-de-zapato",
+          "va": "anexo-1-tecnica-de-zapato",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-1-iniciacion-a-la-danza-contemporanea",
+          "va": "anexo-1-iniciacion-a-la-danza-contemporanea",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-1-escuela-bolera",
+          "va": "anexo-1-escuela-bolera",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ],
+          "soloCastellano": true
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        },
+        {
+          "es": "anexo-3",
+          "va": "anexo-3"
+        },
+        {
+          "es": "anexo-4",
+          "va": "anexo-4"
+        }
+      ]
+    },
+    "decreto-158-2007": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1"
+        },
+        {
+          "es": "anexo-1-intro",
+          "va": "anexo-1-intro"
+        },
+        {
+          "es": "anexo-1-acompanamiento",
+          "va": "anexo-1-acompanyament",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-analisis",
+          "va": "anexo-1-analisi",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-armonia",
+          "va": "anexo-1-armonia",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-conjunto",
+          "va": "anexo-1-conjunt",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-coro",
+          "va": "anexo-1-cor",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-fundamentos-del-cant-valencia",
+          "va": "anexo-1-fundamentos-del-cant-valencia",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-guitarra-complementaria",
+          "va": "anexo-1-guitarra-complementaria",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-historia-de-la-musica",
+          "va": "anexo-1-historia-de-la-musica",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-idiomas-aplicados-al-canto",
+          "va": "anexo-1-idiomes-aplicats-al-cant",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-lenguaje-musical",
+          "va": "anexo-1-llenguatge-musical",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-musica-de-camara",
+          "va": "anexo-1-musica-de-cambra",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-orquestabanda",
+          "va": "anexo-1-orquestrabanda",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-piano-complementario",
+          "va": "anexo-1-piano-complementari",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos",
+          "va": "anexo-1-instruments",
+          "bloques": [
+            "introduccion"
+          ]
+        },
+        {
+          "es": "anexo-1-acordeon",
+          "va": "anexo-1-acordio",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-arpa",
+          "va": "anexo-1-arpa",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-canto",
+          "va": "anexo-1-cant",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-cant-valencia",
+          "va": "anexo-1-cant-valencia",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-clave",
+          "va": "anexo-1-claveci",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-dulzaina",
+          "va": "anexo-1-dolcaina",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-flauta-de-pico",
+          "va": "anexo-1-flauta-de-bec",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-guitarra",
+          "va": "anexo-1-guitarra",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-cuerda",
+          "va": "anexo-1-cuerda",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos-de-cuerda-pulsada-del-renacimiento-y-",
+          "va": "anexo-1-instruments-de-corda-polsada",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos-de-pua",
+          "va": "anexo-1-instruments-de-plectre",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-viento-madera",
+          "va": "anexo-1-viento-madera",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-viento-metal",
+          "va": "anexo-1-viento-metal",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-organo",
+          "va": "anexo-1-orgue",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-percusion",
+          "va": "anexo-1-percussio",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-piano",
+          "va": "anexo-1-piano",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-viola-da-gamba",
+          "va": "anexo-1-viola-da-gamba",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-criterios-evaluacion-instrumentos",
+          "va": "anexo-1-criterios-evaluacion-instrumentos"
+        },
+        {
+          "es": "anexo-1-criterios-evaluacion-cant-valencia",
+          "va": "anexo-1-criterios-evaluacion-cant-valencia"
+        },
+        {
+          "es": "anexo-1-optativas",
+          "va": "anexo-1-optativas",
+          "bloques": [
+            "introduccion"
+          ]
+        },
+        {
+          "es": "anexo-1-complemento-coral",
+          "va": "anexo-1-complement-coral",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-complemento-pianistico",
+          "va": "anexo-1-complement-pianistic",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-creatividad-y-musica",
+          "va": "anexo-1-creativitat-i-musica",
+          "bloques": [
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-cultura-audiovisual",
+          "va": "anexo-1-cultura-audiovisual",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-estetica-de-la-musica",
+          "va": "anexo-1-estetica-de-la-musica",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-fundamentos-de-informatica-musical-y-edicion-de-pa",
+          "va": "anexo-1-fonaments-d-informatica-musical",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-fundamentos-de-composicion",
+          "va": "anexo-1-fonaments-de-composicio",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-introduccion-a-la-etnomusicologia",
+          "va": "anexo-1-introduccion-a-la-etnomusicologia",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-musica-tradicional-valenciana",
+          "va": "anexo-1-musica-tradicional-valenciana",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        },
+        {
+          "es": "anexo-3",
+          "va": "anexo-3"
+        }
+      ],
+      "repeticionesAdmitidas": [
+        {
+          "apartados": [
+            "anexo-1-conjunto",
+            "anexo-1-orquestabanda"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "50fd11c0",
+            "22c4f397"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-piano-complementario",
+            "anexo-1-complemento-pianistico"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "34701e7f",
+            "88f49d1f",
+            "35dc3eba",
+            "3849736d",
+            "75bc746a",
+            "728a2f83",
+            "e81bc659",
+            "5b1aa598",
+            "340fd3d7"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-acordeon",
+            "anexo-1-arpa"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "662f6ec7",
+            "47d43099"
+          ]
+        },
+        {
+          "apartados": [
+            "anexo-1-dulzaina",
+            "anexo-1-guitarra"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "86f9eeaa",
+            "58502eaa"
+          ]
+        }
+      ]
+    },
+    "decreto-159-2007": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1"
+        },
+        {
+          "es": "anexo-1-conjunto",
+          "va": "anexo-1-conjunt",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-coro",
+          "va": "anexo-1-coro",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-lenguaje-musical",
+          "va": "anexo-1-llenguatge-musical",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos",
+          "va": "anexo-1-instruments",
+          "bloques": [
+            "introduccion",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-acordeon",
+          "va": "anexo-1-acordio",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-arpa",
+          "va": "anexo-1-arpa",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-clave",
+          "va": "anexo-1-claveci",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-flauta-de-pico",
+          "va": "anexo-1-flauta-de-bec",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-guitarra",
+          "va": "anexo-1-guitarra",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos-de-cuerda-frotada",
+          "va": "anexo-1-instruments-de-corda-fregada",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-instrumentos-de-pua",
+          "va": "anexo-1-instruments-de-plectre",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-viento-madera",
+          "va": "anexo-1-viento-madera",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-viento-metal",
+          "va": "anexo-1-viento-metal",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-percusion",
+          "va": "anexo-1-percussio",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-piano",
+          "va": "anexo-1-piano",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-1-criterios-evaluacion-instrumentos",
+          "va": "anexo-1-criterios-evaluacion-instrumentos"
+        },
+        {
+          "es": "anexo-1-principios-metodologicos-del-grado-elemental",
+          "va": "anexo-1-principis-metodologics-del-grau-elemental"
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        },
+        {
+          "es": "anexo-3",
+          "va": "anexo-3"
+        },
+        {
+          "es": "anexo-4",
+          "va": "anexo-4"
+        }
+      ],
+      "repeticionesAdmitidas": [
+        {
+          "apartados": [
+            "anexo-1-instrumentos-de-cuerda-frotada",
+            "anexo-1-instrumentos-de-pua"
+          ],
+          "motivo": "Repetición del texto oficial, cotejada con el PDF del DOGV el 24/12/2026",
+          "hashes": [
+            "9a5cf1b8",
+            "69cae1d8"
+          ]
+        }
+      ]
+    },
+    "decreto-109-2011": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        }
+      ]
+    },
+    "decreto-148-2014": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        }
+      ]
+    },
+    "decreto-90-2015": {
+      "apartados": [
+        {
+          "es": "anexo-1",
+          "va": "anexo-1"
+        },
+        {
+          "es": "anexo-2",
+          "va": "anexo-2"
+        },
+        {
+          "es": "anexo-2-cant-valencia",
+          "va": "anexo-2-cant-valencia",
+          "bloques": [
+            "objetivos",
+            "contenidos"
+          ]
+        },
+        {
+          "es": "anexo-2-criterios-evaluacion-cant-valencia",
+          "va": "anexo-2-criterios-evaluacion-cant-valencia",
+          "bloques": [
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2-fundamentos-del-cant-valencia",
+          "va": "anexo-2-fundamentos-del-cant-valencia",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2-guitarra-complementaria",
+          "va": "anexo-2-guitarra-complementaria",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2-introduccion-a-la-etnomusicologia",
+          "va": "anexo-2-introduccion-a-la-etnomusicologia",
+          "bloques": [
+            "introduccion",
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-2-musica-tradicional-valenciana",
+          "va": "anexo-2-musica-tradicional-valenciana",
+          "bloques": [
+            "objetivos",
+            "contenidos",
+            "criterios"
+          ]
+        },
+        {
+          "es": "anexo-3",
+          "va": "anexo-3"
+        },
+        {
+          "es": "anexo-4",
+          "va": "anexo-4"
+        },
+        {
+          "es": "anexo-5",
+          "va": "anexo-5"
+        }
+      ]
+    }
+  }
+}

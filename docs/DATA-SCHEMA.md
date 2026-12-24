@@ -470,3 +470,24 @@ debajo de los enlaces citados (`src/lib/clarifications.ts`,
 - Cada nota se marca como **Aclaración** (hay respaldo escrito) o como
   **Criterio interpretativo** (lectura adoptada aquí, sin respaldo escrito).
 - Formato admitido: `## ` por precepto, párrafos, listas con `- ` y `**negrita**`.
+
+## Índice de los anexos de currículo (`data/curriculos/asignaturas.json`)
+
+Empareja los apartados de los anexos de currículo en los dos idiomas (los identificadores cambian: `anexo-1-acordeon` / `anexo-1-acordio`) y dice qué bloques lleva cada uno. No contiene texto legal. Lo usa `npm run validate` a través de `scripts/curriculo-check.mjs`.
+
+```jsonc
+{ "leyes": { "decreto-158-2007": {
+  "apartados": [
+    { "es": "anexo-1-acordeon", "va": "anexo-1-acordio", "bloques": ["objetivos", "contenidos"] }
+    // "soloCastellano": true si el DOGV lo publicó solo en castellano
+  ],
+  "repeticionesAdmitidas": [ { "apartados": ["…", "…"], "motivo": "…", "hashes": ["…"] } ]
+} } }
+```
+
+- **Error:** falta un apartado en un idioma, está vacío en uno solo, hay uno que no figura en el índice, o queda una cabecera o un número de página del DOGV (esto último, en cualquier ley).
+- **Aviso:** falta un bloque, un párrafo largo se repite en dos apartados, el texto está en el otro idioma o la longitud difiere más de un 20 %.
+
+El mismo módulo busca en todas las leyes otros defectos de extracción: el rótulo del capítulo siguiente pegado al final de un artículo (error), un título cortado a media frase y un texto que empieza repitiendo el final del título (avisos).
+
+Una repetición solo se admite después de cotejarla con el PDF oficial. El control detecta fallos de forma, no sustituye a ese cotejo.

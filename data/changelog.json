@@ -1,5 +1,47 @@
 [
   {
+    "version": "2.25.1",
+    "date": "2026-12-24",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "Cant Valencià en el Decreto 158/2007: se incorporan los seis apartados del currículo y la tabla de horas que añadió el Decreto 90/2015, y se corrige el artículo 14.1.b."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 157/2007: el artículo 26 recupera su texto (adecuación de la prueba de acceso a las enseñanzas profesionales de danza), que estaba sustituido por el de la disposición adicional."
+        },
+        {
+          "type": "correccion",
+          "description": "LOE, artículo 45: se recupera la letra a), sobre las enseñanzas elementales de música y de danza. En sus disposiciones, el texto ya no repite el final del título."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 57/2020 y otras normas: se quitan los rótulos de capítulo pegados al final de algunos artículos y se completan títulos cortados. En valenciano, el Decreto 57/2020 recupera dos capítulos."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "Cant Valencià en el Decret 158/2007: s'incorporen els sis apartats del currículum i la taula d'hores que va afegir el Decret 90/2015, i es corregix l'article 14.1.b."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 157/2007: l'article 26 recupera el seu text (adequació de la prova d'accés a les ensenyances professionals de dansa), que estava substituït pel de la disposició addicional."
+        },
+        {
+          "type": "correccio",
+          "description": "LOE, article 45: es recupera la lletra a), sobre les ensenyances elementals de música i de dansa. En les seues disposicions, el text ja no repetix el final del títol."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 57/2020 i altres normes: es lleven els rètols de capítol apegats al final d'alguns articles i es completen títols tallats. En valencià, el Decret 57/2020 recupera dos capítols."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.25.0",
     "date": "2026-12-24",
     "entries": {

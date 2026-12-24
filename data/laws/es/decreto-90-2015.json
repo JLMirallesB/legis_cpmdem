@@ -30,7 +30,7 @@
       "type": "articulo",
       "id": "art-1",
       "number": "1",
-      "title": "Artículo 1. Modificación del Decreto 158/2007, de 21 de septiembre,",
+      "title": "Artículo 1. Modificación del Decreto 158/2007, de 21 de septiembre, del Consell",
       "content": "Se modifica el Decreto 158/2007, de 21 de septiembre, del Consell, por el que se establece el currículo de las enseñanzas profesionales de Música y se regula el acceso a estas enseñanzas, en lo estipulado en el presente articulado y anexos, siendo afectados, en parte o en su totalidad, por la presente normativa los siguientes artículos y anexos:\n\nSe modifica el artículo 6 del Decreto 158/2007, de 21 de septiembre, del Consell, que queda redactado en los términos que figuran en el anexo I del presente decreto.\n\nSe modifica el anexo I del Decreto 158/2007, de 21 de septiembre, del Consell, que queda redactado en los términos que figuran en el anexo II del presente decreto.\n\nSe modifica el anexo II del Decreto 158/2007, de 21 de septiembre, del Consell, referido a los tiempos lectivos del currículo, que queda redactado en los términos que figuran en el anexo III del presente decreto.\n\nSe modifica el artículo 14.1.b del Decreto 158/2007, de 21 de septiembre, del Consell, que queda redactado en los términos que figuran en el anexo IV del presente decreto.\n\nSe modifica el artículo 8 del Decreto 158/2007, de 21 de septiembre, del Consell, que queda redactado en los términos que figuran en el anexo V del presente decreto."
     },
     {
@@ -44,7 +44,7 @@
       "type": "articulo",
       "id": "art-3",
       "number": "3",
-      "title": "Artículo 3. Asignaturas comunes y propias de la especialidad de Cant",
+      "title": "Artículo 3. Asignaturas comunes y propias de la especialidad de Cant Valencià",
       "content": "1. Los objetivos, contenidos y criterios de evaluación que constituyen el currículo de la asignatura común de Instrumento o Voz en la especialidad de Cant Valencià de las enseñanzas profesionales serán los incluidos en el anexo II del presente decreto.\n\n2. Los objetivos, contenidos y criterios de evaluación de las asignaturas de Fundamentos del Cant Valencià y Guitarra Complementaria, que constituyen el currículo de las enseñanzas correspondientes a las asignaturas propias de la especialidad de Cant Valencià de las enseñanzas profesionales de Música, serán los incluidos para cada una de ellas en el anexo II del presente decreto."
     },
     {
@@ -138,7 +138,7 @@
       "type": "anexo",
       "id": "anexo-3",
       "title": "Anexo III",
-      "content": "Se modifica el anexo II del Decreto 158/2007, de 21 de septiembre, del Consell, incorporando al apartado de tiempos lectivos el siguiente texto, quedando ubicado a continuación de las referencias a la especialidad de Canto y antes de las referidas a la especialidad de Clarinete.\n\n**Especialidad: Cant Valencià**\n\n| Asignatura | 1º | 2º | 3º | 4º | 5º | 6º | Total |\n|---|---|---|---|---|---|---|---|\n| **A. Propias de la especialidad** | | | | | | | |\n| Conjunto | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Coro | | | 2 | 2 | | | 120 |\n| Fundamentos del Cant Valencià | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Guitarra Complementaria | | 0,5 | 0,5 | 0,5 | | | 45 |\n| **B. Comunes** | | | | | | | |\n| Instrumento o Voz | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| L. Musical | 2 | 2 | | | | | 120 |\n| Armonía | | | 2 | 2 | | | 120 |\n| Análisis | | | | | 2 | 2 | 120 |\n| Historia de la Música | | | | | 2 | 2 | 120 |\n| **C. Optatividad** | | | | | | | |\n| Introducción a la Etnomusicología | | | | | 3 | | |\n| Música Tradicional Valenciana | | | | | | 3 | |\n| **Total semanal** | **5** | **5,5** | **7,5** | **7,5** | **10** | **10** | |\n| **Total** | | | | | | | **1.365** |"
+      "content": "Se modifica el anexo II del Decreto 158/2007, de 21 de septiembre, del Consell, incorporando al apartado de tiempos lectivos el siguiente texto, quedando ubicado a continuación de las referencias a la especialidad de Canto y antes de las referidas a la especialidad de Clarinete.\n\n**Especialidad: Cant Valencià**\n\n| Asignatura | 1º | 2º | 3º | 4º | 5º | 6º | Total |\n|---|---|---|---|---|---|---|---|\n| **A. Propias de la especialidad** | | | | | | | |\n| Conjunto | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Coro | | | 2 | 2 | | | 120 |\n| Fundamentos del Cant Valencià | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Guitarra Complementaria | | 0,5 | 0,5 | 0,5 | | | 45 |\n| **B. Comunes** | | | | | | | |\n| Instrumento o Voz | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| L. Musical | 2 | 2 | | | | | 120 |\n| Armonía | | | 2 | 2 | | | 120 |\n| Análisis | | | | | 2 | 2 | 120 |\n| Historia de la Música | | | | | 2 | 2 | 120 |\n| **C. Optatividad** | | | | | | | |\n| Optativa | | | | | | | 180 |\n| Introducción a la Etnomusicología | | | | | 3 | | |\n| Música Tradicional Valenciana | | | | | | 3 | |\n| **Total semanal** | **5** | **5,5** | **7,5** | **7,5** | **10** | **10** | |\n| **Total** | | | | | | | **1.365** |"
     },
     {
       "type": "anexo",
@@ -173,7 +173,9 @@
         "articles": [
           "art-6",
           "art-8",
-          "art-14"
+          "art-14",
+          "anexo-1",
+          "anexo-2"
         ],
         "description": "Modifica art. 6 (especialidades), art. 8 (optativas), art. 14.1.b (asignaturas propias), Anexo I (currículo) y Anexo II (tiempos lectivos) para incorporar la especialidad de Cant Valencià"
       }

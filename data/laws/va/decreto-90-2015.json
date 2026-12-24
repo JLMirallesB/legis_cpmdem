@@ -30,7 +30,7 @@
       "type": "articulo",
       "id": "art-1",
       "number": "1",
-      "title": "Article 1. Modificació del Decret 158/2007, de 21 de setembre, del",
+      "title": "Article 1. Modificació del Decret 158/2007, de 21 de setembre, del Consell",
       "content": "Es modifica el Decret 158/2007, de 21 de setembre, del Consell, pel qual s’establix el currículum de les ensenyances professionals de Música i es regula l’accés a estes ensenyances, en allò que s’ha estipulat en este articulat i en els annexos; els articles i annexos següents són afectats, en part o totalment, per esta normativa:\n\nEs modifica l’"
     },
     {
@@ -89,7 +89,7 @@
       "type": "anexo",
       "id": "anexo-1",
       "title": "Annex I",
-      "content": "Modificació de l’article 6 del Decret 158/2007, de 21 de setembre, del Consell Es modifica l’article 6 del Decret 158/2007, de 21 de setembre, del Consell, que queda redactat de la manera següent: «Article 6. Especialitats de les ensenyances professionals de Música Són especialitats de les ensenyances professionals de Música: Acordió Arpa Baix elèctric Cant flamenc Cant Cant valencià Clarinet Clavecí Contrabaix Dolçaina Fagot Flabiol i tamborí Flauta travessera Flauta dolça\n\nGaita\n\nGuitarra\n\nGuitarra elèctrica\n\nGuitarra flamenca\n\nInstruments de corda polsada del Renaixement i del barroc\n\nInstruments de plectre\n\nOboé\n\nOrgue\n\nPercussió\n\nPiano\n\nSaxòfon\n\nTenora\n\nTible\n\nTrombó\n\nTrompa\n\nTrompeta\n\nTuba\n\nTxistu\n\nViola\n\nViola de gamba\n\nViolí\n\nVioloncel»."
+      "content": "Modificació de l’article 6 del Decret 158/2007, de 21 de setembre, del Consell\n\nEs modifica l’article 6 del Decret 158/2007, de 21 de setembre, del Consell, que queda redactat de la manera següent:\n\n«Article 6. Especialitats de les ensenyances professionals de Música\n\nSón especialitats de les ensenyances professionals de Música:\n\nAcordió\n\nArpa\n\nBaix elèctric\n\nCant flamenc\n\nCant\n\nCant valencià\n\nClarinet\n\nClavecí\n\nContrabaix\n\nDolçaina\n\nFagot\n\nFlabiol i tamborí\n\nFlauta travessera\n\nFlauta dolça\n\nGaita\n\nGuitarra\n\nGuitarra elèctrica\n\nGuitarra flamenca\n\nInstruments de corda polsada del Renaixement i del barroc\n\nInstruments de plectre\n\nOboé\n\nOrgue\n\nPercussió\n\nPiano\n\nSaxòfon\n\nTenora\n\nTible\n\nTrombó\n\nTrompa\n\nTrompeta\n\nTuba\n\nTxistu\n\nViola\n\nViola de gamba\n\nViolí\n\nVioloncel»."
     },
     {
       "type": "anexo",
@@ -138,7 +138,7 @@
       "type": "anexo",
       "id": "anexo-3",
       "title": "Annex III",
-      "content": "Es modifica l'annex II del Decret 158/2007, de 21 de setembre, del Consell, i s'incorpora a l'apartat de temps lectius el text següent, que queda ubicat a continuació de les referències a l'especialitat de Cant i abans de les referides a l'especialitat de Clarinet.\n\n**Especialitat: Cant Valencià**\n\n| Assignatura | 1r | 2n | 3r | 4t | 5è | 6è | Total |\n|---|---|---|---|---|---|---|---|\n| **A. Pròpies de l'especialitat** | | | | | | | |\n| Conjunt | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Cor | | | 2 | 2 | | | 120 |\n| Fonaments del Cant Valencià | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Guitarra Complementària | | 0,5 | 0,5 | 0,5 | | | 45 |\n| **B. Comuns** | | | | | | | |\n| Instrument o Veu | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Llenguatge Musical | 2 | 2 | | | | | 120 |\n| Harmonia | | | 2 | 2 | | | 120 |\n| Anàlisi | | | | | 2 | 2 | 120 |\n| Història de la Música | | | | | 2 | 2 | 120 |\n| **C. Optativitat** | | | | | | | |\n| Introducció a l'Etnomusicologia | | | | | 3 | | |\n| Música Tradicional Valenciana | | | | | | 3 | |\n| **Total setmanal** | **5** | **5,5** | **7,5** | **7,5** | **10** | **10** | |\n| **Total** | | | | | | | **1.365** |"
+      "content": "Es modifica l'annex II del Decret 158/2007, de 21 de setembre, del Consell, i s'incorpora a l'apartat de temps lectius el text següent, que queda ubicat a continuació de les referències a l'especialitat de Cant i abans de les referides a l'especialitat de Clarinet.\n\n**Especialitat: Cant Valencià**\n\n| Assignatura | 1r | 2n | 3r | 4t | 5t | 6t | Total |\n|---|---|---|---|---|---|---|---|\n| **A. Pròpies de l'especialitat** | | | | | | | |\n| Conjunt | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Cor | | | 2 | 2 | | | 120 |\n| Fonaments del Cant Valencià | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| Guitarra Complementària | | 0,5 | 0,5 | 0,5 | | | 45 |\n| **B. Comuns** | | | | | | | |\n| Instrument o Veu | 1 | 1 | 1 | 1 | 1 | 1 | 180 |\n| L. Musical | 2 | 2 | | | | | 120 |\n| Harmonia | | | 2 | 2 | | | 120 |\n| Anàlisi | | | | | 2 | 2 | 120 |\n| Història de la Música | | | | | 2 | 2 | 120 |\n| **C. Optativitat** | | | | | | | |\n| Optativa | | | | | | | 180 |\n| Introducció a l'Etnomusicologia | | | | | 3 | | |\n| Música Tradicional Valenciana | | | | | | 3 | |\n| **Total setmanal** | **5** | **5,5** | **7,5** | **7,5** | **10** | **10** | |\n| **Total** | | | | | | | **1.365** |"
     },
     {
       "type": "anexo",
@@ -173,7 +173,9 @@
         "articles": [
           "art-6",
           "art-8",
-          "art-14"
+          "art-14",
+          "anexo-1",
+          "anexo-2"
         ],
         "description": "Modifica art. 6 (especialitats), art. 8 (optatives), art. 14.1.b (assignatures pròpies), Annex I (currículum) i Annex II (temps lectius) per a incorporar l'especialitat de Cant Valencià"
       }

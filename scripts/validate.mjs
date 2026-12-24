@@ -12,6 +12,7 @@ import { join, basename } from 'node:path';
 import {
   findNode, currentContent, resolveApartado, resolveApartadoTree, refFreshness, hashText, parseApartados
 } from '../src/lib/refs-core.mjs';
+import { checkCurriculos } from './curriculo-check.mjs';
 
 const DATA_DIR = join(import.meta.dirname, '..', 'data');
 const LAWS_DIR = join(DATA_DIR, 'laws');
@@ -536,6 +537,19 @@ function validateRefs() {
 
 console.log('\nValidando referencias de los cuadernos...\n');
 validateRefs();
+
+// ── Anexos de currículo ──────────────────────────────────────────────
+// Asignaturas que faltan en un idioma, texto de otra asignatura, restos de
+// página del DOGV: lo que se corrigió a mano en las v2.24.1 y v2.24.2.
+const CURRICULOS_FILE = join(DATA_DIR, 'curriculos', 'asignaturas.json');
+console.log('\nValidando los anexos de currículo...\n');
+try {
+  const indice = JSON.parse(readFileSync(CURRICULOS_FILE, 'utf-8'));
+  const n = checkCurriculos({ laws: { es: loadLaws('es'), va: loadLaws('va') }, indice, error, warn });
+  console.log(`Apartados de currículo comprobados: ${n}`);
+} catch (e) {
+  error('curriculos/asignaturas.json', e.message);
+}
 
 // ── Erratas de enlace conocidas ──────────────────────────────────────
 // La tabla corrige direcciones que la norma publicó mal. Si la entrada ya no

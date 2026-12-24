@@ -81,6 +81,8 @@ npm run validate  # 0 errores obligatorio, avisos OK para leyes no ingresadas
 npm run build     # debe compilar sin errores
 ```
 
+Si la norma trae o cambia un anexo de currículo, actualizar también `data/curriculos/asignaturas.json` (pareja es/va de cada asignatura y sus bloques; ver `docs/DATA-SCHEMA.md`). Los párrafos repetidos que avise se cotejan con el PDF antes de admitirlos.
+
 Después, revisión a ojo con `npm run dev`: la ley aparece en el catálogo, el lector muestra todos los artículos y disposiciones, la barra lateral navega, la búsqueda la encuentra, el análisis jurídico enseña las cross-references y se ven los dos idiomas (`/es/ley/{slug}/` y `/va/llei/{slug}/`).
 
 Si la norma cita direcciones web en el texto, comprobar además que resuelven —
