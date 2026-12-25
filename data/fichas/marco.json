@@ -1,0 +1,1172 @@
+{
+  "_nota": "Receta del marco común para programar. «solo» limita un bloque a algunas enseñanzas; @curriculo es el decreto de cada una y @curso, la resolución de inicio de curso de «curso».",
+  "curso": "2026-2027",
+  "bloques": [
+    {
+      "t": "h",
+      "es": "A qué debe ajustarse",
+      "va": "A què s’ha d’ajustar"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-23",
+      "es": "artículo 23, apartados 2 y 7",
+      "va": "article 23, apartats 2 i 7",
+      "sel": [
+        {
+          "desde": "2."
+        },
+        {
+          "desde": "7."
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-24",
+      "es": "artículo 24, apartados 2 y 7",
+      "va": "article 24, apartats 2 i 7",
+      "sel": [
+        {
+          "desde": "2."
+        },
+        {
+          "desde": "7."
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-22",
+      "es": "artículo 22, apartados 2 y 5",
+      "va": "article 22, apartats 2 i 5",
+      "sel": [
+        {
+          "desde": "2."
+        },
+        {
+          "desde": "5."
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-21",
+      "es": "artículo 21, apartados 2 y 5",
+      "va": "article 21, apartats 2 i 5",
+      "sel": [
+        {
+          "desde": "2."
+        },
+        {
+          "desde": "5."
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-30",
+      "es": "artículo 30.b",
+      "va": "article 30.b",
+      "sel": [
+        {
+          "desde": "b)"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-50",
+      "es": "artículo 50.3, letras c, e, f, g y p. Lo que fija el proyecto educativo",
+      "va": "article 50.3, lletres c, e, f, g i p. El que fixa el projecte educatiu",
+      "sel": [
+        {
+          "desde": "c)",
+          "tras": "3. El proyecto"
+        },
+        {
+          "desde": "e)",
+          "tras": "3. El proyecto"
+        },
+        {
+          "desde": "f)",
+          "tras": "3. El proyecto"
+        },
+        {
+          "desde": "g)",
+          "tras": "3. El proyecto"
+        },
+        {
+          "desde": "p)",
+          "tras": "3. El proyecto"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-36",
+      "es": "artículo 36.c. Comisión de Coordinación Pedagógica",
+      "va": "article 36.c. Comissió de Coordinació Pedagògica",
+      "sel": [
+        {
+          "desde": "c)"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "@curso",
+      "nodo": "anexo-1-2",
+      "es": "anexo, apartado 1.2.1",
+      "va": "annex, apartat 1.2.1",
+      "sel": [
+        {
+          "desde": "1. El proyecto educativo de centro contemplará",
+          "n": 6
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-193-2025",
+      "nodo": "art-32",
+      "es": "artículo 32.5. Neutralidad del centro",
+      "va": "article 32.5. Neutralitat del centre",
+      "sel": [
+        {
+          "desde": "Los directivos"
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "es": "Qué debe contener",
+      "va": "Què ha de contindre"
+    },
+    {
+      "t": "p",
+      "es": "Son los trece apartados del Decreto 57/2020, artículo 52.5.b. Debajo de cada uno, lo que ya fija la norma y lo que queda por decidir.",
+      "va": "Són els tretze apartats del Decret 57/2020, article 52.5.b. Davall de cada un, el que ja fixa la norma i el que queda per decidir."
+    },
+    {
+      "t": "p",
+      "es": "El Decreto 57/2020 se dicta para los conservatorios de la Generalitat. En los demás centros hay que comprobar qué parte se aplica.",
+      "va": "El Decret 57/2020 es dicta per als conservatoris de la Generalitat. En els altres centres cal comprovar quina part s’aplica."
+    },
+    {
+      "t": "apartado",
+      "n": 1
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "Los objetivos, los contenidos y los criterios de evaluación oficiales están en la ficha de cada asignatura. El {decreto} incluye las «competencias básicas» en su definición de currículo (artículo 7.1), pero no trae una lista de ellas.",
+      "va": "Els objectius, els continguts i els criteris d’avaluació oficials estan en la fitxa de cada assignatura. El {decreto} inclou les «competències bàsiques» en la definició de currículum (article 7.1), però no en porta una llista."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica"
+      ],
+      "es": "Los objetivos, los contenidos y los criterios de evaluación oficiales están en la ficha de cada asignatura. El {decreto} no nombra las competencias en su definición de currículo (artículo 6.1) ni trae una lista de ellas.",
+      "va": "Els objectius, els continguts i els criteris d’avaluació oficials estan en la fitxa de cada assignatura. El {decreto} no menciona les competències en la definició de currículum (article 6.1) ni en porta una llista."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-danza"
+      ],
+      "es": "Los objetivos, los contenidos y los criterios de evaluación oficiales están en la ficha de cada asignatura. El {decreto} no nombra las competencias en su definición de currículo (artículo 6.1) ni trae una lista de ellas.",
+      "va": "Els objectius, els continguts i els criteris d’avaluació oficials estan en la fitxa de cada assignatura. El {decreto} no menciona les competències en la definició de currículum (article 6.1) ni en porta una llista."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-danza"
+      ],
+      "es": "Los objetivos, los contenidos y los criterios de evaluación oficiales están en la ficha de cada asignatura. En las optativas de oferta obligatoria el decreto no da criterios de evaluación. El {decreto} no nombra las competencias en su definición de currículo (artículo 7.1) ni trae una lista de ellas.",
+      "va": "Els objectius, els continguts i els criteris d’avaluació oficials estan en la fitxa de cada assignatura. En les optatives d’oferta obligatòria el decret no dona criteris d’avaluació. El {decreto} no menciona les competències en la definició de currículum (article 7.1) ni en porta una llista."
+    },
+    {
+      "t": "decide",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "cómo se reparten por cursos los objetivos y los contenidos. El decreto encarga ese reparto al proyecto educativo (artículo 23.2, citado arriba).",
+      "va": "com es repartixen per cursos els objectius i els continguts. El decret encarrega eixe repartiment al projecte educatiu (article 23.2, citat dalt)."
+    },
+    {
+      "t": "decide",
+      "solo": [
+        "profesional-danza"
+      ],
+      "es": "cómo se reparten por cursos los objetivos y los contenidos. El decreto encarga ese reparto al proyecto educativo (artículo 24.2, citado arriba).",
+      "va": "com es repartixen per cursos els objectius i els continguts. El decret encarrega eixe repartiment al projecte educatiu (article 24.2, citat dalt)."
+    },
+    {
+      "t": "decide",
+      "solo": [
+        "elemental-musica"
+      ],
+      "es": "cómo se reparten por cursos los objetivos y los contenidos. El decreto encarga ese reparto al proyecto educativo (artículo 22.2, citado arriba).",
+      "va": "com es repartixen per cursos els objectius i els continguts. El decret encarrega eixe repartiment al projecte educatiu (article 22.2, citat dalt)."
+    },
+    {
+      "t": "decide",
+      "solo": [
+        "elemental-danza"
+      ],
+      "es": "cómo se reparten por cursos los objetivos y los contenidos. El decreto encarga ese reparto al proyecto educativo (artículo 21.2, citado arriba).",
+      "va": "com es repartixen per cursos els objectius i els continguts. El decret encarrega eixe repartiment al projecte educatiu (article 21.2, citat dalt)."
+    },
+    {
+      "t": "apartado",
+      "n": 2
+    },
+    {
+      "t": "p",
+      "es": "La norma no añade nada más.",
+      "va": "La norma no hi afig res més."
+    },
+    {
+      "t": "decide",
+      "es": "la distribución a lo largo del curso.",
+      "va": "la distribució al llarg del curs."
+    },
+    {
+      "t": "apartado",
+      "n": 3
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "El proyecto educativo fija los criterios metodológicos generales ({decreto}, artículo 23.2). La norma no fija un método ni una lista de obras o materiales. El currículo sí pide, en muchas asignaturas, repertorio de distintas épocas y estilos.",
+      "va": "El projecte educatiu fixa els criteris metodològics generals ({decreto}, article 23.2). La norma no fixa un mètode ni una llista d’obres o materials. El currículum sí que demana, en moltes assignatures, repertori de distintes èpoques i estils."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica"
+      ],
+      "es": "El proyecto educativo fija los criterios metodológicos generales ({decreto}, artículo 22.2). La norma no fija un método ni una lista de obras o materiales. El decreto sí trae unos principios metodológicos, que están en la ficha de cada asignatura, y en los instrumentos pide interpretar obras de estilos diferentes.",
+      "va": "El projecte educatiu fixa els criteris metodològics generals ({decreto}, article 22.2). La norma no fixa un mètode ni una llista d’obres o materials. El decret sí que porta uns principis metodològics, que estan en la fitxa de cada assignatura, i en els instruments demana interpretar obres d’estils diferents."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-danza"
+      ],
+      "es": "El proyecto educativo fija los criterios metodológicos generales ({decreto}, artículo 21.2). La norma no fija un método ni una lista de obras o materiales.",
+      "va": "El projecte educatiu fixa els criteris metodològics generals ({decreto}, article 21.2). La norma no fixa un mètode ni una llista d’obres o materials."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-danza"
+      ],
+      "es": "El proyecto educativo fija los criterios metodológicos generales ({decreto}, artículo 24.2). La norma no fija un método ni una lista de obras o materiales.",
+      "va": "El projecte educatiu fixa els criteris metodològics generals ({decreto}, article 24.2). La norma no fixa un mètode ni una llista d’obres o materials."
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-30",
+      "es": "artículo 30.i",
+      "va": "article 30.i",
+      "sel": [
+        {
+          "desde": "i)"
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "la metodología, los materiales y los recursos.",
+      "va": "la metodologia, els materials i els recursos."
+    },
+    {
+      "t": "apartado",
+      "n": 4
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-15",
+      "es": "artículo 15, apartados 1 a 4",
+      "va": "article 15, apartats 1 a 4",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-16",
+      "es": "artículo 16, apartados 1 a 4",
+      "va": "article 16, apartats 1 a 4",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-14",
+      "es": "artículo 14, apartados 1 a 4",
+      "va": "article 14, apartats 1 a 4",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-13",
+      "es": "artículo 13, apartados 1 a 4",
+      "va": "article 13, apartats 1 a 4",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "@curso",
+      "nodo": "anexo-7-1",
+      "es": "anexo, apartado 7.1",
+      "va": "annex, apartat 7.1",
+      "sel": [
+        {
+          "desde": "En el proceso de evaluación continua",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-danza"
+      ],
+      "es": "El decreto pide más que la resolución: al menos cuatro evaluaciones cada curso (artículo 16.5, en el apartado 5).",
+      "va": "El decret demana més que la resolució: almenys quatre avaluacions cada curs (article 16.5, en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-danza"
+      ],
+      "es": "El decreto concreta más que la resolución: tres evaluaciones a lo largo del curso y una final (artículo 13.5, en el apartado 5).",
+      "va": "El decret concreta més que la resolució: tres avaluacions al llarg del curs i una de final (article 13.5, en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "es": "Qué se considera instrumento de evaluación:",
+      "va": "Què es considera instrument d’avaluació:"
+    },
+    {
+      "t": "cita",
+      "ley": "orden-32-2011",
+      "nodo": "art-4",
+      "es": "artículo 4.3",
+      "va": "article 4.3",
+      "sel": [
+        {
+          "desde": "3."
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "qué procedimientos e instrumentos se usan. Excepción: quien pierde la evaluación continua hace un examen final (apartado 5).",
+      "va": "quins procediments i instruments s’usen. Excepció: qui perd l’avaluació contínua fa un examen final (apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "En Complemento coral y en Creatividad y Música, el decreto ya enumera instrumentos de evaluación: están en su ficha.",
+      "va": "En Complement coral i en Creativitat i Música, el decret ja enumera instruments d’avaluació: estan en la seua fitxa."
+    },
+    {
+      "t": "apartado",
+      "n": 5
+    },
+    {
+      "t": "p",
+      "es": "**Calificación**",
+      "va": "**Qualificació**"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-15",
+      "es": "artículo 15, apartados 5 a 7",
+      "va": "article 15, apartats 5 a 7",
+      "sel": [
+        {
+          "desde": "5.",
+          "n": "fin"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-16",
+      "es": "artículo 16, apartados 5 y 6",
+      "va": "article 16, apartats 5 i 6",
+      "sel": [
+        {
+          "desde": "5.",
+          "n": "fin"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-14",
+      "es": "artículo 14, apartados 5 a 8",
+      "va": "article 14, apartats 5 a 8",
+      "sel": [
+        {
+          "desde": "5.",
+          "n": "fin"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-13",
+      "es": "artículo 13, apartados 5 a 8",
+      "va": "article 13, apartats 5 a 8",
+      "sel": [
+        {
+          "desde": "5.",
+          "n": "fin"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica",
+        "profesional-danza"
+      ],
+      "es": "El decreto habla de septiembre para las pruebas extraordinarias. Este curso el momento lo fija la resolución:",
+      "va": "El decret parla de setembre per a les proves extraordinàries. Este curs el moment el fixa la resolució:"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica",
+        "profesional-danza"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-7-1",
+      "es": "anexo, apartado 7.1.4",
+      "va": "annex, apartat 7.1.4",
+      "sel": [
+        {
+          "desde": "4.",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica",
+        "elemental-danza"
+      ],
+      "es": "El articulado del decreto no prevé pruebas extraordinarias para recuperar asignaturas en estas enseñanzas. La resolución solo les pone fecha para las profesionales:",
+      "va": "L’articulat del decret no preveu proves extraordinàries per a recuperar assignatures en estos ensenyaments. La resolució només els posa data per a les professionals:"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica",
+        "elemental-danza"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-7-1",
+      "es": "anexo, apartado 7.1.4, primer párrafo",
+      "va": "annex, apartat 7.1.4, primer paràgraf",
+      "sel": [
+        {
+          "desde": "4."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica",
+        "elemental-musica"
+      ],
+      "es": "Si hay pianista o clavecinista acompañante, el centro debe regular cuánto cuenta su evaluación en la nota de la asignatura de especialidad:",
+      "va": "Si hi ha pianista o clavecinista acompanyant, el centre ha de regular quant compta la seua avaluació en la nota de l’assignatura d’especialitat:"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica",
+        "elemental-musica"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-1-2",
+      "es": "anexo, apartado 1.2.4",
+      "va": "annex, apartat 1.2.4",
+      "sel": [
+        {
+          "desde": "Cada centro, en el ejercicio"
+        },
+        {
+          "corte": true
+        },
+        {
+          "desde": "– La ponderación"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica",
+        "elemental-musica"
+      ],
+      "es": "En los centros públicos, además:",
+      "va": "En els centres públics, a més:"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica",
+        "elemental-musica"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-6-2",
+      "es": "anexo, apartado 6.2, puntos 1 y 3",
+      "va": "annex, apartat 6.2, punts 1 i 3",
+      "sel": [
+        {
+          "desde": "1. El pianista"
+        },
+        {
+          "desde": "3. El profesorado"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "es": "**Promoción**",
+      "va": "**Promoció**"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-17",
+      "es": "artículo 17",
+      "va": "article 17"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-18",
+      "es": "artículo 18",
+      "va": "article 18"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-16",
+      "es": "artículo 16",
+      "va": "article 16"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-danza"
+      ],
+      "ley": "@curriculo",
+      "nodo": "art-15",
+      "es": "artículo 15",
+      "va": "article 15"
+    },
+    {
+      "t": "p",
+      "es": "**Faltas de asistencia y evaluación continua**",
+      "va": "**Faltes d’assistència i avaluació contínua**"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica",
+        "elemental-musica"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-8-3",
+      "es": "anexo, apartado 8.3.1, puntos 2 y 3 (sin el límite de Danza)",
+      "va": "annex, apartat 8.3.1, punts 2 i 3 (sense el límit de Dansa)",
+      "sel": [
+        {
+          "desde": "2. La asistencia regular"
+        },
+        {
+          "desde": "– En enseñanzas elementales y profesionales de música"
+        },
+        {
+          "desde": "3. La acumulación",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-danza",
+        "elemental-danza"
+      ],
+      "ley": "@curso",
+      "nodo": "anexo-8-3",
+      "es": "anexo, apartado 8.3.1, puntos 2 y 3 (sin el límite de Música)",
+      "va": "annex, apartat 8.3.1, punts 2 i 3 (sense el límit de Música)",
+      "sel": [
+        {
+          "desde": "2. La asistencia regular"
+        },
+        {
+          "desde": "– En enseñanzas elementales y profesionales de danza"
+        },
+        {
+          "desde": "3. La acumulación",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "los mínimos exigibles y los criterios de calificación. La norma no fija porcentajes.",
+      "va": "els mínims exigibles i els criteris de qualificació. La norma no fixa percentatges."
+    },
+    {
+      "t": "apartado",
+      "n": 6
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "En las asignaturas de práctica instrumental o canto, la recuperación se hace en la clase del curso siguiente, si la asignatura continúa; en las demás, el alumnado asiste a las clases de la asignatura pendiente ({decreto}, artículo 17.1, citado en el apartado 5).",
+      "va": "En les assignatures de pràctica instrumental o cant, la recuperació es fa en la classe del curs següent, si l’assignatura continua; en les altres, l’alumnat assistix a les classes de l’assignatura pendent ({decreto}, article 17.1, citat en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-danza"
+      ],
+      "es": "En las asignaturas de práctica de la danza, la recuperación se hace en la clase del curso siguiente, si la asignatura continúa; en las demás, el alumnado asiste a las clases de la asignatura pendiente ({decreto}, artículo 18.1, citado en el apartado 5).",
+      "va": "En les assignatures de pràctica de la dansa, la recuperació es fa en la classe del curs següent, si l’assignatura continua; en les altres, l’alumnat assistix a les classes de l’assignatura pendent ({decreto}, article 18.1, citat en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica"
+      ],
+      "es": "En las asignaturas de práctica instrumental, la recuperación se hace en la clase del curso siguiente; para las demás, los criterios los fija el proyecto educativo. No se puede calificar la asignatura sin haber aprobado antes la pendiente ({decreto}, artículo 16.1, citado en el apartado 5).",
+      "va": "En les assignatures de pràctica instrumental, la recuperació es fa en la classe del curs següent; per a les altres, els criteris els fixa el projecte educatiu. No es pot qualificar l’assignatura sense haver aprovat abans la pendent ({decreto}, article 16.1, citat en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-danza"
+      ],
+      "es": "La recuperación se hace en la clase del curso siguiente, si la asignatura continúa; si no, los criterios los fija el proyecto educativo. No se puede calificar la asignatura sin haber aprobado antes la pendiente ({decreto}, artículo 15.1, citado en el apartado 5).",
+      "va": "La recuperació es fa en la classe del curs següent, si l’assignatura continua; si no, els criteris els fixa el projecte educatiu. No es pot qualificar l’assignatura sense haver aprovat abans la pendent ({decreto}, article 15.1, citat en l’apartat 5)."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica",
+        "profesional-danza"
+      ],
+      "es": "Con las optativas hay otra posibilidad:",
+      "va": "Amb les optatives hi ha una altra possibilitat:"
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica",
+        "profesional-danza"
+      ],
+      "ley": "orden-28-2011",
+      "nodo": "art-42",
+      "es": "artículo 42.3",
+      "va": "article 42.3",
+      "sel": [
+        {
+          "desde": "3."
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "las actividades de recuperación. Su organización general va en el proyecto educativo (Decreto 57/2020, artículo 50.3.g).",
+      "va": "les activitats de recuperació. La seua organització general va en el projecte educatiu (Decret 57/2020, article 50.3.g)."
+    },
+    {
+      "t": "apartado",
+      "n": 7
+    },
+    {
+      "t": "p",
+      "es": "El Decreto 57/2020 encarga las adaptaciones curriculares al equipo docente y al departamento, y su dirección coordina la elaboración (artículo 33.1.e):",
+      "va": "El Decret 57/2020 encarrega les adaptacions curriculars a l’equip docent i al departament, i la seua direcció en coordina l’elaboració (article 33.1.e):"
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-26",
+      "es": "artículo 26.2.f. Equipos docentes",
+      "va": "article 26.2.f. Equips docents",
+      "sel": [
+        {
+          "desde": "f) Proponer"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-30",
+      "es": "artículo 30.o. Departamentos",
+      "va": "article 30.o. Departaments",
+      "sel": [
+        {
+          "desde": "o) Establecer"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "es": "La Orden 20/2019 regula cómo se adecúa la programación. Las adaptaciones significativas (ACIS) que menciona son para la enseñanza obligatoria (artículo 20.1), no para estas enseñanzas. También habla de competencias clave, que el {decreto} no define.",
+      "va": "L’Orde 20/2019 regula com s’adequa la programació. Les adaptacions significatives (ACIS) que menciona són per a l’ensenyament obligatori (article 20.1), no per a estos ensenyaments. També parla de competències clau, que el {decreto} no definix."
+    },
+    {
+      "t": "cita",
+      "ley": "orden-20-2019",
+      "nodo": "art-14",
+      "es": "artículo 14, apartados 1 a 5",
+      "va": "article 14, apartats 1 a 5",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "@curso",
+      "nodo": "anexo-1-2",
+      "es": "anexo, apartado 1.2.3, puntos 2 a 4",
+      "va": "annex, apartat 1.2.3, punts 2 a 4",
+      "sel": [
+        {
+          "desde": "2. Se atenderá",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "las medidas concretas para el alumnado que las necesite.",
+      "va": "les mesures concretes per a l’alumnat que les necessite."
+    },
+    {
+      "t": "apartado",
+      "n": 8
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-30",
+      "es": "artículo 30.c",
+      "va": "article 30.c",
+      "sel": [
+        {
+          "desde": "c)"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-193-2025",
+      "nodo": "art-32",
+      "es": "artículo 32.1.c. Deberes del personal docente",
+      "va": "article 32.1.c. Deures del personal docent",
+      "sel": [
+        {
+          "desde": "c) El deber de establecer"
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "cómo se concreta en la asignatura lo que diga el plan de convivencia.",
+      "va": "com es concreta en l’assignatura el que diga el pla de convivència."
+    },
+    {
+      "t": "apartado",
+      "n": 9
+    },
+    {
+      "t": "p",
+      "es": "La dirección del departamento colabora en planificarlas con la jefatura de estudios y los demás departamentos (Decreto 57/2020, artículo 33.1.k).",
+      "va": "La direcció del departament col·labora a planificar-les amb la direcció d’estudis i els altres departaments (Decret 57/2020, article 33.1.k)."
+    },
+    {
+      "t": "decide",
+      "es": "qué actividades conjuntas se hacen, si las hay.",
+      "va": "quines activitats conjuntes es fan, si n’hi ha."
+    },
+    {
+      "t": "apartado",
+      "n": 10
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "La letra e) se refiere a las actividades complementarias, que son las que empiezan, acaban o se desarrollan en horario escolar (artículo 40.2.a). La letra r) no aclara a cuáles se refiere.",
+      "va": "La lletra e) es referix a les activitats complementàries, que són les que comencen, acaben o es desenrotllen en horari escolar (article 40.2.a). La lletra r) no aclarix a quines es referix."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica",
+        "elemental-danza",
+        "profesional-danza"
+      ],
+      "es": "La letra e) se refiere a las actividades complementarias, que son las que empiezan, acaban o se desarrollan en horario escolar (artículo 40.2.a).",
+      "va": "La lletra e) es referix a les activitats complementàries, que són les que comencen, acaben o es desenrotllen en horari escolar (article 40.2.a)."
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "profesional-musica"
+      ],
+      "ley": "decreto-57-2020",
+      "nodo": "art-40",
+      "es": "artículo 40.2, letras e, i y r",
+      "va": "article 40.2, lletres e, i i r",
+      "sel": [
+        {
+          "desde": "e) Son evaluables"
+        },
+        {
+          "desde": "i) Las"
+        },
+        {
+          "desde": "r) Son"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "solo": [
+        "elemental-musica",
+        "elemental-danza",
+        "profesional-danza"
+      ],
+      "ley": "decreto-57-2020",
+      "nodo": "art-40",
+      "es": "artículo 40.2, letras e) e i)",
+      "va": "article 40.2, lletres e) i i)",
+      "sel": [
+        {
+          "desde": "e) Son evaluables"
+        },
+        {
+          "desde": "i) Las"
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "qué actividades se proponen.",
+      "va": "quines activitats es proposen."
+    },
+    {
+      "t": "apartado",
+      "n": 11
+    },
+    {
+      "t": "p",
+      "solo": [
+        "profesional-musica"
+      ],
+      "es": "La norma no fija un número de audiciones ni de trabajos. En los instrumentos, uno de los criterios de evaluación es presentar en público un programa adecuado al nivel.",
+      "va": "La norma no fixa un nombre d’audicions ni de treballs. En els instruments, un dels criteris d’avaluació és presentar en públic un programa adequat al nivell."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-musica"
+      ],
+      "es": "La norma no fija un número de audiciones ni de trabajos. En los instrumentos, uno de los criterios de evaluación es interpretar en público, como solista y de memoria.",
+      "va": "La norma no fixa un nombre d’audicions ni de treballs. En els instruments, un dels criteris d’avaluació és interpretar en públic, com a solista i de memòria."
+    },
+    {
+      "t": "p",
+      "solo": [
+        "elemental-danza",
+        "profesional-danza"
+      ],
+      "es": "El apartado habla de las asignaturas instrumentales, las teóricas y las teórico-prácticas; no nombra las de práctica de la danza. La norma no fija un número de audiciones ni de trabajos.",
+      "va": "L’apartat parla de les assignatures instrumentals, les teòriques i les teoricopràctiques; no menciona les de pràctica de la dansa. La norma no fixa un nombre d’audicions ni de treballs."
+    },
+    {
+      "t": "decide",
+      "es": "cuántos y cuáles.",
+      "va": "quants i quins."
+    },
+    {
+      "t": "apartado",
+      "n": 12
+    },
+    {
+      "t": "p",
+      "es": "Las pruebas se rigen por la {ley:orden-8-2026}. La estructura, la calificación y la ponderación las fijan sus anexos. El centro fija los criterios de valoración y los instrumentos de evaluación, en su proyecto educativo y a través del órgano de coordinación docente (artículo 8.1). La Comisión de Coordinación Pedagógica establece los criterios básicos (Decreto 57/2020, artículo 36.m).",
+      "va": "Les proves es regixen per l’{ley:orden-8-2026}. L’estructura, la qualificació i la ponderació les fixen els seus annexos. El centre fixa els criteris de valoració i els instruments d’avaluació, en el seu projecte educatiu i a través de l’òrgan de coordinació docent (article 8.1). La Comissió de Coordinació Pedagògica establix els criteris bàsics (Decret 57/2020, article 36.m)."
+    },
+    {
+      "t": "decide",
+      "es": "su propuesta, dentro de esos límites.",
+      "va": "la seua proposta, dins d’eixos límits."
+    },
+    {
+      "t": "apartado",
+      "n": 13
+    },
+    {
+      "t": "p",
+      "es": "La norma no dice cuáles deben ser.",
+      "va": "La norma no diu quins han de ser."
+    },
+    {
+      "t": "p",
+      "es": "Sí obliga a evaluar la programación en la memoria final del departamento:",
+      "va": "Sí que obliga a avaluar la programació en la memòria final del departament:"
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-30",
+      "es": "artículo 30.m",
+      "va": "article 30.m",
+      "sel": [
+        {
+          "desde": "m) Elaborar"
+        }
+      ]
+    },
+    {
+      "t": "decide",
+      "es": "los indicadores.",
+      "va": "els indicadors."
+    },
+    {
+      "t": "h3",
+      "es": "Además: orientación educativa y profesional",
+      "va": "A més: orientació educativa i professional"
+    },
+    {
+      "t": "p",
+      "es": "No está entre los trece apartados, pero la resolución la considera relevante en las programaciones de aula.",
+      "va": "No està entre els tretze apartats, però la resolució la considera rellevant en les programacions d’aula."
+    },
+    {
+      "t": "cita",
+      "ley": "@curso",
+      "nodo": "anexo-1-2",
+      "es": "anexo, apartado 1.2.2, punto 2.a",
+      "va": "annex, apartat 1.2.2, punt 2.a",
+      "sel": [
+        {
+          "desde": "a) La incorporación"
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "es": "A quién se informa",
+      "va": "A qui s’informa"
+    },
+    {
+      "t": "cita",
+      "ley": "orden-32-2011",
+      "nodo": "art-3",
+      "es": "artículo 3, apartados 1 y 2",
+      "va": "article 3, apartats 1 i 2",
+      "sel": [
+        {
+          "desde": "1.",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "es": "Los derechos del alumnado están hoy en el Decreto 193/2025, no en el Decreto 39/2008 que cita la orden:",
+      "va": "Els drets de l’alumnat estan hui en el Decret 193/2025, no en el Decret 39/2008 que cita l’orde:"
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-193-2025",
+      "nodo": "art-29",
+      "es": "artículo 29.3, letras b y d",
+      "va": "article 29.3, lletres b i d",
+      "sel": [
+        {
+          "desde": "b)",
+          "tras": "29.3"
+        },
+        {
+          "desde": "d)",
+          "tras": "29.3"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-26",
+      "es": "artículo 26.2.c. Equipos docentes",
+      "va": "article 26.2.c. Equips docents",
+      "sel": [
+        {
+          "desde": "c)"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "decreto-57-2020",
+      "nodo": "art-33",
+      "es": "artículo 33.1.h. Dirección del departamento",
+      "va": "article 33.1.h. Direcció del departament",
+      "sel": [
+        {
+          "desde": "h)"
+        }
+      ]
+    },
+    {
+      "t": "cita",
+      "ley": "@curso",
+      "nodo": "anexo-8-2",
+      "es": "anexo, apartado 8.2.3",
+      "va": "annex, apartat 8.2.3",
+      "sel": [
+        {
+          "desde": "3."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "es": "Qué se puede reclamar",
+      "va": "Què es pot reclamar"
+    },
+    {
+      "t": "cita",
+      "ley": "orden-32-2011",
+      "nodo": "art-4",
+      "es": "artículo 4, apartados 5 a 7",
+      "va": "article 4, apartats 5 a 7",
+      "sel": [
+        {
+          "desde": "5.",
+          "n": "fin"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "es": "El procedimiento y los plazos están en la {ley:orden-32-2011}.",
+      "va": "El procediment i els terminis estan en l’{ley:orden-32-2011}."
+    }
+  ]
+}

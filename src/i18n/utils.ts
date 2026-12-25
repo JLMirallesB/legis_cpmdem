@@ -43,6 +43,7 @@ const TRANSLATED_SEGMENTS: Record<Lang, string>[] = [
   { es: 'organos', va: 'organs' },
   { es: 'cuadernos', va: 'quaderns' },
   { es: 'datos', va: 'dades' },
+  { es: 'fichas', va: 'fitxes' },
 ];
 
 /** Índice inverso: cualquier forma del segmento → sus formas en ambos idiomas. */

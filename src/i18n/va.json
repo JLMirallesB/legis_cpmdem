@@ -276,5 +276,12 @@
   "org.part_of": "Part de {doc}",
   "org.part_note": "Aquesta pàgina retalla la fitxa al que regula aquesta figura; no hi ha res ací que no estiga allà.",
   "org.part_see_whole": "Veure {doc} complet",
-  "docs.discarded_count": "{count} mencions"
+  "docs.discarded_count": "{count} mencions",
+  "nav.fichas": "Fitxes",
+  "fichas.title": "Fitxes per a programar",
+  "fichas.subtitle": "El currículum oficial de cada assignatura, a punt per a descarregar-lo i usar-lo en preparar la programació didàctica.",
+  "fichas.how": "Descarrega dos arxius: el de la teua assignatura i el marc comú dels teus ensenyaments. Són de text (Markdown): servixen per a llegir-los, copiar-los o donar-los a una IA. Es munten amb el text vigent en cada actualització d’este web.",
+  "fichas.jump": "Anar a uns ensenyaments",
+  "fichas.marco": "Marc comú per a programar",
+  "fichas.marco_desc": "Què ha de contindre la programació, quins límits té i a qui s’informa. Curs {curso}."
 }

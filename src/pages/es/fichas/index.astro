@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FichasIndice from '../../../components/FichasIndice.astro';
+import { t } from '../../../i18n/utils';
+
+const lang = 'es' as const;
+---
+
+<BaseLayout lang={lang} title={t('fichas.title', lang)} description={t('fichas.subtitle', lang)}>
+  <FichasIndice lang={lang} />
+</BaseLayout>

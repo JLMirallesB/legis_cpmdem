@@ -491,3 +491,20 @@ Empareja los apartados de los anexos de currículo en los dos idiomas (los ident
 El mismo módulo busca en todas las leyes otros defectos de extracción: el rótulo del capítulo siguiente pegado al final de un artículo (error), un título cortado a media frase y un texto que empieza repitiendo el final del título (avisos).
 
 Una repetición solo se admite después de cotejarla con el PDF oficial. El control detecta fallos de forma, no sustituye a ese cotejo.
+
+## Fichas para programar (`data/fichas/`)
+
+Los `.md` descargables de `/es/fichas/` y `/va/fitxes/`: una ficha por asignatura y un marco común por enseñanza. **No guardan texto legal**, solo recetas: qué ley, qué nodo y qué párrafos. Se montan en cada build con el texto vigente (`src/lib/fichas-core.mjs`), y cada documento dice de qué norma y redacción sale cada parte.
+
+- `asignaturas.json`: las cuatro enseñanzas (`elemental-musica`, `profesional-musica`, `elemental-danza`, `profesional-danza`), cada una con su ley, los artículos comunes (objetivos, evaluación, promoción), los grupos del índice y sus asignaturas (nodo del anexo I, nombre en la tabla de horas, ratio). `sinFicha` dice qué especialidades no tienen currículo en el decreto; `noFicha`, qué nodos del anexo I no se usan a propósito.
+- `marco.json`: los bloques del marco, en orden. Cada uno es una cita (ley, nodo y párrafos) o una explicación propia bilingüe; `solo` lo limita a unas enseñanzas. `@curriculo` es el decreto de la enseñanza y `@curso`, la resolución de inicio de curso de `curso`.
+- `sello.json`: huella del texto usado y normas que afectaban a cada ley la última vez que se revisó. Lo escribe `npm run fichas:sellar`; no se edita a mano.
+
+Los nodos se emparejan entre idiomas por posición, así que las dos versiones de una ley deben ir en paralelo, también en número de párrafos.
+
+`npm run validate` monta todos los documentos:
+
+- **Error:** una pieza ya no existe, los dos idiomas no van en paralelo o dos fichas comparten archivo.
+- **Aviso:** ha cambiado el texto de una pieza, una norma nueva afecta a una de las leyes, hay un apartado del anexo I sin ficha o el marco usa un curso anterior al de la última resolución de inicio de curso.
+
+El texto citado se actualiza solo; las explicaciones propias del marco, no. Ante un aviso, comprobar que siguen siendo ciertas y solo entonces `npm run fichas:sellar`.

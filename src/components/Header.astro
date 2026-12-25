@@ -28,6 +28,7 @@ const menuLabel = lang === 'va' ? 'Menú de navegació' : 'Menú de navegación'
       <a href={`${base}${lang}/${lang === 'va' ? 'documents' : 'documentos'}/`} class="nav-link">{t('nav.docs', lang)}</a>
       <a href={`${base}${lang}/${lang === 'va' ? 'organs' : 'organos'}/`} class="nav-link">{t('nav.organos', lang)}</a>
       <a href={`${base}${lang}/${lang === 'va' ? 'quaderns' : 'cuadernos'}/`} class="nav-link">{t('nav.cuadernos', lang)}</a>
+      <a href={`${base}${lang}/${lang === 'va' ? 'fitxes' : 'fichas'}/`} class="nav-link">{t('nav.fichas', lang)}</a>
       <a href={`${base}${lang}/${lang === 'va' ? 'dades' : 'datos'}/`} class="nav-link">
         <span class="nav-full">{t('nav.opendata', lang)}</span>
         <span class="nav-short">{t('nav.opendata_short', lang)}</span>
@@ -55,7 +56,7 @@ const menuLabel = lang === 'va' ? 'Menú de navegació' : 'Menú de navegación'
     if (target) localStorage.setItem('legis-cpmdem-lang', target);
   });
 
-  // Menú desplegable en móvil: los seis enlaces no caben en la barra.
+  // Menú desplegable en móvil: los siete enlaces no caben en la barra.
   const header = document.querySelector('.header');
   const toggle = document.querySelector<HTMLButtonElement>('.nav-toggle');
   const nav = document.getElementById('main-nav');

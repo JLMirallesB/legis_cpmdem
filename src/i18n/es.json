@@ -276,5 +276,12 @@
   "org.part_of": "Parte de {doc}",
   "org.part_note": "Esta página recorta la ficha a lo que regula esta figura; no hay nada aquí que no esté allí.",
   "org.part_see_whole": "Ver {doc} completo",
-  "docs.discarded_count": "{count} menciones"
+  "docs.discarded_count": "{count} menciones",
+  "nav.fichas": "Fichas",
+  "fichas.title": "Fichas para programar",
+  "fichas.subtitle": "El currículo oficial de cada asignatura, listo para descargar y usarlo al preparar la programación didáctica.",
+  "fichas.how": "Descarga dos archivos: el de tu asignatura y el marco común de tus enseñanzas. Son de texto (Markdown): sirven para leerlos, copiarlos o dárselos a una IA. Se montan con el texto vigente en cada actualización de esta web.",
+  "fichas.jump": "Ir a unas enseñanzas",
+  "fichas.marco": "Marco común para programar",
+  "fichas.marco_desc": "Qué debe contener la programación, qué límites tiene y a quién se informa. Curso {curso}."
 }

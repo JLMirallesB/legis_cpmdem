@@ -1,5 +1,55 @@
 [
   {
+    "version": "2.26.0",
+    "date": "2026-12-25",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Fichas para programar: nuevo apartado con 121 fichas descargables, una por asignatura de Música y de Danza, con los objetivos, los contenidos, los criterios de evaluación y las horas que fija su decreto."
+        },
+        {
+          "type": "nuevo",
+          "description": "Cuatro marcos comunes para programar, uno por enseñanza, con lo que la normativa exige a cualquier programación didáctica y lo que queda en manos del centro o del departamento."
+        },
+        {
+          "type": "nuevo",
+          "description": "Las fichas y los marcos se montan con el texto vigente en cada actualización de la web, y cada una indica de qué norma y redacción sale cada parte."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 159/2007, artículo 4, en valenciano: se añade la frase inicial, que faltaba, y se separa la letra h)."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 57/2020: se unen dos párrafos partidos, en el artículo 30 (castellano) y en el artículo 33 (valenciano)."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Fitxes per a programar: nou apartat amb 121 fitxes descarregables, una per assignatura de Música i de Dansa, amb els objectius, els continguts, els criteris d'avaluació i les hores que fixa el seu decret."
+        },
+        {
+          "type": "nou",
+          "description": "Quatre marcs comuns per a programar, un per ensenyament, amb el que la normativa exigix a qualsevol programació didàctica i el que queda en mans del centre o del departament."
+        },
+        {
+          "type": "nou",
+          "description": "Les fitxes i els marcs es munten amb el text vigent en cada actualització del web, i cada una indica de quina norma i redacció ix cada part."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 159/2007, article 4, en valencià: s'afig la frase inicial, que faltava, i se separa la lletra h)."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 57/2020: s'unixen dos paràgrafs partits, en l'article 30 (castellà) i en l'article 33 (valencià)."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.25.2",
     "date": "2026-12-24",
     "entries": {

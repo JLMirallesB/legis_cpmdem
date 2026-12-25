@@ -1,0 +1,2987 @@
+{
+  "_nota": "Recetas de las fichas de asignatura. Aquí no va texto legal: ver docs/DATA-SCHEMA.md, «Fichas para programar».",
+  "ensenanzas": {
+    "elemental-musica": {
+      "nombre": {
+        "es": "Enseñanzas Elementales de Música",
+        "va": "Ensenyaments Elementals de Música"
+      },
+      "ley": "decreto-159-2007",
+      "cursos": 4,
+      "objetivos": [
+        "art-4"
+      ],
+      "evaluacion": {
+        "art": "art-14",
+        "apartados": [
+          2,
+          3,
+          6
+        ]
+      },
+      "promocion": {
+        "art": "art-16",
+        "apartados": [
+          1
+        ]
+      },
+      "grupos": [
+        {
+          "tipo": "instrumento",
+          "nombre": {
+            "es": "Instrumentos",
+            "va": "Instruments"
+          }
+        },
+        {
+          "tipo": "comun",
+          "nombre": {
+            "es": "Asignaturas comunes",
+            "va": "Assignatures comunes"
+          }
+        }
+      ],
+      "instrumentos": {
+        "intro": "anexo-1-instrumentos",
+        "comunes": "Contenidos comunes",
+        "criterios": "anexo-1-criterios-evaluacion-instrumentos"
+      },
+      "principios": "anexo-1-principios-metodologicos-del-grado-elemental",
+      "sinFicha": {
+        "es": "El decreto no desarrolla el currículo de Dulzaina ni de Viola de gamba, aunque son especialidades de estas enseñanzas.",
+        "va": "El decret no desenrotlla el currículum de Dolçaina ni de Viola de gamba, encara que són especialitats d’estos ensenyaments."
+      },
+      "asignaturas": [
+        {
+          "key": "acordeon",
+          "nombre": {
+            "es": "Acordeón",
+            "va": "Acordió"
+          },
+          "nodo": "anexo-1-acordeon",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "arpa",
+          "nombre": {
+            "es": "Arpa",
+            "va": "Arpa"
+          },
+          "nodo": "anexo-1-arpa",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "clarinete",
+          "nombre": {
+            "es": "Clarinete",
+            "va": "Clarinet"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "clave",
+          "nombre": {
+            "es": "Clave",
+            "va": "Clavecí"
+          },
+          "nodo": "anexo-1-clave",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "contrabajo",
+          "nombre": {
+            "es": "Contrabajo",
+            "va": "Contrabaix"
+          },
+          "nodo": "anexo-1-instrumentos-de-cuerda-frotada",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "fagot",
+          "nombre": {
+            "es": "Fagot",
+            "va": "Fagot"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "flauta-de-pico",
+          "nombre": {
+            "es": "Flauta de pico",
+            "va": "Flauta de bec"
+          },
+          "nodo": "anexo-1-flauta-de-pico",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "flauta-travesera",
+          "nombre": {
+            "es": "Flauta travesera",
+            "va": "Flauta travessera"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "guitarra",
+          "nombre": {
+            "es": "Guitarra",
+            "va": "Guitarra"
+          },
+          "nodo": "anexo-1-guitarra",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "pua",
+          "nombre": {
+            "es": "Instrumentos de púa",
+            "va": "Instruments de plectre"
+          },
+          "nodo": "anexo-1-instrumentos-de-pua",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "oboe",
+          "nombre": {
+            "es": "Oboe",
+            "va": "Oboé"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "percusion",
+          "nombre": {
+            "es": "Percusión",
+            "va": "Percussió"
+          },
+          "nodo": "anexo-1-percusion",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "piano",
+          "nombre": {
+            "es": "Piano",
+            "va": "Piano"
+          },
+          "nodo": "anexo-1-piano",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "saxofon",
+          "nombre": {
+            "es": "Saxofón",
+            "va": "Saxòfon"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "trombon",
+          "nombre": {
+            "es": "Trombón",
+            "va": "Trombó"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "trompa",
+          "nombre": {
+            "es": "Trompa",
+            "va": "Trompa"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "trompeta",
+          "nombre": {
+            "es": "Trompeta",
+            "va": "Trompeta"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "tuba",
+          "nombre": {
+            "es": "Tuba",
+            "va": "Tuba"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "viola",
+          "nombre": {
+            "es": "Viola",
+            "va": "Viola"
+          },
+          "nodo": "anexo-1-instrumentos-de-cuerda-frotada",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "violin",
+          "nombre": {
+            "es": "Violín",
+            "va": "Violí"
+          },
+          "nodo": "anexo-1-instrumentos-de-cuerda-frotada",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "violoncello",
+          "nombre": {
+            "es": "Violoncello",
+            "va": "Violoncel"
+          },
+          "nodo": "anexo-1-instrumentos-de-cuerda-frotada",
+          "ratio": [
+            "Instrumento: 1/1"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          }
+        },
+        {
+          "key": "conjunto",
+          "nombre": {
+            "es": "Conjunto",
+            "va": "Conjunt"
+          },
+          "nodo": "anexo-1-conjunto",
+          "ratio": [
+            "Conjunto:"
+          ],
+          "fila": {
+            "es": "Conjunto",
+            "va": "Conjunt"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "coro",
+          "nombre": {
+            "es": "Coro",
+            "va": "Cor"
+          },
+          "nodo": "anexo-1-coro",
+          "ratio": [
+            "Coro:"
+          ],
+          "fila": {
+            "es": "Coro",
+            "va": "Cor"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "lenguaje-musical",
+          "nombre": {
+            "es": "Lenguaje Musical",
+            "va": "Llenguatge Musical"
+          },
+          "nodo": "anexo-1-lenguaje-musical",
+          "ratio": [
+            "Lenguaje musical:"
+          ],
+          "fila": {
+            "es": "Lenguaje Musical",
+            "va": "Llenguatge Musical"
+          },
+          "tipo": "comun"
+        }
+      ]
+    },
+    "profesional-musica": {
+      "nombre": {
+        "es": "Enseñanzas Profesionales de Música",
+        "va": "Ensenyaments Professionals de Música"
+      },
+      "ley": "decreto-158-2007",
+      "cursos": 6,
+      "objetivos": [
+        "art-4",
+        "art-5"
+      ],
+      "evaluacion": {
+        "art": "art-15",
+        "apartados": [
+          2,
+          3,
+          6
+        ]
+      },
+      "promocion": {
+        "art": "art-17",
+        "apartados": [
+          1
+        ]
+      },
+      "grupos": [
+        {
+          "tipo": "instrumento",
+          "nombre": {
+            "es": "Instrumentos y voz",
+            "va": "Instruments i veu"
+          }
+        },
+        {
+          "tipo": "comun",
+          "nombre": {
+            "es": "Otras asignaturas obligatorias",
+            "va": "Altres assignatures obligatòries"
+          }
+        },
+        {
+          "tipo": "optativa",
+          "nombre": {
+            "es": "Optativas",
+            "va": "Optatives"
+          }
+        }
+      ],
+      "noFicha": [
+        "anexo-1-intro",
+        "anexo-1-optativas"
+      ],
+      "instrumentos": {
+        "intro": "anexo-1-instrumentos",
+        "criterios": "anexo-1-criterios-evaluacion-instrumentos"
+      },
+      "sinFicha": {
+        "es": "El decreto no desarrolla el currículo de Tabalet, de Clave complementario, de Complemento clavecinístico ni de estas especialidades: Bajo eléctrico, Cante flamenco, Flabiol y tamboril, Gaita, Guitarra eléctrica, Guitarra flamenca, Tenora, Tible y Txistu.",
+        "va": "El decret no desenrotlla el currículum de Tabalet, de Clavecí complementari, de Complement clavecinístic ni d’estes especialitats: Baix elèctric, Cant flamenc, Flabiol i tamborí, Gaita, Guitarra elèctrica, Guitarra flamenca, Tenora, Tible i Txistu."
+      },
+      "asignaturas": [
+        {
+          "key": "acordeon",
+          "nombre": {
+            "es": "Acordeón",
+            "va": "Acordió"
+          },
+          "nodo": "anexo-1-acordeon",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true
+        },
+        {
+          "key": "arpa",
+          "nombre": {
+            "es": "Arpa",
+            "va": "Arpa"
+          },
+          "nodo": "anexo-1-arpa",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "cant-valencia",
+          "nombre": {
+            "es": "Cant Valencià",
+            "va": "Cant Valencià"
+          },
+          "nodo": "anexo-1-cant-valencia",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento o Voz",
+            "va": "Instrument o Veu"
+          },
+          "tabla": {
+            "es": "Cant Valencià",
+            "va": "Cant Valencià"
+          },
+          "criterios": "anexo-1-criterios-evaluacion-cant-valencia"
+        },
+        {
+          "key": "canto",
+          "nombre": {
+            "es": "Canto",
+            "va": "Cant"
+          },
+          "nodo": "anexo-1-canto",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Canto",
+            "va": "Cant"
+          }
+        },
+        {
+          "key": "clarinete",
+          "nombre": {
+            "es": "Clarinete",
+            "va": "Clarinet"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Clarinete",
+            "va": "Clarinet"
+          }
+        },
+        {
+          "key": "clave",
+          "nombre": {
+            "es": "Clave",
+            "va": "Clavecí"
+          },
+          "nodo": "anexo-1-clave",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Clave",
+            "va": "Clavecí"
+          }
+        },
+        {
+          "key": "contrabajo",
+          "nombre": {
+            "es": "Contrabajo",
+            "va": "Contrabaix"
+          },
+          "nodo": "anexo-1-cuerda",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Contrabajo",
+            "va": "Contrabaix"
+          }
+        },
+        {
+          "key": "dulzaina",
+          "nombre": {
+            "es": "Dulzaina",
+            "va": "Dolçaina"
+          },
+          "nodo": "anexo-1-dulzaina",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Dulzaina",
+            "va": "Dolçaina"
+          }
+        },
+        {
+          "key": "fagot",
+          "nombre": {
+            "es": "Fagot",
+            "va": "Fagot"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Fagot",
+            "va": "Fagot"
+          }
+        },
+        {
+          "key": "flauta-de-pico",
+          "nombre": {
+            "es": "Flauta de pico",
+            "va": "Flauta de bec"
+          },
+          "nodo": "anexo-1-flauta-de-pico",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Flauta de pico",
+            "va": "Flauta de bec"
+          }
+        },
+        {
+          "key": "flauta-travesera",
+          "nombre": {
+            "es": "Flauta travesera",
+            "va": "Flauta travessera"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Flauta travesera",
+            "va": "Flauta travessera"
+          }
+        },
+        {
+          "key": "guitarra",
+          "nombre": {
+            "es": "Guitarra",
+            "va": "Guitarra"
+          },
+          "nodo": "anexo-1-guitarra",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Guitarra",
+            "va": "Guitarra"
+          }
+        },
+        {
+          "key": "cuerda-pulsada",
+          "nombre": {
+            "es": "Instrumentos de cuerda pulsada del Renacimiento y Barroco",
+            "va": "Instruments de corda polsada del Renaixement i Barroc"
+          },
+          "nodo": "anexo-1-instrumentos-de-cuerda-pulsada-del-renacimiento-y-",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true
+        },
+        {
+          "key": "pua",
+          "nombre": {
+            "es": "Instrumentos de púa",
+            "va": "Instruments de plectre"
+          },
+          "nodo": "anexo-1-instrumentos-de-pua",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true
+        },
+        {
+          "key": "oboe",
+          "nombre": {
+            "es": "Oboe",
+            "va": "Oboé"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Oboe",
+            "va": "Oboé"
+          }
+        },
+        {
+          "key": "organo",
+          "nombre": {
+            "es": "Órgano",
+            "va": "Orgue"
+          },
+          "nodo": "anexo-1-organo",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Órgano",
+            "va": "Orgue"
+          }
+        },
+        {
+          "key": "percusion",
+          "nombre": {
+            "es": "Percusión",
+            "va": "Percussió"
+          },
+          "nodo": "anexo-1-percusion",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Percusión",
+            "va": "Percussió"
+          }
+        },
+        {
+          "key": "piano",
+          "nombre": {
+            "es": "Piano",
+            "va": "Piano"
+          },
+          "nodo": "anexo-1-piano",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Piano",
+            "va": "Piano"
+          }
+        },
+        {
+          "key": "saxofon",
+          "nombre": {
+            "es": "Saxofón",
+            "va": "Saxòfon"
+          },
+          "nodo": "anexo-1-viento-madera",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Saxofón",
+            "va": "Saxòfon"
+          }
+        },
+        {
+          "key": "trombon",
+          "nombre": {
+            "es": "Trombón",
+            "va": "Trombó"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Trombón",
+            "va": "Trombó"
+          }
+        },
+        {
+          "key": "trompa",
+          "nombre": {
+            "es": "Trompa",
+            "va": "Trompa"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Trompa",
+            "va": "Trompa"
+          }
+        },
+        {
+          "key": "trompeta",
+          "nombre": {
+            "es": "Trompeta",
+            "va": "Trompeta"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Trompeta",
+            "va": "Trompeta"
+          }
+        },
+        {
+          "key": "tuba",
+          "nombre": {
+            "es": "Tuba",
+            "va": "Tuba"
+          },
+          "nodo": "anexo-1-viento-metal",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Tuba",
+            "va": "Tuba"
+          }
+        },
+        {
+          "key": "viola",
+          "nombre": {
+            "es": "Viola",
+            "va": "Viola"
+          },
+          "nodo": "anexo-1-cuerda",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Viola",
+            "va": "Viola"
+          }
+        },
+        {
+          "key": "viola-da-gamba",
+          "nombre": {
+            "es": "Viola da gamba",
+            "va": "Viola da gamba"
+          },
+          "nodo": "anexo-1-viola-da-gamba",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true
+        },
+        {
+          "key": "violin",
+          "nombre": {
+            "es": "Violín",
+            "va": "Violí"
+          },
+          "nodo": "anexo-1-cuerda",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Violín",
+            "va": "Violí"
+          }
+        },
+        {
+          "key": "violoncello",
+          "nombre": {
+            "es": "Violoncello",
+            "va": "Violoncel"
+          },
+          "nodo": "anexo-1-cuerda",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Instrumento principal"
+          ],
+          "tipo": "instrumento",
+          "instrumento": true,
+          "grupo": true,
+          "fila": {
+            "es": "Instrumento",
+            "va": "Instrument"
+          },
+          "tabla": {
+            "es": "Violoncelo",
+            "va": "Violoncel"
+          }
+        },
+        {
+          "key": "acompanamiento",
+          "nombre": {
+            "es": "Acompañamiento",
+            "va": "Acompanyament"
+          },
+          "nodo": "anexo-1-acompanamiento",
+          "ratio": [
+            "– Acompañamiento"
+          ],
+          "fila": {
+            "es": "Acompañamiento",
+            "va": "Acompanyament"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "analisis",
+          "nombre": {
+            "es": "Análisis",
+            "va": "Anàlisi"
+          },
+          "nodo": "anexo-1-analisis",
+          "ratio": [
+            "– Análisis"
+          ],
+          "fila": {
+            "es": "Análisis",
+            "va": "Anàlisi"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "armonia",
+          "nombre": {
+            "es": "Armonía",
+            "va": "Harmonia"
+          },
+          "nodo": "anexo-1-armonia",
+          "ratio": [
+            "– Armonía"
+          ],
+          "fila": {
+            "es": "Armonía",
+            "va": "Harmonia"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "conjunto",
+          "nombre": {
+            "es": "Conjunto",
+            "va": "Conjunt"
+          },
+          "nodo": "anexo-1-conjunto",
+          "ratio": [
+            "Asignaturas instrumentales colectivas",
+            "– Conjunto"
+          ],
+          "fila": {
+            "es": [
+              "Conjunto",
+              "Orquesta / Conjunto",
+              "Orquesta / banda / conjunto"
+            ],
+            "va": [
+              "Conjunt",
+              "Orquestra / Conjunt",
+              "Orquestra / banda / conjunt"
+            ]
+          },
+          "notaHoras": {
+            "es": "En Arpa el decreto la llama «Orquesta / Conjunto», y en Percusión, «Orquesta / banda / conjunto».",
+            "va": "En Arpa el decret l’anomena «Orquestra / Conjunt», i en Percussió, «Orquestra / banda / conjunt»."
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "coro",
+          "nombre": {
+            "es": "Coro",
+            "va": "Cor"
+          },
+          "nodo": "anexo-1-coro",
+          "ratio": [
+            "Asignaturas instrumentales colectivas",
+            "– Coro"
+          ],
+          "fila": {
+            "es": "Coro",
+            "va": "Cor"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "fundamentos-del-cant-valencia",
+          "nombre": {
+            "es": "Fundamentos del Cant Valencià",
+            "va": "Fonaments del Cant Valencià"
+          },
+          "nodo": "anexo-1-fundamentos-del-cant-valencia",
+          "fila": {
+            "es": "Fundamentos del Cant Valencià",
+            "va": "Fonaments del Cant Valencià"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "guitarra-complementaria",
+          "nombre": {
+            "es": "Guitarra Complementaria",
+            "va": "Guitarra Complementària"
+          },
+          "nodo": "anexo-1-guitarra-complementaria",
+          "fila": {
+            "es": "Guitarra Complementaria",
+            "va": "Guitarra Complementària"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "historia-de-la-musica",
+          "nombre": {
+            "es": "Historia de la Música",
+            "va": "Història de la Música"
+          },
+          "nodo": "anexo-1-historia-de-la-musica",
+          "ratio": [
+            "Historia de la Música"
+          ],
+          "fila": {
+            "es": "Historia de la música",
+            "va": "Història de la música"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "idiomas-aplicados-al-canto",
+          "nombre": {
+            "es": "Idiomas aplicados al canto",
+            "va": "Idiomes aplicats al cant"
+          },
+          "nodo": "anexo-1-idiomas-aplicados-al-canto",
+          "fila": {
+            "es": "Idioma aplicado",
+            "va": "Idioma aplicat"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "lenguaje-musical",
+          "nombre": {
+            "es": "Lenguaje Musical",
+            "va": "Llenguatge Musical"
+          },
+          "nodo": "anexo-1-lenguaje-musical",
+          "ratio": [
+            "– Lenguaje Musical"
+          ],
+          "fila": {
+            "es": [
+              "Lenguaje musical",
+              "L. musical"
+            ],
+            "va": [
+              "Llenguatge musical",
+              "L. musical"
+            ]
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "musica-de-camara",
+          "nombre": {
+            "es": "Música de Cámara",
+            "va": "Música de Cambra"
+          },
+          "nodo": "anexo-1-musica-de-camara",
+          "ratio": [
+            "Asignaturas instrumentales colectivas",
+            "– Música de Cámara"
+          ],
+          "fila": {
+            "es": "Música de cámara",
+            "va": "Música de cambra"
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "orquesta-banda",
+          "nombre": {
+            "es": "Orquesta/Banda",
+            "va": "Orquestra/Banda"
+          },
+          "nodo": "anexo-1-orquestabanda",
+          "ratio": [
+            "Asignaturas instrumentales colectivas",
+            "– Orquesta",
+            "– Banda"
+          ],
+          "fila": {
+            "es": [
+              "Orquesta / banda",
+              "Orquesta / Conjunto",
+              "Orquesta / banda / conjunto"
+            ],
+            "va": [
+              "Orquestra / banda",
+              "Orquestra / Conjunt",
+              "Orquestra / banda / conjunt"
+            ]
+          },
+          "notaHoras": {
+            "es": "En Arpa el decreto la llama «Orquesta / Conjunto», y en Percusión, «Orquesta / banda / conjunto».",
+            "va": "En Arpa el decret l’anomena «Orquestra / Conjunt», i en Percussió, «Orquestra / banda / conjunt»."
+          },
+          "tipo": "comun"
+        },
+        {
+          "key": "piano-complementario",
+          "nombre": {
+            "es": "Piano complementario",
+            "va": "Piano complementari"
+          },
+          "nodo": "anexo-1-piano-complementario",
+          "ratio": [
+            "Asignaturas de carácter individual",
+            "– Piano Complementario"
+          ],
+          "fila": {
+            "es": "Piano complementario",
+            "va": "Piano complementari"
+          },
+          "tipo": "comun",
+          "condicion": {
+            "es": "En las especialidades de Flauta de pico, Instrumentos de cuerda pulsada del Renacimiento y Barroco y Viola da gamba se puede cursar Clave complementario en su lugar (Decreto 158/2007, artículo 14.2).",
+            "va": "En les especialitats de Flauta de bec, Instruments de corda polsada del Renaixement i Barroc i Viola da gamba es pot cursar Clavecí complementari en el seu lloc (Decret 158/2007, article 14.2)."
+          }
+        },
+        {
+          "key": "complemento-coral",
+          "nombre": {
+            "es": "Complemento coral",
+            "va": "Complement coral"
+          },
+          "nodo": "anexo-1-complemento-coral",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Complemento Coral"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "complemento-pianistico",
+          "nombre": {
+            "es": "Complemento pianístico",
+            "va": "Complement pianístic"
+          },
+          "nodo": "anexo-1-complemento-pianistico",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Complemento pianístico"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          },
+          "condicion": {
+            "es": "Pueden cursarla todas las especialidades instrumentales y Canto, excepto Piano (Decreto 158/2007, artículo 8.4).",
+            "va": "Poden cursar-la totes les especialitats instrumentals i Cant, excepte Piano (Decret 158/2007, article 8.4)."
+          }
+        },
+        {
+          "key": "creatividad-y-musica",
+          "nombre": {
+            "es": "Creatividad y Música",
+            "va": "Creativitat i Música"
+          },
+          "nodo": "anexo-1-creatividad-y-musica",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Creatividad y Música"
+          ],
+          "sinRotulos": true,
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "cultura-audiovisual",
+          "nombre": {
+            "es": "Cultura audiovisual",
+            "va": "Cultura audiovisual"
+          },
+          "nodo": "anexo-1-cultura-audiovisual",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Cultura Audiovisual"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "estetica-de-la-musica",
+          "nombre": {
+            "es": "Estética de la Música",
+            "va": "Estètica de la Música"
+          },
+          "nodo": "anexo-1-estetica-de-la-musica",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Estética de la Música"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "fundamentos-de-composicion",
+          "nombre": {
+            "es": "Fundamentos de composición",
+            "va": "Fonaments de composició"
+          },
+          "nodo": "anexo-1-fundamentos-de-composicion",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Fundamentos de Composición"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          },
+          "condicion": {
+            "es": "Para cursarla hay que haber superado Armonía de 3.º y 4.º (Orden 28/2011, artículo 42.4).",
+            "va": "Per a cursar-la cal haver superat Harmonia de 3r i 4t (Orde 28/2011, article 42.4)."
+          }
+        },
+        {
+          "key": "informatica-musical",
+          "nombre": {
+            "es": "Fundamentos de informática musical y edición de partituras",
+            "va": "Fonaments d’informàtica musical i edició de partitures"
+          },
+          "nodo": "anexo-1-fundamentos-de-informatica-musical-y-edicion-de-pa",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "– Fundamentos de Informática"
+          ],
+          "tabla": {
+            "es": "Arpa",
+            "va": "Arpa"
+          }
+        },
+        {
+          "key": "introduccion-a-la-etnomusicologia",
+          "nombre": {
+            "es": "Introducción a la Etnomusicología",
+            "va": "Introducció a l’Etnomusicologia"
+          },
+          "nodo": "anexo-1-introduccion-a-la-etnomusicologia",
+          "tipo": "optativa",
+          "fila": {
+            "es": "Introducción a la Etnomusicología",
+            "va": "Introducció a l'Etnomusicologia"
+          }
+        },
+        {
+          "key": "musica-tradicional-valenciana",
+          "nombre": {
+            "es": "Música Tradicional Valenciana",
+            "va": "Música Tradicional Valenciana"
+          },
+          "nodo": "anexo-1-musica-tradicional-valenciana",
+          "tipo": "optativa",
+          "fila": {
+            "es": "Música Tradicional Valenciana",
+            "va": "Música Tradicional Valenciana"
+          }
+        }
+      ]
+    },
+    "elemental-danza": {
+      "nombre": {
+        "es": "Enseñanzas Elementales de Danza",
+        "va": "Ensenyaments Elementals de Dansa"
+      },
+      "ley": "decreto-157-2007",
+      "cursos": 4,
+      "objetivos": [
+        "art-4"
+      ],
+      "evaluacion": {
+        "art": "art-13",
+        "apartados": [
+          2,
+          3,
+          6
+        ]
+      },
+      "promocion": {
+        "art": "art-15",
+        "apartados": [
+          1
+        ]
+      },
+      "grupos": [
+        {
+          "tipo": "asignatura",
+          "nombre": {
+            "es": "Asignaturas",
+            "va": "Assignatures"
+          }
+        }
+      ],
+      "asignaturas": [
+        {
+          "key": "danza-academica",
+          "nombre": {
+            "es": "Danza Académica",
+            "va": "Dansa Acadèmica"
+          },
+          "nodo": "anexo-1-danza-academica",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Danza académica",
+            "va": "Dansa acadèmica"
+          }
+        },
+        {
+          "key": "escuela-bolera",
+          "nombre": {
+            "es": "Escuela Bolera",
+            "va": "Escola Bolera"
+          },
+          "nodo": "anexo-1-escuela-bolera",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Escuela bolera",
+            "va": "Escola bolera"
+          }
+        },
+        {
+          "key": "expresion-musical-y-ritmica",
+          "nombre": {
+            "es": "Expresión Musical y Rítmica",
+            "va": "Expressió Musical i Rítmica"
+          },
+          "nodo": "anexo-1-expresion-musical-y-ritmica",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Expresión musical y rítmica",
+            "va": "Expressió musical i rítmica"
+          }
+        },
+        {
+          "key": "folklore",
+          "nombre": {
+            "es": "Folklore",
+            "va": "Folklore"
+          },
+          "nodo": "anexo-1-folklore",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Folklore",
+            "va": "Folklore"
+          }
+        },
+        {
+          "key": "iniciacion-a-la-danza-contemporanea",
+          "nombre": {
+            "es": "Iniciación a la Danza Contemporánea",
+            "va": "Iniciació a la Dansa Contemporània"
+          },
+          "nodo": "anexo-1-iniciacion-a-la-danza-contemporanea",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Iniciación a la danza contemporánea",
+            "va": [
+              "Iniciació a la dança contemporània",
+              "Iniciació a la dansa contemporània"
+            ]
+          }
+        },
+        {
+          "key": "tecnica-de-zapato",
+          "nombre": {
+            "es": "Técnica de Zapato",
+            "va": "Tècnica de Sabata"
+          },
+          "nodo": "anexo-1-tecnica-de-zapato",
+          "tipo": "asignatura",
+          "ratio": [
+            "Máximo 1/20"
+          ],
+          "fila": {
+            "es": "Técnica de zapato",
+            "va": "Tècnica de sabata"
+          }
+        }
+      ]
+    },
+    "profesional-danza": {
+      "nombre": {
+        "es": "Enseñanzas Profesionales de Danza",
+        "va": "Ensenyaments Professionals de Dansa"
+      },
+      "ley": "decreto-156-2007",
+      "cursos": 6,
+      "objetivos": [
+        "art-4",
+        "art-5"
+      ],
+      "evaluacion": {
+        "art": "art-16",
+        "apartados": [
+          2,
+          3,
+          5
+        ]
+      },
+      "promocion": {
+        "art": "art-18",
+        "apartados": [
+          1
+        ]
+      },
+      "grupos": [
+        {
+          "tipo": "comun",
+          "nombre": {
+            "es": "Comunes a todas las especialidades",
+            "va": "Comunes a totes les especialitats"
+          }
+        },
+        {
+          "tipo": "baile-flamenco",
+          "nombre": {
+            "es": "Especialidad: Baile flamenco",
+            "va": "Especialitat: Ball flamenc"
+          }
+        },
+        {
+          "tipo": "danza-clasica",
+          "nombre": {
+            "es": "Especialidad: Danza clásica",
+            "va": "Especialitat: Dansa clàssica"
+          }
+        },
+        {
+          "tipo": "danza-contemporanea",
+          "nombre": {
+            "es": "Especialidad: Danza contemporánea",
+            "va": "Especialitat: Dansa contemporània"
+          }
+        },
+        {
+          "tipo": "danza-espanola",
+          "nombre": {
+            "es": "Especialidad: Danza española",
+            "va": "Especialitat: Dansa espanyola"
+          }
+        },
+        {
+          "tipo": "optativa",
+          "nombre": {
+            "es": "Optativas",
+            "va": "Optatives"
+          }
+        }
+      ],
+      "asignaturas": [
+        {
+          "key": "analisis-musical",
+          "nombre": {
+            "es": "Análisis musical",
+            "va": "Anàlisi musical"
+          },
+          "nodo": "anexo-1-comunes-analisis-musical",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Análisis musical",
+            "va": [
+              "Anàlisis musical",
+              "Anàlisi musical"
+            ]
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "En el caso de la Música",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "anatomia-y-biomecanica",
+          "nombre": {
+            "es": "Anatomía y Biomecánica aplicada a la Danza",
+            "va": "Anatomia i biomecànica aplicada a la dansa"
+          },
+          "nodo": "anexo-1-comunes-anatomia-y-biomecanica-aplicada-a-la-danza",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Anatomía y biomecánica aplicada a la danza",
+            "va": "Anatomia i biomecànica aplicada a la dansa"
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Una de esas materias",
+                "n": 4
+              }
+            ]
+          }
+        },
+        {
+          "key": "interpretacion",
+          "nombre": {
+            "es": "Interpretación",
+            "va": "Interpretació"
+          },
+          "nodo": "anexo-1-comunes-interpretacion",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Interpretación",
+            "va": "Interpretació"
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "También la Interpretación",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "maquillaje",
+          "nombre": {
+            "es": "Maquillaje",
+            "va": "Maquillatge"
+          },
+          "nodo": "anexo-1-comunes-maquillaje",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Maquillaje",
+            "va": "Maquillatge"
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Asociada a la interpretación",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "key": "musica",
+          "nombre": {
+            "es": "Música",
+            "va": "Música"
+          },
+          "nodo": "anexo-1-comunes-musica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Música",
+            "va": "Música"
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "En el caso de la Música",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "key": "origen-y-evolucion-de-la-danza",
+          "nombre": {
+            "es": "Origen y evolución de la Danza",
+            "va": "Origen i evolució de la dansa"
+          },
+          "nodo": "anexo-1-comunes-origen-y-evolucion-de-la-danza",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Origen y evolución de la danza",
+            "va": "Origen i evolució de la dansa"
+          },
+          "tipo": "comun",
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por fin, el estudio",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "bf-baile-flamenco",
+          "nombre": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "nodo": "anexo-1-baile-flamenco-baile-flamenco",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-danza-espanola",
+          "nombre": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "nodo": "anexo-1-baile-flamenco-danza-espanola",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-estudio-del-cante",
+          "nombre": {
+            "es": "Estudio del Cante de acompañamiento",
+            "va": "Estudi del cant d’acompanyament"
+          },
+          "nodo": "anexo-1-baile-flamenco-estudio-del-cante-de-acompanamiento",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Estudio del cante de acompañamiento",
+            "va": "Estudi del cant d’acompanyament"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-estudio-de-la-guitarra",
+          "nombre": {
+            "es": "Estudio de la guitarra de acompañamiento",
+            "va": "Estudi de la guitarra d’acompanyament"
+          },
+          "nodo": "anexo-1-baile-flamenco-estudio-de-la-guitarra-de-acompanamiento",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Estudio de la guitarra de acompañamiento",
+            "va": "Estudi de la guitarra d’acompanyament"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-origen-y-evolucion-del-flamenco",
+          "nombre": {
+            "es": "Origen y evolución del Flamenco",
+            "va": "Origen i evolució del flamenc"
+          },
+          "nodo": "anexo-1-baile-flamenco-origen-y-evolucion-del-flamenco",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Origen y evolución del flamenco",
+            "va": "Origen i evolució del flamenc"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por fin, el estudio",
+                "n": 2
+              }
+            ]
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-taller-coreografico",
+          "nombre": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "nodo": "anexo-1-baile-flamenco-taller-coreografico",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por otra parte, los estudios",
+                "n": 1
+              }
+            ]
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-tecnicas-basicas-de-danza",
+          "nombre": {
+            "es": "Técnicas básicas de danza",
+            "va": "Tècniques bàsiques de dansa"
+          },
+          "nodo": "anexo-1-baile-flamenco-tecnicas-basicas-de-danza",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Técnicas básicas de danza",
+            "va": "Tècniques bàsiques de dansa"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "bf-tecnicas-basicas-del-flamenco",
+          "nombre": {
+            "es": "Técnicas básicas del Flamenco",
+            "va": "Tècniques bàsiques del flamenc"
+          },
+          "nodo": "anexo-1-baile-flamenco-tecnicas-basicas-del-flamenco",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Técnicas básicas del flamenco",
+            "va": "Tècniques bàsiques del flamenc"
+          },
+          "tipo": "baile-flamenco",
+          "especialidad": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "tabla": {
+            "es": "Baile flamenco",
+            "va": "Ball flamenc"
+          },
+          "notaDifieren": {
+            "es": "A la tabla en castellano le falta la cifra de 5.º: el total solo cuadra con la versión en valenciano.",
+            "va": "A la taula en castellà li falta la xifra de 5é: el total només quadra amb la versió en valencià."
+          }
+        },
+        {
+          "key": "dc-danza-clasica",
+          "nombre": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "nodo": "anexo-1-danza-clasica-danza-clasica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          }
+        },
+        {
+          "key": "dc-danza-contemporanea",
+          "nombre": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "nodo": "anexo-1-danza-clasica-danza-contemporanea",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          }
+        },
+        {
+          "key": "dc-historia-de-la-danza-clasica",
+          "nombre": {
+            "es": "Historia de la Danza Clásica",
+            "va": "Història de la dansa clàssica"
+          },
+          "nodo": "anexo-1-danza-clasica-historia-de-la-danza-clasica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Historia de la danza clásica",
+            "va": "Història de la dansa clàssica"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por fin, el estudio",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "dc-puntas",
+          "nombre": {
+            "es": "Puntas",
+            "va": "Puntes"
+          },
+          "nodo": "anexo-1-danza-clasica-puntas",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Puntas/técnica específica para varones",
+            "va": "Puntes/Tècnica específica per a barons"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "notaHoras": {
+            "es": "El decreto da estas horas en una sola fila, junto con «Técnica específica para varones».",
+            "va": "El decret dona estes hores en una sola fila, junt amb «Tècnica específica per a barons»."
+          }
+        },
+        {
+          "key": "dc-repertorio-mujeres",
+          "nombre": {
+            "es": "Repertorio mujeres",
+            "va": "Repertori dones"
+          },
+          "nodo": "anexo-1-danza-clasica-repertorio-mujeres",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Repertorio mujeres/repertorio varones",
+            "va": "Repertori dones/repertori barons"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "notaHoras": {
+            "es": "El decreto da estas horas en una sola fila, junto con «Repertorio varones».",
+            "va": "El decret dona estes hores en una sola fila, junt amb «Repertori barons»."
+          }
+        },
+        {
+          "key": "dc-repertorio-varones",
+          "nombre": {
+            "es": "Repertorio varones",
+            "va": "Repertori barons"
+          },
+          "nodo": "anexo-1-danza-clasica-repertorio-varones",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Repertorio mujeres/repertorio varones",
+            "va": "Repertori dones/repertori barons"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "notaHoras": {
+            "es": "El decreto da estas horas en una sola fila, junto con «Repertorio mujeres».",
+            "va": "El decret dona estes hores en una sola fila, junt amb «Repertori dones»."
+          }
+        },
+        {
+          "key": "dc-taller-coreografico",
+          "nombre": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "nodo": "anexo-1-danza-clasica-taller-coreografico",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por otra parte, los estudios",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "key": "dc-tecnica-especifica-para-varones",
+          "nombre": {
+            "es": "Técnica específica para varones",
+            "va": "Tècnica específica per a barons"
+          },
+          "nodo": "anexo-1-danza-clasica-tecnica-especifica-para-varones",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Puntas/técnica específica para varones",
+            "va": "Puntes/Tècnica específica per a barons"
+          },
+          "tipo": "danza-clasica",
+          "especialidad": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tabla": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "notaHoras": {
+            "es": "El decreto da estas horas en una sola fila, junto con «Puntas».",
+            "va": "El decret dona estes hores en una sola fila, junt amb «Puntes»."
+          }
+        },
+        {
+          "key": "dt-body-contact",
+          "nombre": {
+            "es": "Body Contact",
+            "va": "Body Contact"
+          },
+          "nodo": "anexo-1-danza-contemporanea-body-contact",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Body contact",
+            "va": "Body contact"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          }
+        },
+        {
+          "key": "dt-composicion-coreografica",
+          "nombre": {
+            "es": "Composición coreográfica",
+            "va": "Composició coreogràfica"
+          },
+          "nodo": "anexo-1-danza-contemporanea-composicion-coreografica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Composición coreográfica",
+            "va": "Composició coreogràfica"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          }
+        },
+        {
+          "key": "dt-danza-clasica",
+          "nombre": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "nodo": "anexo-1-danza-contemporanea-danza-clasica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          }
+        },
+        {
+          "key": "dt-historia-de-la-danza-contemporanea",
+          "nombre": {
+            "es": "Historia de la Danza contemporánea",
+            "va": "Història de la dansa contemporània"
+          },
+          "nodo": "anexo-1-danza-contemporanea-historia-de-la-danza-contemporanea",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Historia de la danza moderna y contemporánea",
+            "va": "Història de la dansa moderna i contemporània"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por fin, el estudio",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "dt-improvisacion",
+          "nombre": {
+            "es": "Improvisación",
+            "va": "Improvisació"
+          },
+          "nodo": "anexo-1-danza-contemporanea-improvisacion",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Improvisación",
+            "va": "Improvisació"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          }
+        },
+        {
+          "key": "dt-tecnicas-de-danza-contemporanea",
+          "nombre": {
+            "es": "Técnicas de Danza Contemporánea",
+            "va": "Tècniques de dansa contemporània"
+          },
+          "nodo": "anexo-1-danza-contemporanea-tecnicas-de-danza-contemporanea",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Técnicas de danza contemporánea",
+            "va": "Tècniques de dansa contemporània"
+          },
+          "tipo": "danza-contemporanea",
+          "especialidad": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tabla": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          }
+        },
+        {
+          "key": "de-danza-clasica",
+          "nombre": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "nodo": "anexo-1-danza-espanola-danza-clasica",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza clásica",
+            "va": "Dansa clàssica"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-danza-contemporanea",
+          "nombre": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "nodo": "anexo-1-danza-espanola-danza-contemporanea",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza contemporánea",
+            "va": "Dansa contemporània"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-danza-estilizada",
+          "nombre": {
+            "es": "Danza estilizada",
+            "va": "Dansa estilitzada"
+          },
+          "nodo": "anexo-1-danza-espanola-danza-estilizada",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Danza estilizada",
+            "va": "Dansa estilitzada"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-escuela-bolera",
+          "nombre": {
+            "es": "Escuela bolera",
+            "va": "Escola bolera"
+          },
+          "nodo": "anexo-1-danza-espanola-escuela-bolera",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Escuela bolera",
+            "va": "Escola bolera"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-flamenco",
+          "nombre": {
+            "es": "Flamenco",
+            "va": "Flamenc"
+          },
+          "nodo": "anexo-1-danza-espanola-flamenco",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Flamenco",
+            "va": "Flamenc"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-folklore",
+          "nombre": {
+            "es": "Folklore",
+            "va": "Folklore"
+          },
+          "nodo": "anexo-1-danza-espanola-folklore",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Folclore",
+            "va": "Folklore"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-historia-de-la-danza-espanola",
+          "nombre": {
+            "es": "Historia de la Danza Española",
+            "va": "Història de la dansa espanyola"
+          },
+          "nodo": "anexo-1-danza-espanola-historia-de-la-danza-espanola",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Historia de la danza española",
+            "va": "Història de la dansa espanyola"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por fin, el estudio",
+                "n": 2
+              }
+            ]
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-taller-coreografico",
+          "nombre": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "nodo": "anexo-1-danza-espanola-taller-coreografico",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Taller coreográfico",
+            "va": "Taller coreogràfic"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "introDe": {
+            "nodo": "anexo-1-introduccion",
+            "sel": [
+              {
+                "desde": "Por otra parte, los estudios",
+                "n": 1
+              }
+            ]
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "de-tecnica-de-zapato",
+          "nombre": {
+            "es": "Técnica de zapato",
+            "va": "Tècnica de sabata"
+          },
+          "nodo": "anexo-1-danza-espanola-tecnica-de-zapato",
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "fila": {
+            "es": "Técnica de zapato",
+            "va": "Tècnica de sabata"
+          },
+          "tipo": "danza-espanola",
+          "especialidad": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "tabla": {
+            "es": "Danza española",
+            "va": "Dansa espanyola"
+          },
+          "notaDifieren": {
+            "es": "La tabla en castellano es la que cuadra con los totales semanales y con el total de la especialidad que publican las dos versiones.",
+            "va": "La taula en castellà és la que quadra amb els totals setmanals i amb el total de l’especialitat que publiquen les dos versions."
+          }
+        },
+        {
+          "key": "creatividad-y-danza",
+          "nombre": {
+            "es": "Creatividad y danza",
+            "va": "Creativitat i dansa"
+          },
+          "nodo": "anexo-1-optativas-creatividad-y-danza",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "sinRotulos": true,
+          "sinCriterios": true
+        },
+        {
+          "key": "cultura-audiovisual",
+          "nombre": {
+            "es": "Cultura audiovisual",
+            "va": "Cultura audiovisual"
+          },
+          "nodo": "anexo-1-optativas-cultura-audiovisual",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "sinRotulos": true,
+          "sinCriterios": true,
+          "introDe": {
+            "nodo": "anexo-1-optativas-introduccion",
+            "sel": [
+              {
+                "desde": "La mediatización de las sociedades",
+                "n": 2
+              }
+            ]
+          }
+        },
+        {
+          "key": "iniciacion-a-la-pedagogia",
+          "nombre": {
+            "es": "Iniciación a la pedagogía de la danza",
+            "va": "Iniciació a la pedagogia de la dansa"
+          },
+          "nodo": "anexo-1-optativas-iniciacion-a-la-pedagogia-de-la-danza",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "sinRotulos": true,
+          "sinCriterios": true
+        },
+        {
+          "key": "nuevas-tecnologias",
+          "nombre": {
+            "es": "Nuevas tecnologías aplicadas a la danza",
+            "va": "Noves tecnologies aplicades a la dansa"
+          },
+          "nodo": "anexo-1-optativas-nuevas-tecnologias-aplicadas-a-la-danza",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "sinRotulos": true,
+          "sinCriterios": true
+        },
+        {
+          "key": "percusion-aplicada",
+          "nombre": {
+            "es": "Percusión aplicada a la danza",
+            "va": "Percussió aplicada a la dansa"
+          },
+          "nodo": "anexo-1-optativas-percusion-aplicada-a-la-danza",
+          "tipo": "optativa",
+          "unCurso": true,
+          "fila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "etiquetaFila": {
+            "es": "Optativa",
+            "va": "Optativa"
+          },
+          "notaHoras": {
+            "es": "La tabla da las horas de la optativa. Cada alumno o alumna cursa una distinta en 5.º y en 6.º (Orden 28/2011, artículo 42.1).",
+            "va": "La taula dona les hores de l’optativa. Cada alumne o alumna en cursa una de distinta en 5é i en 6é (Orde 28/2011, article 42.1)."
+          },
+          "ratio": [
+            "Máximo 1/15"
+          ],
+          "sinRotulos": true,
+          "sinCriterios": true
+        }
+      ]
+    }
+  }
+}

@@ -179,6 +179,16 @@ recurrente de extracción), `npm run fix:apartados` los separa: solo corta donde
 continúa la serie esperada, así que no rompe referencias internas del tipo
 «el artículo 5. La evaluación…».
 
+#### 6 ter. Revisar las fichas para programar
+
+Las fichas de `/es/fichas/` se montan solas con el texto vigente, pero las explicaciones del marco (`data/fichas/marco.json`) están escritas a mano. Si `npm run validate` da avisos de `fichas`:
+
+- **Ha cambiado el texto o afecta una norma nueva:** leer el cambio, corregir las explicaciones del marco que ya no valgan, añadir lo nuevo que obligue a quien programa y solo entonces `npm run fichas:sellar`.
+- **Nueva resolución de inicio de curso:** actualizar `curso` en `marco.json`, comprobar que los párrafos citados siguen siendo los mismos (la resolución se renumera cada año) y volver a sellar.
+- **Apartado sin ficha:** añadir la asignatura en `data/fichas/asignaturas.json` (o a `noFicha` si es una introducción).
+
+Una norma que obligue a programar algo y no toque ninguna de esas leyes **no da aviso**: preguntarse en cada ingesta si va al marco. Formato: `docs/DATA-SCHEMA.md` §«Fichas para programar».
+
 #### 7. ⚠️ Comprobar si la ley alimenta un dataset externo (NO SALTAR)
 
 **Este paso es obligatorio en toda ingesta.** Hay apps externas que leen datasets estáticos generados a partir de las leyes de este repo. Si la ley recién ingestada es una de sus fuentes y no se regenera el dataset, esas apps siguen sirviendo datos del curso pasado sin avisar de nada.

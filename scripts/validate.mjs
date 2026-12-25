@@ -12,6 +12,7 @@ import { join, basename } from 'node:path';
 import {
   findNode, currentContent, resolveApartado, resolveApartadoTree, refFreshness, hashText, parseApartados
 } from '../src/lib/refs-core.mjs';
+import { crearMontador } from '../src/lib/fichas-core.mjs';
 import { checkCurriculos } from './curriculo-check.mjs';
 
 const DATA_DIR = join(import.meta.dirname, '..', 'data');
@@ -597,6 +598,42 @@ if (existsSync(CORRECTIONS_FILE)) {
       error(file, `${ctx}: "${c.url}" ya no aparece en el articulado de ninguna ley (corrección obsoleta o URL transcrita de otra forma)`);
     }
   }
+}
+
+// ── Fichas para programar (data/fichas/) ────────────────
+// Se montan todas en los dos idiomas: si una pieza ya no existe o los textos
+// dejan de ir en paralelo, es un error y no se publica. Los avisos son para
+// revisar a mano lo que no se actualiza solo (las explicaciones del marco).
+{
+  const file = 'fichas';
+  const lee = p => JSON.parse(readFileSync(join(DATA_DIR, 'fichas', p), 'utf-8'));
+  const cache = {};
+  const ley = (s, l) => {
+    const p = join(DATA_DIR, 'laws', l, `${s}.json`);
+    return cache[p] ??= existsSync(p) ? JSON.parse(readFileSync(p, 'utf-8')) : null;
+  };
+  try {
+    const marco = lee('marco.json');
+    const m = crearMontador({ getLey: ley, catalogo: lee('asignaturas.json'), marco, version: '', hoy: '2000-01-01' });
+    let rotas = 0;
+    const archivos = new Set();
+    for (const { ens, key } of m.todos()) for (const lang of ['es', 'va']) {
+      try {
+        m.montar(ens, key, lang);
+        const a = `${lang}/${m.archivo(ens, key, lang)}`;
+        if (archivos.has(a)) error(file, `dos fichas con el mismo archivo: ${a}`);
+        archivos.add(a);
+      } catch (e) { rotas++; error(file, `${ens}/${key ?? 'marco'} (${lang}): ${e.message}`); }
+    }
+    if (!rotas) {
+      const sello = lee('sello.json'), h = m.huellas();
+      for (const [k, v] of Object.entries(h.piezas)) if (sello.piezas[k] !== v) warn(file, `${k}: ${sello.piezas[k] ? 'ha cambiado el texto' : 'pieza nueva'}. Mirar si las explicaciones del marco siguen valiendo y luego npm run fichas:sellar`);
+      for (const [ley, ns] of Object.entries(h.normas)) for (const n of ns) if (!(sello.normas[ley] ?? []).includes(n)) warn(file, `${n} afecta a ${ley}: mirar si añade algo a las fichas o al marco y luego npm run fichas:sellar`);
+      for (const k of m.sinFicha()) warn(file, `${k}: apartado del currículo que no está en ninguna ficha`);
+      const cursos = [...allSlugs].filter(s => /^resolucion-inicio-curso-\d{4}-\d{4}$/.test(s)).map(s => s.slice(-9)).sort();
+      if (cursos.at(-1) > marco.curso) warn(file, `el marco usa el curso ${marco.curso} y ya está la resolución de ${cursos.at(-1)}: actualizar «curso» en marco.json`);
+    }
+  } catch (e) { error(file, e.message); }
 }
 
 // Summary

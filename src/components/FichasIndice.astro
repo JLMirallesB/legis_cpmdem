@@ -1,0 +1,59 @@
+---
+import type { Lang } from '../lib/types';
+import { indiceFichas } from '../lib/fichas';
+import { t } from '../i18n/utils';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const dir = `${import.meta.env.BASE_URL}${lang}/${lang === 'va' ? 'fitxes' : 'fichas'}/`;
+const ensenanzas = indiceFichas(lang);
+---
+
+<div class="container hero">
+  <h1>{t('fichas.title', lang)}</h1>
+  <p class="subtitle">{t('fichas.subtitle', lang)}</p>
+  <p class="nota">{t('fichas.how', lang)}</p>
+  <nav class="saltos" aria-label={t('fichas.jump', lang)}>
+    {ensenanzas.map(e => <a href={`#${e.id}`}>{e.nombre}</a>)}
+  </nav>
+</div>
+
+<div class="container contenido">
+  {ensenanzas.map(e => (
+    <section id={e.id}>
+      <h2>{e.nombre}</h2>
+      <a class="marco" href={dir + e.marco} download={e.marco}>
+        <strong>{t('fichas.marco', lang)}</strong>
+        <span>{t('fichas.marco_desc', lang, { curso: e.curso })}</span>
+      </a>
+      {e.grupos.map((g: any) => (
+        <Fragment>
+          <h3>{g.nombre}</h3>
+          <ul>
+            {g.fichas.map((f: any) => <li><a href={dir + f.archivo} download={f.archivo}>{f.nombre}</a></li>)}
+          </ul>
+        </Fragment>
+      ))}
+      {e.sinFicha && <p class="nota">{e.sinFicha}</p>}
+    </section>
+  ))}
+</div>
+
+<style>
+  .hero { text-align: center; padding-top: var(--space-2xl); padding-bottom: var(--space-lg); }
+  h1 { font-size: 2rem; color: var(--color-primary); margin-bottom: var(--space-sm); }
+  .subtitle { color: var(--color-text-secondary); font-size: 1.1rem; margin: 0 auto var(--space-sm); max-width: 44rem; }
+  .nota { color: var(--color-text-muted); font-size: 0.9rem; }
+  .hero .nota { margin: 0 auto; max-width: 44rem; }
+  .saltos { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-sm); margin-top: var(--space-lg); }
+  .saltos a { padding: var(--space-xs) var(--space-md); border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none; font-size: 0.9rem; }
+  .contenido { padding-bottom: var(--space-2xl); }
+  section { margin-bottom: var(--space-2xl); scroll-margin-top: 5rem; }
+  h2 { font-size: 1.4rem; margin-bottom: var(--space-md); }
+  h3 { font-size: 1rem; color: var(--color-text-secondary); margin: var(--space-lg) 0 var(--space-sm); }
+  .marco { display: flex; flex-direction: column; gap: var(--space-xs); padding: var(--space-md) var(--space-lg); border: 1px solid var(--color-primary); border-radius: var(--radius-md); background: var(--color-surface); text-decoration: none; }
+  .marco span { color: var(--color-text-secondary); font-size: 0.92rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: var(--space-sm); }
+  li a { display: block; height: 100%; padding: var(--space-sm) var(--space-md); border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); text-decoration: none; font-size: 0.95rem; }
+  li a:hover, .marco:hover, .saltos a:hover { border-color: var(--color-primary); }
+</style>
