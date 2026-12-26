@@ -1269,6 +1269,13 @@
       "law": "decreto-138-2014",
       "article": "*",
       "reason": "Solo cita el dictamen del Consell Escolar de la Comunitat Valenciana, que es otro órgano"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "items": [
+        "preambulo#0"
+      ],
+      "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
     }
   ],
   "titleTerms": [

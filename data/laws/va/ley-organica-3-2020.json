@@ -236,7 +236,13 @@
       }
     ],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-414-2026",
+        "title": "Reial Decret 414/2026 - Formació per a la direcció de centres",
+        "description": "Desplega la formació prèvia al nomenament que esta llei va afegir a l'art. 135 de la LOE"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

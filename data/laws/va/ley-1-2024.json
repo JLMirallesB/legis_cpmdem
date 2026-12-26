@@ -1006,6 +1006,16 @@
           "art-96"
         ],
         "description": "Modifica articles del Cap. VI del Títol I (ensenyaments artístics) i art. 96 (professorat)"
+      },
+      {
+        "lawId": "ley-53-1984",
+        "title": "Llei 53/1984 - Incompatibilitats del personal públic",
+        "type": "modifica",
+        "articles": [
+          "art-4",
+          "dt-10"
+        ],
+        "description": "Permet al professorat dels conservatoris compatibilitzar el seu lloc amb un altre a temps parcial en el sector públic cultural (disposició final 1a)"
       }
     ],
     "posteriorAffectations": [],

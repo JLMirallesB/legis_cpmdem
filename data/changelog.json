@@ -1,5 +1,71 @@
 [
   {
+    "version": "2.29.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 276/2007: ingreso en los cuerpos docentes, accesos y adquisición de nuevas especialidades, con las redacciones anteriores. Lo que solo afecta a otros cuerpos (maestros, Formación Profesional, Artes Plásticas y Diseño) va marcado como no relativo a conservatorios."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1364/2010, del concurso de traslados estatal, con el baremo de 2024. Las fichas de dirección, vicedirección, jefatura de estudios, secretaría y tutoría dicen cuánto puntúa cada cargo."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 53/1984, de incompatibilidades, con sus cambios hasta noviembre de 2026 y la regla propia del profesorado de conservatorio (art. 4.2)."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 414/2026, de la formación para la dirección de centros, que sustituye al Real Decreto 894/2014."
+        },
+        {
+          "type": "correccion",
+          "description": "Ley 40/2015: el texto en valenciano es ahora el oficial de 2015. Lo que se cambió después sigue en castellano, con una nota."
+        },
+        {
+          "type": "correccion",
+          "description": "Circulares 1/2025 y 2/2026: nota sobre el Real Decreto 957/2026, que desde el 5 de enero de 2027 trae el nuevo listado de enfermedades graves del permiso por cuidado de hijo o hija menor."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 1577/2006: títulos de los capítulos como en el BOE. Real Decreto 85/2007: las especialidades y asignaturas de danza se leen en lista."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Reial Decret 276/2007: ingrés en els cossos docents, accessos i adquisició de noves especialitats, amb les redaccions anteriors. El que només afecta altres cossos (mestres, Formació Professional, Arts Plàstiques i Disseny) va marcat com a no relatiu a conservatoris."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1364/2010, del concurs de trasllats estatal, amb el barem de 2024. Les fitxes de direcció, vicedirecció, prefectura d'estudis, secretaria i tutoria diuen quant puntua cada càrrec."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 53/1984, d'incompatibilitats, amb els seus canvis fins a novembre de 2026 i la regla pròpia del professorat de conservatori (art. 4.2)."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 414/2026, de la formació per a la direcció de centres, que substituïx el Reial Decret 894/2014."
+        },
+        {
+          "type": "correccio",
+          "description": "Llei 40/2015: el text en valencià és ara l'oficial de 2015. El que es va canviar després continua en castellà, amb una nota."
+        },
+        {
+          "type": "correccio",
+          "description": "Circulars 1/2025 i 2/2026: nota sobre el Reial Decret 957/2026, que des del 5 de gener de 2027 porta el nou llistat de malalties greus del permís per cura de fill o filla menor."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 1577/2006: títols dels capítols com en el BOE. Reial Decret 85/2007: les especialitats i assignatures de dansa es lligen en llista."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.28.0",
     "date": "2026-12-26",
     "entries": {

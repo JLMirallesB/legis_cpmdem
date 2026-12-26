@@ -24,7 +24,8 @@ grep -ril "<término>" data/
 ## Ingesta de leyes y datasets
 Para ingestar una ley («Ingesta esta ley: [URL]», «Añade este decreto: [URL]»), re-extraer, corregir o versionar una ya ingestada, o tocar los datasets externos (`scripts/gen-*-dataset.py`, `public/data/`): **carga antes la skill `ingesta-legis`** (`.claude/skills/ingesta-legis/`). Tiene el proceso paso a paso y, en `referencias/`, las lecciones de las ingestas anteriores.
 
-Tres pasos de toda ingesta que no se saltan nunca (el detalle, en la skill):
+Cuatro pasos de toda ingesta que no se saltan nunca (el detalle, en la skill):
+- **Revisar las afectaciones en el BOE antes de ingestar** (paso 0): todas las normas que la modifican, derogan, desarrollan o corrigen, y las que ella cambia.
 - **Cribar la ley nueva contra las fichas** de `data/center-docs/`, `data/organos/` y `data/notebooks/`: `node scripts/refs-triage.mjs --todas --ley <slug>` (paso 6).
 - **Revisar las referencias con ancla** que avise `npm run validate`, y solo después de mirar cada aviso `npm run refs:refresh` (paso 6 bis).
 - **Comprobar si la ley alimenta un dataset externo** (calendario escolar, laboral o fiestas locales → `gen-calendario-dataset.py`; sorteo o convocatoria de admisión → `gen-sorteo-dataset.py`): si no se regenera y se publica, las apps externas siguen sirviendo datos del curso pasado (paso 7).

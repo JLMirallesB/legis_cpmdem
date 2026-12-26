@@ -15,7 +15,7 @@
     "unitat didactica",
     "unitats didactiques"
   ],
-  "updatedAt": "2026-08-19",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-104-2018",
@@ -95,5 +95,17 @@
       "checkedAt": "2026-08-20"
     }
   ],
-  "discarded": []
+  "discarded": [
+    {
+      "law": "real-decreto-276-2007",
+      "items": [
+        "art-21#2",
+        "art-21#2~3",
+        "art-61#2.c",
+        "art-61#3",
+        "dt-4#2.a"
+      ],
+      "reason": "Programación o unidad didáctica de la prueba de oposición, no la del centro"
+    }
+  ]
 }

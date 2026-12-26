@@ -1508,6 +1508,86 @@
         "va": "8524b6db"
       },
       "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-1364-2010",
+      "article": "anexo-1",
+      "apartado": "4.1",
+      "note": {
+        "es": "Mérito del concurso de traslados: ejercer la dirección, 4,5 puntos por año",
+        "va": "Mèrit del concurs de trasllats: exercir la direcció, 4,5 punts per any"
+      },
+      "hash": {
+        "es": "070d75f8",
+        "va": "070d75f8"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "art-3",
+      "apartado": "1.a",
+      "hash": {
+        "es": "95fdb194",
+        "va": "95fdb194"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "art-3",
+      "apartado": "1.b",
+      "hash": {
+        "es": "53feef37",
+        "va": "53feef37"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "art-3",
+      "apartado": "2",
+      "hash": {
+        "es": "2d5fadb4",
+        "va": "2d5fadb4"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "art-6",
+      "apartado": "3",
+      "note": {
+        "es": "El programa de formación incluye elaborar un proyecto de dirección",
+        "va": "El programa de formació inclou elaborar un projecte de direcció"
+      },
+      "hash": {
+        "es": "f85afa48",
+        "va": "f85afa48"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "art-9",
+      "hash": {
+        "es": "71d0dd40",
+        "va": "71d0dd40"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "article": "da-2",
+      "note": {
+        "es": "Las acreditaciones de directores anteriores al curso 2026-2027 valen durante ocho años desde su expedición",
+        "va": "Les acreditacions de directors anteriors al curs 2026-2027 valen durant huit anys des de la seua expedició"
+      },
+      "hash": {
+        "es": "5fd7b850",
+        "va": "5fd7b850"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [
@@ -2203,6 +2283,21 @@
         "df-8#12.4"
       ],
       "reason": "Función de la coordinación de bienestar y protección, o centros de protección de menores: no atribuyen funciones a la dirección del conservatorio"
+    },
+    {
+      "law": "real-decreto-1364-2010",
+      "items": [
+        "anexo-1#4.2"
+      ],
+      "reason": "Puntúa la vicedirección, la jefatura de estudios y la secretaría, no la dirección"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "items": [
+        "preambulo#0",
+        "art-2#0"
+      ],
+      "reason": "Preámbulo y ámbito: remiten a lo que regulan el art. 3 y la LOE"
     }
   ],
   "titleTerms": [

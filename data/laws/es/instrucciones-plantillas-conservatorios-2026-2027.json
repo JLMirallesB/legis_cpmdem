@@ -151,6 +151,11 @@
         "lawId": "real-decreto-428-2013",
         "title": "Real Decreto 428/2013 - Especialidades docentes Música y Danza",
         "description": "Competencia docente para música de cámara"
+      },
+      {
+        "lawId": "real-decreto-276-2007",
+        "title": "Real Decreto 276/2007 - Ingreso, accesos y especialidades docentes",
+        "description": "Adquisición de nuevas especialidades (apartado quinto)"
       }
     ]
   },

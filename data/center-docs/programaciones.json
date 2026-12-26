@@ -28,7 +28,7 @@
     "programacio d'aula",
     "programacions d'aula"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-57-2020",
@@ -564,6 +564,16 @@
       "article": "anexo-2-1",
       "apartado": "0",
       "reason": "AP1 (supervisión y evaluación de centros) se desarrolla en la Instrucción 10/2026, limitada a Infantil, Primaria, ESO y Bachillerato: en 2026-2027 no alcanza a los conservatorios"
+    },
+    {
+      "law": "real-decreto-276-2007",
+      "items": [
+        "art-21#2",
+        "art-21#2~2",
+        "art-51#3",
+        "art-61#2.c"
+      ],
+      "reason": "Programación o unidad didáctica de la prueba de oposición, no la del centro"
     }
   ],
   "related": [

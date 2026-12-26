@@ -19,7 +19,7 @@
     "programacio general anual",
     "pga"
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -890,6 +890,13 @@
       "article": "art-1",
       "apartado": "1",
       "reason": "Objeto de la instrucción: mención de pasada; el procedimiento de modificación de la PGA está en la instrucción sexta"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "items": [
+        "anexo-unico#modulo-i-marco-normativo-aplicable-a-la-.c"
+      ],
+      "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
     }
   ]
 }

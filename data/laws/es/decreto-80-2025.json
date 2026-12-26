@@ -278,6 +278,11 @@
         "lawId": "orden-44-2012",
         "title": "Orden 44/2012",
         "description": "Las indemnizaciones del profesorado itinerante y de horario completado en otra localidad (art. 6 de la orden) se rigen por este decreto, que sustituye al Decreto 24/1997 al que remite la orden."
+      },
+      {
+        "lawId": "ley-53-1984",
+        "title": "Ley 53/1984 - Incompatibilidades del personal público",
+        "description": "El art. 15.6 remite al límite del art. 19.b) (cursos y conferencias)"
       }
     ]
   },

@@ -578,6 +578,14 @@
       "article": "apartado-8-3",
       "apartado": "5",
       "reason": "Programas de lectura y escritura de educación primaria, no de las enseñanzas de música y danza"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "items": [
+        "preambulo#0",
+        "art-5#2.c"
+      ],
+      "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
     }
   ],
   "titleTerms": [

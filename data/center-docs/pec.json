@@ -24,7 +24,7 @@
     "concrecion del curriculo",
     "concrecio del curriculum"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -1266,6 +1266,13 @@
       "article": "art-10",
       "apartado": "3",
       "reason": "Desde el Decreto 138/2014 la prueba de acceso se ajusta a la normativa vigente, ya no a la concreción curricular del proyecto educativo"
+    },
+    {
+      "law": "real-decreto-414-2026",
+      "items": [
+        "anexo-unico#modulo-i-marco-normativo-aplicable-a-la-.c"
+      ],
+      "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
     }
   ],
   "parts": [

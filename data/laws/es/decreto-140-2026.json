@@ -196,7 +196,8 @@
       },
       {
         "title": "Real Decreto 1364/2010, de 29 de octubre, concurso de traslados de ámbito estatal entre personal funcionario de los cuerpos docentes (art. 3)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-1364-2010"
       }
     ],
     "priorAffectations": [],

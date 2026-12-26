@@ -151,6 +151,11 @@
         "lawId": "real-decreto-428-2013",
         "title": "Reial decret 428/2013 - Especialitats docents Música i Dansa",
         "description": "Competència docent per a música de cambra"
+      },
+      {
+        "lawId": "real-decreto-276-2007",
+        "title": "Reial Decret 276/2007 - Ingrés, accessos i especialitats docents",
+        "description": "Adquisició de noves especialitats (apartat cinqué)"
       }
     ]
   },

@@ -236,7 +236,13 @@
       }
     ],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-414-2026",
+        "title": "Real Decreto 414/2026 - Formación para la dirección de centros",
+        "description": "Desarrolla la formación previa al nombramiento que esta ley añadió al art. 135 de la LOE"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

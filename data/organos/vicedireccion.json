@@ -20,7 +20,7 @@
     "vicedirectora",
     "vicedireccio"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-57-2020",
@@ -139,6 +139,20 @@
         "va": "482f70d1"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "real-decreto-1364-2010",
+      "article": "anexo-1",
+      "apartado": "4.2",
+      "note": {
+        "es": "Mérito del concurso de traslados: ejercer la vicedirección, 3 puntos por año",
+        "va": "Mèrit del concurs de trasllats: exercir la vicedirecció, 3 punts per any"
+      },
+      "hash": {
+        "es": "b3930f04",
+        "va": "b3930f04"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [

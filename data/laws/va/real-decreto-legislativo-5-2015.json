@@ -1620,7 +1620,17 @@
         "relationship": "habilitante"
       }
     ],
-    "priorAffectations": [],
+    "priorAffectations": [
+      {
+        "lawId": "ley-53-1984",
+        "title": "Llei 53/1984 - Incompatibilitats del personal públic",
+        "type": "modifica",
+        "articles": [
+          "art-16"
+        ],
+        "description": "Nova redacció de l'art. 16.1, amb efectes ajornats (disposició final 3a)"
+      }
+    ],
     "posteriorAffectations": [
       {
         "lawId": "ley-6-2018",

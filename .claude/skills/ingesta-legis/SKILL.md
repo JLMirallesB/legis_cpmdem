@@ -10,6 +10,21 @@ Cuando el usuario diga algo como **"Ingesta esta ley: [URL del PDF]"** o **"Aña
 
 ### Proceso paso a paso
 
+#### 0. ⚠️ Revisar las afectaciones en el BOE antes de ingestar (NO SALTAR)
+
+**Paso obligatorio, antes de extraer nada** (regla del usuario, 26/12/2026, a raíz de la Ley 53/1984, que tenía 14 normas modificadoras). Consultar el análisis jurídico del BOE, también el de las normas valencianas que el BOE publica:
+
+```bash
+curl -s -H 'Accept: application/xml' https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/analisis
+```
+
+- Anotar **todas** las posteriores (modifica, deroga, añade, suprime, deja sin efecto, corrige errores, desarrolla, sentencias) y las anteriores que la norma modifica o deroga.
+- Contrastarlas con las versiones por bloque de `/texto`: hay modificaciones que no cambian el texto y solo salen en el análisis (LO 4/2007 sobre el art. 12 de la Ley 53/1984).
+- Mirar `estado_consolidacion` y `fecha_actualizacion` en `/metadatos`: si no está «Finalizado», buscar aparte lo más reciente.
+- Comprobar que la modificadora sigue en vigor antes de citarla en una nota.
+- Si la norma no está en la API de consolidada, usar la pestaña «Análisis» de `https://www.boe.es/buscar/doc.php?id=…`; en las valencianas, además, el análisis del DOGV.
+- Al terminar, el recuento de `posteriorAffectations` tiene que cuadrar con la lista del BOE; lo que se deje fuera, se dice.
+
 #### 1. Descargar y extraer texto
 ```bash
 # PDFs del DOGV pueden ser:

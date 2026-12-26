@@ -4709,7 +4709,23 @@
       }
     ],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-414-2026",
+        "title": "Real Decreto 414/2026 - Formación para la dirección de centros",
+        "description": "Desarrolla el programa de formación del art. 135"
+      },
+      {
+        "lawId": "real-decreto-276-2007",
+        "title": "Real Decreto 276/2007 - Ingreso, accesos y especialidades docentes",
+        "description": "Desarrolla el sistema de ingreso y accesos a los cuerpos docentes"
+      },
+      {
+        "lawId": "real-decreto-1364-2010",
+        "title": "Real Decreto 1364/2010 - Concurso de traslados estatal",
+        "description": "Desarrolla el concurso de traslados estatal (disposición adicional 6.ª)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

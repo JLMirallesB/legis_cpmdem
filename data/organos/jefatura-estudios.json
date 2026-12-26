@@ -21,7 +21,7 @@
     "prefectura d'estudis",
     "cap d'estudis"
   ],
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "circular-1-2026-ausencias",
@@ -416,6 +416,20 @@
         "va": "c5b75685"
       },
       "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "real-decreto-1364-2010",
+      "article": "anexo-1",
+      "apartado": "4.2",
+      "note": {
+        "es": "Mérito del concurso de traslados: ejercer la jefatura de estudios, 3 puntos por año",
+        "va": "Mèrit del concurs de trasllats: exercir la prefectura d’estudis, 3 punts per any"
+      },
+      "hash": {
+        "es": "b3930f04",
+        "va": "b3930f04"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [

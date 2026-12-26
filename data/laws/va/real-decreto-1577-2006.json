@@ -30,7 +30,7 @@
     {
       "type": "capitulo",
       "id": "cap-1",
-      "title": "Capítulo I. Finalidad, organización y especialidades",
+      "title": "Capítulo I. De la finalidad y organización de las enseñanzas profesionales de música",
       "children": [
         {
           "type": "articulo",
@@ -65,7 +65,7 @@
     {
       "type": "capitulo",
       "id": "cap-2",
-      "title": "Capítulo II. Currículo",
+      "title": "Capítulo II. Del currículo",
       "children": [
         {
           "type": "articulo",
@@ -86,7 +86,7 @@
     {
       "type": "capitulo",
       "id": "cap-3",
-      "title": "Capítulo III. Acceso y admisión",
+      "title": "Capítulo III. Del acceso a las enseñanzas",
       "children": [
         {
           "type": "articulo",
@@ -121,7 +121,7 @@
     {
       "type": "capitulo",
       "id": "cap-4",
-      "title": "Capítulo IV. Evaluación, promoción, permanencia y titulación",
+      "title": "Capítulo IV. De la evaluación, la promoción y la permanencia",
       "children": [
         {
           "type": "articulo",
@@ -201,7 +201,7 @@
     {
       "type": "capitulo",
       "id": "cap-5",
-      "title": "Capítulo V. Documentos de evaluación",
+      "title": "Capítulo V. De los documentos de evaluación",
       "children": [
         {
           "type": "articulo",
@@ -297,7 +297,7 @@
     {
       "type": "capitulo",
       "id": "cap-6",
-      "title": "Capítulo VI. Correspondencia entre enseñanzas",
+      "title": "Capítulo VI. Correspondencia con otras enseñanzas",
       "children": [
         {
           "type": "articulo",

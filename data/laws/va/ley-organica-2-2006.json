@@ -4709,7 +4709,23 @@
       }
     ],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-414-2026",
+        "title": "Reial Decret 414/2026 - Formació per a la direcció de centres",
+        "description": "Desplega el programa de formació de l'art. 135"
+      },
+      {
+        "lawId": "real-decreto-276-2007",
+        "title": "Reial Decret 276/2007 - Ingrés, accessos i especialitats docents",
+        "description": "Desplega el sistema d'ingrés i accessos als cossos docents"
+      },
+      {
+        "lawId": "real-decreto-1364-2010",
+        "title": "Reial Decret 1364/2010 - Concurs de trasllats estatal",
+        "description": "Desplega el concurs de trasllats estatal (disposició addicional 6a)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

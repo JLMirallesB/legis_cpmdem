@@ -196,7 +196,8 @@
       },
       {
         "title": "Reial decret 1364/2010, de 29 d’octubre, concurs de trasllats d’àmbit estatal entre personal funcionari dels cossos docents (art. 3)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-1364-2010"
       }
     ],
     "priorAffectations": [],

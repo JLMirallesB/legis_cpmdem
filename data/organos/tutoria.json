@@ -691,6 +691,20 @@
         "va": "fe40aa2f"
       },
       "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "real-decreto-1364-2010",
+      "article": "anexo-1",
+      "apartado": "4.3",
+      "note": {
+        "es": "Mérito del concurso de traslados: la tutoría y otros cargos de coordinación docente, 1,5 puntos por año",
+        "va": "Mèrit del concurs de trasllats: la tutoria i altres càrrecs de coordinació docent, 1,5 punts per any"
+      },
+      "hash": {
+        "es": "1af004c5",
+        "va": "1af004c5"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [
@@ -997,6 +1011,14 @@
         "art-2#2.e"
       ],
       "reason": "Tutela legal de menores: no es la tutoría docente"
+    },
+    {
+      "law": "real-decreto-276-2007",
+      "items": [
+        "art-30#1",
+        "art-31#1"
+      ],
+      "reason": "Profesorado tutor de la fase de prácticas del funcionariado, no la tutoría del alumnado"
     }
   ],
   "titleTerms": [
