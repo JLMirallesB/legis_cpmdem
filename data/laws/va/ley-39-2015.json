@@ -1713,6 +1713,30 @@
         "title": "Llei 30/1992, de 26 de novembre",
         "type": "deroga",
         "description": "Règim jurídic i procediment administratiu anterior"
+      },
+      {
+        "lawId": "ley-11-2007",
+        "title": "Llei 11/2007, de 22 de juny",
+        "type": "deroga",
+        "description": "Accés electrònic dels ciutadans als servicis públics"
+      },
+      {
+        "lawId": "real-decreto-1398-1993",
+        "title": "Reial Decret 1398/1993, de 4 d'agost",
+        "type": "deroga",
+        "description": "Reglament de la potestat sancionadora"
+      },
+      {
+        "lawId": "real-decreto-429-1993",
+        "title": "Reial Decret 429/1993, de 26 de març",
+        "type": "deroga",
+        "description": "Reglament de responsabilitat patrimonial"
+      },
+      {
+        "lawId": "real-decreto-772-1999",
+        "title": "Reial Decret 772/1999, de 7 de maig",
+        "type": "deroga",
+        "description": "Presentació d’escrits i oficines de registre"
       }
     ],
     "concordances": [

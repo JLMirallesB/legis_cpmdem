@@ -435,7 +435,19 @@
         "description": "Modifica els arts. 14 (titulació), 15 i 16 (documents d'avaluació i certificació acadèmica) i 19 (mobilitat) i afig la disposició addicional quarta"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-1254-1997",
+        "title": "Reial Decret 1254/1997, de 24 de juliol",
+        "type": "deroga",
+        "description": "Currículum bàsic anterior del grau mitjà de dansa"
+      },
+      {
+        "lawId": "orden-17-11-1997",
+        "title": "Orde de 17 de novembre de 1997 (informes d'avaluació del grau mitjà de dansa)",
+        "type": "deroga"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-1577-2006",

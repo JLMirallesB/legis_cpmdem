@@ -435,7 +435,19 @@
         "description": "Modifica los arts. 14 (titulación), 15 y 16 (documentos de evaluación y certificación académica) y 19 (movilidad) y añade la disposición adicional cuarta"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-1254-1997",
+        "title": "Real Decreto 1254/1997, de 24 de julio",
+        "type": "deroga",
+        "description": "Currículo básico anterior del grado medio de danza"
+      },
+      {
+        "lawId": "orden-17-11-1997",
+        "title": "Orden de 17 de noviembre de 1997 (informes de evaluación del grado medio de danza)",
+        "type": "deroga"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-1577-2006",

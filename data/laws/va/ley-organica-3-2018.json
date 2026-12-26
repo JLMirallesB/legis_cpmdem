@@ -1381,6 +1381,12 @@
         "title": "Llei Orgànica 15/1999, de 13 de desembre, de Protecció de Dades de Caràcter Personal",
         "type": "deroga",
         "description": "Amb les excepcions de la disposició addicional catorzena i la transitòria quarta"
+      },
+      {
+        "lawId": "real-decreto-ley-5-2018",
+        "title": "Reial Decret llei 5/2018, de 27 de juliol",
+        "type": "deroga",
+        "description": "Mesures urgents d'adaptació a la normativa europea de protecció de dades"
       }
     ],
     "concordances": [

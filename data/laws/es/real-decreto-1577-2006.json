@@ -433,7 +433,19 @@
         "description": "Modifica los arts. 14 (titulación), 15 y 16 (documentos de evaluación y certificación académica) y 19 (movilidad), añade la disposición adicional quinta y suprime el anexo III (libro de calificaciones)"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-756-1992",
+        "title": "Real Decreto 756/1992, de 26 de junio",
+        "type": "deroga",
+        "description": "Currículo básico anterior de los grados elemental y medio de música"
+      },
+      {
+        "lawId": "orden-29-05-1995",
+        "title": "Orden de 29 de mayo de 1995 (informes de evaluación)",
+        "type": "deroga"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-243-2022",

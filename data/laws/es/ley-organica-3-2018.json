@@ -1381,6 +1381,12 @@
         "title": "Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal",
         "type": "deroga",
         "description": "Con las excepciones de la disposición adicional decimocuarta y la transitoria cuarta"
+      },
+      {
+        "lawId": "real-decreto-ley-5-2018",
+        "title": "Real Decreto-ley 5/2018, de 27 de julio",
+        "type": "deroga",
+        "description": "Medidas urgentes de adaptación a la normativa europea de protección de datos"
       }
     ],
     "concordances": [

@@ -221,6 +221,13 @@
           "art-83"
         ],
         "description": "Modifica el derecho a la educación digital (art. 83.1)"
+      },
+      {
+        "lawId": "ley-organica-8-1985",
+        "title": "Ley Orgánica 8/1985, de 3 de julio (LODE)",
+        "type": "modifica",
+        "articles": [],
+        "description": "Modifica varios preceptos (disposición final primera)"
       }
     ],
     "posteriorAffectations": [
@@ -235,7 +242,19 @@
         "description": "Modifica la disposición adicional undécima"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "ley-organica-8-2013",
+        "title": "Ley Orgánica 8/2013, de 9 de diciembre (LOMCE)",
+        "type": "deroga"
+      },
+      {
+        "lawId": "real-decreto-ley-5-2016",
+        "title": "Real Decreto-ley 5/2016, de 9 de diciembre",
+        "type": "deroga",
+        "description": "Ampliación del calendario de implantación de la LOMCE"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-414-2026",

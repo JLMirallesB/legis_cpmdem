@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.29.1",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "Ley 40/2015: constan las catorce normas que la han afectado desde 2015, con las redacciones anteriores de cada artículo."
+        },
+        {
+          "type": "correccion",
+          "description": "Leyes 39/2015, Orgánica 3/2018 y Orgánica 3/2020 y Reales Decretos 1577/2006 y 85/2007: se completan las normas que derogaron. En la LOE constan también la Ley 2/2011 y el Real Decreto-ley 31/2020."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "Llei 40/2015: consten les catorze normes que l'han afectada des de 2015, amb les redaccions anteriors de cada article."
+        },
+        {
+          "type": "correccio",
+          "description": "Lleis 39/2015, Orgànica 3/2018 i Orgànica 3/2020 i Reials Decrets 1577/2006 i 85/2007: es completen les normes que van derogar. En la LOE consten també la Llei 2/2011 i el Reial Decret llei 31/2020."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.29.0",
     "date": "2026-12-26",
     "entries": {

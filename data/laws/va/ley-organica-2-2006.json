@@ -4444,6 +4444,14 @@
     "priorAffectations": [],
     "posteriorAffectations": [
       {
+        "lawId": "ley-2-2011",
+        "title": "Llei 2/2011, de 4 de març",
+        "type": "modifica",
+        "articles": [],
+        "date": "2011-03-04",
+        "description": "Modifica els arts. 37, 39, 41 i 44 (batxillerat i Formació Professional), no recollits ací"
+      },
+      {
         "lawId": "ley-organica-4-2011",
         "title": "Llei orgànica 4/2011",
         "type": "modifica",
@@ -4557,6 +4565,14 @@
         ],
         "date": "2018-12-05",
         "description": "Modifica l’article 2.1"
+      },
+      {
+        "lawId": "real-decreto-ley-31-2020",
+        "title": "Reial Decret llei 31/2020, de 29 de setembre",
+        "type": "modifica",
+        "articles": [],
+        "date": "2020-09-29",
+        "description": "Va suprimir les avaluacions finals de Primària i ESO (arts. 21 i 29), no recollides ací"
       },
       {
         "lawId": "ley-organica-3-2020",

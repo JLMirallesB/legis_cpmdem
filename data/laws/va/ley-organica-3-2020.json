@@ -221,6 +221,13 @@
           "art-83"
         ],
         "description": "Modifica el dret a l'educació digital (art. 83.1)"
+      },
+      {
+        "lawId": "ley-organica-8-1985",
+        "title": "Llei Orgànica 8/1985, de 3 de juliol (LODE)",
+        "type": "modifica",
+        "articles": [],
+        "description": "Modifica diversos preceptes (disposició final primera)"
       }
     ],
     "posteriorAffectations": [
@@ -235,7 +242,19 @@
         "description": "Modifica la disposició addicional onzena"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "ley-organica-8-2013",
+        "title": "Llei Orgànica 8/2013, de 9 de desembre (LOMQE)",
+        "type": "deroga"
+      },
+      {
+        "lawId": "real-decreto-ley-5-2016",
+        "title": "Reial Decret llei 5/2016, de 9 de desembre",
+        "type": "deroga",
+        "description": "Ampliació del calendari d'implantació de la LOMQE"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-414-2026",

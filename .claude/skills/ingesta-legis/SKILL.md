@@ -12,7 +12,7 @@ Cuando el usuario diga algo como **"Ingesta esta ley: [URL del PDF]"** o **"Aña
 
 #### 0. ⚠️ Revisar las afectaciones en el BOE antes de ingestar (NO SALTAR)
 
-**Paso obligatorio, antes de extraer nada** (regla del usuario, 26/12/2026, a raíz de la Ley 53/1984, que tenía 14 normas modificadoras). Consultar el análisis jurídico del BOE, también el de las normas valencianas que el BOE publica:
+**Paso obligatorio, antes de extraer nada** (regla del usuario, 26/12/2026, a raíz de la Ley 53/1984, que tenía 14 normas modificadoras). Si la norma se ha publicado hoy o estos días y la pasa él, basta comprobar a qué normas afecta **ella**: aún no la ha cambiado nadie. Si sale de una búsqueda histórica o tiene ya un tiempo, revisión completa. Consultar el análisis jurídico del BOE, también el de las normas valencianas que el BOE publica:
 
 ```bash
 curl -s -H 'Accept: application/xml' https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/analisis

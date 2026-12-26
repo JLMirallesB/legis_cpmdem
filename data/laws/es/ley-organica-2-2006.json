@@ -4444,6 +4444,14 @@
     "priorAffectations": [],
     "posteriorAffectations": [
       {
+        "lawId": "ley-2-2011",
+        "title": "Ley 2/2011, de 4 de marzo",
+        "type": "modifica",
+        "articles": [],
+        "date": "2011-03-04",
+        "description": "Modifica los arts. 37, 39, 41 y 44 (bachillerato y Formación Profesional), no recogidos aquí"
+      },
+      {
         "lawId": "ley-organica-4-2011",
         "title": "Ley Orgánica 4/2011",
         "type": "modifica",
@@ -4557,6 +4565,14 @@
         ],
         "date": "2018-12-05",
         "description": "Modifica el artículo 2.1"
+      },
+      {
+        "lawId": "real-decreto-ley-31-2020",
+        "title": "Real Decreto-ley 31/2020, de 29 de septiembre",
+        "type": "modifica",
+        "articles": [],
+        "date": "2020-09-29",
+        "description": "Suprimió las evaluaciones finales de Primaria y ESO (arts. 21 y 29), no recogidas aquí"
       },
       {
         "lawId": "ley-organica-3-2020",

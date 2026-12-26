@@ -1713,6 +1713,30 @@
         "title": "Ley 30/1992, de 26 de noviembre",
         "type": "deroga",
         "description": "Régimen jurídico y procedimiento administrativo anterior"
+      },
+      {
+        "lawId": "ley-11-2007",
+        "title": "Ley 11/2007, de 22 de junio",
+        "type": "deroga",
+        "description": "Acceso electrónico de los ciudadanos a los servicios públicos"
+      },
+      {
+        "lawId": "real-decreto-1398-1993",
+        "title": "Real Decreto 1398/1993, de 4 de agosto",
+        "type": "deroga",
+        "description": "Reglamento de la potestad sancionadora"
+      },
+      {
+        "lawId": "real-decreto-429-1993",
+        "title": "Real Decreto 429/1993, de 26 de marzo",
+        "type": "deroga",
+        "description": "Reglamento de responsabilidad patrimonial"
+      },
+      {
+        "lawId": "real-decreto-772-1999",
+        "title": "Real Decreto 772/1999, de 7 de mayo",
+        "type": "deroga",
+        "description": "Presentación de escritos y oficinas de registro"
       }
     ],
     "concordances": [

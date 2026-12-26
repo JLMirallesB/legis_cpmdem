@@ -433,7 +433,19 @@
         "description": "Modifica els arts. 14 (titulació), 15 i 16 (documents d'avaluació i certificació acadèmica) i 19 (mobilitat), afig la disposició addicional quinta i suprimix l'annex III (llibre de qualificacions)"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-756-1992",
+        "title": "Reial Decret 756/1992, de 26 de juny",
+        "type": "deroga",
+        "description": "Currículum bàsic anterior dels graus elemental i mitjà de música"
+      },
+      {
+        "lawId": "orden-29-05-1995",
+        "title": "Orde de 29 de maig de 1995 (informes d'avaluació)",
+        "type": "deroga"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-243-2022",
