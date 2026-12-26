@@ -22,7 +22,7 @@
     "coordinacio de",
     "figures de coordinacio"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -732,6 +732,160 @@
         "va": "ab21e0f3"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "1",
+      "part": "bienestar",
+      "hash": {
+        "es": "8524b6db",
+        "va": "8524b6db"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2",
+      "part": "bienestar",
+      "hash": {
+        "es": "2d47bcbb",
+        "va": "2d47bcbb"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.a",
+      "part": "bienestar",
+      "hash": {
+        "es": "bc837b11",
+        "va": "bc837b11"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.b",
+      "part": "bienestar",
+      "hash": {
+        "es": "3ea883d5",
+        "va": "3ea883d5"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.c",
+      "part": "bienestar",
+      "hash": {
+        "es": "b2f1fd66",
+        "va": "b2f1fd66"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.d",
+      "part": "bienestar",
+      "hash": {
+        "es": "2293c388",
+        "va": "2293c388"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.e",
+      "part": "bienestar",
+      "hash": {
+        "es": "b398253c",
+        "va": "b398253c"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.f",
+      "part": "bienestar",
+      "hash": {
+        "es": "a41b2e86",
+        "va": "a41b2e86"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.g",
+      "part": "bienestar",
+      "hash": {
+        "es": "4b7fb1f0",
+        "va": "4b7fb1f0"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.h",
+      "part": "bienestar",
+      "hash": {
+        "es": "4b3dabd6",
+        "va": "4b3dabd6"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.i",
+      "part": "bienestar",
+      "hash": {
+        "es": "809317c9",
+        "va": "809317c9"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.j",
+      "part": "bienestar",
+      "hash": {
+        "es": "b193c5bc",
+        "va": "b193c5bc"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.k",
+      "part": "bienestar",
+      "hash": {
+        "es": "f9cca5ba",
+        "va": "f9cca5ba"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "3",
+      "part": "bienestar",
+      "hash": {
+        "es": "ea3d4764",
+        "va": "f6d7cdd6"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [
@@ -1129,6 +1283,22 @@
         "da-2#4"
       ],
       "reason": "Coordinación de las agrupaciones de orientación de zona o reuniones de coordinación de los equipos, no las coordinaciones del centro"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "items": [
+        "preambulo#0",
+        "art-9#4",
+        "art-34#2"
+      ],
+      "reason": "Preámbulo o coordinación entre administraciones y servicios: no atribuyen funciones a las coordinaciones del centro"
+    },
+    {
+      "law": "real-decreto-legislativo-5-2015",
+      "items": [
+        "df-1#0"
+      ],
+      "reason": "«Coordinación general de la actividad económica»: título competencial del Estado"
     }
   ],
   "titleTerms": [

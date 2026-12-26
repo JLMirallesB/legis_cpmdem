@@ -7,6 +7,7 @@ export type LawType =
   | 'ley'
   | 'real_decreto'
   | 'real_decreto_ley'
+  | 'real_decreto_legislativo'
   | 'decreto'
   | 'orden'
   | 'resolucion'
@@ -172,6 +173,8 @@ export interface Category {
   label: Record<Lang, string>;
   description?: Record<Lang, string>;
   icon?: string;
+  /** La sección sale plegada en el catálogo. */
+  collapsed?: boolean;
 }
 
 // ── Cuadernos pregrabados ───────────────────────────────

@@ -16,7 +16,7 @@
   "category": "curriculo",
   "vigpiracy": {
     "status": "vigente_parcial",
-    "statusLabel": "Vigente con modificaciones (RD 1953/2009 y RD 628/2022)",
+    "statusLabel": "Vigente con modificaciones (RD 1953/2009, RD 898/2010 y RD 628/2022)",
     "effectiveDate": "2007-02-14",
     "lastModifiedDate": "2022-07-28"
   },
@@ -157,7 +157,24 @@
           "id": "art-12",
           "number": "12",
           "title": "Artículo 12. Promoción.",
-          "content": "1. Los alumnos promocionarán de curso cuando hayan superado las asignaturas cursadas o tengan evaluación negativa como máximo en dos asignaturas, sin perjuicio de lo que se establece en el apartado 2 de este artículo. En el supuesto de asignaturas pendientes referidas a la práctica de la danza, la recuperación de las mismas deberá realizarse en la clase del curso siguiente si éstas forman parte del mismo. En el resto de los casos, los alumnos deberán asistir a las clases de las asignaturas no superadas en el curso anterior.\n\n2. La calificación negativa en tres o más asignaturas de uno o varios cursos impedirá la promoción de un alumno al curso siguiente. La no superación de cualquiera de las asignaturas que se detallan a continuación impedirá en todos los casos la promoción al curso siguiente: Especialidad Asignaturas Danza española. Baile flamenco. Baile flamenco. Danza clásica. Danza clásica. Danza contemporánea. Técnicas de danza contemporánea. Escuela bolera. Danza española. Danza estilizada. Flamenco.\n\n3. Los alumnos que al término del 6.º curso tuvieran pendientes de evaluación positiva tres asignaturas o más deberán repetir el curso en su totalidad. Cuando la calificación negativa se produzca en una o dos asignaturas, sólo será necesario que se realicen las asignaturas pendientes."
+          "content": "1. Los alumnos promocionarán de curso cuando hayan superado las asignaturas cursadas o tengan evaluación negativa como máximo en dos asignaturas, sin perjuicio de lo que se establece en el apartado 2 de este artículo. En el supuesto de asignaturas pendientes referidas a la práctica de la danza, la recuperación de las mismas deberá realizarse en la clase del curso siguiente si éstas forman parte del mismo. En el resto de los casos, los alumnos deberán asistir a las clases de las asignaturas no superadas en el curso anterior.\n\n2. La calificación negativa en tres o más asignaturas de uno o varios cursos impedirá la promoción de un alumno al curso siguiente.\n\nLa no superación de cualquiera de las asignaturas que se detallan a continuación impedirá en todos los casos la promoción al curso siguiente:\n\n| Especialidad | Asignaturas |\n|---|---|\n| Baile flamenco. | Danza española. |\n| Baile flamenco. | Baile flamenco. |\n| Danza clásica. | Danza clásica. |\n| Danza contemporánea. | Técnicas de danza contemporánea. |\n| Danza española. | Escuela bolera. |\n| Danza española. | Danza estilizada. |\n| Danza española. | Flamenco. |\n\n3. Los alumnos que al término del 6.º curso tuvieran pendientes de evaluación positiva tres asignaturas o más deberán repetir el curso en su totalidad. Cuando la calificación negativa se produzca en una o dos asignaturas, sólo será necesario que se realicen las asignaturas pendientes.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2010-09-01",
+              "modifiedBy": {
+                "lawId": "real-decreto-898-2010",
+                "title": "Real Decreto 898/2010, de 9 de julio"
+              },
+              "content": "1. Los alumnos promocionarán de curso cuando hayan superado las asignaturas cursadas o tengan evaluación negativa como máximo en dos asignaturas, sin perjuicio de lo que se establece en el apartado 2 de este artículo. En el supuesto de asignaturas pendientes referidas a la práctica de la danza, la recuperación de las mismas deberá realizarse en la clase del curso siguiente si éstas forman parte del mismo. En el resto de los casos, los alumnos deberán asistir a las clases de las asignaturas no superadas en el curso anterior.\n\n2. La calificación negativa en tres o más asignaturas de uno o varios cursos impedirá la promoción de un alumno al curso siguiente.\n\nLa no superación de cualquiera de las asignaturas que se detallan a continuación impedirá en todos los casos la promoción al curso siguiente:\n\n| Especialidad | Asignaturas |\n|---|---|\n| Baile flamenco. | Danza española. |\n| Baile flamenco. | Baile flamenco. |\n| Danza clásica. | Danza clásica. |\n| Danza contemporánea. | Técnicas de danza contemporánea. |\n| Danza española. | Escuela bolera. |\n| Danza española. | Danza estilizada. |\n| Danza española. | Flamenco. |\n\n3. Los alumnos que al término del 6.º curso tuvieran pendientes de evaluación positiva tres asignaturas o más deberán repetir el curso en su totalidad. Cuando la calificación negativa se produzca en una o dos asignaturas, sólo será necesario que se realicen las asignaturas pendientes."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-02-14",
+              "modifiedBy": null,
+              "content": "1. Los alumnos promocionarán de curso cuando hayan superado las asignaturas cursadas o tengan evaluación negativa como máximo en dos asignaturas. En el supuesto de asignaturas pendientes referidas a la práctica de la danza, la recuperación de las mismas deberá realizarse en la clase del curso siguiente si éstas forman parte del mismo. En el resto de los casos, los alumnos deberán asistir a las clases de las asignaturas no superadas en el curso anterior.\n\n2. La calificación negativa en tres o más asignaturas de uno o varios cursos impedirá la promoción de un alumno al curso siguiente.\n\n3. Los alumnos que al término del 6.º curso tuvieran pendientes de evaluación positiva tres asignaturas o más deberán repetir el curso en su totalidad. Cuando la calificación negativa se produzca en una o dos asignaturas, sólo será necesario que se realicen las asignaturas pendientes."
+            }
+          ]
         },
         {
           "type": "articulo",
@@ -171,7 +188,25 @@
           "id": "art-14",
           "number": "14",
           "title": "Artículo 14. Titulación.",
-          "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de danza obtendrán el título profesional de danza, en el que constará la especialidad cursada.\n\n2. El alumnado que finalice las enseñanzas profesionales de danza podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas."
+          "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de danza obtendrán el título profesional de danza, en el que constará la especialidad cursada.\n\n2. El alumnado que finalice las enseñanzas profesionales de danza podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Real Decreto 628/2022, de 26 de julio",
+                "articleRef": "art-4"
+              },
+              "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de danza obtendrán el título profesional de danza, en el que constará la especialidad cursada.\n\n2. El alumnado que finalice las enseñanzas profesionales de danza podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-02-14",
+              "modifiedBy": null,
+              "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de danza obtendrán el título profesional de danza, en el que constará la especialidad cursada.\n\n2. Los alumnos y las alumnas que finalicen las enseñanzas profesionales de danza, obtendrán el título de bachiller si superan las materias comunes del bachillerato, aunque no hayan realizado el bachillerato de la modalidad de artes en su vía específica de música y danza."
+            }
+          ]
         }
       ]
     },
@@ -186,14 +221,50 @@
           "id": "art-15",
           "number": "15",
           "title": "Artículo 15. Documentos básicos de evaluación.",
-          "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de danza son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente."
+          "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de danza son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Real Decreto 628/2022, de 26 de julio",
+                "articleRef": "art-4"
+              },
+              "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de danza son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-02-14",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacción, el título era «Artículo 15. Documentos de evaluación.».]\n\n1. Son documentos de evaluación de las enseñanzas profesionales de danza el expediente académico personal, las actas de evaluación, el libro de calificaciones y los informes de evaluación individualizados.\n\n2. De los documentos de evaluación, tendrá la consideración de documento básico el libro de calificaciones.\n\n3. Los documentos de evaluación llevarán las firmas fehacientes de las personas que corresponda en cada caso, con indicación del puesto desempeñado. Debajo de las mismas constará el nombre y los apellidos del firmante."
+            }
+          ]
         },
         {
           "type": "articulo",
           "id": "art-16",
           "number": "16",
           "title": "Artículo 16. Contenido de las certificaciones académicas personales.",
-          "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones."
+          "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Real Decreto 628/2022, de 26 de julio",
+                "articleRef": "art-4"
+              },
+              "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-02-14",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacción, el título era «Artículo 16. Libro de calificaciones.».]\n\n1. El libro de calificaciones de las enseñanzas profesionales de danza es el documento oficial que refleja los estudios cursados. En él se recogerán las calificaciones obtenidas por el alumno, la información sobre su permanencia en el centro y, en su caso, sobre los traslados de matrícula. Asimismo, constará la solicitud, por parte del alumno, de la expedición del título correspondiente, una vez superadas todas las asignaturas correspondientes a las enseñanzas profesionales de danza.\n\n2. El libro de calificaciones se referirá a los estudios cursados dentro de una única especialidad. En el caso de alumnos que cursen más de una especialidad, se cumplimentará un libro de calificaciones por cada especialidad cursada, indicándose en su caso, en la página de «estudios previos de enseñanzas profesionales en otras especialidades», las asignaturas comunes superadas y la calificación obtenida.\n\n3. El libro de calificaciones será editado por las Administraciones educativas y tendrá características análogas al de las otras enseñanzas artísticas profesionales."
+            }
+          ]
         },
         {
           "type": "articulo",
@@ -214,7 +285,25 @@
           "id": "art-19",
           "number": "19",
           "title": "Artículo 19. Procedimiento para la movilidad.",
-          "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de danza, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje."
+          "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de danza, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Real Decreto 628/2022, de 26 de julio",
+                "articleRef": "art-4"
+              },
+              "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de danza, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-02-14",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacción, el título era «Artículo 19. Traslados de expediente.».]\n\nCuando un alumno se traslade a otro centro antes de haber concluido el curso se emitirá un informe de evaluación individualizado, en el que se recogerá, a tales efectos, toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje. Será elaborado por el tutor del curso que el alumno estuviera realizando en el centro, a partir de los datos facilitados por los profesores de las distintas asignaturas y remitido por el centro de origen al de destino junto con el libro de calificaciones."
+            }
+          ]
         }
       ]
     },
@@ -259,7 +348,7 @@
       "id": "da-4",
       "number": "cuarta",
       "title": "Disposición adicional cuarta. Revisión y actualización de los aspectos básicos del currículo de las enseñanzas profesionales de danza",
-      "content": "El Gobierno mantendrá actualizados los aspectos básicos del currículo de las enseñanzas profesionales de danza. Aquellos aspectos del currículo regulados por normativa básica que requieran revisión y actualización podrán ser modificados por el Ministerio de Educación y Formación Profesional, previo informe del Consejo Escolar del Estado y del Consejo Superior de Enseñanzas Artísticas, manteniendo, en todo caso, el carácter básico del currículo resultante de dicha actualización."
+      "content": "El Gobierno mantendrá actualizados los aspectos básicos del currículo de las enseñanzas profesionales de danza. Aquellos aspectos del currículo regulados por normativa básica que requieran revisión y actualización podrán ser modificados por el Ministerio de Educación y Formación Profesional, previo informe del Consejo Escolar del Estado y del Consejo Superior de Enseñanzas Artísticas, manteniendo, en todo caso, el carácter básico del currículo resultante de dicha actualización.\n\n[Nota de Legis CPMDEM: disposición añadida por el Real Decreto 628/2022, de 26 de julio; no figuraba en el real decreto de 2007.]"
     },
     {
       "type": "disposicion_derogatoria",
@@ -322,15 +411,28 @@
         "description": "Añade un párrafo al art. 11.6: cálculo de la nota media"
       },
       {
+        "lawId": "real-decreto-898-2010",
+        "title": "Real Decreto 898/2010, de 9 de julio",
+        "type": "modifica",
+        "articles": [
+          "art-12"
+        ],
+        "date": "2010-07-09",
+        "description": "Modifica los apartados 1 y 2 del art. 12 (promoción), desde el curso 2010-2011"
+      },
+      {
         "lawId": "real-decreto-628-2022",
         "title": "Real Decreto 628/2022, de 26 de julio",
         "type": "modifica",
         "articles": [
           "art-14",
-          "art-15"
+          "art-15",
+          "art-16",
+          "art-19",
+          "da-4"
         ],
         "date": "2022-07-26",
-        "description": "Modifica los artículos 14 y 15 (titulación y documentos de evaluación) tras la LOMLOE"
+        "description": "Modifica los arts. 14 (titulación), 15 y 16 (documentos de evaluación y certificación académica) y 19 (movilidad) y añade la disposición adicional cuarta"
       }
     ],
     "derogations": [],

@@ -82,7 +82,8 @@
           "art-38",
           "art-47"
         ],
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "real-decreto-legislativo-5-2015"
       }
     ],
     "priorAffectations": [],

@@ -83,7 +83,8 @@
         "articles": [
           "art-48"
         ],
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-legislativo-5-2015"
       }
     ],
     "priorAffectations": [],

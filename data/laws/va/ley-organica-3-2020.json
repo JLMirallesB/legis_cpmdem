@@ -212,6 +212,15 @@
         "type": "modifica",
         "articles": [],
         "description": "Modifica extensament la LOE (article únic amb ~90 modificacions)"
+      },
+      {
+        "lawId": "ley-organica-3-2018",
+        "title": "Llei Orgànica 3/2018 - Protecció de dades",
+        "type": "modifica",
+        "articles": [
+          "art-83"
+        ],
+        "description": "Modifica el dret a l'educació digital (art. 83.1)"
       }
     ],
     "posteriorAffectations": [

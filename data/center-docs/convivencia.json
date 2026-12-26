@@ -22,7 +22,7 @@
     "bienestar y proteccion",
     "benestar i proteccio"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -187,6 +187,36 @@
         "va": "3ca4cba1"
       },
       "checkedAt": "2026-10-18"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-31",
+      "apartado": "1",
+      "hash": {
+        "es": "9f6dc830",
+        "va": "9f6dc830"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-31",
+      "apartado": "2",
+      "hash": {
+        "es": "fe40aa2f",
+        "va": "fe40aa2f"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "2.h",
+      "hash": {
+        "es": "4b3dabd6",
+        "va": "4b3dabd6"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [
@@ -266,6 +296,16 @@
       "article": "anexo-2-1",
       "apartado": "0",
       "reason": "AP1 (supervisión y evaluación de centros) se desarrolla en la Instrucción 10/2026, limitada a Infantil, Primaria, ESO y Bachillerato: en 2026-2027 no alcanza a los conservatorios"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "items": [
+        "preambulo#0",
+        "art-35#1",
+        "art-35#2",
+        "art-35#3"
+      ],
+      "reason": "Figura y funciones de la coordinación de bienestar y protección (ficha de coordinaciones) o preámbulo: no regulan el plan; la función de coordinarlo está en el art. 35.2.h"
     }
   ],
   "related": [

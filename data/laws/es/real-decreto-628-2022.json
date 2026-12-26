@@ -164,8 +164,12 @@
         "type": "modifica",
         "articles": [
           "art-14",
-          "art-15"
-        ]
+          "art-15",
+          "art-16",
+          "art-19",
+          "da-4"
+        ],
+        "description": "Modifica los arts. 14, 15, 16 y 19 y añade la disposición adicional cuarta (art. 4)"
       },
       {
         "lawId": "real-decreto-1850-2009",

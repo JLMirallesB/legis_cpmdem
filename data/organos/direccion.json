@@ -28,7 +28,7 @@
     "director o directora",
     "directora o director"
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "circular-1-2025-permisos",
@@ -1475,6 +1475,39 @@
         "va": "e5f9e42e"
       },
       "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-32",
+      "hash": {
+        "es": "30519576",
+        "va": "30519576"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-34",
+      "apartado": "3",
+      "hash": {
+        "es": "57cd97d1",
+        "va": "57cd97d1"
+      },
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-35",
+      "apartado": "1",
+      "note": {
+        "es": "La coordinación de bienestar y protección actúa bajo su supervisión",
+        "va": "La coordinació de benestar i protecció actua sota la seua supervisió"
+      },
+      "hash": {
+        "es": "8524b6db",
+        "va": "8524b6db"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [
@@ -2161,6 +2194,15 @@
         "da-12#4.c"
       ],
       "reason": "Acceso al cuerpo de inspectores: haber ejercido la dirección es un mérito, no una función del cargo"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "items": [
+        "art-35#2.h",
+        "df-8#11.6",
+        "df-8#12.4"
+      ],
+      "reason": "Función de la coordinación de bienestar y protección, o centros de protección de menores: no atribuyen funciones a la dirección del conservatorio"
     }
   ],
   "titleTerms": [

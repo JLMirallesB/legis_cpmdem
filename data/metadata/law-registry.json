@@ -54,7 +54,7 @@
       "slug": "ley-40-2015",
       "title": "Ley 40/2015 - Régimen Jurídico del Sector Público (LRJSP)",
       "status": "ingested",
-      "category": "organizacion",
+      "category": "marco_administracion",
       "notes": "Ley estatal. Texto consolidado BOE a 02/08/2024. 158 artículos + 8 bis/ter/etc + 30 DA + 4 DT + 1 DD + 18 DF. Deroga Ley 30/1992, LOFAGE (6/1997) y Ley 28/2006. Solo en castellano; VA usa mismo contenido con nota. Categoría: Organización y funcionamiento."
     },
     {
@@ -875,6 +875,41 @@
       "status": "ingested",
       "category": "alumnado_familias",
       "notes": "Texto consolidado del BOE (BOE-A-2003-21052). Ingesta parcial: arts. 1 a 7, 11 y 12, DA 2.ª y DF 1.ª, con versions[]; el resto en nota. OJO: arts. 2, 4, 5 y 6 con efectos desde el 01/01/2027 (RDL 35/2026). La DF 1.ª limita los arts. 11 a 16 a la Administración General del Estado: en los conservatorios valencianos la exención sale de la Ley 20/2017. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-legislativo-5-2015",
+      "title": "Real Decreto Legislativo 5/2015 - Estatuto Básico del Empleado Público",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2015-11719, consolidado, con versions[]. Fuera, en nota: arts. 16 a 19 y 84 (no se aplican al profesorado, art. 2.3), personal eventual y directivo, y disposiciones ajenas. Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-8-2021",
+      "title": "Ley Orgánica 8/2021 - Protección de la infancia frente a la violencia",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2021-9347. Fuera, en nota: ámbitos sanitario, de servicios sociales, policial y universitario, centros de protección y finales que modifican otras leyes. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1110-2015",
+      "title": "Real Decreto 1110/2015 - Certificado de delitos sexuales",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2015-14264, íntegro, con versions[] (RD 407/2024) y el título actual. Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-3-2018",
+      "title": "Ley Orgánica 3/2018 - Protección de datos y derechos digitales",
+      "status": "ingested",
+      "category": "tic",
+      "notes": "BOE-A-2018-16673, con versions[]. Fuera, en nota: AEPD, procedimiento sancionador, transferencias internacionales y sectores ajenos. Solo en castellano."
+    },
+    {
+      "slug": "ley-39-2015",
+      "title": "Ley 39/2015 - Procedimiento Administrativo Común",
+      "status": "ingested",
+      "category": "marco_administracion",
+      "notes": "BOE-A-2015-10565, con versions[]. Fuera, en nota: ejecución forzosa (101 a 105), iniciativa legislativa (127 a 133), AGE y disposiciones ajenas. En valenciano, texto oficial de 2015; lo posterior, solo en castellano."
     }
   ]
 }

@@ -149,6 +149,11 @@
       {
         "lawId": "ley-organica-2-2006",
         "title": "Ley Orgánica 2/2006, de 3 de mayo, de Educación"
+      },
+      {
+        "lawId": "ley-organica-3-2018",
+        "title": "Ley Orgánica 3/2018 - Protección de datos y derechos digitales",
+        "description": "Posterior a esta resolución: prevalece en lo que no coincidan"
       }
     ]
   },

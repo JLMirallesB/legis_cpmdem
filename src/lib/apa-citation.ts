@@ -36,6 +36,7 @@ const TYPE_LABELS_ES: Record<LawType, string> = {
   ley: 'Ley',
   real_decreto: 'Real Decreto',
   real_decreto_ley: 'Real Decreto-ley',
+  real_decreto_legislativo: 'Real Decreto Legislativo',
   decreto: 'Decreto',
   orden: 'Orden',
   resolucion: 'Resolución',

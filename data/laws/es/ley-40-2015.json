@@ -13,7 +13,7 @@
   },
   "title": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
   "titleShort": "LRJSP - Ley 40/2015 de Régimen Jurídico del Sector Público",
-  "category": "organizacion",
+  "category": "marco_administracion",
   "vigpiracy": {
     "status": "vigente_parcial",
     "statusLabel": "Vigente con modificaciones",
@@ -1932,7 +1932,8 @@
     "concordances": [
       {
         "title": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
-        "description": "Norma hermana de la Ley 40/2015. Mientras esta regula el régimen jurídico del sector público, la 39/2015 regula el procedimiento administrativo común."
+        "description": "Norma hermana de la Ley 40/2015. Mientras esta regula el régimen jurídico del sector público, la 39/2015 regula el procedimiento administrativo común.",
+        "lawId": "ley-39-2015"
       },
       {
         "title": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)",

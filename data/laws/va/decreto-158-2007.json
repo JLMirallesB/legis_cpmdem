@@ -856,7 +856,8 @@
       },
       {
         "title": "Reial decret 1577/2006, de 22 de desembre, pel qual es fixen els aspectes bàsics del currículum dels ensenyaments professionals de música",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-1577-2006"
       }
     ],
     "priorAffectations": [],

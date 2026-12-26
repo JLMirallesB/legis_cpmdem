@@ -31,7 +31,8 @@
       },
       {
         "title": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (art. 22, tratamientos con fines de videovigilancia)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "ley-organica-3-2018"
       }
     ],
     "priorAffectations": [],

@@ -512,7 +512,13 @@
         "type": "deroga"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-organica-8-2021",
+        "title": "Llei Orgànica 8/2021 - Protecció de la infància enfront de la violència",
+        "description": "Arts. 30 a 35: protocols i coordinació de benestar i protecció"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

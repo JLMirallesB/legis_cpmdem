@@ -64,11 +64,22 @@ const lawsByCategory = getLawsByCategory(lang);
         {cat.description?.[lang] && (
           <p class="category-desc">{cat.description[lang]}</p>
         )}
-        <div class="law-grid">
-          {laws.map((law) => (
-            <LawCard law={law} lang={lang} />
-          ))}
-        </div>
+        {cat.collapsed ? (
+          <details class="category-fold">
+            <summary>{lang === 'va' ? 'Mostra les normes' : 'Mostrar las normas'}</summary>
+            <div class="law-grid">
+              {laws.map((law) => (
+                <LawCard law={law} lang={lang} />
+              ))}
+            </div>
+          </details>
+        ) : (
+          <div class="law-grid">
+            {laws.map((law) => (
+              <LawCard law={law} lang={lang} />
+            ))}
+          </div>
+        )}
       </div>
     );
   })}
@@ -209,6 +220,18 @@ const lawsByCategory = getLawsByCategory(lang);
     padding: var(--space-2xl) 0;
   }
 
+  .category-fold > summary {
+    cursor: pointer;
+    width: fit-content;
+    padding: var(--space-xs) 0;
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+
+  .category-fold[open] > summary {
+    margin-bottom: var(--space-md);
+  }
+
   .category-section[data-hidden="true"] {
     display: none;
   }
@@ -220,6 +243,15 @@ const lawsByCategory = getLawsByCategory(lang);
     const sections = document.querySelectorAll<HTMLElement>('.category-section');
     const chips = document.querySelectorAll<HTMLElement>('.category-chip');
     const controls = document.querySelectorAll<HTMLElement>('.segmented-control');
+
+    // Abrir la sección plegada al llegar a ella desde su chip o por la URL
+    function openFold(hash: string) {
+      const fold = document.getElementById(decodeURIComponent(hash.slice(1)))?.querySelector<HTMLDetailsElement>('.category-fold');
+      if (fold) fold.open = true;
+    }
+    chips.forEach(chip => chip.addEventListener('click', () => openFold(chip.getAttribute('href') || '')));
+    window.addEventListener('hashchange', () => openFold(location.hash));
+    openFold(location.hash);
 
     // Current filter state
     const state: Record<string, string> = { vigencia: 'vigente', temporality: 'all' };

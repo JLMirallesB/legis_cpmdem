@@ -856,7 +856,8 @@
       },
       {
         "title": "Real Decreto 1577/2006, de 22 de diciembre, por el que se fijan los aspectos básicos del currículo de las enseñanzas profesionales de música",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-1577-2006"
       }
     ],
     "priorAffectations": [],

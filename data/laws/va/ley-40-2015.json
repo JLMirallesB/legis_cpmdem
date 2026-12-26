@@ -13,7 +13,7 @@
   },
   "title": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
   "titleShort": "LRJSP - Llei 40/2015 del Règim Jurídic del Sector Públic",
-  "category": "organizacion",
+  "category": "marco_administracion",
   "vigpiracy": {
     "status": "vigente_parcial",
     "statusLabel": "Vigent amb modificacions",
@@ -1932,7 +1932,8 @@
     "concordances": [
       {
         "title": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
-        "description": "Norma bessona de la Llei 40/2015. Mentre esta regula el règim jurídic del sector públic, la 39/2015 regula el procediment administratiu comú."
+        "description": "Norma bessona de la Llei 40/2015. Mentre esta regula el règim jurídic del sector públic, la 39/2015 regula el procediment administratiu comú.",
+        "lawId": "ley-39-2015"
       },
       {
         "title": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)",

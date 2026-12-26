@@ -1,5 +1,71 @@
 [
   {
+    "version": "2.28.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Estatuto Básico del Empleado Público (Real Decreto Legislativo 5/2015): derechos, permisos, deberes, situaciones y régimen disciplinario del personal funcionario, con las redacciones anteriores. Incluye los permisos cambiados en noviembre de 2026."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 8/2021, de protección de la infancia frente a la violencia: plan de convivencia, protocolos, deber de comunicar y coordinación de bienestar y protección. Se ha añadido a las fichas de los órganos y del plan de convivencia."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1110/2015, del registro y el certificado de delitos sexuales, con su redacción de 2024 y la anterior."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 3/2018, de protección de datos y derechos digitales."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 39/2015, del procedimiento administrativo común, con el texto oficial en valenciano. Estrena la categoría «Marco legal de la Administración», que sale plegada al final del catálogo y recoge también la Ley 40/2015."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 85/2007 (danza): constan los cambios de 2010 y 2022, con las redacciones anteriores, y la tabla de asignaturas que impiden promocionar se lee bien."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 1577/2006: el anexo II recupera las 35 notas al pie con el mínimo de horas de las agrupaciones y de cursos de Coro y Música de Cámara."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Estatut Bàsic de l'Empleat Públic (Reial Decret Legislatiu 5/2015): drets, permisos, deures, situacions i règim disciplinari del personal funcionari, amb les redaccions anteriors. Inclou els permisos canviats al novembre de 2026."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 8/2021, de protecció de la infància enfront de la violència: pla de convivència, protocols, deure de comunicar i coordinació de benestar i protecció. S'ha afegit a les fitxes dels òrgans i del pla de convivència."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1110/2015, del registre i el certificat de delictes sexuals, amb la redacció de 2024 i l'anterior."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 3/2018, de protecció de dades i drets digitals."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 39/2015, del procediment administratiu comú, amb el text oficial en valencià. Estrena la categoria «Marc legal de l'Administració», que ix plegada al final del catàleg i recull també la Llei 40/2015."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 85/2007 (dansa): consten els canvis de 2010 i 2022, amb les redaccions anteriors, i la taula d'assignatures que impedixen promocionar es llig bé."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 1577/2006: l'annex II recupera les 35 notes al peu amb el mínim d'hores de les agrupacions i de cursos de Cor i Música de Cambra."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.27.0",
     "date": "2026-12-26",
     "entries": {

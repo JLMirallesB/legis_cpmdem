@@ -30,7 +30,7 @@
     "tutoras o los tutores",
     "tutoras y tutores"
   ],
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-156-2007",
@@ -677,6 +677,20 @@
         "va": "e955ae9d"
       },
       "checkedAt": "2026-12-16"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-31",
+      "apartado": "2",
+      "note": {
+        "es": "Primer párrafo: consensúa con los equipos docentes y el alumnado los códigos de conducta del plan de convivencia",
+        "va": "Primer paràgraf: consensua amb els equips docents i l’alumnat els codis de conducta del pla de convivència"
+      },
+      "hash": {
+        "es": "fe40aa2f",
+        "va": "fe40aa2f"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [

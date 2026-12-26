@@ -18,7 +18,7 @@
     "consejo escolar",
     "consell escolar"
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -828,6 +828,20 @@
         "va": "4550c4ee"
       },
       "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "article": "art-31",
+      "apartado": "2",
+      "note": {
+        "es": "Segundo párrafo: el claustro y el consejo escolar impulsan medidas educativas de protección frente a la violencia",
+        "va": "Segon paràgraf: el claustre i el consell escolar impulsen mesures educatives de protecció enfront de la violència"
+      },
+      "hash": {
+        "es": "fe40aa2f",
+        "va": "fe40aa2f"
+      },
+      "checkedAt": "2026-12-26"
     }
   ],
   "discarded": [

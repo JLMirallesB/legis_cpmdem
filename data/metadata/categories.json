@@ -170,6 +170,16 @@
         "va": "Legislació general d'educació aplicable a conservatoris"
       },
       "icon": "scale"
+    },
+    {
+      "id": "marco_administracion",
+      "label": { "es": "Marco legal de la Administración", "va": "Marc legal de l'Administració" },
+      "description": {
+        "es": "Leyes generales que rigen a todas las administraciones: procedimiento, plazos, recursos y órganos. Las usan sobre todo la secretaría y la dirección",
+        "va": "Lleis generals que regixen totes les administracions: procediment, terminis, recursos i òrgans. Les usen sobretot la secretaria i la direcció"
+      },
+      "icon": "landmark",
+      "collapsed": true
     }
   ]
 }

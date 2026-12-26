@@ -21,7 +21,7 @@
     "convalidacion",
     "convalidacio"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-26",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -663,6 +663,23 @@
     },
     {
       "law": "real-decreto-1577-2006",
+      "items": [
+        "art-14#2",
+        "art-16#1"
+      ],
+      "reason": "Titulación y certificación académica: nombran las convalidaciones sin regularlas; la correspondencia está en el art. 20"
+    },
+    {
+      "law": "ley-39-2015",
+      "items": [
+        "art-52#2",
+        "art-52#3",
+        "art-119#2"
+      ],
+      "reason": "Convalidación de actos administrativos, no de estudios"
+    },
+    {
+      "law": "real-decreto-85-2007",
       "items": [
         "art-14#2",
         "art-16#1"
