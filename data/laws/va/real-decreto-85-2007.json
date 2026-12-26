@@ -468,6 +468,16 @@
         "lawId": "real-decreto-242-2009",
         "title": "Reial Decret 242/2009 - Convalidacions EEPP Música i Dansa amb ESO i Batxillerat",
         "description": "Convalidacions amb ESO i Batxillerat (art. 20 d'aquest reial decret)"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Reial Decret 632/2010 - Superiors de Dansa",
+        "description": "Prova d'accés als estudis superiors (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Reial Decret 1050/2026 - Ensenyances artístiques superiors",
+        "description": "Nova prova d'accés als superiors, des de l'accés al curs 2028-2029 (arts. 17 a 28)"
       }
     ]
   },

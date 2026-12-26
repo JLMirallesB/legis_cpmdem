@@ -160,7 +160,7 @@
       "title": "Ley Orgánica 8/1985 - LODE (Derecho a la Educación)",
       "status": "ingested",
       "category": "general",
-      "notes": "Texto consolidado (última mod 07/09/2022). Solo en español. 63 arts + 5 DA + 5 DT + 1 DD + 3 DF. Arts 36-49 derogados. Ley estatal (BOE)."
+      "notes": "Texto consolidado (última mod 07/09/2022). Solo en español. 63 arts + 5 DA + 5 DT + 1 DD + 3 DF. Arts 36-49 derogados. Ley estatal (BOE). Con versions[] de las diez leyes que la modifican (v2.30.0)."
     },
     {
       "slug": "real-decreto-1577-2006",
@@ -629,7 +629,7 @@
       "title": "Decreto 140/2026 - Comisiones de servicios del personal funcionario docente",
       "status": "ingested",
       "category": "profesorado",
-      "notes": "Decreto del Consell de 1/10/2026 (DOGV 10468, 08/10/2026, signatura 2026/30785), en vigor el 09/10/2026 y aplicable desde el curso 2026/2027 (DT única). Primera regulación valenciana de las comisiones de servicios docentes en desarrollo del art. 117 de la Ley 4/2021; vale para todos los cuerpos docentes no universitarios, también los de música y artes escénicas. Texto tomado del HTML del API del DOGV (dogv-portal/disposicion/492112), un div por párrafo; contrastado palabra a palabra con los PDF _es/_va: idéntico salvo cabeceras de página. Estructura: preámbulo + 20 artículos + DA 1-2 + DT única + DD única (derogación genérica) + DF 1-2. Modalidades: concesión prioritaria (art. 5: violencia de género, informe médico-laboral, agresión), razones personales/familiares/salud (art. 6), interés profesional con puestos de perfil a propuesta de la dirección y aval del consejo escolar (art. 7), dirección de centros (art. 8), puestos de naturaleza singular (art. 9), docentes de otras administraciones (art. 10). Sin análisis jurídico activo/pasivo en el DOGV en la fecha de ingesta: no modifica ninguna ley ingestada. Ley 4/2021 no ingestada (citada sin lawId). Errata tipográfica del DOGV en valenciano (HTML y PDF): falta el espacio tras el número en los apartados 4, 5 y 6 del art. 16 y 3 y 4 del art. 18 («4.L'adjudicació»); se añade para que los apartados se reconozcan igual que en castellano."
+      "notes": "Decreto del Consell de 1/10/2026 (DOGV 10468, 08/10/2026, signatura 2026/30785), en vigor el 09/10/2026 y aplicable desde el curso 2026/2027 (DT única). Primera regulación valenciana de las comisiones de servicios docentes en desarrollo del art. 117 de la Ley 4/2021; vale para todos los cuerpos docentes no universitarios, también los de música y artes escénicas. Texto tomado del HTML del API del DOGV (dogv-portal/disposicion/492112), un div por párrafo; contrastado palabra a palabra con los PDF _es/_va: idéntico salvo cabeceras de página. Estructura: preámbulo + 20 artículos + DA 1-2 + DT única + DD única (derogación genérica) + DF 1-2. Modalidades: concesión prioritaria (art. 5: violencia de género, informe médico-laboral, agresión), razones personales/familiares/salud (art. 6), interés profesional con puestos de perfil a propuesta de la dirección y aval del consejo escolar (art. 7), dirección de centros (art. 8), puestos de naturaleza singular (art. 9), docentes de otras administraciones (art. 10). Sin análisis jurídico activo/pasivo en el DOGV en la fecha de ingesta: no modifica ninguna ley ingestada. Errata tipográfica del DOGV en valenciano (HTML y PDF): falta el espacio tras el número en los apartados 4, 5 y 6 del art. 16 y 3 y 4 del art. 18 («4.L'adjudicació»); se añade para que los apartados se reconozcan igual que en castellano."
     },
     {
       "slug": "orden-44-2012",
@@ -938,6 +938,41 @@
       "status": "ingested",
       "category": "profesorado",
       "notes": "BOE, íntegro. Deroga el RD 894/2014. Solo en castellano."
+    },
+    {
+      "slug": "ley-4-2021",
+      "title": "Ley 4/2021 - Función pública valenciana",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "DOGV 9065. Castellano del consolidado del BOE (BOE-A-2021-8880) y valenciano de las redacciones del DOGV (API /textoVigencia); la redacción de la Ley 5/2026, de su texto en el DOGV. Con versions[]. Etiqueta en órganos, estructura de cuerpos y puestos, directivos y oferta de empleo (arts. 6-10, 12-15, 20, 28-30, 32-38, 40-54 bis, 56-59) y en parte de las disposiciones y anexos. Notas: art. 3 (aplicación subsidiaria al profesorado), arts. 99.11 y 171.1.u suspendidos por el TC (recurso 7784-2026), DA 18.ª, DT 6.ª (párrafo que solo trae el DOGV)."
+    },
+    {
+      "slug": "real-decreto-598-1985",
+      "title": "Real Decreto 598/1985 - Desarrollo de las incompatibilidades",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-1985-7820, sin modificaciones. Aplicable a la Generalitat por la DT 11.ª de la Ley 4/2021. Etiqueta en lo sanitario (arts. 2 y 23 a 28) y DA 1.ª. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-631-2010",
+      "title": "Real Decreto 631/2010 - Superiores de Música",
+      "status": "ingested",
+      "category": "acceso",
+      "notes": "BOE-A-2010-8955, consolidado, con versions[] en el art. 4 (Tribunal Supremo). Etiqueta en planes de estudios (arts. 6 a 11), DA 2.ª, 4.ª y 5.ª y anexos. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-632-2010",
+      "title": "Real Decreto 632/2010 - Superiores de Danza",
+      "status": "ingested",
+      "category": "acceso",
+      "notes": "BOE-A-2010-8956, consolidado, con versions[] en el art. 4 (Tribunal Supremo). Etiqueta en planes de estudios (arts. 6 a 11), DA 2.ª, 4.ª y 5.ª y anexos. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1050-2026",
+      "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
+      "status": "ingested",
+      "category": "acceso",
+      "notes": "BOE-A-2026-24919. Deroga el RD 1614/2009. Arts. 17 a 28 (acceso) aplazados al acceso al curso 2028-2029. Etiqueta en máster, doctorado, calidad y anexos. Solo en castellano."
     }
   ]
 }

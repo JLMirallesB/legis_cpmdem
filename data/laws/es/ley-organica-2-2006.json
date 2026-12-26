@@ -4740,6 +4740,16 @@
         "lawId": "real-decreto-1364-2010",
         "title": "Real Decreto 1364/2010 - Concurso de traslados estatal",
         "description": "Desarrolla el concurso de traslados estatal (disposición adicional 6.ª)"
+      },
+      {
+        "lawId": "real-decreto-631-2010",
+        "title": "Real Decreto 631/2010 - Superiores de Música",
+        "description": "Desarrolla las enseñanzas superiores (arts. 54 y 58)"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Real Decreto 632/2010 - Superiores de Danza",
+        "description": "Desarrolla las enseñanzas superiores (arts. 54 y 58)"
       }
     ]
   },

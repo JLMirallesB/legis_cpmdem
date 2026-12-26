@@ -187,7 +187,8 @@
     "enactedPursuantTo": [
       {
         "title": "Ley 4/2021, de 16 de abril, de la función pública valenciana (art. 117 y disposición final tercera)",
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-4-2021"
       },
       {
         "title": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)",

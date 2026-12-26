@@ -31,6 +31,18 @@ for m in re.finditer(r'<div class="bloque" id="(\w+)">(.*?)</div>\s*<p class="li
 ```
 IDs de bloques BOE: `pr` (preámbulo), `a1`-`aN` (artículos), `daprimera`, `dtprimera`, `ddunica`, `dfprimera`, `ani`-`anv` (anexos).
 
+### API del DOGV: redacciones consolidadas en los dos idiomas
+
+Para una norma valenciana ya modificada, el DOGV sirve cada redacción histórica en castellano y en valenciano (el BOE solo la da en castellano). Base: `https://dogv.gva.es/dogv-portal/disposicion`.
+
+- `/id?date=2021-04-16&type=l&number=4&jurisdiction=es-vc&lang=va_es`: identificador de la norma.
+- `/{id}?lang=es_es` o `va_es`: ficha y texto original (`texto`, en HTML).
+- `/{id}/fechasVigencia`: lista de redacciones con su `idConsolidacion`.
+- `/{id}/textoVigencia?idConsolidacion=…&lang=…`: el texto de esa redacción.
+- `/{id}/analisisJuridico` y `/{id}/correccionErrores`.
+
+Al limpiar el texto: quitar las llamadas a nota (`[36]` o un número pegado al final), las líneas «Índice/Índex» y las que dicen «El artículo X se modifica por…». El consolidado puede ir meses por detrás: comprobar la última fecha y, si falta una modificación, tomarla de la propia ley modificadora, que también está en los dos idiomas. Cotejar siempre con el consolidado del BOE: en la Ley 4/2021 difieren en un párrafo de la transitoria 6.ª.
+
 ## Extracción de texto (DOGV)
 - `pdftotext` con `-layout` funciona bien para dos columnas si se usan las coordenadas `-x` correctas
 - El ancho de página A4 es 595-612 pts. La columna derecha empieza en ~290

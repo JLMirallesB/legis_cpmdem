@@ -468,6 +468,16 @@
         "lawId": "real-decreto-242-2009",
         "title": "Real Decreto 242/2009 - Convalidaciones EEPP Música y Danza con ESO y Bachillerato",
         "description": "Convalidaciones con ESO y Bachillerato (art. 20 de este real decreto)"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Real Decreto 632/2010 - Superiores de Danza",
+        "description": "Prueba de acceso a los estudios superiores (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
+        "description": "Nueva prueba de acceso a los superiores, desde el acceso al curso 2028-2029 (arts. 17 a 28)"
       }
     ]
   },

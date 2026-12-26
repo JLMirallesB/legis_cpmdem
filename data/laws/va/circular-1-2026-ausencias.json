@@ -77,7 +77,7 @@
           "type": "articulo",
           "id": "anexo-1-resto-anexos",
           "title": "Resta d'annexos",
-          "content": "[Els annexos II a VI s'oferixen com a formularis PDF per a la seua descàrrega i impressió. Utilitzeu els botons de descàrrega disponibles en esta pàgina.]\n\nII. Justificació de falta d'assistència.\nIII. Comunicació de superació de 4 dies d'absència per malaltia o accident sense baixa per incapacitat transitòria.\n\u2003III_A. Notificació d'absències no justificades (hores).\n\u2003III_B. Notificació d'absències no justificades (dies).\nIV. Diligència per negar-se a firmar la notificació per falta d'assistència.\nV. Relació mensual de docents que han superat els 4 dies d'absència per malaltia o accident sense baixa.\nVI. Llista de faltes del professorat (ITACA)."
+          "content": "[Els annexos II a VI s'oferixen com a formularis PDF per a la seua descàrrega i impressió. Utilitzeu els botons de descàrrega disponibles en esta pàgina.]\n\nII. Justificació de falta d'assistència.\nIII. Comunicació de superació de 4 dies d'absència per malaltia o accident sense baixa per incapacitat transitòria.\n III_A. Notificació d'absències no justificades (hores).\n III_B. Notificació d'absències no justificades (dies).\nIV. Diligència per negar-se a firmar la notificació per falta d'assistència.\nV. Relació mensual de docents que han superat els 4 dies d'absència per malaltia o accident sense baixa.\nVI. Llista de faltes del professorat (ITACA)."
         }
       ]
     }
@@ -86,7 +86,9 @@
     "enactedPursuantTo": [
       {
         "title": "Decret 38/2025, de 5 de març, del Consell, d'aprovació del Reglament orgànic i funcional de la Conselleria d'Educació, Cultura, Universitats i Ocupació",
-        "articles": ["art-8"],
+        "articles": [
+          "art-8"
+        ],
         "relationship": "habilitante"
       }
     ],
@@ -105,7 +107,8 @@
       },
       {
         "title": "Llei 4/2021, de 16 d'abril, de la funció pública valenciana",
-        "description": "Article 94: règim d'absències no justificades"
+        "description": "Article 94: règim d'absències no justificades",
+        "lawId": "ley-4-2021"
       },
       {
         "lawId": "circular-1-2025-permisos",

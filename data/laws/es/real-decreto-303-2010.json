@@ -455,7 +455,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
+        "description": "Deroga el Real Decreto 1614/2009, al que remiten los arts. 16 y 17 y la disposición transitoria 2.ª"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

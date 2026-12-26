@@ -4740,6 +4740,16 @@
         "lawId": "real-decreto-1364-2010",
         "title": "Reial Decret 1364/2010 - Concurs de trasllats estatal",
         "description": "Desplega el concurs de trasllats estatal (disposició addicional 6a)"
+      },
+      {
+        "lawId": "real-decreto-631-2010",
+        "title": "Reial Decret 631/2010 - Superiors de Música",
+        "description": "Desplega les ensenyances superiors (arts. 54 i 58)"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Reial Decret 632/2010 - Superiors de Dansa",
+        "description": "Desplega les ensenyances superiors (arts. 54 i 58)"
       }
     ]
   },

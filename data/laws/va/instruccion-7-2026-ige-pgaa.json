@@ -138,11 +138,13 @@
       },
       {
         "title": "Reial decret legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic",
-        "description": "Article 53: principis ètics; conflicte d'interessos (instrucció cinquena)"
+        "description": "Article 53: principis ètics; conflicte d'interessos (instrucció cinquena)",
+        "lawId": "real-decreto-legislativo-5-2015"
       },
       {
         "title": "Llei 4/2021, de 16 d'abril, de la Generalitat, de la Funció Pública Valenciana",
-        "description": "Article 98: conflicte d'interessos (instrucció cinquena)"
+        "description": "Article 98: conflicte d'interessos (instrucció cinquena)",
+        "lawId": "ley-4-2021"
       },
       {
         "title": "Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, general de protecció de dades (RGPD)",

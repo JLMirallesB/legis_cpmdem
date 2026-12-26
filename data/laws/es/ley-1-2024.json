@@ -1025,6 +1025,21 @@
         "lawId": "real-decreto-611-2025",
         "title": "Real Decreto 611/2025 - Calendario de la Ley 1/2024",
         "description": "Calendario de desarrollo de esta ley (disposición final novena); no fija plazo para las enseñanzas profesionales de música y danza (art. 13.2)"
+      },
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
+        "description": "La desarrolla: ordenación, acceso y admisión"
+      },
+      {
+        "lawId": "real-decreto-631-2010",
+        "title": "Real Decreto 631/2010 - Superiores de Música",
+        "description": "Prueba de acceso vigente hasta que se aplique la del Real Decreto 1050/2026"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Real Decreto 632/2010 - Superiores de Danza",
+        "description": "Prueba de acceso vigente hasta que se aplique la del Real Decreto 1050/2026"
       }
     ]
   },

@@ -352,7 +352,8 @@
       },
       {
         "title": "Llei 4/2021, de 16 d'abril, de la Funció Pública Valenciana",
-        "relationship": "conformidad"
+        "relationship": "conformidad",
+        "lawId": "ley-4-2021"
       }
     ],
     "priorAffectations": [],
@@ -372,7 +373,8 @@
       },
       {
         "title": "Reial decret legislatiu 5/2015 - TREBEP (Text refós de l'Estatut bàsic de l'empleat públic)",
-        "description": "Múltiples articles remeten a les condicions del TREBEP"
+        "description": "Múltiples articles remeten a les condicions del TREBEP",
+        "lawId": "real-decreto-legislativo-5-2015"
       },
       {
         "title": "Decret 42/2019, de 22 de març, del Consell, de regulació de les condicions de treball del personal funcionari",

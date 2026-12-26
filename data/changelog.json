@@ -1,5 +1,55 @@
 [
   {
+    "version": "2.30.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Ley 4/2021, de la función pública valenciana, en castellano y valenciano y con las redacciones anteriores de los artículos que se muestran, hasta la Ley 5/2026. Al profesorado se le aplica de forma subsidiaria (art. 3.2). Una nota avisa de los dos preceptos sobre el rostro descubierto que ha suspendido el Tribunal Constitucional."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 598/1985, que desarrolla la Ley de incompatibilidades y se aplica también al personal de la Generalitat."
+        },
+        {
+          "type": "nuevo",
+          "description": "Reales Decretos 631/2010 (Música) y 632/2010 (Danza): la prueba de acceso a los estudios superiores que sigue vigente."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1050/2026, que ordena las enseñanzas artísticas superiores. Su nueva prueba de acceso se aplicará para entrar en el curso 2028-2029."
+        },
+        {
+          "type": "correccion",
+          "description": "LODE: constan las diez leyes que la han modificado desde 1990, con las redacciones anteriores de cada artículo."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Llei 4/2021, de la funció pública valenciana, en castellà i valencià i amb les redaccions anteriors dels articles que es mostren, fins a la Llei 5/2026. Al professorat se li aplica de manera subsidiària (art. 3.2). Una nota avisa dels dos preceptes sobre el rostre descobert que ha suspés el Tribunal Constitucional."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 598/1985, que desplega la Llei d'incompatibilitats i s'aplica també al personal de la Generalitat."
+        },
+        {
+          "type": "nou",
+          "description": "Reials Decrets 631/2010 (Música) i 632/2010 (Dansa): la prova d'accés als estudis superiors que continua vigent."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1050/2026, que ordena les ensenyances artístiques superiors. La seua nova prova d'accés s'aplicarà per a entrar en el curs 2028-2029."
+        },
+        {
+          "type": "correccio",
+          "description": "LODE: consten les deu lleis que l'han modificada des de 1990, amb les redaccions anteriors de cada article."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.29.1",
     "date": "2026-12-26",
     "entries": {

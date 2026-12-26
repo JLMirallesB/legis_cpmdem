@@ -1025,6 +1025,21 @@
         "lawId": "real-decreto-611-2025",
         "title": "Reial Decret 611/2025 - Calendari de la Llei 1/2024",
         "description": "Calendari de desplegament d'esta llei (disposició final novena); no fixa termini per als ensenyaments professionals de música i dansa (art. 13.2)"
+      },
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Reial Decret 1050/2026 - Ensenyances artístiques superiors",
+        "description": "La desplega: ordenació, accés i admissió"
+      },
+      {
+        "lawId": "real-decreto-631-2010",
+        "title": "Reial Decret 631/2010 - Superiors de Música",
+        "description": "Prova d'accés vigent fins que s'aplique la del Reial Decret 1050/2026"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Reial Decret 632/2010 - Superiors de Dansa",
+        "description": "Prova d'accés vigent fins que s'aplique la del Reial Decret 1050/2026"
       }
     ]
   },

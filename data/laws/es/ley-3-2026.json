@@ -39,6 +39,17 @@
         "articles": [],
         "date": "2026-07-03",
         "description": "El artículo 84 modifica los artículos 1.3-1 (expedición de certificados por actuación administrativa automatizada), 17.1-2, 20.1-4 y 26.2-5. Ninguno pertenece al título XIV (tasas en materia de educación), así que no cambia ningún artículo reproducido aquí. Reproduce el artículo 67 del Decreto ley 14/2025."
+      },
+      {
+        "lawId": "ley-4-2021",
+        "title": "Ley 4/2021, de 16 de abril, de la Generalitat, de la función pública valenciana",
+        "type": "modifica",
+        "articles": [
+          "art-55",
+          "da-32"
+        ],
+        "date": "2026-07-03",
+        "description": "Mantiene, ya como ley, los cambios del Decreto-ley 14/2025 sobre oferta de empleo público (art. 55) y clasificación de puestos (disposición adicional 32.ª)"
       }
     ],
     "posteriorAffectations": [],

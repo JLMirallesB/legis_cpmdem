@@ -261,7 +261,8 @@
     "enactedPursuantTo": [
       {
         "title": "Ley 4/2021, de 16 de abril, de la función pública valenciana (arts. 87.2.d y 89)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "ley-4-2021"
       }
     ],
     "priorAffectations": [],

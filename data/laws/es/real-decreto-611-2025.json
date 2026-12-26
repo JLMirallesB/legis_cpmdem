@@ -197,7 +197,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
+        "description": "Aprueba la ordenación prevista en el art. 5"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

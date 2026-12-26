@@ -76,14 +76,16 @@
         "articles": [
           "art-80"
         ],
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-4-2021"
       },
       {
         "title": "Reial decret legislatiu 5/2015, de 30 d’octubre, text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic",
         "articles": [
           "art-48"
         ],
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-legislativo-5-2015"
       }
     ],
     "priorAffectations": [],

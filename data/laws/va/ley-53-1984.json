@@ -739,6 +739,16 @@
         "lawId": "ley-40-2015",
         "title": "Llei 40/2015 - Règim Jurídic del Sector Públic",
         "description": "Cita esta llei en la disposició final 9a"
+      },
+      {
+        "lawId": "real-decreto-598-1985",
+        "title": "Reial Decret 598/1985 - Desplegament de les incompatibilitats",
+        "description": "La desplega; s'aplica al personal de la Generalitat per la disposició transitòria 11a de la Llei 4/2021"
+      },
+      {
+        "lawId": "ley-4-2021",
+        "title": "Llei 4/2021 - Funció pública valenciana",
+        "description": "L'art. 103 diu qui resol la compatibilitat en la Generalitat: per al professorat no universitari, qui dirigix la conselleria d'educació"
       }
     ]
   },

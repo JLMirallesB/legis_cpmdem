@@ -352,7 +352,8 @@
       },
       {
         "title": "Ley 4/2021, de 16 de abril, de la Función Pública Valenciana",
-        "relationship": "conformidad"
+        "relationship": "conformidad",
+        "lawId": "ley-4-2021"
       }
     ],
     "priorAffectations": [],

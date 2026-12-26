@@ -1,0 +1,854 @@
+{
+  "id": "real-decreto-1050-2026",
+  "slug": "real-decreto-1050-2026",
+  "type": "real_decreto",
+  "number": "1050/2026",
+  "date": "2026-11-26",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "295",
+    "date": "2026-11-27",
+    "url": "https://www.boe.es/eli/es/rd/2026/11/26/1050",
+    "pdfUrl": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24919.pdf"
+  },
+  "title": "Real Decreto 1050/2026, de 26 de noviembre, por el que se establece la ordenación de las enseñanzas artísticas superiores y los procedimientos de garantía de su calidad",
+  "titleShort": "RD 1050/2026 - Enseñanzas artísticas superiores",
+  "category": "acceso",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigente; el acceso y la admisión (arts. 17 a 28), aplazados hasta el acceso al curso 2028-2029",
+    "effectiveDate": "2026-11-28"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "Las enseñanzas artísticas superiores constituyen un ámbito esencial de la educación superior en España, tanto por su aportación singular a la creación, transmisión y renovación del conocimiento, como por su contribución decisiva a la vida cultural y creativa y su estrecha vinculación con los sectores profesionales que conforman el ecosistema artístico. Su desarrollo histórico, su diversidad disciplinar y su vocación experimental han configurado un sistema formativo de gran riqueza, que requiere un marco normativo capaz de reconocer plenamente su especificidad y, al mismo tiempo, garantizar su adecuada integración en el conjunto del sistema educativo superior.\n\nLa ordenación de las enseñanzas artísticas en España ha seguido un largo proceso de consolidación normativa cuyo origen se remonta a la Ley Moyano de 1857, que situó por primera vez determinados estudios artísticos como enseñanzas superiores, especialmente los impartidos en los conservatorios, en un espacio formativo propio distinto al de las universidades y sin una estructura definida de niveles, acceso o reconocimiento académico. Durante más de un siglo, esto condicionó la configuración de las titulaciones y la articulación de sus efectos profesionales.\n\nA finales del siglo XX, la Ley General de Educación de 1970 y, de manera decisiva, la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, consolidaron y extendieron al conjunto de las enseñanzas artísticas un modelo estructurado por niveles, ya anticipado en el ámbito musical por Decreto 2618/1966, de 10 de septiembre, sobre Reglamentación general de los Conservatorios de Música, y reconocieron por primera vez la equivalencia académica de las enseñanzas artísticas superiores con las titulaciones universitarias. La Ley Orgánica 1/1990, de 3 de octubre, supuso así un avance fundamental en la definición de la estructura, el acceso y los efectos académicos y profesionales de estas enseñanzas, al integrar en un marco educativo común estudios que hasta entonces habían estado regulados de manera parcial o fragmentaria. Sin embargo, su desarrollo quedó incompleto y las normas posteriores, incluida la Ley Orgánica 2/2006, de 3 de mayo, de Educación, mantuvieron estas enseñanzas sin un marco propio que garantizara plenamente la movilidad nacional e internacional, la coherencia de las titulaciones y la actualización metodológica e innovadora que requieren las enseñanzas artísticas superiores.\n\nEl reconocimiento de estas carencias llevó a la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, a establecer el mandato expreso de crear una regulación específica para las enseñanzas artísticas superiores, culminado con la aprobación de la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales. Esta norma ha supuesto un hito largamente esperado al dotar a estas enseñanzas de un reconocimiento claro como parte integrante de la educación superior, con identidad académica propia y plenamente alineada con los principios del Espacio Europeo de Educación Superior. Además, ha establecido los fundamentos de un nuevo modelo, orientado a reforzar la calidad, la coherencia y la proyección social de las enseñanzas artísticas superiores, así como a consolidar su comparabilidad, reconocimiento y movilidad en los ámbitos nacional e internacional.\n\nEn este proceso de transición hacia el nuevo modelo, adquiere una relevancia esencial el Real Decreto 611/2025, de 8 de julio, por el que se establece el calendario de implantación de la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales. Esta norma ha fijado los hitos temporales y las fases sucesivas para la adaptación ordenada y progresiva del sistema de enseñanzas artísticas superiores al nuevo marco regulador. Con ello se garantiza una implementación coherente y coordinada, que dé seguridad jurídica a los procesos de planificación académica, facilite la adecuación de los planes de estudios y permita a las administraciones educativas y a los centros desarrollar, con la suficiente antelación, las transformaciones organizativas, curriculares y metodológicas que exige el modelo previsto en la Ley 1/2024, de 7 de junio. El presente real decreto se elabora, por tanto, en cumplimiento directo de dicho calendario, y constituye el instrumento normativo necesario para hacer efectiva la implantación del nuevo sistema.\n\nEl marco normativo anterior, configurado fundamentalmente por el Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, permitió en su momento un primer avance en la ordenación de estas enseñanzas. No obstante, la evolución de las prácticas artísticas, la transformación de los modelos pedagógicos, la creciente internacionalización de la educación superior, así como la experiencia acumulada por los centros y el profesorado han puesto de manifiesto la necesidad de una regulación más completa, flexible y ajustada a la realidad actual del sistema. La Ley 1/2024, de 7 de junio, ha abierto así una nueva etapa que requiere de un desarrollo reglamentario capaz de traducir sus principios en una ordenación académica clara, operativa y compartida.\n\nEl presente real decreto responde a este objetivo y se concibe como una herramienta al servicio de la comunidad educativa, de los centros y del estudiantado, para hacer efectivo el nuevo marco definido por la ley. Mediante esta norma se establecen las bases comunes para la organización general de las enseñanzas artísticas superiores, definiendo la estructura de los estudios de grado y de máster, así como los programas de doctorado específicos de las disciplinas que integran las enseñanzas artísticas superiores, que se desarrollarán mediante acuerdos de colaboración con las universidades. Asimismo, la norma regula los mecanismos de reconocimiento y movilidad del estudiantado, y establece los procedimientos de acceso y admisión a estas enseñanzas. De ese modo, el presente real decreto configura un marco común de referencia destinado a garantizar la igualdad básica del estudiantado y la cohesión del sistema en todo el territorio nacional, al tiempo que respeta la diversidad disciplinar, territorial y metodológica que caracteriza a las enseñanzas artísticas superiores. Precisamente en ese equilibrio entre coherencia y flexibilidad reside una de las claves del modelo que se establece. Gracias a este marco, los centros pueden desarrollar proyectos formativos propios, adaptados tanto a las particularidades de cada disciplina como a la evolución de los contextos artísticos, culturales y profesionales.\n\nLas enseñanzas artísticas superiores deben desarrollarse de acuerdo con su condición de enseñanzas de educación superior, plenamente integradas en el Marco Español de Cualificaciones para la Educación Superior y en el Espacio Europeo de Educación Superior. Esta integración exige que su ordenación académica, sus procedimientos de garantía de calidad, su régimen de autonomía, sus mecanismos de reconocimiento y movilidad, y su vinculación con la investigación, la innovación y la transferencia de conocimiento respondan a estándares propios de la educación superior, sin perjuicio de la especificidad artística, proyectual, técnica, profesional y cultural que caracteriza a estas enseñanzas.\n\nEn coherencia con estos principios, la norma ordena los planes de estudios oficiales de grado y de máster conforme a los criterios del Espacio Europeo de Educación Superior. Con ello se refuerza el carácter vertebrador de la práctica artística en los procesos de enseñanza y aprendizaje, al tiempo que se promueve una integración equilibrada entre la dimensión teórica y la práctica, orientada a la adquisición de competencias académicas, artísticas y profesionales. En este contexto, las enseñanzas de máster se configuran como una apuesta estratégica que permitirá dotar al sistema de mayor versatilidad y capacidad de adaptación, favoreciendo el desarrollo de itinerarios de especialización, investigación y profundización artística. Asimismo, la norma regula los planes de estudios conjuntos, las dobles titulaciones y otras fórmulas de innovación docente, con el objetivo de promover trayectorias formativas más flexibles e interdisciplinarias, capaces de dar respuesta tanto a los intereses del estudiantado como a las necesidades emergentes de los ámbitos artísticos, culturales y profesionales.\n\nAsimismo, la ordenación de las enseñanzas artísticas superiores debe permitir la evolución de las disciplinas y la aparición de nuevos perfiles formativos, especialmente en ámbitos caracterizados por una rápida transformación cultural, tecnológica, profesional y social. A tal fin, los planes de estudios, los itinerarios, dobles titulaciones, títulos propios y microcredenciales deberán configurarse como instrumentos de flexibilidad académica, actualización permanente e innovación.\n\nEn ese sentido, el real decreto impulsa de manera decidida la conexión de las enseñanzas artísticas superiores con su entorno profesional y productivo. A tal efecto, reconoce el valor formativo de las prácticas académicas externas y promueve modalidades como la formación dual, siempre desde una concepción estrictamente educativa, que preserve la naturaleza formativa de estas enseñanzas y garantice los derechos del estudiantado. Esta orientación refuerza los vínculos entre los procesos de aprendizaje y los contextos reales de creación, producción y difusión artística, favoreciendo una relación más estrecha entre los centros de enseñanzas artísticas superiores y el ecosistema cultural en el que desarrollan su actividad. De este modo, la ordenación académica que establece la norma contribuye no solo a la mejora de la calidad formativa, sino también a incrementar la capacidad de estas enseñanzas para participar activamente en el desarrollo de las industrias culturales y creativas, fortalecer la producción artística y facilitar la empleabilidad y la inserción profesional del estudiantado.\n\nAsimismo, el real decreto reconoce y refuerza la autonomía académica de los centros de enseñanzas artísticas superiores, permitiéndoles desarrollar enseñanzas propias y proyectos innovadores como complemento a la oferta oficial, y promoviendo una cultura institucional basada en la responsabilidad, la participación y la mejora permanente. Esta autonomía constituye un elemento esencial para favorecer la experimentación pedagógica, la adaptación a los cambios del contexto artístico y profesional y el desarrollo de propuestas formativas que respondan a la diversidad de disciplinas y realidades territoriales que caracterizan a estas enseñanzas.\n\nEn este contexto, la internacionalización se configura igualmente como un eje estratégico para el desarrollo del sistema de enseñanzas artísticas superiores. A tal efecto, se promueve la cooperación con instituciones de educación superior extranjeras, se favorece la movilidad del estudiantado y del profesorado y se impulsa la proyección internacional de los centros.\n\nAsimismo, el compromiso con la calidad y la mejora continua constituye uno de los pilares fundamentales de esta norma. En un contexto en el que las enseñanzas artísticas superiores están llamadas a desempeñar un papel creciente en la formación cultural, creativa y profesional de la sociedad, resulta esencial disponer de mecanismos sólidos que garanticen la excelencia académica y la confianza pública en los títulos que se imparten. A tal fin, el real decreto regula los procedimientos de verificación, seguimiento, modificación y renovación de la acreditación de los planes de estudios, de acuerdo con los estándares europeos de aseguramiento de la calidad. Estos instrumentos permiten reforzar la coherencia académica de las titulaciones, favorecer su mejora permanente y garantizar su reconocimiento social, académico y profesional. Además, se regulan los procedimientos para la acreditación oficial de los títulos, mediante los cuales las administraciones educativas competentes autorizan su implantación y se establece su validez o carácter oficial.\n\nEn conjunto, esta norma aspira a consolidar un sistema de enseñanzas artísticas superiores sólido y coherente, pero al mismo tiempo abierto al futuro. Se concibe, por tanto, como un marco común que ofrece estabilidad, seguridad jurídica y garantías, sin renunciar a la flexibilidad necesaria para acoger la evolución de las prácticas artísticas, los nuevos modelos de creación y producción cultural y las transformaciones del sistema educativo. Desde esta perspectiva, el real decreto se plantea también como una base que permita seguir incorporando mejoras y desarrollos en el futuro, acompañando la diversidad, la vitalidad y la capacidad de innovación propias de estas enseñanzas. Asimismo, se reconoce el papel central de los centros y su profesorado, así como del estudiantado, como agentes fundamentales de estas enseñanzas, contribuyendo con ello a situarlas plenamente en el lugar que les corresponde dentro del sistema educativo y cultural de nuestro país.\n\nEl presente real decreto se estructura en ocho capítulos compuestos por 72 artículos y una parte final compuesta de siete disposiciones adicionales, cinco disposiciones transitorias, una disposición derogatoria y tres disposiciones finales. Asimismo, incorpora dos anexos. El capítulo I establece las disposiciones generales, determinando el objeto y el ámbito de aplicación de la norma. El capítulo II regula la organización general de las enseñanzas artísticas superiores, incluyendo los títulos oficiales, los principios rectores de los planes de estudios, la organización por titulaciones, especialidades e itinerarios, así como diversos aspectos relativos a la estructura académica de los estudios, los créditos académicos del Sistema Europeo de Transferencia de Créditos (en adelante, créditos ECTS) y su reconocimiento y transferencia, las calificaciones, y las prácticas académicas externas. El capítulo III se dedica a los estudios de grado en enseñanzas artísticas superiores, regulando su definición y organización, las directrices generales para el diseño de los planes de estudios, la titulación, así como el régimen de acceso, la prueba específica y los procedimientos de admisión. El capítulo IV regula la organización de los estudios de máster en enseñanzas artísticas, definiendo su carácter y estructura, las directrices para el diseño de sus planes de estudios, las condiciones de acceso y admisión y la obtención del título correspondiente. El capítulo V aborda los programas de doctorado específicos de las disciplinas que integran las enseñanzas artísticas superiores, que se desarrollarán mediante acuerdos de colaboración con las universidades. El capítulo VI regula las modalidades de la oferta académica y las estrategias de innovación docente, incluyendo los programas de dobles titulaciones y las distintas modalidades de enseñanza y aprendizaje. El capítulo VII establece los mecanismos para el fomento y la promoción de la internacionalización de estas enseñanzas, haciendo hincapié en la importancia de las estrategias de internacionalización y de calidad, reconocimiento y para la cooperación, los títulos conjuntos internacionales, la movilidad y la atracción de talento. Por último, el capítulo VIII regula los procedimientos de aseguramiento de la calidad de estas enseñanzas.\n\nEl real decreto se completa con siete disposiciones adicionales que regulan, respectivamente, los efectos de los títulos obtenidos conforme a ordenaciones anteriores, los mecanismos de incorporación del estudiantado a las nuevas enseñanzas, la expedición del Suplemento Europeo al Título, así como el marco específico de las titulaciones conjuntas internacionales, incluidas las desarrolladas en el ámbito de las alianzas europeas y de los programas Erasmus Mundus, junto con los criterios aplicables a su verificación, modificación y renovación de la acreditación. Asimismo, estas disposiciones regulan el establecimiento de condiciones para la verificación de los planes de estudios de los títulos habilitantes para profesiones reguladas.\n\nA ellas se añaden cinco disposiciones transitorias relativas a la adaptación progresiva de los planes de estudios, el régimen transitorio de acceso, el desarrollo del aplicativo para la gestión de estos procedimientos y la renovación de la acreditación y el seguimiento de los títulos durante el periodo de transición.\n\nPor su parte, la disposición derogatoria única deroga expresamente la normativa anterior.\n\nPor último, se incluyen tres disposiciones finales relativas al título competencial de la norma, la habilitación para su desarrollo y su entrada en vigor.\n\nAdemás, se incluyen dos anexos que recogen el modelo de memoria para la verificación de los planes de estudios y la tipología de posibles modificaciones.\n\nEl presente real decreto se ajusta a los principios de buena regulación establecidos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones públicas, garantizando que su elaboración y su contenido respondan a los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.\n\nEn concreto, la norma resulta plenamente acorde con los principios de necesidad y eficacia, en la medida en que responde a un interés general claramente identificado: disponer del desarrollo reglamentario imprescindible para la aplicación efectiva de las previsiones de la Ley 1/2024, de 7 de junio, en lo relativo a la ordenación general de las enseñanzas artísticas superiores, los procedimientos de garantía de calidad, las modalidades de enseñanza, las estrategias de innovación docente, los criterios básicos de acceso y admisión, la regulación de los títulos propios y la internacionalización. Asimismo, esta norma permite dar cumplimiento al calendario de implantación fijado por el Real Decreto 611/2025, de 8 de julio, que establece los plazos para la aprobación de esta normativa básica necesaria para la implantación del nuevo modelo previsto en la Ley 1/2024, de 7 de junio. Por ello, el real decreto se configura como el instrumento normativo adecuado y necesario para alcanzar dichos fines, al dotar al sistema de un marco coherente y uniforme que permita su aplicación efectiva por parte de las administraciones educativas y de los centros.\n\nLa norma se ajusta igualmente al principio de proporcionalidad, dado que su contenido se limita a regular los aspectos estrictamente indispensables para alcanzar los objetivos establecidos en la Ley 1/2024, de 7 de junio, y en el Real Decreto 611/2025, de 8 de julio, sin introducir cargas administrativas innecesarias ni restricciones no justificadas de derechos. El real decreto aborda únicamente aquellos elementos cuya regulación corresponde al Estado y que resultan imprescindibles para garantizar la cohesión del sistema, no identificándose alternativas menos restrictivas que permitan alcanzar con la misma eficacia los fines perseguidos.\n\nEl principio de seguridad jurídica queda plenamente garantizado, al integrarse el real decreto de manera coherente y sistemática en el ordenamiento jurídico vigente. La norma desarrolla de forma ordenada las previsiones de la Ley 1/2024, de 7 de junio, y da cumplimiento al calendario fijado por el Real Decreto 611/2025, de 8 de julio, reforzando la claridad del marco regulador y proporcionando certeza sobre la interpretación y aplicación de los distintos elementos de la ordenación de las enseñanzas artísticas superiores. Esta coherencia normativa contribuye, además, a asegurar la uniformidad de la regulación en todo el territorio y a fortalecer la estabilidad del sistema.\n\nSe da cumplimiento al principio de transparencia, en tanto que el proceso de elaboración del real decreto ha garantizado la participación de los agentes interesados y de las potenciales personas destinatarias mediante la realización de los trámites de consulta pública previa y de audiencia e información pública. Asimismo, los objetivos perseguidos, la necesidad de la regulación propuesta y su adecuación a las previsiones legales han quedado debidamente justificados en la memoria y en la propia estructura del real decreto.\n\nPor último, en relación con el principio de eficiencia, la norma favorece un uso más racional y eficaz de los recursos públicos, al proporcionar un marco regulador claro y actualizado que reduce la incertidumbre en la gestión educativa, evita duplicidades normativas y facilita la planificación y la organización de la oferta de estas enseñanzas por parte de las administraciones educativas y de los centros.\n\nEste real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.\n\nEn el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas en el seno de la Conferencia Sectorial de Educación y ha emitido informe el Consejo Superior de Enseñanzas Artísticas.\n\nEn su virtud, a propuesta de la Ministra de Educación, Formación Profesional y Deportes, con la aprobación previa del Ministro para la Transformación Digital y de la Función Pública, de acuerdo con el Consejo de Estado, y previa deliberación del Consejo de Ministros en su reunión del día 24 de noviembre de 2026,\n\nDISPONGO:"
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-i",
+      "title": "Capítulo I. Disposiciones generales",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-1",
+          "number": "1",
+          "title": "Artículo 1. Objeto.",
+          "content": "1. El presente real decreto tiene por objeto establecer la estructura y aspectos básicos de la ordenación de las enseñanzas artísticas superiores, en consonancia con los principios generales del Espacio Europeo de Educación Superior (en adelante, EEES). Además, se regulan las modalidades de la oferta académica, la oferta de títulos propios o de otros estudios no oficiales en el ámbito de la formación permanente y se desarrollan aspectos sobre la internacionalización de estas enseñanzas.\n\n2. Asimismo, se establece el marco regulador básico de la prueba específica para el acceso a los estudios de grado en enseñanzas artísticas superiores, así como otras pruebas relacionadas con el acceso, y se regulan los aspectos básicos de los procedimientos de admisión.\n\n3. Además, se establecen las directrices, condiciones y los procedimientos de aseguramiento de la calidad de los planes de estudios de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y de Máster en Enseñanzas Artísticas. Estos procedimientos comprenden la verificación de planes de estudios de grado y máster, el proceso para su modificación, así como la evaluación para su seguimiento y la renovación de la acreditación obtenida. Asimismo, se regula el procedimiento para autorizar la implantación y para otorgar la validez o el carácter oficial de los planes de estudios y títulos, determinando así su condición de títulos acreditados y el procedimiento de extinción de títulos."
+        },
+        {
+          "type": "articulo",
+          "id": "art-2",
+          "number": "2",
+          "title": "Artículo 2. Ámbito de aplicación.",
+          "content": "Este real decreto se aplica a los estudios de grado en enseñanzas artísticas superiores, a los estudios de máster en enseñanzas artísticas, así como a las enseñanzas artísticas propias o de formación permanente."
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-ii",
+      "title": "Capítulo II. Organización general de las enseñanzas artísticas superiores",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-3",
+          "number": "3",
+          "title": "Artículo 3. Títulos oficiales de enseñanzas artísticas superiores.",
+          "content": "1. Las enseñanzas artísticas superiores conducentes a la obtención de títulos de carácter oficial y validez en todo el territorio nacional forman parte de la educación superior y se estructuran en dos ciclos: grado en enseñanzas artísticas superiores y máster en enseñanzas artísticas, de acuerdo con lo establecido en el artículo 5.1 de la Ley 1/2024, de 7 de junio, por la que se regulan las enseñanzas artísticas superiores y se establece la organización y equivalencias de las enseñanzas artísticas profesionales.\n\n2. Los estudios de doctorado específicos de las disciplinas de las enseñanzas artísticas superiores se cursarán de acuerdo con lo establecido en el artículo 13 de la Ley 1/2024, de 7 de junio.\n\n3. Los títulos oficiales de enseñanzas artísticas superiores deberán inscribirse en el Registro Estatal de Enseñanzas Artísticas Superiores (en adelante, REEAS), de acuerdo con lo dispuesto en la disposición adicional segunda de la Ley 1/2024, de 7 de junio.\n\n4. Los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y Máster en Enseñanzas Artísticas se integran, respectivamente, en el nivel 2 y nivel 3 del Marco Español de Cualificaciones para la Educación Superior (en adelante, MECES) y con los niveles 6 y 7 del Marco Europeo de Cualificaciones (en adelante, EQF, por sus siglas en inglés), respectivamente. Por tanto, siempre que la normativa aplicable exija estar en posesión del título universitario de Grado o Máster Universitario, se entenderá cumplido dicho requisito por quienes estén en posesión de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores o Máster en Enseñanzas Artísticas, respectivamente.\n\n5. El Marco Español de Cualificaciones para el Aprendizaje Permanente (MECU), establecido por el Real Decreto 272/2022, de 12 de abril, por el que se establece el Marco Español de Cualificaciones para el Aprendizaje Permanente, ubica los estudios de grado en enseñanzas artísticas superiores y de máster en enseñanzas artísticas en los niveles 6 y 7, respectivamente, que son los niveles superiores del sistema nacional de cualificaciones, para favorecer la claridad, comparabilidad y movilidad de los títulos.\n\n6. Los títulos oficiales de enseñanzas artísticas superiores serán expedidos por las administraciones educativas competentes, a propuesta de los centros, en las condiciones previstas por las normas básicas y específicas que al efecto se dicten.\n\n7. La superación de los estudios de grado en enseñanzas artísticas superiores dará derecho a la obtención del título oficial de Grado en Enseñanzas Artísticas Superiores en la disciplina y, en su caso, la especialidad correspondiente. Asimismo, en el título se incorporará, si lo hubiera, el itinerario cursado en cada especialidad.\n\n8. La superación de las enseñanzas artísticas de máster conferirá el derecho a la obtención del título oficial de Máster en Enseñanzas Artísticas en la especialidad correspondiente. Asimismo, en el título se incorporará, si lo hubiera, el itinerario cursado en cada especialidad.\n\n9. Con el fin de promover la más amplia movilidad nacional e internacional de quienes estén en posesión de uno de estos títulos, se expedirá junto a los mismos, previa solicitud de la persona interesada, el Suplemento Europeo al Título, de conformidad con lo establecido en la disposición adicional tercera."
+        },
+        {
+          "type": "articulo",
+          "id": "art-4",
+          "number": "4",
+          "title": "Artículo 4. Principios rectores de los planes de estudios.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-5",
+          "number": "5",
+          "title": "Artículo 5. Estructura de las enseñanzas artísticas superiores.",
+          "content": "1. De acuerdo con el artículo 6 de la Ley 1/2024, de 7 de junio, las enseñanzas artísticas superiores se organizan en:\n\na) Enseñanzas Artísticas Superiores de Música.\n\nb) Enseñanzas Artísticas Superiores de Danza.\n\nc) Enseñanzas Artísticas Superiores de Arte Dramático.\n\nd) Enseñanzas Artísticas Superiores de Conservación y Restauración de Bienes Culturales.\n\ne) Enseñanzas Artísticas Superiores de Artes Plásticas.\n\nf) Enseñanzas Artísticas Superiores de Diseño.\n\ng) Enseñanzas Artísticas Superiores de Artes Audiovisuales, del Videojuego, de la Animación y de la Cinematografía.\n\nh) Enseñanzas Artísticas Superiores de Escritura Creativa.\n\ni) Enseñanzas Artísticas Superiores de Artes Circenses.\n\n2. Asimismo, el Gobierno, previa consulta a las comunidades autónomas, podrá incorporar dentro de las enseñanzas artísticas otras disciplinas cuando el alcance, contenido y características de estas así lo aconsejen, dando respuesta a las necesidades emergentes del sector artístico.\n\n3. Estas enseñanzas se organizan en titulaciones que podrán incluir sus respectivas especialidades, abarcando tanto las tradicionales como las emergentes, en función de las particularidades de cada ámbito artístico. Se entiende por especialidad un programa académico estructurado mediante materias que proporciona al estudiantado una formación específica dentro de una determinada disciplina. Además, debe ser coherente con un perfil profesional determinado y diferenciar en su estructura de manera clara los contenidos, competencias y resultados de aprendizaje.\n\nLa organización de dichas especialidades se realizará, siempre que sea posible, teniendo en cuenta su coherencia con la organización de las enseñanzas profesionales, según lo dispuesto en los artículos 13.3 y 29.3.\n\n4. A su vez, dentro de cada especialidad podrá contemplarse el establecimiento de itinerarios específicos, entendidos como una profundización en determinados ámbitos del conjunto de conocimientos, competencias y habilidades del plan de estudios. Estos itinerarios deberán mantener la coherencia con la especialidad y el título en que se integran y permitirán una formación concreta y homogénea orientada al desarrollo de competencias diferenciadas, adaptadas a la evolución de los perfiles profesionales y a las nuevas demandas formativas dentro de cada disciplina artística. En todo caso, no podrá haber itinerarios que, por su denominación, conduzcan a confusión en cuanto a denominación, competencias o contenidos de las especialidades."
+        },
+        {
+          "type": "articulo",
+          "id": "art-6",
+          "number": "6",
+          "title": "Artículo 6. Contabilización del trabajo académico en créditos ECTS.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-7",
+          "number": "7",
+          "title": "Artículo 7. Planes de estudios de los títulos oficiales de enseñanzas artísticas superiores.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-8",
+          "number": "8",
+          "title": "Artículo 8. Planes de estudios conjuntos.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-9",
+          "number": "9",
+          "title": "Artículo 9. Sistema de calificaciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-10",
+          "number": "10",
+          "title": "Artículo 10. Reconocimiento y transferencias de créditos académicos entre las enseñanzas artísticas superiores.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-11",
+          "number": "11",
+          "title": "Artículo 11. Reconocimiento entre las enseñanzas artísticas superiores y el resto de enseñanzas de la educación superior.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-12",
+          "number": "12",
+          "title": "Artículo 12. Prácticas académicas externas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iii",
+      "title": "Capítulo III. Estudios de grado en enseñanzas artísticas superiores",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "cap-iii-sec-1",
+          "title": "Sección 1.ª Organización de los estudios de grado en enseñanzas artísticas superiores",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-13",
+              "number": "13",
+              "title": "Artículo 13. Definición y organización de los estudios de grado en enseñanzas artísticas superiores.",
+              "content": "1. Los estudios de grado en enseñanzas artísticas superiores tienen como finalidad proporcionar al estudiantado una formación básica y general en una o varias disciplinas, mediante la adquisición de competencias, conocimientos y habilidades o destrezas propias de la disciplina correspondiente u otras disciplinas implicadas, así como una formación especializada orientada a la preparación para el ejercicio de actividades de carácter profesional, garantizando su formación integral como ciudadanas y ciudadanos.\n\n2. El Gobierno, previa consulta a las comunidades autónomas y oído el Consejo Superior de Enseñanzas Artísticas, establecerá los títulos oficiales de Grado en Enseñanzas Artísticas Superiores, según lo dispuesto en el artículo 8.1 de la Ley 1/2024, de 7 de junio.\n\n3. Los estudios de grado podrán organizarse por especialidades en cada título, según lo establecido en la normativa que defina el contenido básico al que deberán adecuarse los planes de estudios conducentes a la obtención de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores, de conformidad con el artículo 8.1 de la Ley 1/2024, de 7 de junio. La incorporación de nuevas especialidades se realizará, siempre que sea posible, respetando la coherencia con la organización de las enseñanzas artísticas profesionales. A tal efecto, la definición de estas especialidades en los títulos de Grado podrá tener en cuenta, siempre que se considere conveniente, la organización de la oferta formativa de las enseñanzas artísticas profesionales.\n\n4. Dentro de las especialidades de los estudios de grado en enseñanzas artísticas superiores podrán establecerse itinerarios específicos.\n\n5. Las agencias de la calidad y las administraciones educativas, en el ámbito de sus respectivas competencias, garantizarán la coherencia académica entre la denominación del título oficial de Grado en Enseñanzas Artísticas Superiores y los objetivos formativos, así como la estructura y los contenidos esenciales del plan de estudios, de conformidad con los contenidos y directrices fijados por el Gobierno. Asimismo, velarán por que dicha denominación del título no genere confusión respecto del nivel del MECES en que se ubica, ni sobre los objetivos formativos que lo definen, sus efectos académicos ni, en su caso, profesionales."
+            },
+            {
+              "type": "articulo",
+              "id": "art-14",
+              "number": "14",
+              "title": "Artículo 14. Contenido básico para el diseño de los planes de estudios de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores.",
+              "content": "1. De conformidad con el artículo 8.1 de la Ley 1/2024, de 7 de junio, el Gobierno, de acuerdo con las directrices establecidas en este real decreto y previa consulta a las comunidades autónomas y oído el Consejo Superior de Enseñanzas Artísticas, definirá el contenido básico al que deberán adecuarse los planes de estudios conducentes a la obtención de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores en las correspondientes disciplinas.\n\n2. Corresponde a los centros de enseñanzas artísticas superiores la concreción de los planes de estudios que aspiren a impartir. Antes de su implantación efectiva, cada uno de estos planes de estudios deberá superar el proceso de verificación previsto en el capítulo VIII.\n\n3. Las administraciones educativas competentes podrán acordar con los centros de su ámbito territorial la adopción de planes de estudios comunes, que deberán someterse una única vez al proceso de verificación establecido en el capítulo VIII."
+            },
+            {
+              "type": "articulo",
+              "id": "art-15",
+              "number": "15",
+              "title": "Artículo 15. Directrices generales de los planes de estudios de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-16",
+              "number": "16",
+              "title": "Artículo 16. Titulación.",
+              "content": "1. La superación de los créditos que configuran los planes de estudios a los que se refiere este capítulo dará derecho a la obtención del título de Graduada o Graduado en Enseñanzas Artísticas Superiores.\n\n2. En todo caso, la obtención de dicho título oficial estará condicionada a la superación de los créditos establecidos en el plan de estudios correspondiente, conforme a la normativa vigente en materia educativa y a los requisitos formales de expedición.\n\n3. El título será expedido por la administración educativa competente, a propuesta de los centros, una vez evaluados y superados los créditos necesarios establecidos en el plan de estudios del título correspondiente.\n\n4. El título conferido llevará la denominación según se establezca conforme a lo dispuesto en el artículo 13.2, en la especialidad correspondiente, e incorporará, en su caso, el itinerario específico. Esta denominación será registrada en el REEAS.\n\n5. Los títulos oficiales de Grado en Enseñanzas Artísticas Superiores se integran en el nivel del MECES 2 conforme a la normativa vigente, y son equivalentes a los títulos universitarios de Grado. Siempre que la normativa aplicable exija estar en posesión del título universitario de Grado, se entenderá que cumple este requisito quien esté en posesión de cualquiera de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores."
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-iii-sec-2",
+          "title": "Sección 2.ª Acceso y admisión a los estudios de grado en enseñanzas artísticas superiores",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-17",
+              "number": "17",
+              "title": "Artículo 17. Principios generales del acceso y la admisión en los estudios de grado en enseñanzas artísticas superiores.",
+              "content": "1. El acceso y la admisión a los estudios de grado en enseñanzas artísticas superiores se llevará a cabo respetando los principios de transparencia, igualdad de trato, no discriminación, mérito y capacidad. Las administraciones educativas determinarán las medidas necesarias para procurar que todos los procedimientos de acceso y admisión aseguren la igualdad de oportunidades, la no discriminación y la accesibilidad universal.\n\n2. Las administraciones educativas y los centros de enseñanzas artísticas dispondrán de sistemas de información, acogida y orientación para el estudiantado de nuevo ingreso, a fin de facilitar su incorporación a las enseñanzas artísticas superiores correspondientes. Dichos sistemas y procedimientos deberán incluir, en el caso de estudiantes con necesidades educativas especiales derivadas de discapacidad, los servicios de apoyo y asesoramiento adecuados, que valorarán la necesidad de posibles adaptaciones. Además, se podrán adoptar medidas en materia de orientación educativa, psicopedagógica y profesional del estudiantado.\n\n3. Asimismo, corresponde a las administraciones educativas competentes facilitar el acceso a estas enseñanzas al estudiantado de las zonas rurales o distantes geográficamente de los centros de enseñanza.\n\n4. Las administraciones educativas y los centros docentes garantizarán que la información sobre los procedimientos de admisión sea transparente y accesible para todo el estudiantado.\n\n5. Las administraciones educativas, a través de sus órganos de cooperación y participación, podrán establecer procedimientos para coordinar la implementación de lo previsto en este real decreto.\n\n[Nota de Legis CPMDEM: la sección segunda de este capítulo (arts. 17 a 28) no se aplica todavía: entra en vigor en el curso 2027-2028, para el acceso al curso 2028-2029 (disposición final 3.ª). Hasta entonces rige la prueba del art. 5 de los Reales Decretos 631/2010 (Música) y 632/2010 (Danza).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-18",
+              "number": "18",
+              "title": "Artículo 18. Requisitos de acceso a los estudios de grado en enseñanzas artísticas superiores.",
+              "content": "Podrán acceder a los estudios de Grado en enseñanzas artísticas superiores quienes, habiendo superado la prueba específica de acceso a la correspondiente disciplina artística prevista en el artículo 7.1.b) de la Ley 1/2024, de 7 de junio, y regulada en el presente real decreto, acrediten el cumplimiento del requisito académico previsto en el artículo 7.1.a) de dicha ley mediante alguno de los siguientes supuestos:\n\na) Estar en posesión del título de Bachiller del Sistema Educativo Español o de otro declarado equivalente en la normativa vigente.\n\nb) Estar en posesión de un título de Grado en Enseñanzas Artísticas Superiores o de Máster en Enseñanzas Artísticas u otro declarado equivalente en la normativa vigente. Se considerarán en todo caso equivalentes a efectos de acceso a estas enseñanzas los Títulos Superiores de enseñanzas artísticas superiores establecidos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, así como quienes posean los títulos obtenidos tras cursar los estudios superiores de enseñanzas artísticas establecidos en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.\n\nc) Estar en posesión de un título universitario oficial de Grado, Máster o título equivalente en la normativa vigente. Se considerarán en todo caso equivalentes a efectos de acceso a estas enseñanzas los títulos de Diplomado universitario, Arquitecto Técnico, Ingeniero Técnico, Licenciado, Arquitecto, Ingeniero, correspondientes a la anterior ordenación de las enseñanzas universitarias.\n\nd) Estar en posesión de los títulos oficiales de Técnico Superior del Sistema Educativo Español, o de títulos, diplomas o estudios declarados equivalentes en la normativa vigente.\n\ne) Estar en posesión de un título homologado a cualquiera de los anteriores.\n\nf) Estar en posesión de cualquiera de los siguientes, que no requerirán de homologación:\n\n1.º El título del Bachillerato Europeo.\n\n2.º El Diploma del Bachillerato Internacional, expedido por la Organización del Bachillerato Internacional, con sede en Ginebra (Suiza).\n\n3.º Cualquier título procedente de sistemas educativos de Estados miembros de la Unión Europea o los de otros Estados con los que se hayan suscrito acuerdos internacionales aplicables en materia de acceso a la universidad o a las enseñanzas artísticas superiores, en régimen de reciprocidad, siempre que cumpla los requisitos académicos exigidos en sus sistemas educativos para acceder a sus universidades.\n\n4.º Cualquier cualificación conferida por un Estado parte del convenio sobre reconocimiento de cualificaciones relativas a la educación superior en la Región Europea, hecho en Lisboa el 11 de abril de 1997, siempre que la cualificación dé acceso, en dicho Estado parte, a la educación superior, aplicándose lo dispuesto en el citado convenio. Lo anterior se exceptuará en caso de que exista una diferencia sustancial entre los requisitos generales de acceso en el Estado donde se obtuvo la cualificación y los requisitos generales de acceso en España, en cuyo caso podrá requerirse la homologación.\n\ng) Haber superado la prueba de acceso a la universidad para mayores de veinticinco años establecida en el artículo 28 del Real Decreto 534/2024, de 11 de junio, por el que se regulan los requisitos de acceso a las enseñanzas universitarias oficiales de Grado, las características básicas de la prueba de acceso y la normativa básica de los procedimientos de admisión.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-19",
+              "number": "19",
+              "title": "Artículo 19. Finalidad y participación en la prueba específica de acceso.",
+              "content": "1. La prueba específica de acceso a las enseñanzas artísticas superiores tiene como finalidad evaluar, en cada disciplina, con carácter objetivo, los conocimientos, capacidades, habilidades y aptitudes necesarios para cursar con aprovechamiento las enseñanzas correspondientes, así como la capacidad del estudiantado para seguir con éxito los estudios artísticos superiores en la disciplina elegida.\n\n2. Podrán participar en la prueba de acceso quienes cumplan o estén en condiciones de cumplir los requisitos de acceso establecidos en el artículo 18. En todo caso, para acceder a las enseñanzas deberán acreditar el cumplimiento de dichos requisitos.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20",
+              "number": "20",
+              "title": "Artículo 20. Estructura de la prueba específica de acceso.",
+              "content": "La prueba específica de acceso constará de dos partes:\n\na) Parte uno: será común a todas las especialidades e itinerarios de cada disciplina. Las Administraciones educativas podrán organizar esta prueba en uno o varios ejercicios. En el caso de que el acceso se organice por especialidades, podrán contemplarse las particularidades propias de cada una de ellas. Esta parte podrá ser de carácter teórico o teórico-práctico.\n\nb) Parte dos: consistirá en uno o varios ejercicios centrados en la práctica de la disciplina, de carácter general o relacionado con la especialidad o itinerario de acceso, según corresponda.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-21",
+              "number": "21",
+              "title": "Artículo 21. Características básicas de la prueba específica de acceso.",
+              "content": "1. Las partes de la prueba tendrán un diseño basado en competencias, tomando como referencia los criterios de evaluación de los currículos de las materias de cada disciplina.\n\n2. Las partes de la prueba requerirán de la persona aspirante creatividad y capacidad de pensamiento crítico, reflexión y madurez en la resolución de las tareas propuestas. El diseño de los ejercicios deberá garantizar la aplicación de los criterios objetivos de corrección y calificación previamente aprobados.\n\n3. En cada parte de la prueba se incluirá información sobre los criterios de corrección y calificación previamente establecidos.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22",
+              "number": "22",
+              "title": "Artículo 22. Calificación de la prueba específica de acceso.",
+              "content": "1. Cada parte de la prueba se calificará de 0 a 10 puntos, con dos cifras decimales, obteniéndose mediante la media ponderada de los ejercicios que la compongan. En el caso de no presentarse a la prueba o a alguna de sus partes, la calificación correspondiente será de 0 puntos.\n\n2. La calificación final de la prueba específica será la media ponderada de las dos partes, con los porcentajes fijados por las administraciones educativas: la parte uno entre un 30 y 40 por ciento y la parte dos entre un 60 y 70 por ciento. Esta calificación se expresará en una escala de 0 a 10 puntos con dos cifras decimales, redondeada a la centésima más próxima y, en caso de equidistancia, a la superior. Para ser considerada válida en el acceso a los estudios de grado en enseñanzas artísticas superiores, esta calificación deberá ser igual o superior a 5 puntos.\n\n3. Asimismo, la calificación de la prueba podrá ponderarse con la nota media del expediente de las enseñanzas artísticas profesionales cursadas por el estudiantado que opte a ello y esté en posesión del título profesional correspondiente o del Título de Técnico Superior, constituyendo como máximo el 50 por ciento de la nota de la prueba. Corresponde a las administraciones educativas la concreción de ese tanto por ciento.\n\n4. En los casos de exención parcial de algunas de las partes de la prueba específica, la calificación de la prueba de acceso será la obtenida en el ejercicio realizado. Asimismo, en los supuestos de exención total de la prueba específica, según lo indicado en el artículo 24, la calificación de la prueba se corresponderá con la nota media del expediente académico del título que da derecho a esta exención.\n\n5. La calificación obtenida en la prueba específica de acceso tendrá validez para el curso académico al que se pretende acceder.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-23",
+              "number": "23",
+              "title": "Artículo 23. Convocatoria y desarrollo de la prueba.",
+              "content": "1. Corresponde a las administraciones educativas, en su ámbito competencial, la convocatoria, organización, desarrollo y evaluación de la prueba específica de acceso a estos estudios. Estas convocarán, al menos, una vez al año la prueba específica de acceso a las enseñanzas artísticas superiores.\n\n2. Asimismo, las administraciones educativas competentes establecerán convocatorias tanto de las pruebas específicas de acceso para cada disciplina como de las pruebas previstas para los supuestos extraordinarios de acceso sin cumplimiento de los requisitos académicos recogidos en el artículo 26 del presente real decreto, así como de las pruebas específicas para personas procedentes de sistemas educativos extranjeros previstas en el artículo 25.\n\n3. Los centros concretarán y aplicarán la prueba en atención a las especificidades de cada disciplina, aplicando el presente marco regulador y la normativa autonómica de regulación en esta materia, así como lo dispuesto en la correspondiente convocatoria.\n\n4. La superación de dicha prueba específica permitirá el acceso a cualquiera de los centros del Estado en los que se impartan estas enseñanzas, sin perjuicio de la disponibilidad de plazas.\n\n5. Las administraciones educativas adoptarán las medidas necesarias para adaptar la prueba de acceso a aquellas personas que lo soliciten y acrediten documentalmente la necesidad de dicha adaptación.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-24",
+              "number": "24",
+              "title": "Artículo 24. Exenciones de realización de la prueba específica de acceso.",
+              "content": "1. En las enseñanzas de Música y Danza no se contemplará exención alguna de la prueba específica de acceso.\n\n2. En las disciplinas de Artes Plásticas, Diseño y Conservación y Restauración de Bienes Culturales estarán exentos totalmente de la realización de la prueba específica de acceso quienes estén en posesión del título de Técnico Superior en Artes Plásticas y Diseño.\n\n3. En el supuesto de que se establezcan nuevas enseñanzas profesionales relacionadas con otras disciplinas artísticas, quienes obtengan los correspondientes títulos de Técnico Superior podrán quedar totalmente exentos de la realización de la prueba específica cuando así lo determine la normativa que las regule.\n\n4. Con excepción de las enseñanzas de Música y Danza, podrán quedar exentos de la parte uno de la prueba específica de acceso quienes hayan superado la prueba de acceso a la universidad a la que se refiere el artículo 38 de la Ley Orgánica 2/2006, de 3 de mayo, así como los que estén en posesión de los requisitos establecidos en el artículo 18, apartados b, c, d, e, f y g, con la excepción de los que solo hayan obtenido la homologación al título de Bachiller del Sistema Educativo Español. Esta excepción se concretará en los reales decretos que regulen los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y que definan el contenido básico de sus planes de estudios.\n\n5. Asimismo, y con excepción de las enseñanzas de Música y Danza, podrán quedar exentos de la parte dos de la prueba específica quienes estén en posesión de determinadas titulaciones, en los términos que se establezca en los reales decretos que regulan los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y definan el contenido básico de sus planes de estudios. Las administraciones educativas podrán ampliar los títulos considerados afines definiéndolos para cada plan de estudios y a través de los sistemas internos de garantía de calidad de los centros.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-25",
+              "number": "25",
+              "title": "Artículo 25. Prueba específica de acceso para estudiantes procedentes de sistemas educativos extranjeros.",
+              "content": "1. Con el fin de facilitar el acceso al estudiantado procedente de sistemas educativos extranjeros las administraciones educativas podrán organizar la realización de una o varias pruebas específicas dirigidas a este colectivo.\n\n2. Las fechas de celebración de dichas pruebas se determinarán teniendo en cuenta las circunstancias específicas de estas personas, así como los plazos establecidos para los procedimientos de admisión temprana en los centros superiores de enseñanzas artísticas previstos en el artículo 27, aun cuando no hayan finalizado los estudios conducentes a alguno de los títulos, diplomas o estudios recogidos en el artículo 18.\n\n3. Las administraciones educativas podrán prever la realización de estas pruebas en el idioma que mejor se adecúe a las necesidades de las personas aspirantes, siempre que ello sea pertinente y posible.\n\n4. Una vez superadas estas pruebas, en su caso, tendrá que acreditarse el cumplimiento de los requisitos correspondientes previstos para este colectivo en el artículo 18.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-26",
+              "number": "26",
+              "title": "Artículo 26. Otras vías de acceso.",
+              "content": "1. De conformidad con lo dispuesto en el artículo 7.3 de la Ley 1/2024, de 7 de junio, el acceso extraordinario a los estudios de grado en enseñanzas artísticas superiores por razones de precocidad o de acreditación de competencia extraordinaria tendrá carácter excepcional y solo será aplicable a aquellas enseñanzas y disciplinas en las que, por su naturaleza y objetivos formativos, resulte procedente su previsión.\n\n2. La determinación de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores a los que podrá aplicarse esta vía de acceso, así como la concreción de los supuestos, requisitos y condiciones para su ejercicio, se establecerán en los reales decretos por los que se regulen dichos títulos y se determine el contenido básico de sus planes de estudios, previa consulta a las comunidades autónomas y al Consejo Superior de Enseñanzas Artísticas y de conformidad con lo previsto en el artículo 8 de la Ley 1/2024, de 7 de junio.\n\n3. En todo caso, las personas que accedan por esta vía deberán superar tanto la prueba específica de acceso correspondiente como una prueba que acredite que la persona aspirante ha alcanzado el desarrollo de las competencias clave previsto al finalizar el bachillerato, conforme a lo previsto en el artículo 7.3 de la Ley 1/2024, de 7 de junio.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª) y, además, hasta que entren en vigor los reales decretos de los nuevos títulos de grado (disposición transitoria 2.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-27",
+              "number": "27",
+              "title": "Artículo 27. Procedimientos generales de admisión.",
+              "content": "1. Las administraciones educativas y los centros de enseñanzas artísticas superiores harán públicos los procedimientos de admisión a las distintas disciplinas de los estudios de grado en enseñanzas artísticas superiores, así como su contenido, reglas de funcionamiento y las fechas de realización de estos, los criterios de valoración y su ponderación y baremos, y las reglas para establecer el orden de prelación en la adjudicación de plazas que vayan a aplicar.\n\n2. Dichos procedimientos deberán respetar los principios de transparencia, igualdad de trato, no discriminación, mérito y capacidad, y en ellos se tendrá en consideración la trayectoria académica y artística previa de quienes concurran. Asimismo, entre los criterios de valoración en los procedimientos de admisión a los estudios conducentes al título oficial de Grado en Enseñanzas Artísticas Superiores deberá figurar la calificación obtenida en la prueba específica de acceso a la disciplina o, en su caso, en la prueba de acceso a la Universidad, así como, cuando proceda, la nota media correspondiente al expediente del título de enseñanzas artísticas profesionales.\n\n3. Las administraciones educativas podrán establecer mecanismos de coordinación entre centros superiores de enseñanzas artísticas a efectos de la admisión en los mismos.\n\n4. Con objeto de facilitar la incorporación de estudiantado procedente de sistemas educativos extranjeros, las administraciones educativas podrán establecer procedimientos de admisión temprana para quienes, no habiendo finalizado los estudios conducentes a alguno de los títulos, diplomas o estudios recogidos en el artículo 18, hubieran obtenido una calificación igual o superior a 5 en la prueba específica para este estudiantado regulada en el artículo 25.\n\n5. Las administraciones educativas podrán establecer cupos de reserva de plazas, así como establecer diferentes criterios de prelación, en función de las vías de acceso y admisión a los estudios de grado en enseñanzas artísticas superiores, siempre que se respeten las reservas de plaza previstas en este real decreto.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-28",
+              "number": "28",
+              "title": "Artículo 28. Reserva de plazas.",
+              "content": "1. Del total de plazas que, para cada título y centro, oferten las administraciones educativas, deberá reservarse, como mínimo, los porcentajes siguientes, siempre y cuando las personas aspirantes reúnan los requisitos establecidos en el artículo 18:\n\na) Un mínimo del cinco por ciento de las plazas ofertadas en los estudios de grado en enseñanzas artísticas superiores para quienes acrediten un grado de discapacidad igual o superior al 33 por ciento.\n\nb) Un mínimo del tres por ciento de las plazas ofertadas para quienes acrediten la condición de deportista de alto nivel o de alto rendimiento y reúnan los requisitos académicos correspondientes.\n\nEn cualquier caso, las administraciones educativas podrán establecer cupos adicionales para colectivos específicos, de conformidad con sus propios criterios y necesidades, y en el marco de la normativa vigente.\n\n2. Quienes reúnan los requisitos para solicitar la admisión por más de uno de los cupos de reserva podrán concurrir por todos ellos.\n\n3. La ordenación y adjudicación de las plazas dentro de cada cupo se realizará atendiendo a los criterios de valoración establecidos a tal efecto.\n\n4. Las plazas objeto de reserva que queden sin cubrir de acuerdo con lo dispuesto en los apartados anteriores se incorporarán al cupo general siempre que sea posible y, en cualquier caso, al cupo específico de cada especialidad e itinerario. Asimismo, serán ofertadas por las administraciones educativas en cada convocatoria de admisión.\n\n[Nota de Legis CPMDEM: no se aplica hasta el acceso al curso 2028-2029 (disposición final 3.ª).]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iv",
+      "title": "Capítulo IV. Organización de los estudios de máster en enseñanzas artísticas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-29",
+          "number": "29",
+          "title": "Artículo 29. Definición y organización de las enseñanzas de máster.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-30",
+          "number": "30",
+          "title": "Artículo 30. Directrices generales para el diseño de los planes de estudios de los títulos oficiales de Máster en Enseñanzas Artísticas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-31",
+          "number": "31",
+          "title": "Artículo 31. Títulos oficiales de Máster en Enseñanzas Artísticas habilitantes para el ejercicio de una actividad profesional regulada.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-32",
+          "number": "32",
+          "title": "Artículo 32. Acceso y admisión.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-33",
+          "number": "33",
+          "title": "Artículo 33. Titulación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-34",
+          "number": "34",
+          "title": "Artículo 34. Reserva de plazas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-v",
+      "title": "Capítulo V. Programas de doctorado",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-35",
+          "number": "35",
+          "title": "Artículo 35. Programas de doctorado.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-vi",
+      "title": "Capítulo VI. Modalidades de la oferta académica",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "cap-vi-sec-1",
+          "title": "Sección 1.ª Estrategias de innovación docente",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-36",
+              "number": "36",
+              "title": "Artículo 36. Finalidad de las estrategias de innovación docente.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-37",
+              "number": "37",
+              "title": "Artículo 37. Programas académicos de dobles titulaciones.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-38",
+              "number": "38",
+              "title": "Artículo 38. Programas académicos de dobles titulaciones en el ámbito internacional.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-vi-sec-2",
+          "title": "Sección 2.ª Modalidades de enseñanza aprendizaje",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-39",
+              "number": "39",
+              "title": "Artículo 39. Modalidades de enseñanza y aprendizaje presencial, semipresencial o híbrido y virtual o no presencial.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-40",
+              "number": "40",
+              "title": "Artículo 40. Modalidad de enseñanza aprendizaje dual.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-vi-sec-3",
+          "title": "Sección 3.ª Títulos propios",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-41",
+              "number": "41",
+              "title": "Artículo 41. Enseñanzas propias no conducentes a titulación oficial.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-vii",
+      "title": "Capítulo VII. Internacionalización",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-42",
+          "number": "42",
+          "title": "Artículo 42. Fomento de la internacionalización en las enseñanzas artísticas superiores.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-43",
+          "number": "43",
+          "title": "Artículo 43. Estrategia de internacionalización de las enseñanzas artísticas superiores.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-44",
+          "number": "44",
+          "title": "Artículo 44. Estrategias para la calidad, el reconocimiento y la cooperación europea en Educación Superior.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-45",
+          "number": "45",
+          "title": "Artículo 45. Títulos conjuntos con instituciones de educación superior extranjeras.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-46",
+          "number": "46",
+          "title": "Artículo 46. Movilidad internacional de la comunidad educativa.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-47",
+          "number": "47",
+          "title": "Artículo 47. Atracción de talento.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-viii",
+      "title": "Capítulo VIII. Procedimientos de aseguramiento de la calidad de las enseñanzas artísticas superiores",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-1",
+          "title": "Sección 1.ª Disposiciones generales",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-48",
+              "number": "48",
+              "title": "Artículo 48. Garantía de la calidad de las enseñanzas artísticas superiores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-49",
+              "number": "49",
+              "title": "Artículo 49. Aplicativo informático para la tramitación de procedimientos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-2",
+          "title": "Sección 2.ª Procedimiento para la verificación de los planes de estudios de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y de Máster en Enseñanzas Artísticas",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-50",
+              "number": "50",
+              "title": "Artículo 50. Tramitación previa.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-51",
+              "number": "51",
+              "title": "Artículo 51. Informe previo de la administración educativa.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-52",
+              "number": "52",
+              "title": "Artículo 52. Inicio y duración del procedimiento.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-53",
+              "number": "53",
+              "title": "Artículo 53. Revisión administrativa.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-54",
+              "number": "54",
+              "title": "Artículo 54. Informe de la agencia de calidad.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-55",
+              "number": "55",
+              "title": "Artículo 55. Informe del Consejo Superior de Enseñanzas Artísticas.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-56",
+              "number": "56",
+              "title": "Artículo 56. Resolución del procedimiento de verificación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-57",
+              "number": "57",
+              "title": "Artículo 57. Régimen de recursos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-3",
+          "title": "Sección 3.ª Procedimientos de acreditación de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y de Máster en Enseñanzas Artísticas",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-58",
+              "number": "58",
+              "title": "Artículo 58. Autorización de implantación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-59",
+              "number": "59",
+              "title": "Artículo 59. Validez oficial de los títulos de Grado en Enseñanzas Artísticas Superiores y publicación en el diario oficial.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-60",
+              "number": "60",
+              "title": "Artículo 60. Carácter oficial de los títulos de Máster en Enseñanzas Artísticas y publicación en el «Boletín Oficial del Estado».",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-61",
+              "number": "61",
+              "title": "Artículo 61. Inscripción en el Registro Estatal de Enseñanzas Artísticas Superiores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-62",
+              "number": "62",
+              "title": "Artículo 62. Inicio de la docencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-4",
+          "title": "Sección 4.ª Procedimiento de modificación de planes de estudios",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-63",
+              "number": "63",
+              "title": "Artículo 63. Definición y tramitación de las modificaciones según su tipología.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-64",
+              "number": "64",
+              "title": "Artículo 64. Adaptación de la memoria de verificación del plan de estudios y traslado al Registro Estatal de Enseñanzas Artísticas Superiores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-65",
+              "number": "65",
+              "title": "Artículo 65. Efectos de la modificación y publicación del nuevo plan de estudios.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-5",
+          "title": "Sección 5.ª Procedimiento de renovación de la acreditación de los títulos",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-66",
+              "number": "66",
+              "title": "Artículo 66. Plazos y términos del procedimiento.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-67",
+              "number": "67",
+              "title": "Artículo 67. Inicio del procedimiento.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-68",
+              "number": "68",
+              "title": "Artículo 68. Informe de la agencia de calidad.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-69",
+              "number": "69",
+              "title": "Artículo 69. Resolución de la persona titular del ministerio competente en materia de educación y comunicación al Consejo Superior de Enseñanzas Artísticas.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-70",
+              "number": "70",
+              "title": "Artículo 70. Recursos y efectos de la no renovación de la acreditación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-viii-sec-6",
+          "title": "Sección 6.ª Procedimientos de seguimiento y extinción de títulos",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-71",
+              "number": "71",
+              "title": "Artículo 71. Procedimiento de seguimiento de los títulos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-72",
+              "number": "72",
+              "title": "Artículo 72. Extinción de títulos oficiales.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Efectos de los títulos correspondientes a anteriores ordenaciones.",
+      "content": "Los títulos de las enseñanzas artísticas superiores oficiales obtenidos conforme a planes de estudios anteriores mantendrán los mismos efectos académicos y, en su caso, profesionales, que los regulados en el presente real decreto."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Incorporación a las nuevas enseñanzas.",
+      "content": "1. En las normas que definan el contenido básico al que deberán adecuarse los planes de estudios conducentes a la obtención de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores de las diferentes disciplinas se establecerán los oportunos mecanismos para garantizar que quienes hubieran comenzado sus estudios conforme a la anterior ordenación puedan completarlos en ese mismo plan de estudios, o bien que puedan incorporarse a las nuevas enseñanzas, en función del calendario que se establezca para su implantación.\n\n2. En el caso de los estudios de máster serán las administraciones educativas y los centros quienes establecerán los mecanismos correspondientes para la incorporación a las nuevas enseñanzas."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Expedición del Suplemento Europeo al Título.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Titulaciones conjuntas internacionales.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Titulaciones conjuntas internacionales en el marco del Programa de Universidades Europeas de la Comisión Europea.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-6",
+      "title": "Disposición adicional sexta. Procedimiento de verificación y de renovación de la acreditación de titulaciones conjuntas internacionales Erasmus Mundus.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-7",
+      "title": "Disposición adicional séptima. Verificación del cumplimiento de las condiciones para los títulos que habilitan para el acceso y ejercicio de una profesión regulada.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Adaptación e implantación progresiva de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores y Máster en Enseñanzas Artísticas.",
+      "content": "1. A partir de la entrada en vigor de la normativa que regule el contenido básico de los títulos oficiales de Grado en Enseñanzas Artísticas Superiores a los que hace referencia el artículo 14, las administraciones educativas competentes y los centros podrán adaptar e implantar de forma progresiva los planes de estudios de los títulos de Grado establecidos en este real decreto. En todo caso, los planes de estudios de los títulos de Grado deberán estar adaptados a la nueva ordenación en un plazo máximo de diez años, contando como primero el de entrada en vigor de la normativa a la que se ha hecho referencia.\n\n2. Los títulos oficiales de Máster en Enseñanzas Artísticas cuya verificación se solicite tras la entrada en vigor del presente real decreto deberán ajustarse a los procedimientos que en él se establecen. Asimismo, los títulos de Máster ya existentes o en proceso de tramitación en el momento de la entrada en vigor dispondrán de un plazo máximo de cinco años, a partir de dicha fecha, para adaptarse a lo dispuesto en el presente real decreto.\n\n3. En el caso de los másteres ya implantados, la adaptación se llevará a cabo mediante el procedimiento de verificación previsto en la sección segunda del capítulo VIII. La solicitud deberá presentarse con la antelación suficiente para garantizar que dicha adaptación quede completada dentro del plazo establecido en los apartados anteriores. Asimismo, la adaptación deberá realizarse de manera íntegra, tanto en lo relativo al formato y contenido de la memoria para la verificación del plan de estudios, como al conjunto de condiciones y requisitos fijados en este real decreto. No obstante, las agencias de calidad y el Consejo Superior de Enseñanzas Artísticas tendrán en cuenta en su valoración que la nueva memoria de verificación del plan de estudios no haya sufrido modificaciones sustanciales respecto de la memoria inicialmente homologada.\n\n4. En el caso de que los títulos que se presenten a estos procedimientos de adaptación no obtengan una resolución de verificación estimatoria, las administraciones educativas podrán iniciar sucesivos procedimientos de verificación conforme a lo establecido en la sección segunda del capítulo VIII."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Régimen transitorio en el acceso a los estudios de grado en enseñanzas artísticas superiores.",
+      "content": "1. Hasta la entrada en vigor de los reales decretos que regularán los títulos oficiales de Grado en Enseñanzas Artísticas Superiores previstos en el artículo 8 de la Ley 1/2024, no será de aplicación las exenciones previstas en los artículos 24.4 y 24.5, ni la vía de acceso prevista en el artículo 26 del presente real decreto.\n\n2. En tanto no se produzca dicho desarrollo normativo, continuará aplicándose, en su caso, el régimen vigente anterior a la entrada en vigor de este real decreto, en aplicación de la disposición transitoria quinta de la Ley 1/2024, de 7 de junio, que establece que en las materias para cuya regulación esa ley remite a ulteriores disposiciones reglamentarias, y en tanto estas no sean dictadas, serán de aplicación, en cada caso, las normas de este rango que lo venían siendo a la fecha de entrada en vigor de dicha ley, siempre que no se opongan a lo dispuesto en ella."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Desarrollo del aplicativo informático para la gestión de procedimientos de garantía de calidad.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-4",
+      "title": "Disposición transitoria cuarta. Renovación de la acreditación.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-5",
+      "title": "Disposición transitoria quinta. Seguimiento de los títulos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "1. Queda derogado el Real Decreto 1614/2009, de 26 de octubre, por el que se establece la ordenación de las enseñanzas artísticas superiores reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.\n\n2. Igualmente, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo establecido en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Título competencial.",
+      "content": "Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.30.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Habilitación para el desarrollo y ejecución.",
+      "content": "Se faculta a la persona titular del ministerio competente en materia de educación para dictar cuantas disposiciones sean precisas para el desarrollo y ejecución de lo dispuesto en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Entrada en vigor.",
+      "content": "1. El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».\n\n2. La sección segunda del capítulo III relativa al acceso y admisión a los estudios de grado en enseñanzas artísticas superiores entrará en vigor en el curso académico 2027-2028 para el acceso al curso académico 2028–2029."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-1",
+      "title": "Anexo I. Modelo de memoria para la solicitud de verificación del plan de estudios",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-2",
+      "title": "Anexo II. Tipos de modificaciones de la memoria de verificación",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "lawId": "ley-1-2024",
+        "title": "Ley 1/2024, de 7 de junio, de enseñanzas artísticas superiores y profesionales",
+        "articles": [
+          "art-7",
+          "art-8"
+        ],
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-1614-2009",
+        "title": "Real Decreto 1614/2009, de 26 de octubre, de ordenación de las enseñanzas artísticas superiores",
+        "type": "deroga",
+        "description": "Ordenación anterior de las enseñanzas superiores"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "real-decreto-631-2010",
+        "title": "Real Decreto 631/2010 - Superiores de Música",
+        "description": "Prueba de acceso vigente mientras tanto (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-632-2010",
+        "title": "Real Decreto 632/2010 - Superiores de Danza",
+        "description": "Prueba de acceso vigente mientras tanto (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-611-2025",
+        "title": "Real Decreto 611/2025 - Calendario de la Ley 1/2024",
+        "description": "Fijaba el plazo para aprobar esta norma (art. 5)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2026-11-26",
+    "signatories": [
+      {
+        "name": "Felipe VI",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Milagros Tolón Jaime",
+        "role": "Ministra de Educación, Formación Profesional y Deportes"
+      }
+    ]
+  },
+  "scope": "musica_y_danza",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}
