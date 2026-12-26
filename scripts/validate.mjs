@@ -379,7 +379,7 @@ function checkCrossRefs(lang) {
       if (ref.lawId) {
         const targetFile = join(dir, `${ref.lawId}.json`);
         if (!existsSync(targetFile)) {
-          warn(label, `Referencia a ley inexistente: "${ref.lawId}" (se creará enlace roto hasta que se ingeste)`);
+          warn(label, `Referencia a ley inexistente: "${ref.lawId}" (saldrá como texto, sin enlace, hasta que se ingeste)`);
         }
       }
     }

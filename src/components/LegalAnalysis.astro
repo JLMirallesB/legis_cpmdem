@@ -2,6 +2,7 @@
 import type { Lang, LegalAnalysis as LegalAnalysisType, Affectation } from '../lib/types';
 import VigencyBadge from './VigencyBadge.astro';
 import { t } from '../i18n/utils';
+import { getAllLaws } from '../lib/laws';
 
 interface Props {
   analysis: LegalAnalysisType;
@@ -12,6 +13,10 @@ interface Props {
 const { analysis, vigpiracy, lang } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const lawPath = lang === 'va' ? 'llei' : 'ley';
+
+// Solo se enlaza a normas que tienen ficha; las demás se muestran como texto.
+const slugs = new Set(getAllLaws(lang).map((law) => law.slug));
+const hasPage = (id?: string): boolean => !!id && slugs.has(id);
 
 const hasEnacted = analysis.enactedPursuantTo.length > 0;
 const hasPrior = analysis.priorAffectations.length > 0;
@@ -63,7 +68,7 @@ function formatDate(dateStr?: string): string {
             <span class={`relationship-badge rel-${ref.relationship}`}>
               {t(`analysis.relationship.${ref.relationship}`, lang)}
             </span>
-            {ref.lawId ? (
+            {hasPage(ref.lawId) ? (
               <a href={`${base}${lang}/${lawPath}/${ref.lawId}/`}>{ref.title}</a>
             ) : (
               <span class="ref-title">{ref.title}</span>
@@ -87,7 +92,7 @@ function formatDate(dateStr?: string): string {
             <span class={`affectation-badge aff-${aff.type}`}>
               {t(`analysis.affectation.${aff.type}`, lang)}
             </span>
-            {aff.lawId ? (
+            {hasPage(aff.lawId) ? (
               <a href={`${base}${lang}/${lawPath}/${aff.lawId}/`}>{aff.title}</a>
             ) : (
               <span class="ref-title">{aff.title}</span>
@@ -113,7 +118,7 @@ function formatDate(dateStr?: string): string {
             <span class={`affectation-badge aff-${aff.type}`}>
               {t(`analysis.affectation_passive.${aff.type}`, lang)}
             </span>
-            {aff.lawId ? (
+            {hasPage(aff.lawId) ? (
               <a href={`${base}${lang}/${lawPath}/${aff.lawId}/`}>{aff.title}</a>
             ) : (
               <span class="ref-title">{aff.title}</span>
@@ -139,7 +144,7 @@ function formatDate(dateStr?: string): string {
             <span class={`affectation-badge aff-${aff.type}`}>
               {t(`analysis.affectation.${aff.type}`, lang)}
             </span>
-            {aff.lawId ? (
+            {hasPage(aff.lawId) ? (
               <a href={`${base}${lang}/${lawPath}/${aff.lawId}/`}>{aff.title}</a>
             ) : (
               <span class="ref-title">{aff.title}</span>
@@ -159,7 +164,7 @@ function formatDate(dateStr?: string): string {
       <ul class="analysis-list">
         {analysis.concordances.map((conc) => (
           <li>
-            {conc.lawId ? (
+            {hasPage(conc.lawId) ? (
               <a href={`${base}${lang}/${lawPath}/${conc.lawId}/`}>{conc.title}</a>
             ) : (
               <span class="ref-title">{conc.title}</span>

@@ -1,0 +1,124 @@
+{
+  "id": "real-decreto-1542-1994",
+  "slug": "real-decreto-1542-1994",
+  "type": "real_decreto",
+  "number": "1542/1994",
+  "date": "1994-07-08",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "189",
+    "date": "1994-08-09",
+    "url": "https://www.boe.es/eli/es/rd/1994/07/08/1542",
+    "pdfUrl": "https://www.boe.es/boe/dias/1994/08/09/pdfs/A25538-25539.pdf"
+  },
+  "title": "Real Decreto 1542/1994, de 8 de julio, por el que se establecen las equivalencias entre los títulos de Música anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y los establecidos en dicha Ley",
+  "titleShort": "RD 1542/1994 - Títulos de música anteriores a la LOGSE",
+  "category": "titulaciones",
+  "vigpiracy": {
+    "status": "derogada_parcial",
+    "statusLabel": "Vigente, salvo el art. 2 (derogado por el RD 900/2010)",
+    "effectiveDate": "1994-08-10",
+    "lastModifiedDate": "2010-07-14"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, prevé en su disposición adicional cuarta, apartado séptimo, que el Gobierno establecerá las equivalencias de aquellos títulos cuya equiparación no se realice en la propia Ley y que resulten afectados por ésta. Por otra parte, en su artículo 42 establece los títulos correspondientes a la nueva ordenación de las enseñanzas musicales: título profesional, que se obtendrá tras la superación del tercer ciclo de grado medio, y título superior, correspondiente a los estudios de grado superior, y equivalente a todos los efectos al de Licenciado universitario.\n\nEn consecuencia, el presente Real Decreto regula la equivalencia entre los títulos de Música anteriores al nuevo sistema educativo y los establecidos en la Ley Orgánica 1/1990, de 3 de octubre, extendiendo los efectos favorables de la plena integración de estas enseñanzas en el nuevo sistema educativo a los anteriores titulados, los cuales, en el caso de titulaciones finales, obtienen la equiparación a todos los efectos al nuevo título superior y, en consecuencia, la equivalencia al título de Licenciado universitario. Asimismo, se tiene en cuenta la situación previa del título de Profesor establecido en el Decreto 2618/1966, manteniendo sus efectos para la impartición de las enseñanzas de música en los grados elemental y medio.\n\nEn su virtud, a propuesta del Ministro de Educación y Ciencia, previo informe del Consejo Escolar del Estado, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 8 de julio de 1994,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1.",
+      "content": "Se declaran equivalentes, a todos los efectos, al Título superior de Música a que se refiere el artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre, los siguientes títulos:\n\na) Título de Profesor y Título profesional, expedido al amparo del Decreto de 15 de junio de 1942, y Diplomas de Capacidad correspondientes a planes de estudios anteriores.\n\nb) Título de Profesor Superior expedido al amparo del Decreto 2618/1966, de 10 de septiembre."
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2.",
+      "content": "(Derogado)",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2010-07-14",
+          "modifiedBy": {
+            "lawId": "real-decreto-900-2010",
+            "title": "Real Decreto 900/2010, de 9 de julio",
+            "articleRef": "dd-unica"
+          },
+          "content": "(Derogado)"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1994-08-10",
+          "modifiedBy": null,
+          "content": "El título de Profesor, expedido al amparo del Decreto 2618/1966, de 10 de septiembre, se declara equivalente, únicamente a efectos de la impartición de las enseñanzas de música en los grados elemental y medio en centros públicos o privados, a las titulaciones a que se refiere el artículo 39.3 de la Ley Orgánica 1/1990, de 3 de octubre, sin perjuicio de lo que se regule en relación con las materias pedagógicas necesarias para ejercer la docencia a que hace referencia dicho artículo."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-unica",
+      "title": "Disposición adicional única.",
+      "content": "1. Las equivalencias contenidas en el presente Real Decreto se entienden referidas a la especialidad correspondiente de los títulos establecidos en la Ley Orgánica 1/1990, de 3 de octubre.\n\n2. El Ministro de Educación y Ciencia, previa consulta a las Comunidades Autónomas que se encuentran en pleno ejercicio de sus competencias educativas, determinará la correspondencia entre las especialidades."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera.",
+      "content": "1. El presente Real Decreto se dicta en virtud de la habilitación que confiere al Gobierno el apartado séptimo de la disposición adicional cuarta de la Ley Orgánica 1/1990, de 3 de octubre, y en uso de la competencia estatal de regular las condiciones para la obtención, expedición y homologación de títulos académicos y profesionales válidos en todo el territorio español, recogida expresamente en la disposición adicional primera, 2 c) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación.\n\n2. El Ministro de Educación y Ciencia y los Organos correspondientes de las Comunidades Autónomas podrán dictar, en el ámbito de sus respectivas competencias, las normas que sean precisas para la aplicación y desarrollo de este Real Decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda.",
+      "content": "El presente Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo (LOGSE)",
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-900-2010",
+        "title": "Real Decreto 900/2010, de 9 de julio",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-2"
+        ],
+        "date": "2010-07-09",
+        "description": "Deroga el art. 2; el título de Profesor de 1966 pasa a regularse en el RD 900/2010"
+      }
+    ],
+    "derogations": [],
+    "concordances": []
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1994-07-08",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Gustavo Suárez Pertierra",
+        "role": "Ministerio de Educación"
+      }
+    ]
+  },
+  "scope": "musica",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

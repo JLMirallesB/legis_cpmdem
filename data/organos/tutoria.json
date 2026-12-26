@@ -976,6 +976,13 @@
         "da-25#2"
       ],
       "reason": "Regula el contenido del plan de acción tutorial (está en su ficha), no la función del tutor"
+    },
+    {
+      "law": "ley-40-2003",
+      "items": [
+        "art-2#2.e"
+      ],
+      "reason": "Tutela legal de menores: no es la tutoría docente"
     }
   ],
   "titleTerms": [

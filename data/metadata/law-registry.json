@@ -167,7 +167,7 @@
       "title": "Real Decreto 1577/2006 - Currículo básico EEPP Música",
       "status": "ingested",
       "category": "curriculo",
-      "notes": "20 arts + 4 DA + 1 DD + 2 DF + 2 anexos. Solo en español. Modificado por RD 628/2022. Primer real_decreto ingresado."
+      "notes": "20 arts + 5 DA + 1 DD + 2 DF + anexo II (anexo I en nota, anexo III suprimido). Solo en español. Modificado por RD 1953/2009 (art. 11), RD 300/2019 (art. 14) y RD 628/2022 (arts. 14, 15, 16 y 19, DA 5.ª y anexo III), con versions[]. Primer real_decreto ingresado."
     },
     {
       "slug": "real-decreto-1953-2009",
@@ -819,6 +819,62 @@
       "status": "ingested",
       "category": "leyes_modificadoras",
       "notes": "Ingesta parcial: solo DF 6.ª a 9.ª, que modifican D.156/2007 (arts. 9, 10, 12, 26), D.157/2007 (art. 9), D.158/2007 (arts. 9, 10, 11, 25) y D.159/2007 (art. 9). El resto (idiomas) remite al PDF. Derogado por el D.242/2019 (no ingestado)."
+    },
+    {
+      "slug": "real-decreto-471-2014",
+      "title": "Real Decreto 471/2014 - Especialidad de Cant Valencià",
+      "status": "ingested",
+      "category": "curriculo",
+      "notes": "4 arts + 2 DA + 3 DF + 2 anexos, íntegro. API del BOE (BOE-A-2014-7069). Sin modificaciones. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-611-2025",
+      "title": "Real Decreto 611/2025 - Calendario de la Ley 1/2024",
+      "status": "ingested",
+      "category": "leyes_organicas",
+      "notes": "13 arts + DA única + 4 DF, íntegro. API del BOE (BOE-A-2025-14087). Sin plazo para el desarrollo de las EEPP de música y danza (art. 13.2). Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1850-2009",
+      "title": "Real Decreto 1850/2009 - Expedición de títulos",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "Texto consolidado del BOE (BOE-A-2009-20651) con versions[] en arts. 1 a 4 y anexo II. Arts. 8 a 11 y anexos I bis, I ter, I quater y IV a VII (superiores y ESO) en nota. Título actual, según el RD 659/2023. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-900-2010",
+      "title": "Real Decreto 900/2010 - Título de Profesor de 1966 y Cantante de Ópera",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "3 arts, íntegro (BOE-A-2010-11092). Deroga el art. 2 del RD 1542/1994. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-899-2010",
+      "title": "Real Decreto 899/2010 - Documentos antiguos de danza para dar clase",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "2 arts, íntegro (BOE-A-2010-11091). Deroga el RD 600/1999. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1542-1994",
+      "title": "Real Decreto 1542/1994 - Títulos de música anteriores a la LOGSE",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "2 arts, íntegro (BOE-A-1994-18620). Art. 2 derogado por el RD 900/2010. Solo en castellano."
+    },
+    {
+      "slug": "resolucion-12-04-2007-seguro-escolar",
+      "title": "Resolución de 12 de abril de 2007 - Seguro escolar en enseñanzas profesionales",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "Íntegra (BOE-A-2007-9177), con la corrección de errores BOE-A-2007-12679 aplicada al título y al preámbulo. Solo en castellano."
+    },
+    {
+      "slug": "ley-40-2003",
+      "title": "Ley 40/2003 - Familias numerosas",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "Texto consolidado del BOE (BOE-A-2003-21052). Ingesta parcial: arts. 1 a 7, 11 y 12, DA 2.ª y DF 1.ª, con versions[]; el resto en nota. OJO: arts. 2, 4, 5 y 6 con efectos desde el 01/01/2027 (RDL 35/2026). La DF 1.ª limita los arts. 11 a 16 a la Administración General del Estado: en los conservatorios valencianos la exención sale de la Ley 20/2017. Solo en castellano."
     }
   ]
 }

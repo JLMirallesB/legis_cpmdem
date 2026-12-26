@@ -16,7 +16,7 @@
   "category": "curriculo",
   "vigpiracy": {
     "status": "vigente_parcial",
-    "statusLabel": "Vigent amb modificacions (RD 1953/2009 i RD 628/2022)",
+    "statusLabel": "Vigent amb modificacions (RD 1953/2009, RD 300/2019 i RD 628/2022)",
     "effectiveDate": "2007-01-21",
     "lastModifiedDate": "2022-07-28"
   },
@@ -167,7 +167,34 @@
           "id": "art-14",
           "number": "14",
           "title": "Artículo 14. Titulación.",
-          "content": "1. El alumnado que supere las enseñanzas profesionales de música obtendrá el Título Profesional de Música, en la especialidad correspondiente.\n\n2. El alumnado que finalice las enseñanzas profesionales de música podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas."
+          "content": "1. El alumnado que supere las enseñanzas profesionales de música obtendrá el Título Profesional de Música, en la especialidad correspondiente.\n\n2. El alumnado que finalice las enseñanzas profesionales de música podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas.",
+          "versions": [
+            {
+              "versionId": "v3",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Reial Decret 628/2022, de 26 de juliol",
+                "articleRef": "art-3"
+              },
+              "content": "1. El alumnado que supere las enseñanzas profesionales de música obtendrá el Título Profesional de Música, en la especialidad correspondiente.\n\n2. El alumnado que finalice las enseñanzas profesionales de música podrá obtener el título de Bachiller en su modalidad de Artes, en las condiciones establecidas en el Real Decreto 243/2022, de 5 de abril, sin perjuicio del régimen de convalidaciones regulado para estas enseñanzas."
+            },
+            {
+              "versionId": "v2",
+              "effectiveDate": "2019-05-18",
+              "modifiedBy": {
+                "lawId": "real-decreto-300-2019",
+                "title": "Reial Decret 300/2019, de 26 d'abril"
+              },
+              "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de música obtendrán el título de Técnico de las enseñanzas profesionales de Música en la especialidad correspondiente.\n\n2. Los alumnos y las alumnas que se encuentren en posesión del título de Técnico de las Enseñanzas Profesionales de Música podrán obtener el título de Bachiller cursando y superando las materias generales del bloque de asignaturas troncales de la modalidad de Bachillerato que el alumno elija."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-01-21",
+              "modifiedBy": null,
+              "content": "1. Los alumnos y las alumnas que hayan superado las enseñanzas profesionales de música obtendrán el título profesional de música, en el que constará la especialidad cursada.\n\n2. Los alumnos y las alumnas que finalicen las enseñanzas profesionales de música, obtendrán el título de bachiller si superan las materias comunes del bachillerato, aunque no hayan realizado el bachillerato de la modalidad de artes en su vía específica de música y danza."
+            }
+          ]
         }
       ]
     },
@@ -180,15 +207,51 @@
           "type": "articulo",
           "id": "art-15",
           "number": "15",
-          "title": "Artículo 15. Documentos de evaluación.",
-          "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de música son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente."
+          "title": "Artículo 15. Documentos básicos de evaluación.",
+          "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de música son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Reial Decret 628/2022, de 26 de juliol",
+                "articleRef": "art-3"
+              },
+              "content": "1. Los documentos básicos de evaluación de las enseñanzas profesionales de música son: el expediente académico personal, la certificación académica personal, las actas de evaluación y los informes de evaluación individualizados.\n\n2. Toda la información relativa al proceso de evaluación se recogerá, de manera sintética, en el expediente académico personal. En dicho expediente figurarán los datos personales y los datos de identificación del centro, la modalidad de acceso a las enseñanzas, los datos de matrícula y, en su caso, las medidas de adaptación curricular, los resultados de la evaluación y la nota media final.\n\n3. Los documentos básicos de evaluación citarán en lugar preferente la norma de la Administración Educativa que desarrolla el currículo correspondiente."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-01-21",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacció, l'article es titulava «Documentos de evaluación».]\n\n1. Son documentos de evaluación de las enseñanzas profesionales de música el expediente académico personal, las actas de evaluación, el libro de calificaciones y los informes de evaluación individualizados.\n\n2. De los documentos de evaluación, tendrá la consideración de documento básico el libro de calificaciones.\n\n3. Los documentos de evaluación llevarán las firmas fehacientes de las personas que corresponda en cada caso, con indicación del puesto desempeñado. Debajo de las mismas constará el nombre y los apellidos del firmante."
+            }
+          ]
         },
         {
           "type": "articulo",
           "id": "art-16",
           "number": "16",
-          "title": "Artículo 16. Libro de calificaciones.",
-          "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones."
+          "title": "Artículo 16. Contenido de las certificaciones académicas personales.",
+          "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Reial Decret 628/2022, de 26 de juliol",
+                "articleRef": "art-3"
+              },
+              "content": "1. La certificación académica personal se obtiene del expediente académico personal y tiene valor acreditativo de los estudios realizados. Este documento oficial recogerá la referencia normativa del plan de estudios, el curso académico, las calificaciones obtenidas con expresión de la convocatoria (ordinaria o extraordinaria), las asignaturas que hayan sido objeto de convalidación o reconocimiento y, en su caso, las anulaciones de matrícula y renuncia a convocatorias.\n\n2. En el caso de alumnado que curse más de una especialidad, se cumplimentará una certificación académica por cada una de ellas, y en las mismas se recogerán las asignaturas comunes que hayan sido superadas con sus calificaciones."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-01-21",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacció, l'article es titulava «Libro de calificaciones».]\n\n1. El libro de calificaciones de las enseñanzas profesionales de música es el documento oficial que refleja los estudios cursados. En él se recogerán las calificaciones obtenidas por el alumno, la información sobre su permanencia en el centro y, en su caso, sobre los traslados de matrícula. Asimismo, constará la solicitud, por parte del alumno, de la expedición del título correspondiente, una vez superadas todas las asignaturas correspondientes a las enseñanzas profesionales de música.\n\n2. El libro de calificaciones se referirá a los estudios cursados dentro de una única especialidad. En el caso de alumnos que cursen más de una especialidad, se cumplimentará un libro de calificaciones por cada especialidad cursada, indicándose en su caso, en la página de «estudios previos de enseñanzas profesionales en otras especialidades», las asignaturas comunes superadas y la calificación obtenida.\n\n3. El libro de calificaciones se ajustará al modelo y características que se determinan en el anexo III de este real decreto y será editado por las Administraciones educativas, que establecerán el procedimiento de solicitud y registro del citado documento.\n\n4. Corresponde a los centros la cumplimentación y custodia de los libros de calificaciones. Una vez superados los estudios, el libro será entregado a los alumnos, lo cual se hará constar en la diligencia correspondiente del libro, de la que se guardará copia con el expediente del alumno.\n\n5. Cuando un alumno o alumna se traslade de centro antes de haber concluido sus estudios de enseñanzas profesionales de música, el centro de origen remitirá al de destino, a petición de éste, el libro de calificaciones del alumno, haciendo constar, en la diligencia correspondiente, que las calificaciones concuerdan con las actas que obran en el centro. Cuando el libro de calificaciones corresponda a alumnos de centros privados, esta diligencia será cumplimentada por el Conservatorio al que estén adscritos según la regulación de las Administraciones educativas.\n\n6. Los alumnos que trasladen su matrícula desde el ámbito de gestión de una Administración educativa al de otra se incorporarán en el curso correspondiente, siempre que existan plazas vacantes.\n\n7. El centro receptor abrirá el correspondiente expediente académico del alumno e incorporará en él los datos del libro de calificaciones."
+            }
+          ]
         },
         {
           "type": "articulo",
@@ -208,8 +271,26 @@
           "type": "articulo",
           "id": "art-19",
           "number": "19",
-          "title": "Artículo 19. Traslados de expediente.",
-          "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de música, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje."
+          "title": "Artículo 19. Procedimiento para la movilidad.",
+          "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de música, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2022-07-28",
+              "modifiedBy": {
+                "lawId": "real-decreto-628-2022",
+                "title": "Reial Decret 628/2022, de 26 de juliol",
+                "articleRef": "art-3"
+              },
+              "content": "1. A fin de garantizar la movilidad académica y territorial del alumnado de las enseñanzas profesionales de música, tendrán la consideración de documentos básicos de movilidad: la certificación académica personal y el informe de evaluación individualizado que tendrán efectos en todo el territorio nacional.\n\n2. El informe de evaluación individualizado recogerá toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2007-01-21",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacció, l'article es titulava «Traslados de expediente».]\n\nCuando un alumno se traslade a otro centro antes de haber concluido el curso se emitirá un informe de evaluación individualizado, en el que se recogerá, a tales efectos, toda aquella información que resulte necesaria para la continuidad del proceso de aprendizaje. Será elaborado por el tutor del curso que el alumno estuviera realizando en el centro, a partir de los datos facilitados por los profesores de las distintas asignaturas y remitido por el centro de origen al de destino junto con el libro de calificaciones."
+            }
+          ]
         }
       ]
     },
@@ -252,6 +333,12 @@
       "content": "1. Sin perjuicio de las equivalencias establecidas en el Real Decreto 806/2006, de 30 de junio, por el que se establece el calendario de aplicación de la nueva ordenación del sistema educativo, establecida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, cuando un alumno haya suspendido dos o más asignaturas del curso que esté realizando de las enseñanzas establecidas en la Ley Orgánica 1/1990, de 3 de octubre de Ordenación General del Sistema Educativo, se incorporará al mismo curso de las enseñanzas reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, que deberá realizar completo.\n\n2. Asimismo, cuando un alumno tenga calificación negativa en una asignatura del curso que esté realizando de las enseñanzas establecidas en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se incorporará al curso siguiente de las enseñanzas reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación. A tal fin, las Administraciones educativas determinarán las condiciones para la superación de la asignatura pendiente.\n\n3. El alumno presentará el libro de calificaciones y el centro receptor abrirá el correspondiente expediente académico, al que incorporará los datos pertinentes."
     },
     {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Revisión y actualización de los aspectos básicos del currículo de las enseñanzas profesionales de música.",
+      "content": "El Gobierno mantendrá actualizados los aspectos básicos del currículo de las enseñanzas profesionales de música. Aquellos aspectos del currículo regulados por normativa básica que requieran revisión y actualización podrán ser modificados por el Ministerio de Educación y Formación Profesional, previo informe del Consejo Escolar del Estado y del Consejo Superior de Enseñanzas Artísticas, manteniendo, en todo caso, el carácter básico del currículo resultante de dicha actualización.\n\n[Nota de Legis CPMDEM: disposició afegida pel Reial Decret 628/2022, de 26 de juliol; no figurava en el reial decret de 2006.]"
+    },
+    {
       "type": "disposicion_derogatoria",
       "id": "dd-unica",
       "title": "Disposición derogatoria única. Derogación normativa.",
@@ -280,6 +367,12 @@
       "id": "anexo-2",
       "title": "Anexo II",
       "content": "Horario escolar mínimo por especialidades de las enseñanzas profesionales de Música\n\n**Acordeón**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Arpa**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Conjunto | 6 | 340 |\n\n**Bajo eléctrico**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Cante flamenco**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Canto**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Idiomas aplicados al canto | 4 | 240 |\n| Música de cámara/Coro | 6 | 180 |\n\n**Clarinete**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Clave**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Contrabajo**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Dulzaina**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Fagot**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Flabiol i Tamborí**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Flauta de Pico**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Flauta travesera**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Gaita**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Guitarra**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Guitarra eléctrica**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Guitarra flamenca**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Instrumentos de Cuerda Pulsada del Renacimiento**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Instrumentos de púa**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Oboe**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Órgano**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Percusión**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda/Conjunto | 6 | 340 |\n\n**Piano**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Saxofón**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda/Conjunto | 6 | 340 |\n\n**Tenora**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Tible**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Trombón**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Trompa**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Trompeta**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Tuba**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta/Banda | 6 | 340 |\n\n**Txistu**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Coro/Conjunto | 6 | 300 |\n\n**Viola**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta | 6 | 340 |\n\n**Viola da gamba**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Coro/Conjunto | 6 | 300 |\n\n**Violín**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta | 6 | 340 |\n\n**Violoncello**\n\n| Asignatura | N.º de cursos | Total horas |\n|---|---|---|\n| Instrumento | 6 | 180 |\n| Lenguaje musical | 2 | 120 |\n| Armonía | 2 | 120 |\n| Música de cámara/Orquesta | 6 | 340 |\n"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-3",
+      "title": "Anexo III. Libro de calificaciones de las enseñanzas profesionales de música",
+      "content": "[Annex suprimit pel Reial Decret 628/2022, de 26 de juliol. Contenia el model del llibre de qualificacions, que va acreditar els estudis fins al final del curs 2021-2022.]"
     }
   ],
   "legalAnalysis": {
@@ -307,15 +400,37 @@
         "description": "Afig un paràgraf a l'art. 11.6: càlcul de la nota mitjana"
       },
       {
+        "lawId": "real-decreto-471-2014",
+        "title": "Reial Decret 471/2014, de 13 de juny",
+        "type": "modifica",
+        "articles": [],
+        "date": "2014-06-13",
+        "description": "Afig l'especialitat de Cant Valencià a les de l'art. 4, sense canviar-ne el text"
+      },
+      {
+        "lawId": "real-decreto-300-2019",
+        "title": "Reial Decret 300/2019, de 26 d'abril",
+        "type": "modifica",
+        "articles": [
+          "art-14"
+        ],
+        "date": "2019-04-26",
+        "description": "Modifica l'art. 14 (títol de Tècnic i accés al títol de Batxiller); redacció substituïda en 2022. També crea l'especialitat de Timple"
+      },
+      {
         "lawId": "real-decreto-628-2022",
         "title": "Reial Decret 628/2022",
         "type": "modifica",
         "articles": [
           "art-14",
-          "art-15"
+          "art-15",
+          "art-16",
+          "art-19",
+          "da-5",
+          "anexo-3"
         ],
         "date": "2022-07-26",
-        "description": "Modifica arts 14 i 15 (titulació i documents)"
+        "description": "Modifica els arts. 14 (titulació), 15 i 16 (documents d'avaluació i certificació acadèmica) i 19 (mobilitat), afig la disposició addicional quinta i suprimix l'annex III (llibre de qualificacions)"
       }
     ],
     "derogations": [],

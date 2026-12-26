@@ -150,9 +150,13 @@
         "type": "modifica",
         "articles": [
           "art-14",
-          "art-15"
+          "art-15",
+          "art-16",
+          "art-19",
+          "da-5",
+          "anexo-3"
         ],
-        "description": "Modifica arts 14 y 15 del RD 1577/2006 (titulación y documentos)"
+        "description": "Modifica els arts. 14, 15, 16 i 19, afig la disposició addicional quinta i suprimix l'annex III (llibre de qualificacions)"
       },
       {
         "lawId": "real-decreto-85-2007",
@@ -162,6 +166,16 @@
           "art-14",
           "art-15"
         ]
+      },
+      {
+        "lawId": "real-decreto-1850-2009",
+        "title": "Reial Decret 1850/2009 - Expedició de títols",
+        "type": "modifica",
+        "articles": [
+          "anexo-1-bis",
+          "anexo-4"
+        ],
+        "description": "Adapta els models dels ensenyaments artístics superiors al títol de Grau (art. 6)"
       }
     ],
     "posteriorAffectations": [],

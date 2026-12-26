@@ -55,6 +55,15 @@
       "icon": "door"
     },
     {
+      "id": "alumnado_familias",
+      "label": { "es": "Alumnado y familias", "va": "Alumnat i famílies" },
+      "description": {
+        "es": "Normas estatales y autonómicas que dan derechos o ventajas al alumnado y a sus familias: seguro escolar, familias numerosas y becas",
+        "va": "Normes estatals i autonòmiques que donen drets o avantatges a l'alumnat i a les seues famílies: assegurança escolar, famílies nombroses i beques"
+      },
+      "icon": "users"
+    },
+    {
       "id": "leyes_organicas",
       "label": { "es": "Leyes Orgánicas de Educación", "va": "Lleis Orgàniques d'Educació" },
       "description": {

@@ -653,6 +653,21 @@
         "art-unico#72.1"
       ],
       "reason": "Texto modificativo ya incorporado a la LOE; trata de formación profesional, artes plásticas o dirección, no de la coordinación entre conservatorios y secundaria"
+    },
+    {
+      "law": "resolucion-12-04-2007-seguro-escolar",
+      "items": [
+        "preambulo#0"
+      ],
+      "reason": "Preámbulo: cita la simultaneidad con la secundaria para justificar el seguro escolar; no regula la correspondencia ni la coordinación entre centros"
+    },
+    {
+      "law": "real-decreto-1577-2006",
+      "items": [
+        "art-14#2",
+        "art-16#1"
+      ],
+      "reason": "Titulación y certificación académica: nombran las convalidaciones sin regularlas; la correspondencia está en el art. 20"
     }
   ]
 }

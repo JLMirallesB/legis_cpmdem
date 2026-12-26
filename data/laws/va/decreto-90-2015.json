@@ -162,7 +162,8 @@
       },
       {
         "title": "Reial Decret 471/2014, de 13 de juny, pel qual es crea l'especialitat de Cant Valencià",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "real-decreto-471-2014"
       }
     ],
     "priorAffectations": [

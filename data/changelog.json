@@ -1,5 +1,79 @@
 [
   {
+    "version": "2.27.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Nueva categoría, «Alumnado y familias», para las normas que dan derechos o ventajas al alumnado: seguro escolar, familias numerosas y, más adelante, becas."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 40/2003, de familias numerosas: quién lo es y en qué categoría, con la redacción que se aplica desde el 1 de enero de 2027 y las anteriores. De la categoría dependen la exención y la bonificación de las tasas, que en los conservatorios de la Generalitat están en la Ley 20/2017."
+        },
+        {
+          "type": "nuevo",
+          "description": "Resolución de 12 de abril de 2007: qué alumnado de enseñanzas profesionales de música y danza cubre el seguro escolar."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1850/2009, de expedición de títulos, con las redacciones anteriores de los artículos 1 a 4 y del anexo II."
+        },
+        {
+          "type": "nuevo",
+          "description": "Títulos antiguos: Real Decreto 1542/1994 (música, anteriores a la LOGSE), Real Decreto 900/2010 (Profesor de 1966 y Cantante de Ópera) y Real Decreto 899/2010 (documentos de danza)."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 471/2014, que creó la especialidad de Cant Valencià, y Real Decreto 611/2025, con el calendario de la Ley 1/2024."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 1577/2006: se añade la disposición adicional quinta, que faltaba; se actualizan los títulos de los artículos 15, 16 y 19, y se pueden consultar las redacciones anteriores de los artículos 14, 15, 16 y 19."
+        },
+        {
+          "type": "correccion",
+          "description": "Análisis jurídico: las normas que todavía no tienen ficha aparecen como texto. Antes llevaban un enlace que daba error."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Nova categoria, «Alumnat i famílies», per a les normes que donen drets o avantatges a l'alumnat: assegurança escolar, famílies nombroses i, més avant, beques."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 40/2003, de famílies nombroses: qui ho és i en quina categoria, amb la redacció que s'aplica des de l'1 de gener de 2027 i les anteriors. De la categoria depenen l'exempció i la bonificació de les taxes, que en els conservatoris de la Generalitat estan en la Llei 20/2017."
+        },
+        {
+          "type": "nou",
+          "description": "Resolució de 12 d'abril de 2007: quin alumnat d'ensenyaments professionals de música i dansa cobrix l'assegurança escolar."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1850/2009, d'expedició de títols, amb les redaccions anteriors dels articles 1 a 4 i de l'annex II."
+        },
+        {
+          "type": "nou",
+          "description": "Títols antics: Reial Decret 1542/1994 (música, anteriors a la LOGSE), Reial Decret 900/2010 (Professor de 1966 i Cantant d'Òpera) i Reial Decret 899/2010 (documents de dansa)."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 471/2014, que va crear l'especialitat de Cant Valencià, i Reial Decret 611/2025, amb el calendari de la Llei 1/2024."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 1577/2006: s'afig la disposició addicional quinta, que faltava; s'actualitzen els títols dels articles 15, 16 i 19, i es poden consultar les redaccions anteriors dels articles 14, 15, 16 i 19."
+        },
+        {
+          "type": "correccio",
+          "description": "Anàlisi jurídica: les normes que encara no tenen fitxa apareixen com a text. Abans portaven un enllaç que donava error."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.26.0",
     "date": "2026-12-25",
     "entries": {

@@ -1010,7 +1010,13 @@
     ],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-611-2025",
+        "title": "Real Decreto 611/2025 - Calendario de la Ley 1/2024",
+        "description": "Calendario de desarrollo de esta ley (disposición final novena); no fija plazo para las enseñanzas profesionales de música y danza (art. 13.2)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

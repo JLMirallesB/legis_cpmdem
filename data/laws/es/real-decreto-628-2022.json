@@ -150,9 +150,13 @@
         "type": "modifica",
         "articles": [
           "art-14",
-          "art-15"
+          "art-15",
+          "art-16",
+          "art-19",
+          "da-5",
+          "anexo-3"
         ],
-        "description": "Modifica arts 14 y 15 del RD 1577/2006 (titulación y documentos)"
+        "description": "Modifica los arts. 14, 15, 16 y 19, añade la disposición adicional quinta y suprime el anexo III (libro de calificaciones)"
       },
       {
         "lawId": "real-decreto-85-2007",
@@ -162,6 +166,16 @@
           "art-14",
           "art-15"
         ]
+      },
+      {
+        "lawId": "real-decreto-1850-2009",
+        "title": "Real Decreto 1850/2009 - Expedición de títulos",
+        "type": "modifica",
+        "articles": [
+          "anexo-1-bis",
+          "anexo-4"
+        ],
+        "description": "Adapta los modelos de las enseñanzas artísticas superiores al título de Grado (art. 6)"
       }
     ],
     "posteriorAffectations": [],

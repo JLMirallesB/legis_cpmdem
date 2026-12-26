@@ -673,6 +673,11 @@
         "lawId": "instruccion-1-2026-asuntos-particulares",
         "title": "Instrucción 1/2026 - Asuntos particulares retribuidos del personal docente",
         "description": "Regula el permiso por asuntos particulares, que este Manual no recoge."
+      },
+      {
+        "lawId": "ley-40-2003",
+        "title": "Ley 40/2003 - Familias numerosas",
+        "description": "Regula el título oficial de familia numerosa que exige esta circular"
       }
     ]
   },

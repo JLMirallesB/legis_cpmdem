@@ -1010,7 +1010,13 @@
     ],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-611-2025",
+        "title": "Reial Decret 611/2025 - Calendari de la Llei 1/2024",
+        "description": "Calendari de desplegament d'esta llei (disposició final novena); no fixa termini per als ensenyaments professionals de música i dansa (art. 13.2)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",
