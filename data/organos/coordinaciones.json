@@ -1313,6 +1313,38 @@
         "art-115#5.c"
       ],
       "reason": "Puestos de coordinación asesora de las subsecretarías y secretarías autonómicas, no una coordinación del centro"
+    },
+    {
+      "law": "real-decreto-legislativo-1-1996",
+      "items": [
+        "rdl-dd-unica#6",
+        "art-8#0"
+      ],
+      "reason": "«Coordinación» de directivas europeas y de una obra colectiva, no una coordinación del centro"
+    },
+    {
+      "law": "real-decreto-ley-24-2021",
+      "items": [
+        "df-7#0"
+      ],
+      "reason": "«Coordinación general de la actividad económica»: título competencial del Estado"
+    },
+    {
+      "law": "ley-31-1995",
+      "items": [
+        "art-5#1"
+      ],
+      "reason": "Coordinación entre administraciones en la política de prevención, no una coordinación del centro"
+    },
+    {
+      "law": "orden-int-1068-2026",
+      "items": [
+        "ap-2-1#0",
+        "ap-2-4#0",
+        "anexo-2#6.2.b",
+        "anexo-5#0"
+      ],
+      "reason": "Coordinación de los servicios de emergencia y de protección civil, no una coordinación del centro"
     }
   ],
   "titleTerms": [

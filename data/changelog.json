@@ -1,5 +1,63 @@
 [
   {
+    "version": "2.31.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Categoría nueva: «Derechos de autor»."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley de Propiedad Intelectual (Real Decreto Legislativo 1/1996), con las redacciones anteriores de los artículos que se muestran: conciertos y audiciones, partituras, copias para clase, grabaciones, dominio público y tarifas de las entidades de gestión."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto-ley 24/2021: uso de obras por medios digitales en la enseñanza (art. 68). Una nota explica la duda abierta sobre las partituras en las aulas virtuales."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 31/1995, de prevención de riesgos laborales, con las redacciones anteriores de los artículos que se muestran, y Real Decreto 286/2006, sobre la exposición al ruido, que se aplica a la música desde 2008."
+        },
+        {
+          "type": "nuevo",
+          "description": "Orden INT/1068/2026: directriz básica de autoprotección, que sustituye a la norma de 2007. Una nota la compara con los umbrales valencianos para los centros docentes."
+        },
+        {
+          "type": "correccion",
+          "description": "Los protocolos de prevención, la LOE y otras normas enlazan ya con las leyes nuevas."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Categoria nova: «Drets d'autor»."
+        },
+        {
+          "type": "nou",
+          "description": "Llei de Propietat Intel·lectual (Reial Decret Legislatiu 1/1996), amb les redaccions anteriors dels articles que es mostren: concerts i audicions, partitures, còpies per a classe, gravacions, domini públic i tarifes de les entitats de gestió."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret llei 24/2021: ús d'obres per mitjans digitals en l'ensenyament (art. 68). Una nota explica el dubte obert sobre les partitures en les aules virtuals."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 31/1995, de prevenció de riscos laborals, amb les redaccions anteriors dels articles que es mostren, i Reial Decret 286/2006, sobre l'exposició al soroll, que s'aplica a la música des de 2008."
+        },
+        {
+          "type": "nou",
+          "description": "Orde INT/1068/2026: directriu bàsica d'autoprotecció, que substituïx la norma de 2007. Una nota la compara amb els llindars valencians per als centres docents."
+        },
+        {
+          "type": "correccio",
+          "description": "Els protocols de prevenció, la LOE i altres normes enllacen ja amb les lleis noves."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.30.0",
     "date": "2026-12-26",
     "entries": {

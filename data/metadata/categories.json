@@ -136,6 +136,15 @@
       "icon": "book"
     },
     {
+      "id": "derechos_autor",
+      "label": { "es": "Derechos de autor", "va": "Drets d'autor" },
+      "description": {
+        "es": "Propiedad intelectual: partituras, conciertos, grabaciones, copias para clase y uso de obras en las aulas virtuales",
+        "va": "Propietat intel·lectual: partitures, concerts, gravacions, còpies per a classe i ús d'obres en les aules virtuals"
+      },
+      "icon": "book"
+    },
+    {
       "id": "obtencion_directa",
       "label": { "es": "Obtención directa", "va": "Obtenció directa" },
       "description": {

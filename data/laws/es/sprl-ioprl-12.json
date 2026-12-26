@@ -23,7 +23,8 @@
     "enactedPursuantTo": [
       {
         "title": "Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales (arts. 14 y 16)",
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-31-1995"
       },
       {
         "title": "Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular",

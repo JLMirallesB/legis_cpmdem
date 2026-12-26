@@ -4750,6 +4750,11 @@
         "lawId": "real-decreto-632-2010",
         "title": "Reial Decret 632/2010 - Superiors de Dansa",
         "description": "Desplega les ensenyances superiors (arts. 54 i 58)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-1996",
+        "title": "Reial Decret Legislatiu 1/1996 - Llei de Propietat Intel·lectual",
+        "description": "Ús d'obres alienes en els centres i en els entorns digitals (art. 111 bis)"
       }
     ]
   },

@@ -2298,6 +2298,23 @@
         "art-2#0"
       ],
       "reason": "Preámbulo y ámbito: remiten a lo que regulan el art. 3 y la LOE"
+    },
+    {
+      "law": "real-decreto-legislativo-1-1996",
+      "items": [
+        "art-80#0",
+        "art-105#0"
+      ],
+      "reason": "Dirección de escena y de orquesta, no la dirección del centro"
+    },
+    {
+      "law": "orden-int-1068-2026",
+      "items": [
+        "ap-2-3-2#0",
+        "anexo-2#1.4",
+        "anexo-5#0"
+      ],
+      "reason": "Dirección del plan de autoprotección, que designa el titular de la actividad: no la atribuye a la dirección del centro"
     }
   ],
   "titleTerms": [

@@ -23,7 +23,8 @@
     "enactedPursuantTo": [
       {
         "title": "Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals (art. 26)",
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-31-1995"
       }
     ],
     "priorAffectations": [],

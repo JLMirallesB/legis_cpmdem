@@ -147,6 +147,11 @@
         "lawId": "circular-1-2026-ausencias",
         "title": "Circular 1/2026 - Ausencias del personal docente",
         "description": "Regula las ausencias del profesorado y su justificación; esta resolución remite el control de asistencia al sistema que fijen las normas de organización y funcionamiento del centro (apdo. 6.1.1.8)."
+      },
+      {
+        "lawId": "ley-31-1995",
+        "title": "Ley 31/1995 - Prevención de riesgos laborales",
+        "description": "Adaptación de puestos, embarazo y lactancia, delegados de prevención (arts. 25, 26 y 34 a 40)"
       }
     ]
   },

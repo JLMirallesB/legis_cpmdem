@@ -973,6 +973,41 @@
       "status": "ingested",
       "category": "acceso",
       "notes": "BOE-A-2026-24919. Deroga el RD 1614/2009. Arts. 17 a 28 (acceso) aplazados al acceso al curso 2028-2029. Etiqueta en máster, doctorado, calidad y anexos. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-legislativo-1-1996",
+      "title": "Real Decreto Legislativo 1/1996 - Ley de Propiedad Intelectual",
+      "status": "ingested",
+      "category": "derechos_autor",
+      "notes": "BOE-A-1996-8930, consolidado, con versions[]. Se omiten los bloques caducados del consolidado (antiguos libros III y IV, arts. 157 bis, 158 bis y ter, 162 bis a quater). Etiqueta en audiovisuales (salvo art. 90), programas de ordenador, radiodifusión, bases de datos, entidades de gestión (salvo arts. 163 a 169) y Comisión de Propiedad Intelectual. Notas: arts. 20, 26 y 32 y DT 4.ª. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-ley-24-2021",
+      "title": "Real Decreto-ley 24/2021 - Derechos de autor en el entorno digital",
+      "status": "ingested",
+      "category": "derechos_autor",
+      "notes": "BOE-A-2021-17910, consolidado. Solo el libro cuarto (arts. 65 a 80, menos 76 a 79); los otros libros, con la etiqueta en un solo nodo (sus derogaciones, ajenas a los centros, no se listan). Del preámbulo, solo el apartado VI. Nota en el art. 68: duda abierta sobre las partituras en Aules. Solo en castellano."
+    },
+    {
+      "slug": "ley-31-1995",
+      "title": "Ley 31/1995 - Prevención de riesgos laborales",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-1995-24292, consolidado, con versions[]. Etiqueta en órganos estatales (arts. 8 y 10 a 13), menores (27), mutuas (32), fabricantes (41), contratación (54) y la mayoría de las adicionales. Nota en el art. 3. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-286-2006",
+      "title": "Real Decreto 286/2006 - Exposición al ruido en el trabajo",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-2006-4414, sin modificaciones, con sus dos correcciones. Aplicable a la música desde el 15/02/2008 (DT única). Solo en castellano."
+    },
+    {
+      "slug": "orden-int-1068-2026",
+      "title": "Orden INT/1068/2026 - Directriz básica de autoprotección",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-2026-21144. Deja sin aplicación el RD 393/2007. Etiqueta en funciones de las administraciones, registros y actividades del anexo I ajenas a los centros. Nota en el anexo I, 2.D: el Decreto 32/2014 (no ingestado) mantiene en la Comunitat Valenciana el umbral de 2.000 personas o 28 m para docentes y remite al RD 393/2007; sin adaptar a 26/12/2026. Solo en castellano."
     }
   ]
 }

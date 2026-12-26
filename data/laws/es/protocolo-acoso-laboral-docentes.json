@@ -23,7 +23,8 @@
     "enactedPursuantTo": [
       {
         "title": "Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales (arts. 14 a 16)",
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-31-1995"
       },
       {
         "title": "Acuerdo de Legislatura de la Mesa General de Negociación del Personal Funcionarial, Estatutario y Laboral de la Generalitat (MGN I), de 9 de junio de 2016",

@@ -191,7 +191,8 @@
       {
         "title": "Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals (arts. 20 i 21)",
         "articles": [],
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-31-1995"
       },
       {
         "title": "Orde 27/2012, de 18 de juny, de la Conselleria d’Educació, Formació i Ocupació, sobre plans d’autoprotecció o mesures d’emergència dels centres educatius no universitaris de la Comunitat Valenciana (arts. 10, 12 i 14)",
@@ -212,6 +213,16 @@
         "lawId": "instrucciones-altas-temperaturas-2026",
         "title": "Instruccions de 3 de juny de 2026 sobre altes temperatures en centres educatius",
         "description": "Este protocol exclou expressament les temperatures extremes, que es regixen per eixes instruccions."
+      },
+      {
+        "lawId": "ley-31-1995",
+        "title": "Llei 31/1995 - Prevenció de riscos laborals",
+        "description": "Mesures d'emergència (art. 20)"
+      },
+      {
+        "lawId": "orden-int-1068-2026",
+        "title": "Orde INT/1068/2026 - Directriu bàsica d'autoprotecció",
+        "description": "Quins centres necessiten, a més, un pla d'autoprotecció (annex I)"
       }
     ]
   },

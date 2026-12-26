@@ -423,6 +423,11 @@
         "lawId": "orden-5-2017",
         "title": "Orde 5/2017 (coordinació horària)",
         "description": "Programa de coordinació horària"
+      },
+      {
+        "lawId": "ley-31-1995",
+        "title": "Llei 31/1995 - Prevenció de riscos laborals",
+        "description": "Adaptació de llocs, embaràs i lactància (arts. 25 i 26)"
       }
     ]
   },

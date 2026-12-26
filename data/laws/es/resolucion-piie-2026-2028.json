@@ -240,7 +240,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-legislativo-1-1996",
+        "title": "Real Decreto Legislativo 1/1996 - Ley de Propiedad Intelectual",
+        "description": "Música y contenidos de los vídeos presentados"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

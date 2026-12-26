@@ -147,6 +147,11 @@
         "lawId": "circular-1-2026-ausencias",
         "title": "Circular 1/2026 - Absències del personal docent",
         "description": "Regula les absències del professorat i la seua justificació; esta resolució remet el control d’assistència al sistema que fixen les normes d’organització i funcionament del centre (apt. 6.1.1.8)."
+      },
+      {
+        "lawId": "ley-31-1995",
+        "title": "Llei 31/1995 - Prevenció de riscos laborals",
+        "description": "Adaptació de llocs, embaràs i lactància, delegats de prevenció (arts. 25, 26 i 34 a 40)"
       }
     ]
   },

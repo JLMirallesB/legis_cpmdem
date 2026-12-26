@@ -1,0 +1,548 @@
+{
+  "id": "real-decreto-ley-24-2021",
+  "slug": "real-decreto-ley-24-2021",
+  "type": "real_decreto_ley",
+  "number": "24/2021",
+  "date": "2021-11-02",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "263",
+    "date": "2021-11-03",
+    "url": "https://www.boe.es/eli/es/rdl/2021/11/02/24",
+    "pdfUrl": "https://www.boe.es/boe/dias/2021/11/03/pdfs/BOE-A-2021-17910.pdf"
+  },
+  "title": "Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea en las materias de bonos garantizados, distribución transfronteriza de organismos de inversión colectiva, datos abiertos y reutilización de la información del sector público, ejercicio de derechos de autor y derechos afines aplicables a determinadas transmisiones en línea y a las retransmisiones de programas de radio y televisión, exenciones temporales a determinadas importaciones y suministros, de personas consumidoras y para la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes",
+  "titleShort": "RDL 24/2021 - Derechos de autor en el entorno digital",
+  "category": "derechos_autor",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigente con modificaciones, ninguna en el libro cuarto (derechos de autor)",
+    "effectiveDate": "2021-11-04",
+    "lastModifiedDate": "2023-06-30"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "[Nota de Legis CPMDEM: del preámbulo se reproduce solo el apartado VI, que explica el libro cuarto (derechos de autor), y la fórmula final. El resto trata de materias ajenas a los centros.]\n\nVI\n\nMediante el Libro cuarto del presente real decreto-ley se incorpora al Derecho español la Directiva (UE) 2019/789 del Parlamento Europeo y del Consejo de 17 de abril de 2019 por la que se establecen normas sobre el ejercicio de los derechos de autor y derechos afines aplicables a determinadas transmisiones en línea de los organismos de radiodifusión y a las retransmisiones de programas de radio y televisión, y por la que se modifica la Directiva 93/83/CEE, y la Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo de 17 de abril de 2019 sobre los derechos de autor y derechos afines en el mercado único digital y por la que se modifican las Directivas 96/9/CE y 2001/29/CE, con el fin de armonizar las distintas normativas nacionales de los Estados miembros sobre los derechos de autor y los derechos afines a los derechos de autor en el entorno digital para lograr un buen funcionamiento del mercado único digital, y de mejorar el acceso transfronterizo a un mayor número de programas de radio y televisión, facilitando la obtención de derechos para la prestación de servicios en línea que son accesorios a la emisión de determinados tipos de programas de radio y televisión, así como para la retransmisión de programas de radio y televisión.\n\nEl desarrollo de las tecnologías digitales y de Internet ha transformado la manera en que se crean, producen, distribuyen y explotan las obras y prestaciones objeto de derechos de propiedad intelectual, sean derechos de autor o derechos afines o conexos. Siguen surgiendo nuevos modelos de negocio y nuevos agentes. La legislación aplicable debe mantener un carácter estable frente a futuras innovaciones, de forma que no se limite el desarrollo tecnológico. Los objetivos y los principios establecidos por el marco de la Unión en materia de derechos de autor continúan siendo sólidos. Con todo, persiste cierta inseguridad jurídica, tanto para los titulares de derechos como para los usuarios, en lo que se refiere a determinados usos, entre ellos los de carácter transfronterizo, de las obras y otras prestaciones en el entorno digital.\n\nAsimismo, las citadas directivas dan respuesta jurídica a la necesidad de adaptar los derechos de propiedad intelectual, a los nuevos cambios surgidos, garantizando un elevado nivel de protección a los titulares de derechos y estimulando la innovación, la creatividad, la inversión y la producción de nuevos contenidos en el entorno digital. La protección que depara ese marco jurídico también contribuye al objetivo de la Unión de respetar y fomentar la diversidad cultural, situando al mismo tiempo en primer plano al patrimonio cultural común europeo.\n\nEn concreto, las medidas que recogen dichas directivas y que transponen este real decreto-ley se centran en dos grandes áreas: mejorar el acceso seguro de las personas usuarias de Internet en la Unión Europea al contenido en línea protegido por derechos de propiedad intelectual, principalmente los contenidos pedagógicos o científicos, los programas de radio y televisión, las obras europeas audiovisuales y el patrimonio cultural, y garantizar un funcionamiento correcto y equitativo del mercado de los derechos de autor en el entorno digital.\n\nPor lo que se refiere a la mejora del acceso a contenidos protegidos por derechos de propiedad intelectual, es importante mencionar la ampliación del catálogo de límites que excluye la necesaria autorización de los titulares de derechos para el uso de las correspondientes obras y prestaciones protegidas. En este sentido se destacan los nuevos límites de minería de textos y de datos tanto para uso científico como comercial que precisan del tratamiento de grandes cantidades de información para adquirir nuevos conocimientos y descubrir nuevas tendencias, siendo uno de los elementos claves del negocio en la Red; no obstante lo cual, este límite apoya de manera decisiva a los sectores de investigación e innovación.\n\nSon también relevantes los límites dirigidos a la conservación del patrimonio cultural y a la difusión de obras fuera del circuito comercial por parte de las instituciones culturales; asimismo, se refuerzan los límites ya existentes relativos a la educación y a la investigación científica puesto que las tecnologías digitales permiten nuevos tipos de usos para los que la normativa existente se revela insuficiente. Asimismo, se incluye por primera vez en el derecho español el límite de «pastiche», que refuerza la cobertura legal de las expresiones y construcciones multimedia que se replican y transmiten mediante Internet de persona a persona hasta alcanzar una amplia difusión –los conocidos como «memes»–, aunque este límite extiende también su ámbito al entorno analógico.\n\nPor otra parte, también se establecen normas que permiten a las personas usuarias el acceso en línea a todas las emisiones radiofónicas de la Unión Europea y a los programas informativos y de producción propia de las emisoras y canales establecidos en la Unión.\n\nEn lo referente a las medidas para garantizar un funcionamiento correcto y equitativo del mercado de los derechos de propiedad intelectual, estas pretenden corregir los desequilibrios que el contexto digital ha provocado en la cadena de valor de la producción protegida por derechos de propiedad intelectual, al tiempo que se asegura la posición de las personas usuarias promoviendo el acceso a contenidos seguros y legales, así como también el acceso a información contrastada y fiable. Las medidas afectan a toda la cadena de valor, desde las plataformas y operadores del entorno digital hasta los autores y artistas, afectando también a otros titulares de derechos de propiedad intelectual tales como editores o productores.\n\nEs importante mencionar el derecho reconocido a los editores de prensa, ya existente en el derecho español como derecho cedido por los autores de prensa, y que ha sido modificado para adecuarlo a la Directiva que se transpone. Asimismo, son importantes las medidas para reforzar la posición de los titulares de derechos en las plataformas que comparten contenidos, facilitando la concesión de autorizaciones si ello conviene a su modelo de negocio, o impidiendo la difusión y explotación de sus obras por las plataformas. Además, se fortalece la posición de los autores e intérpretes, que en el derecho español ya tienen reconocido el derecho irrenunciable a una retribución justa, con la incorporación de nuevas herramientas jurídicas como por ejemplo, el derecho de revocación de la cesión de sus obras que se otorga bajo ciertas condiciones a los autores, artistas e intérpretes, el derecho a la revisión de sus retribuciones si resultaron desproporcionadamente escasas; y la obligación de transparencia que se impone a cesionarios y licenciatarios de los derechos respecto de los autores, artistas e intérpretes.\n\nIgualmente contribuyen a un correcto y equitativo funcionamiento del mercado de los derechos de propiedad intelectual las medidas que facilitan la liquidación de derechos de autor para las actividades de transmisión y retransmisión de contenidos a través de la radio y de la televisión en línea, en este contexto ha de situarse asimismo la regulación de la inyección directa.\n\nDe acuerdo con lo previsto en la Directiva 2001/29/CE del Parlamento Europeo y del Consejo de 22 de mayo de 2001, que se transpone al ordenamiento jurídico español mediante el presente real decreto-ley, esta persigue garantizar un alto nivel de protección de los derechos de propiedad intelectual.\n\nLos criterios seguidos en la transposición se han basado, preferentemente, en la fidelidad al texto de las directivas y, en la medida de lo posible, en el principio de economía, de tal suerte que la reforma de la actual normativa en materia de propiedad intelectual sea la menor posible.\n\nPor su parte, en lo que se refiere al recurso al real decreto-ley como instrumento de transposición, cabe señalar, en primer lugar, que viene motivado por el vencimiento del plazo para la transposición de las Directivas (UE) 2019/789 y 2019/790. El plazo máximo otorgado a los Estados miembros para su incorporación a los ordenamientos jurídicos internos finalizó el pasado 7 de junio de 2021, habiéndose recibido ya las correspondientes cartas de emplazamiento de la Comisión Europea, con fecha 23 de julio de 2021, como primera fase de la apertura de sendos procedimientos de infracción, 2021/0223 y 2021/0224, respectivamente.\n\nAdemás, debe tenerse en cuenta que, a pesar de que los objetivos y los principios establecidos por el marco de la Unión Europea en materia de derechos de autor continúan siendo sólidos, persiste cierta inseguridad jurídica, tanto para los titulares de derechos como para los usuarios, en lo que se refiere a determinados usos, entre ellos los de carácter transfronterizo, de las obras y otras prestaciones en el entorno digital. El modelo de explotación surgido, más digital y transfronterizo, ha requerido la adopción, por parte del legislador de la Unión, de nuevas medidas y del reconocimiento de derechos que permitan adaptarse a esta evolución y palíen los perjuicios irreparables que han venido sufriendo específicamente los titulares de derechos de propiedad intelectual; los cuales deben ser incorporados en el actual contexto, con la mayor brevedad posible, por los Estados miembros.\n\nEn España, los usos de contenidos digitales se han incrementado y prácticamente se han universalizado en 2020, según el estudio cualitativo de tendencias «Estudio sobre usos y actitudes de consumo de contenidos digitales de 2021», del Observatorio Nacional de Tecnología y Sociedad.\n\nLa crisis sanitaria provocada por la COVID-19 ha influido no sólo en el consumo de contenidos digitales durante la vigencia del estado de alarma y el confinamiento en 2020, sino que ha seguido avanzando en el momento actual, ya que un porcentaje considerable de la población consume actualmente más contenidos digitales que antes de la pandemia.\n\nSi bien no en todas las franjas de población este consumo ha aumentado (el 36% de los mayores de 75 años no ha consumido contenidos digitales nunca y el 20% sólo de manera excepcional), el incremento ha sido exponencial, de un 60 %, en la franja de entre 14 y 24 años; población ésta que ya tenía un consumo elevado de contenidos digitales y que está marcando la evolución para las actividades económicas relacionadas con el ámbito digital.\n\nRespecto a la tipología de contenido, el incremento en la tasa de consumo en lo que se refiere a películas, series, vídeos y documentales sube de un 59,5% a un 80,3% en la actualidad, pasando la música digital del 58,1% de la población al 80,1%.\n\nAdemás, el elevado y creciente uso en 2020 de las Tecnologías de Información y Comunicación en los hogares españoles ha sido puesto de manifiesto una vez más por los resultados de la Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares elaborada por el Instituto Nacional de Estadística (INE). Sus resultados indican que, en 2020, el 93,2% de las personas de 16 a 74 años ha utilizado Internet en los últimos tres meses (2,5 puntos más que en 2019). Esto supone un total de 32,8 millones (con un aumento de más de un millón de usuarios). Asimismo, casi 19 millones de personas, el 53,8% de la población de 16 a 74 años, ha comprado por Internet en los tres últimos meses por motivos particulares, frente al 46,9% de 2019; pudiendo destacarse, entre los contenidos digitales vinculados a cultura, la compra de música física o a través de descargas, 1,9 y 9,8% respectivamente, de películas o series a través de descargas o streaming, 15,6%, o de libros, en formato físico 11,4% o en descargas, 8%.\n\nA ello se añaden múltiples indicadores de la Encuesta de Hábitos y Prácticas Culturales 2018-2019, elaborada por el Ministerio de Cultura y Deporte, que muestran, por ejemplo, una elevada disponibilidad de suscripción a plataformas digitales vinculadas a la cultura en el hogar; disponiendo de algún tipo de suscripción el 52,2% de la población de 15 años en adelante. En concreto, el 26,8% de este grupo de población cuenta con una suscripción a plataformas de contenidos musicales, el 38,9% a plataformas de películas o series, el 28,8% a plataformas de canales de televisión, y el 3,4% y 4,1 % respectivamente a plataformas de libros y de videojuegos.\n\nLos datos expuestos ponen de manifiesto la extraordinaria y urgente necesidad en la aprobación de la nueva regulación en el marco del Mercado Único Digital europeo, a fin de mejorar las perspectivas económicas y laborales de las industrias culturales y creativas españolas, reforzando su competitividad en el contexto europeo, y dando respuesta a las necesidades y nuevos hábitos de los consumidores y usuarios de los contenidos culturales digitales.\n\nDebe tenerse en cuenta que son ya varios Estados miembros de la Unión Europea los que ya han transpuesto esta nueva regulación a sus ordenamientos internos, lo que hace que los contenidos digitales de los Estados que aún no han procedido a dicha transposición estén perdiendo oportunidades de competir en el Mercado Único Digital europeo. España no puede quedarse a la cola en este proceso, máxime cuando, por un lado, el sector cultural español lo viene demandando públicamente desde hace tiempo, y, por otro, el plazo máximo de transposición ha expirado desde hace cuatro meses. Una tramitación ordinaria de la propuesta como anteproyecto de ley repercutiría negativamente en nuestras industrias culturales y creativas, perjudicando así su competitividad.\n\nEn ese sentido, una de las cuestiones conflictivas y más demandadas por parte del sector cultural ha sido la regulación específica de la responsabilidad de aquellas plataformas en línea que permiten el almacenamiento e intercambio de contenido protegido por derechos de propiedad intelectual subido por los usuarios. Hasta ahora, estas plataformas han venido gozando, en la mayoría de los casos, de una exención de responsabilidad o «puerto seguro» en relación con el material subido por los usuarios. Esto propiciaba que en estas plataformas se pudiese encontrar una gran cantidad de obras o prestaciones protegidas por los derechos de autor y derechos conexos, sin que hubieran obtenido autorización para realizar esta actividad. La nueva regulación pretende atajar este problema de explotación ilegal de contenidos.\n\nEsta nueva regulación requirió, por mandato de la propia Directiva (UE) 2019/790, la emisión de unas Orientaciones Generales por parte de la Comisión Europea, para incorporar la regulación más adecuada en el marco de la normativa de la Unión. La publicación de las citadas Orientaciones, que se produjo finalmente el pasado mes de junio, ha dificultado también el proceso de transposición.\n\nEn definitiva, es imprescindible que la normativa interna sea adaptada lo antes posible para no perjudicar al sector cultural español, ya de por sí vulnerable (especialmente tras la pandemia provocada por la COVID-19, ya que muchos espacios de explotación de los contenidos culturales hubieron de permanecer cerrados), constituido en su mayor parte por PyMES y afectado con especial gravedad por las consecuencias de crisis sanitaria. Es de sobra conocido el impacto negativo que ha tenido la COVID-19 en nuestras industrias culturales y creativas, tanto en términos económicos como de destrucción de empleo (con un descenso en el empleo cultural, en datos medios anuales, en 2020, del 5,9% respecto al año 2019); impacto éste que puede contrarrestarse en estos momentos con una inmediata transposición de las Directivas (UE) 2019/789 y (UE) 2019/790.\n\nEn su virtud, haciendo uso de la autorización contenida en el artículo 86 de la Constitución Española, a propuesta del Ministro de la Presidencia, Relaciones con las Cortes y Memoria Democrática, de las Ministras de Asuntos Económicos y Transformación Digital, de Hacienda y Función Pública, y de Transportes, Movilidad y Agenda Urbana, y de los Ministros de Cultura y Deporte, y de Consumo, de acuerdo con el Consejo de Estado, y previa deliberación del Consejo de Ministros en su reunión del día 2 de noviembre de 2021,\n\nDISPONGO:"
+    },
+    {
+      "type": "titulo",
+      "id": "libro-i",
+      "title": "Libro primero. Transposición de la Directiva (UE) 2019/2162 del Parlamento Europeo y del Consejo de 27 de noviembre de 2019 sobre la emisión y la supervisión pública de bonos garantizados y por la que se modifican las Directivas 2009/65/CE y 2014/59/UE",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-i-omitido",
+          "title": "Artículos 1 a 61 quater",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-ii",
+      "title": "Libro segundo. Transposición de la Directiva (UE) 2019/1160 del Parlamento Europeo y del Consejo de 20 de junio de 2019 por la que se modifican las Directivas 2009/65/CE y 2011/61/UE en lo que respecta a la distribución transfronteriza de organismos de inversión colectiva",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-ii-omitido",
+          "title": "Artículos 62 y 63",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-iii",
+      "title": "Libro tercero. Transposición de la Directiva (UE) 2019/1024 del Parlamento Europeo y del Consejo de 20 de junio de 2019, relativa a los datos abiertos y la reutilización de la información del sector público",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-iii-omitido",
+          "title": "Artículo 64",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-iv",
+      "title": "Libro cuarto. Transposición de la Directiva (UE) 2019/789 del Parlamento Europeo y del Consejo de 17 de abril de 2019 por la que se establecen normas sobre el ejercicio de los derechos de autor y derechos afines aplicables a determinadas transmisiones en línea de los organismos de radiodifusión y a las retransmisiones de programas de radio y televisión, y por la que se modifica la Directiva 93/83/CEE, y la Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo de 17 de abril de 2019 sobre los derechos de autor y derechos afines en el mercado único digital y por la que se modifican las Directivas 96/9/CE y 2001/29/CE",
+      "content": "",
+      "children": [
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-i",
+          "title": "Título I. Disposiciones generales",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-65",
+              "number": "65",
+              "title": "Artículo 65. Objeto y ámbito de aplicación.",
+              "content": "1. Este real decreto-ley, en su Libro cuarto, será de aplicación a los derechos de propiedad intelectual, incluyendo tanto derechos de autor como derechos afines o conexos, en el marco del mercado interior europeo, teniendo especialmente en cuenta los usos digitales y transfronterizos de los contenidos protegidos.\n\nMediante este real decreto-ley se profundiza en ciertos límites a los derechos exclusivos de propiedad intelectual relacionados con nuevos usos que las tecnologías digitales permiten hacer en los ámbitos de la investigación, la innovación, la educación y la conservación del patrimonio cultural, todo ello con el objetivo puesto en el beneficio que supone el acceso de las personas a los contenidos. Del mismo modo, se concretan las medidas necesarias para garantizar el correcto funcionamiento del mercado de explotación de obras y prestaciones objeto de derechos de propiedad intelectual.\n\n2. Asimismo, este real decreto-ley será de aplicación a la mejora del acceso transfronterizo a un mayor número de programas de radio y televisión, facilitando la obtención de derechos para la prestación de servicios en línea que son accesorios a la emisión de determinados tipos de programas de radio y televisión, así como para la retransmisión de programas de radio y televisión. También establece normas para la transmisión de programas de radio y televisión a través del proceso de inyección directa.\n\n3. El presente real decreto-ley no afectará a las utilizaciones lícitas, tales como usos al amparo de límites vigentes a los derechos de propiedad intelectual y no conducirá a identificación alguna de usuarios concretos ni al tratamiento de sus datos personales, salvo si es conforme con la normativa vigente en materia de protección de datos."
+            },
+            {
+              "type": "articulo",
+              "id": "art-66",
+              "number": "66",
+              "title": "Artículo 66. Definiciones.",
+              "content": "A los efectos del Libro cuarto de este real decreto-ley, se entenderá por:\n\n1. «Minería de textos y datos»: toda técnica analítica automatizada destinada a analizar textos y datos en formato digital a fin de generar información que incluye pautas, tendencias, correlaciones u elementos similares.\n\n2. «Institución responsable del patrimonio cultural»: una biblioteca o un museo accesibles al público, un archivo o una institución responsable del patrimonio cinematográfico o sonoro. También se entienden comprendidos, entre otros, bibliotecas nacionales y archivos nacionales y, en lo que respecta a sus archivos y bibliotecas accesibles al público, los centros de enseñanza, los organismos de investigación y los organismos de radiodifusión del sector público.\n\n3. «Organismo de investigación»: toda entidad cuyo principal objetivo sea realizar investigaciones científicas o llevar a cabo actividades educativas que también impliquen investigaciones científicas, que cumplan con los siguientes requisitos:\n\na) Sean sin ánimo de lucro o reinvirtiendo todos sus beneficios en las mismas.\n\nb) Se realicen conforme a una misión de interés público.\n\nNo podrán beneficiarse de acceso preferente a los resultados generados por las investigaciones científicas las empresas que ejerzan una influencia decisiva sobre el organismo de investigación.\n\n4. «Entidad de gestión colectiva suficientemente representativa»: toda entidad de gestión de derechos de propiedad intelectual sobre la cual el Ministerio de Cultura y Deporte haya resuelto favorablemente la comprobación del cumplimiento de los requisitos legales al inicio de la actividad de la misma, conforme al texto refundido de la Ley de Propiedad Intelectual, aprobado por Real Decreto Legislativo 1/1996, de 12 de abril.\n\nEn aquellos casos en que más de una entidad de gestión colectiva sea representativa en un ámbito de obras u otras prestaciones, será exigible una licencia conjunta o un acuerdo entre las correspondientes entidades de gestión.\n\n5. «Servicio de la sociedad de la información»: todo servicio en el sentido de la letra a), del anexo la Ley 34/2002, de 11 de julio, de servicios de la sociedad de información y de comercio electrónico.\n\n6. «Prestador de servicios para compartir contenidos en línea»: todo prestador de un servicio de la sociedad de la información cuyo fin principal o uno de cuyos fines principales es almacenar y dar al público acceso a obras u otras prestaciones protegidas, en gran número o con un alto nivel de audiencia en España, cargadas por sus usuarios, que el servicio organiza y promociona con fines lucrativos directos o indirectos.\n\nLos prestadores de servicios como las enciclopedias en línea sin fines lucrativos directos ni indirectos, los repositorios científicos o educativos sin fines lucrativos directos ni indirectos, las plataformas para desarrollar y compartir programas informáticos de código abierto, los proveedores de servicios de comunicaciones electrónicas, los mercados en línea y los prestadores de servicios entre empresas y en la nube, que permiten que los usuarios carguen contenido para su propio uso, no serán considerados prestadores de servicios para compartir contenidos en línea a los efectos del presente real decreto-ley.\n\n7. «Servicio accesorio en línea»: todo servicio en línea consistente en el suministro al público por un organismo de radiodifusión, o bajo su control y responsabilidad, de programas de radio o televisión simultáneamente o posteriormente a esa emisión durante un período de tiempo definido, así como de cualquier material que sea accesorio a tal emisión.\n\n8. «Retransmisión»: toda retransmisión simultánea, inalterada e íntegra, distinta de la distribución por cable, destinada a su recepción por el público, de una transmisión inicial procedente de otro Estado miembro de programas de radio o televisión destinados a su recepción por el público, cuando dicha transmisión inicial sea alámbrica o inalámbrica, incluida vía satélite, pero no en línea, a condición de que:\n\na) la retransmisión la efectúe una parte distinta del organismo de radiodifusión que efectuó la transmisión inicial o bajo cuyo control y responsabilidad se efectuó dicha transmisión inicial, independientemente de la manera en que la parte que efectúe la retransmisión obtenga las señales portadoras de programas del organismo de radiodifusión a efectos de retransmisión, y\n\nb) la retransmisión se efectúe en un entorno gestionado, en caso de efectuarse la retransmisión a través de un servicio de acceso a internet, entendiéndose como un servicio de comunicaciones electrónicas a disposición del público que proporciona acceso a internet y, por ende, conectividad entre prácticamente todos los puntos extremos conectados a internet, con independencia de la tecnología de red y del equipo terminal utilizados.\n\n9. «Entorno gestionado»: todo entorno en el que un operador de un servicio de retransmisión proporciona una retransmisión segura a usuarios autorizados.\n\n10. «Inyección directa»: todo proceso técnico por el que un organismo de radiodifusión transmite sus señales portadoras de programas a un organismo que no sea un organismo de radiodifusión, de forma que las señales portadoras de programas no sean accesibles al público durante dicha transmisión."
+            }
+          ]
+        },
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-ii",
+          "title": "Título II. Límites a los derechos de propiedad intelectual en el entorno digital y transfronterizo",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-67",
+              "number": "67",
+              "title": "Artículo 67. Minería de textos y datos.",
+              "content": "1. No será precisa la autorización del titular de los derechos de propiedad intelectual para las reproducciones de obras y otras prestaciones accesibles de forma legítima realizadas con fines de minería de textos y datos.\n\n2. Las reproducciones y extracciones podrán conservarse durante todo el tiempo que sea necesario para cumplir con estos fines, con pleno respeto a los principios de legalidad y a la normativa de protección de datos personales y garantía de los derechos digitales.\n\n3. Lo dispuesto en el apartado 1 no será aplicable cuando los titulares de derechos hayan reservado expresamente el uso de las obras a medios de lectura mecánica u otros medios que resulten adecuados.\n\n4. Las reproducciones de obras y otras prestaciones efectuadas por organismos de investigación e instituciones responsables del patrimonio cultural para realizar, con fines de investigación científica, minería de textos y datos, se almacenarán con un nivel adecuado de seguridad y podrán conservarse para la verificación de los resultados de la investigación.\n\nEn este supuesto, los titulares de derechos estarán autorizados a aplicar medidas que tengan como único objetivo garantizar la seguridad e integridad de las redes y bases de datos en que estén almacenadas las obras. Estas medidas no irán más allá de lo necesario para lograr ese objetivo.\n\nLos titulares de derechos, organismos de investigación e instituciones responsables del patrimonio cultural podrán aprobar códigos de conducta voluntarios que recojan las mejores prácticas aplicables. La Administración podrá promover la elaboración de dichos códigos.\n\n5. Sin perjuicio de lo dispuesto en la regulación legal sobre reproducciones provisionales y copia privada, no se necesitará la autorización del autor de una base de datos protegida legalmente y que haya sido divulgada, cuando se trate de reproducciones y extracciones de obras accesibles de forma legítima para fines de minería de textos y datos conforme al presente artículo.\n\n6. Cuando se trate de reproducciones y extracciones de obras y otras prestaciones accesibles de forma legítima para fines de minería de textos y datos conforme al presente artículo, no será necesaria la autorización del titular de los derechos de realizar o de autorizar:\n\na) la reproducción total o parcial, incluso para uso personal, de un programa de ordenador, por cualquier medio y bajo cualquier forma, ya fuere permanente o transitoria. Cuando la carga, presentación, ejecución, transmisión o almacenamiento de un programa necesiten tal reproducción deberá disponerse de autorización para ello, que otorgará el titular del derecho\n\nb) La traducción, adaptación, arreglo o cualquier otra transformación de un programa de ordenador y la reproducción de los resultados de tales actos, sin perjuicio de los derechos de la persona que transforme el programa de ordenador.\n\n7. El usuario legítimo de una base de datos, sea cual fuere la forma en que ésta haya sido puesta a disposición del público, podrá, sin autorización del fabricante de la base, extraer y/o reutilizar una parte sustancial del contenido de la misma, cuando se trate de reproducciones y extracciones de obras accesibles de forma legítima para fines de minería de textos y datos conforme al presente artículo."
+            },
+            {
+              "type": "articulo",
+              "id": "art-68",
+              "number": "68",
+              "title": "Artículo 68. Utilización de obras y otras prestaciones en actividades pedagógicas digitales y transfronterizas.",
+              "content": "1. No será precisa autorización de los titulares de derechos de propiedad intelectual para los actos de reproducción, distribución y comunicación pública por medios digitales de obras y otras prestaciones a efectos de ilustración con fines educativos siempre que:\n\na) sean realizados por el profesorado de la educación reglada impartida en centros integrados en el sistema educativo español y por el personal de universidades y organismos de investigación.\n\nb) tengan lugar en un entorno electrónico seguro.\n\nc) se indique la fuente, con inclusión del nombre del autor, siempre que sea posible.\n\n2. Estos actos se entenderán únicamente realizados en territorio español, aunque sus destinatarios no se encuentren en él.\n\n[Nota de Legis CPMDEM: este artículo no exige que se usen solo pequeños fragmentos ni excluye las partituras, a diferencia del art. 32 de la Ley de Propiedad Intelectual, que sigue vigente. No conocemos ningún criterio oficial que aclare si permite subir partituras completas a un aula virtual como Aules; es una duda abierta. La Directiva (UE) 2019/790 (art. 5.2) dejaba a los Estados excluir las partituras si hay licencias en el mercado, y este artículo no dice nada al respecto. Las escuelas de música no formales no parecen incluidas en la «educación reglada». Es una lectura de Legis, sin respaldo escrito.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-69",
+              "number": "69",
+              "title": "Artículo 69. Conservación del patrimonio cultural.",
+              "content": "1. Las instituciones responsables del patrimonio cultural podrán realizar, sin autorización del titular de los derechos de propiedad intelectual, reproducciones, de las obras u otras prestaciones que se hallen de forma permanente en sus colecciones, mediante las herramientas, medios o tecnologías de conservación adecuados, en cualquier formato o medio, en la cantidad necesaria y en cualquier momento de la vida de una obra u otra prestación, y en la medida necesaria para los fines de conservación.\n\n2. Las instituciones responsables del patrimonio cultural podrán recurrir a terceros que actúen en su nombre y bajo su responsabilidad, incluidos los establecidos en otros Estados miembros, para la realización de las reproducciones que legalmente estén habilitadas a llevar a cabo.\n\n3. Sin perjuicio de lo dispuesto en la regulación legal sobre reproducciones provisionales y copia privada, no se necesitará la autorización del autor de una base de datos protegida legalmente y que haya sido divulgada, para realizar su reproducción, cuando se trate de fines de conservación del patrimonio cultural conforme al artículo 37 del texto refundido de la Ley de Propiedad Intelectual.\n\n4. El usuario legítimo de una base de datos, sea cual fuere la forma en que ésta haya sido divulgada, podrá, sin autorización del fabricante de la base, reproducir una parte sustancial del contenido de la misma, cuando se trate de fines de conservación del patrimonio cultural conforme al artículo 37 del texto refundido de la Ley de Propiedad Intelectual."
+            },
+            {
+              "type": "articulo",
+              "id": "art-70",
+              "number": "70",
+              "title": "Artículo 70. Pastiche.",
+              "content": "No precisa la autorización del autor o del titular de derechos la transformación de una obra divulgada que consista en tomar determinados elementos característicos de la obra de un artista y combinarlos, de forma que den la impresión de ser una creación independiente, siempre que no implique riesgo de confusión con las obras o prestaciones originales ni se infiera un daño a la obra original o a su autor. Este límite será también aplicable a usos diferentes de los digitales."
+            }
+          ]
+        },
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-iii",
+          "title": "Título III. Medidas para mejorar las prácticas de concesión de autorizaciones y garantizar un mayor acceso a los contenidos",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-71",
+              "number": "71",
+              "title": "Artículo 71. Uso de obras y prestaciones fuera del circuito comercial por parte de las instituciones responsables del patrimonio cultural.",
+              "content": "1. Se considerará que una obra o prestación está fuera del circuito comercial cuando pueda presumirse de buena fe que la totalidad de dicha obra o prestación no está a disposición del público a través de los canales comerciales habituales, después de haberse hecho un esfuerzo razonable para determinar si está a disposición del público.\n\n2. Las entidades de gestión colectiva de derechos de propiedad intelectual podrán, de acuerdo con los mandatos efectivos otorgados por los correspondientes titulares de derechos, otorgar a una institución responsable del patrimonio cultural una autorización no exclusiva para proceder con fines no comerciales a la reproducción, distribución, comunicación al público o puesta a disposición del público de obras u otras prestaciones que estén fuera del circuito comercial y se hallen de forma permanente en la colección de la institución, con independencia de si todos los titulares de derechos amparados por la autorización han otorgado mandato en este sentido a la entidad de gestión colectiva, siempre que:\n\na) La entidad de gestión colectiva, sobre la base de sus mandatos, sea suficientemente representativa de los titulares de derechos sobre la categoría de obras u otras prestaciones correspondientes y de los derechos objeto de la autorización. Estos derechos deben estar contemplados en el objeto social de la entidad.\n\nb) Se garantice a todos los titulares de derechos la igualdad de trato en relación con los términos de la autorización no exclusiva.\n\n3. Las autorizaciones otorgadas al amparo del apartado 2 podrán permitir el uso mencionado a una institución de patrimonio cultural en cualquier Estado miembro. En tal caso, el uso se entenderá producido únicamente en territorio español.\n\n4. En el caso de que no exista una entidad de gestión colectiva de derechos de propiedad intelectual que cumpla los requisitos establecidos en el apartado 2, las instituciones responsables del patrimonio cultural no necesitarán autorización para proceder con fines no comerciales a la reproducción, distribución, comunicación al público o puesta a disposición del público de obras u otras prestaciones que estén fuera del circuito comercial y se hallen de forma permanente en la colección de la institución, a condición de que:\n\na) Se indique el nombre del autor o de cualquier otro titular de derechos identificable, siempre que sea posible.\n\nb) Dichas obras y prestaciones se pongan a disposición en sitios web no comerciales.\n\n5. Quedan excluidos del régimen de uso previsto en el presente artículo los conjuntos de obras compuestos principalmente por:\n\na) Obras que no sean obras cinematográficas o audiovisuales, publicadas por primera vez o, a falta de publicación, emitidas por primera vez en un tercer país.\n\nb) Obras cinematográficas o audiovisuales cuyos productores tengan su sede o residencia habitual en un tercer país.\n\nc) Obras de nacionales de un tercer país cuando, tras un esfuerzo razonable, no se haya podido determinar un Estado miembro o un tercer país según las dos letras anteriores.\n\nEstas exclusiones no serán aplicables cuando la entidad de gestión colectiva sea suficientemente representativa de los titulares de derechos del tercer país de que se trate.\n\n6. No será aplicable lo dispuesto en el artículo 166 del texto refundido de la Ley de Propiedad Intelectual al uso de obras y otras prestaciones fuera del circuito comercial por parte de las instituciones responsables del patrimonio cultural.\n\n7. Sin perjuicio de lo dispuesto en la regulación legal sobre reproducciones provisionales y copia privada, no se necesitará la autorización del autor de una base de datos protegida legalmente y que haya sido divulgada, cuando se trate de puesta a disposición de obras fuera del circuito comercial.\n\n8. Cuando se trate de la puesta a disposición de obras y prestaciones fuera del circuito comercial, no será necesaria la autorización del titular para llevar a cabo, por parte de una institución cultural y para fines no comerciales:\n\na) La reproducción total o parcial, por cualquier medio y bajo cualquier forma, ya fuere permanente o transitoria. Cuando la distribución o comunicación al público de la obra o prestación necesiten tal reproducción sí deberá disponerse de autorización para ello, que otorgará el titular del derecho.\n\nb) La transformación de la obra y la reproducción de los resultados de tal acto de transformación, sin perjuicio de los derechos de la persona que realice tal transformación.\n\nc) Cualquier forma de distribución de la obra o prestación.\n\n9. El usuario legítimo de una base de datos, sea cual fuere la forma en que ésta haya sido divulgada, podrá, sin autorización del fabricante de la base, extraer y/o reutilizar una parte sustancial del contenido de la misma cuando se trate de puesta a disposición de obras fuera del circuito comercial."
+            },
+            {
+              "type": "articulo",
+              "id": "art-72",
+              "number": "72",
+              "title": "Artículo 72. Obras de arte visual de dominio público.",
+              "content": "Cuando hayan expirado los derechos de explotación de una obra de arte visual, cualquier material resultante de un acto de reproducción de dicha obra no estará sujeto a derechos de propiedad intelectual, a menos que el material resultante de dicho acto de reproducción sea original en la medida en que sea una creación intelectual de su autor."
+            }
+          ]
+        },
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-iv",
+          "title": "Título IV. Medidas para garantizar el correcto funcionamiento del mercado de derechos de propiedad intelectual",
+          "content": "",
+          "children": [
+            {
+              "type": "capitulo",
+              "id": "libro-iv-titulo-iv-cap-1",
+              "title": "Capítulo 1.º Determinados usos de contenidos protegidos por servicios en línea",
+              "content": "",
+              "children": [
+                {
+                  "type": "articulo",
+                  "id": "art-73",
+                  "number": "73",
+                  "title": "Artículo 73. Uso de contenidos protegidos por parte de prestadores de servicios para compartir contenidos en línea.",
+                  "content": "1. Se considerará que los prestadores de servicios para compartir contenidos en línea realizan un acto de comunicación al público o de puesta a disposición del público a efectos de la presente ley, cuando ofrezcan al público el acceso a obras o prestaciones protegidas por derechos de propiedad intelectual que hayan sido cargadas por sus usuarios.\n\nEn consecuencia, los prestadores de servicios para compartir contenidos en línea deberán obtener previamente la autorización de los titulares de los derechos referidos a los actos de comunicación pública que define el artículo 20 del texto refundido de la Ley de Propiedad Intelectual, para llevar a cabo dicho acto de explotación. La negociación de las correspondientes autorizaciones se realizará de acuerdo con los principios de buena fe contractual, diligencia debida, transparencia y respeto a la libre competencia, lo que excluye el ejercicio de posición de dominio.\n\n2. Cuando un prestador de servicios para compartir contenidos en línea solicite y obtenga una autorización a esos efectos, ésta incluirá también, dentro del alcance de la autorización concedida y en las mismas condiciones, los actos realizados por usuarios de dichos servicios que entren en el ámbito de aplicación del artículo 20 del texto refundido de la Ley de Propiedad Intelectual siempre que dichos usuarios no actúen con carácter comercial o su actividad no genere ingresos significativos.\n\n3. Cuando los prestadores de servicios para compartir contenidos en línea sean responsables de actos de comunicación al público o de puesta a disposición del público en las condiciones establecidas en el presente artículo, no se beneficiarán de la limitación de responsabilidad prevista en el artículo 16 de la Ley 34/2002, de 11 de julio.\n\nLa limitación de responsabilidad mencionada en este artículo no afectará a prestadores de servicios con respecto a fines ajenos al ámbito de aplicación del presente artículo.\n\n4. En caso de que el titular de los citados derechos de comunicación pública o puesta a disposición del público no otorgue la citada autorización, los prestadores de servicios para compartir contenidos en línea serán responsables de los actos no autorizados de comunicación al público, incluida la puesta a disposición de obras y otras prestaciones protegidas por derechos de propiedad intelectual, a menos que demuestren que:\n\na) Han hecho sus mayores esfuerzos por obtener una autorización, y\n\nb) Han hecho, de acuerdo con estrictas normas sectoriales de diligencia profesional, sus mayores esfuerzos por garantizar la indisponibilidad de las obras y prestaciones respecto de las cuales los titulares de derechos les hayan facilitado la información pertinente y necesaria; y, en cualquier caso\n\nc) Han actuado de modo expeditivo al recibir una notificación suficientemente motivada de los titulares de derechos, para inhabilitar el acceso a las obras u otras prestaciones notificadas o para retirarlas de sus sitios web, y han hecho sus mayores esfuerzos por evitar que se carguen en el futuro de conformidad con la letra b).\n\nEn relación a los contenidos en directo, los prestadores de servicios para compartir contenidos en línea deben inhabilitar el acceso a los mismos o retirarlos de su sitio web durante la retransmisión del evento en directo en cuestión.\n\nSin perjuicio de lo anterior, los titulares de derechos podrán ejercer las acciones legales dirigidas a reestablecer el daño patrimonial, tales como la acción de enriquecimiento injusto, en el caso de que, aunque los proveedores de servicios hayan hecho sus mayores esfuerzos para eliminar el contenido no autorizado, éste continúe siendo explotado por ellos, causando un perjuicio significativo a los titulares de derechos.\n\n5. En los casos en que un prestador de servicios para compartir contenidos en línea sea responsable de los actos no autorizados de comunicación al público, será de aplicación, sin perjuicio de la responsabilidad penal en que en su caso incurra el prestador, el régimen de acciones y procedimientos establecido en los artículos 138 y siguientes del texto refundido de la Ley de Propiedad Intelectual.\n\n6. Para determinar si el prestador del servicio ha cumplido con sus obligaciones en virtud del apartado 4, y a la luz del principio de proporcionalidad, se tendrán en cuenta, al menos, los siguientes elementos:\n\na) El tipo, la audiencia y la magnitud del servicio, así como el tipo de obras u otras prestaciones cargadas por los usuarios del servicio, y\n\nb) La disponibilidad de medios adecuados y eficaces y su coste para los prestadores de servicios.\n\n7. A los nuevos prestadores de servicios para compartir contenidos en línea que lleven menos de tres años operando en la Unión Europea y cuyo volumen de negocios anual sea inferior a 10.000.000 euros, calculado con arreglo a la Recomendación 2003/361/CE de la Comisión Europea, se les aplicarán los requisitos del régimen de responsabilidad establecido en el apartado 4 limitados al cumplimiento de la letra a) de dicho apartado y a la actuación expeditiva, al recibir una notificación suficientemente motivada, para inhabilitar el acceso a las obras u otras prestaciones notificadas o para retirarlas de sus sitios web.\n\nCuando el promedio de visitantes únicos mensuales de dichos prestadores de servicios supere los cinco millones, calculado sobre la base del ejercicio anual anterior, éstos demostrarán asimismo que han hecho sus mayores esfuerzos por evitar nuevas cargas de las obras y otras prestaciones notificadas respecto de las cuales los titulares de derechos hayan facilitado la información pertinente y necesaria.\n\n8. La cooperación entre los prestadores de servicios de contenidos en línea y los titulares de derechos no impedirá que los usuarios carguen y pongan a disposición del público contenidos de obras u otras prestaciones que no infrinjan tales derechos o que se hagan con fines de cita, análisis, comentario o juicio crítico, reseña, ilustración, parodia o pastiche.\n\n9. Los prestadores de servicios para compartir contenidos en línea no tendrán una obligación general de supervisión. Deberán proporcionar a los titulares de derechos que lo soliciten información adecuada, con carácter semestral, sobre el funcionamiento de sus prácticas en relación con la cooperación a que se refiere el apartado 4. Asimismo, cuando se celebren acuerdos de licencia, proporcionarán información sobre el uso de los contenidos contemplados por dichos acuerdos entre prestadores de servicios y titulares de derechos.\n\n10. Los prestadores de servicios para compartir contenidos en línea establecerán un mecanismo de reclamación y recurso ágil y eficaz a disposición de sus usuarios en caso de conflicto sobre la inhabilitación del acceso a obras o prestaciones cargadas por ellos o sobre su retirada. Las obras y prestaciones que sean objeto del procedimiento de reclamación y recurso no se mantendrán accesibles en el servicio del prestador mientras se resuelva dicho procedimiento.\n\n11. Cuando los titulares de derechos soliciten que se inhabilite el acceso a obras o prestaciones específicas suyas o que se retiren tales obras o prestaciones, justificarán debidamente los motivos de su solicitud. Las reclamaciones presentadas con arreglo al mecanismo establecido en el apartado 10 se tramitarán en un plazo no superior a 10 días hábiles y las decisiones de inhabilitar el acceso a los contenidos cargados o de retirarlos estarán sujetas a examen por parte de personas, esto es, sin intervención automatizada de robots u otros medios análogos.\n\n12. La Sección Primera de la Comisión de Propiedad Intelectual ejercerá las funciones de mediación o arbitraje en los litigios relacionados con el acceso y retirada de obras por aplicación de este artículo.\n\n13. Los prestadores de servicios para compartir contenidos en línea informarán a sus usuarios sobre sus condiciones generales y sobre los límites a los derechos de propiedad intelectual a los fines establecidos en el presente artículo y en el texto refundido de la Ley de Propiedad Intelectual."
+                }
+              ]
+            },
+            {
+              "type": "capitulo",
+              "id": "libro-iv-titulo-iv-cap-2",
+              "title": "Capítulo 2.º Remuneración equitativa de los autores y artistas intérpretes o ejecutantes en los contratos de explotación",
+              "content": "",
+              "children": [
+                {
+                  "type": "articulo",
+                  "id": "art-74",
+                  "number": "74",
+                  "title": "Artículo 74. Principio de remuneración adecuada y proporcionada.",
+                  "content": "Cuando los autores y los artistas intérpretes o ejecutantes concedan autorizaciones o cedan sus derechos exclusivos para la explotación de sus obras u otras prestaciones, tendrán derecho a recibir una remuneración adecuada y proporcionada. La negociación de las correspondientes autorizaciones o cesiones se realizará de acuerdo con los principios de buena fe contractual, diligencia debida, transparencia y respeto a la libre competencia, lo que excluye el ejercicio de posición de dominio."
+                },
+                {
+                  "type": "articulo",
+                  "id": "art-75",
+                  "number": "75",
+                  "title": "Artículo 75. Obligación de transparencia.",
+                  "content": "1. El cesionario de unos derechos de explotación o titular de una autorización para el uso de una obra o prestación o de un repertorio administrado por una entidad de gestión de derechos de propiedad intelectual deberá facilitar a los autores o a los artistas intérpretes o ejecutantes, al menos una vez al año y por medios electrónicos, información actualizada sobre la explotación de sus obras o prestaciones, especialmente en lo que se refiere a los modos de explotación, la totalidad de los ingresos generados y la remuneración correspondiente.\n\nEn el caso de que la autorización sea cedida por su titular a terceros, los autores y los artistas intérpretes o ejecutantes podrán solicitar al titular cedente la identidad de los sucesivos cesionarios y requerir a estos, directamente o a través del titular cedente, la información adicional que necesiten.\n\n2. En aquellos casos en que la obligación derivada del apartado 1 resulte ser desproporcionada en relación con los ingresos generados por la explotación de la obra o prestación, ésta se limitará a un nivel de información razonable, proporcionado y efectivo.\n\n3. La presente obligación no será aplicable cuando la contribución del autor o del artista intérprete o ejecutante no sea significativa en relación con la obra o prestación, a menos que necesite esa información para el ejercicio de la acción prevista en el artículo 47 del texto refundido de la Ley de Propiedad Intelectual, o cuando sea de aplicación lo dispuesto en el artículo 167 del texto refundido de la Ley de Propiedad Intelectual.\n\n4. Los autores y los artistas intérpretes o ejecutantes podrán ejercer este derecho de información por sí mismos o por medio de sus representantes\n\n5. Lo dispuesto en este artículo no será aplicable a los autores de programas de ordenador."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-v",
+          "title": "Título V. Transmisiones en línea de los organismos de radiodifusión y retransmisiones de programas de radio y televisión",
+          "content": "",
+          "children": [
+            {
+              "type": "capitulo",
+              "id": "libro-iv-titulo-v-cap-1",
+              "title": "Capítulo 1.º Servicios accesorios en línea de los organismos de radiodifusión",
+              "content": "",
+              "children": [
+                {
+                  "type": "articulo",
+                  "id": "art-76",
+                  "number": "76",
+                  "title": "Artículo 76. Aplicación del principio del «país de origen» a los servicios accesorios en línea.",
+                  "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+                }
+              ]
+            },
+            {
+              "type": "capitulo",
+              "id": "libro-iv-titulo-v-cap-2",
+              "title": "Capítulo 2.º Retransmisión de programas de televisión y radio",
+              "content": "",
+              "children": [
+                {
+                  "type": "articulo",
+                  "id": "art-77",
+                  "number": "77",
+                  "title": "Artículo 77. Ejercicio de los derechos de retransmisión por titulares de derechos que no sean organismos de radiodifusión.",
+                  "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+                },
+                {
+                  "type": "articulo",
+                  "id": "art-78",
+                  "number": "78",
+                  "title": "Artículo 78. Ejercicio de los derechos de retransmisión por los organismos de radiodifusión.",
+                  "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+                }
+              ]
+            },
+            {
+              "type": "capitulo",
+              "id": "libro-iv-titulo-v-cap-3",
+              "title": "Capítulo 3.º Transmisión de programas mediante inyección directa",
+              "content": "",
+              "children": [
+                {
+                  "type": "articulo",
+                  "id": "art-79",
+                  "number": "79",
+                  "title": "Artículo 79. Transmisión de programas mediante inyección directa.",
+                  "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "titulo",
+          "id": "libro-iv-titulo-vi",
+          "title": "Título VI. Modificación del texto refundido de la Ley de Propiedad Intelectual, aprobado por el Real Decreto Legislativo 1/1996, de 12 de abril",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-80",
+              "number": "80",
+              "title": "Artículo 80. Modificación del texto refundido de la Ley de Propiedad Intelectual, aprobado por el Real Decreto Legislativo 1/1996, de 12 de abril.",
+              "content": "El texto refundido de la Ley de Propiedad Intelectual, aprobado por el Real Decreto Legislativo 1/1996, de 12 de abril, queda modificado en los siguientes términos:\n\nUno. Se modifica el párrafo f) del artículo 20.2 que queda redactado en los siguientes términos:\n\nDos. Se modifica el apartado 2 del artículo 32 quedando redactado en los siguientes términos:\n\nTres. Se modifica el artículo 47 que queda redactado en los siguientes términos:\n\nCuatro. Se añade un nuevo artículo 48 bis con el siguiente contenido:\n\nCinco. Se modifica el artículo 58 que queda redactado de la siguiente forma:\n\nSeis. Se modifica el artículo 110 que queda redactado de la siguiente forma:\n\nSiete. Se añade un nuevo artículo 129 bis con el siguiente contenido:\n\nOcho. Se modifica el artículo 130 quedando redactado de la siguiente forma:\n\nNueve. Se modifica el apartado 3 y se añade un nuevo apartado 5 al artículo 194, reenumerándose como 6 el vigente apartado 5:\n\nDiez. Se añade una nueva disposición transitoria vigésima segunda con el siguiente contenido:\n\n[Nota de Legis CPMDEM: se reproducen los enunciados; el texto nuevo de cada artículo está en la ficha de la Ley de Propiedad Intelectual.]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-v",
+      "title": "Libro quinto. Transposición de la Directiva (UE) 2021/1159 del Consejo de 13 de julio de 2021 por la que se modifica la Directiva 2006/112/CE en lo que respecta a las exenciones temporales relativas a las importaciones y a determinados suministros, en respuesta a la pandemia de COVID-19",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-v-omitido",
+          "title": "Artículo 81",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-vi",
+      "title": "Libro sexto. Transposición de la Directiva (UE) 2019/2161 del Parlamento Europeo y del Consejo, de 27 de noviembre de 2019, por la que se modifica la Directiva 93/13/CEE del Consejo y las Directivas 98/6/CE, 2005/29/CE y 2011/83/UE del Parlamento Europeo y del Consejo",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-vi-omitido",
+          "title": "Artículos 82 a 85",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "libro-vii",
+      "title": "Libro séptimo. Transposición de la Directiva (UE) 2019/1161, del Parlamento Europeo y del Consejo, de 20 de junio de 2019, por la que se modifica la Directiva 2009/33/CE relativa a la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "libro-vii-omitido",
+          "title": "Artículos 86 a 91",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Participaciones hipotecarias.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Certificados de transmisión de hipoteca.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Régimen común a las participaciones hipotecarias y los certificados de transmisión de hipoteca.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Instrumentos de movilización de créditos o préstamos garantizados con primera hipoteca mobiliaria o primera prenda sin desplazamiento.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Régimen transitorio de los títulos emitidos con anterioridad a la entrada en vigor del libro primero de este real decreto-ley.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Asignación de los activos de cobertura a los títulos emitidos con anterioridad a la entrada en vigor del Libro primero de este real decreto-ley.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Adaptación del colchón de liquidez.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-4",
+      "title": "Disposición transitoria cuarta. Régimen transitorio para el ejercicio de los derechos de retransmisión por titulares de derechos que no sean organismos de radiodifusión y para la transmisión de programas mediante inyección directa.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-5",
+      "title": "Disposición transitoria quinta. Procedimiento de valoración de los bienes inmuebles en garantía de préstamos hipotecarios asignados como activos de cobertura de cédulas hipotecarias emitidas con anterioridad a la entrada en vigor del Libro primero de este Real Decreto-ley, y obligación de información.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación de normas.",
+      "content": "Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente ley. En particular, se deroga:\n\na) la Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario;\n\nb) el artículo 13 de la Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero;\n\nc) el apartado Dos de la disposición adicional primera del Real Decreto-ley 6/2013, de 22 de marzo, de protección a los titulares de determinados productos de ahorro e inversión y otras medidas de carácter financiero;\n\nd) el artículo 34 de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización; y\n\ne) la disposición adicional cuarta de la Ley 5/2015, de 27 de abril, de fomento de la financiación empresarial.\n\nf) el apartado 2 del artículo 20 del Reglamento de desarrollo de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva, aprobado por Real Decreto 1082/2012, de 13 de julio.\n\ng) los artículos 105 y 106, así como la Disposición adicional sexta, de la Ley 2/2011, de 4 de marzo, de Economía Sostenible."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Modificación del Código Civil.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Modificación del texto refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Modificación del Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-4",
+      "title": "Disposición final cuarta. Modificación del texto refundido de la Ley Concursal, aprobado por el Real Decreto Legislativo 1/2020, de 5 de mayo.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-5",
+      "title": "Disposición final quinta. Modificación de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se trasponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-6",
+      "title": "Disposición final sexta. Referencias normativas.",
+      "content": "Todas las referencias hechas en otras leyes y en disposiciones reglamentarias a la Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario, al artículo 13 de la Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero, y al artículo 34 de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización se entenderán hechas a este real decreto-ley."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-7",
+      "title": "Disposición final séptima. Títulos competenciales.",
+      "content": "El Libro primero y el segundo de este real decreto-ley se dictan al amparo de lo establecido en el artículo 149.1. 6.ª, 11.ª y 13.ª de la Constitución Española que atribuye al Estado la competencia exclusiva sobre legislación mercantil, bases de la ordenación del crédito, banca y seguro, y bases y coordinación de la planificación general de la actividad económica, respectivamente.\n\nEl Libro tercero de este real decreto-ley se dicta al amparo de lo previsto en el artículo 149.1.18.ª de la Constitución Española que atribuye al Estado la competencia exclusiva en materia de bases del régimen jurídico de las Administraciones Públicas.\n\nEl Libro cuarto de este real decreto-ley se dicta al amparo de lo previsto en el artículo 149.1.9.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva sobre legislación sobre propiedad intelectual.\n\nEl Libro quinto de este real decreto-ley se dicta al amparo de lo dispuesto en el artículo 149.1.14.ª de la Constitución Española, que atribuye al Estado la competencia exclusiva en materia de Hacienda general.\n\nEl Libro sexto de real decreto-ley se dicta al amparo del artículo 149.1. 1.ª, 6.ª, 8.ª, 13.ª, 16.ª y 18.ª de la Constitución Española, que atribuye al Estado, respectivamente, la competencia exclusiva sobre la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de sus derechos; sobre la legislación mercantil; sobre la legislación civil; sobre las bases y coordinación de la planificación general de la actividad económica; sobre las bases y coordinación general de la sanidad y el procedimiento administrativo común, sin perjuicio de las especialidades derivadas de la organización propia de las Comunidades Autónomas.\n\nEl Libro séptimo de este real decreto-ley dicta al amparo del artículo 149.1.13.ª, 18.ª, 21.ª, 23.ª y 25.ª de la Constitución Española, que atribuye al Estado la competencia sobre las bases y coordinación de la planificación general de la actividad económica, sobre legislación básica sobre contratos, en materia de transportes terrestres que transcurran por el territorio de más de una Comunidad Autónoma, sobre protección del medio ambiente, sin perjuicio de las facultades de las Comunidades Autónomas de establecer normas adicionales de protección, así como en materia de bases de régimen energético.\n\nLa disposición final primera se dicta en virtud de lo previsto en el artículo 149.1.8.ª de la Constitución Española, que establece la competencia exclusiva del Estado en materia de legislación civil, sin perjuicio de la conservación, modificación y desarrollo por las Comunidades Autónomas de los derechos civiles, forales o especiales, allí donde existan.\n\nLa disposición final segunda de este real decreto-ley se dicta en virtud del artículo 149.1.14.ª de la Constitución Española que otorga al Estado la competencia exclusiva en materia de Hacienda general.\n\nLa disposición final tercera de este real decreto-ley se dicta al amparo de lo establecido en el artículo 149.1.6.ª, 11.ª, y 13.ª de la Constitución Española que atribuye al Estado las competencias exclusivas sobre legislación mercantil, bases de la ordenación de crédito, banca y seguro, y bases y coordinación de la planificación general de la actividad económica, respectivamente.\n\nLa disposición final cuarta de este real decreto-ley se dicta en virtud del artículo 149.1.6.ª de la Constitución Española que otorga al Estado la competencia exclusiva en materia de legislación mercantil y legislación procesal.\n\nLa disposición final quinta se dicta al amparo del artículo 149.1.18.ª de la Constitución Española que establece la competencia exclusiva del Estado en legislación básica sobre contratos."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-8",
+      "title": "Disposición final octava. Incorporación de derecho de la Unión Europea.",
+      "content": "Mediante este real decreto-ley se transponen las siguientes directivas:\n\nLa Directiva (UE) 2019/789 del Parlamento Europeo y del Consejo de 17 de abril de 2019 por la que se establecen normas sobre el ejercicio de los derechos de autor y derechos afines aplicables a determinadas transmisiones en línea de los organismos de radiodifusión y a las retransmisiones de programas de radio y televisión, y por la que se modifica la Directiva 93/83/CEE.\n\nLa Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo de 17 de abril de 2019 sobre los derechos de autor y derechos afines en el mercado único digital y por la que se modifican las Directivas 96/9/CE y 2001/29/CE.\n\nLa Directiva (UE) 2019/1024 del Parlamento Europeo y del Consejo de 20 de junio de 2019 relativa a los datos abiertos y la reutilización de la información del sector público.\n\nLa Directiva (UE) 2019/1160 del Parlamento Europeo y del Consejo de 20 de junio de 2019 por la que se modifican las Directivas 2009/65/CE y 2011/61/UE en lo que respecta a la distribución transfronteriza de organismos de inversión colectiva.\n\nLa Directiva (UE) 2019/1161, del Parlamento Europeo y del Consejo, de 20 de junio de 2019, por la que se modifica la Directiva 2009/33/CE relativa a la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes.\n\nLa Directiva (UE) 2021/1159 del Consejo de 13 de julio de 2021, por la que se modifica la Directiva 2006/112/CE en lo que respecta a las exenciones temporales relativas a las importaciones y a determinados suministros, en respuesta a la pandemia de COVID-19.\n\nLa Directiva (UE) 2019/2161 del Parlamento Europeo y del Consejo de 27 de noviembre de 2019 por la que se modifica la Directiva 93/13/CEE del Consejo y las Directivas 98/6/CE, 2005/29/CE y 2011/83/UE del Parlamento Europeo y del Consejo.\n\nLa Directiva (UE) 2019/2162 del Parlamento Europeo y del Consejo de 27 de noviembre de 2019 sobre la emisión y la supervisión pública de bonos garantizados y por la que se modifican las Directivas 2009/65/CE y 2014/59/UE."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-9",
+      "title": "Disposición final novena. Facultades de desarrollo.",
+      "content": "1. El Gobierno podrá dictar las disposiciones reglamentarias necesarias para el desarrollo de este real decreto-ley.\n\n2. La persona titular del Ministerio de Asuntos Económicos y Transformación Digital podrá regular:\n\na) las normas generales sobre la tasación de los activos de garantía;\n\nb) la forma en que deba constar la tasación efectuada;\n\nc) el régimen de supervisión del cumplimiento de tales normas.\n\n3. El Banco de España podrá desarrollar, mediante Circular:\n\na) la información adicional a la prevista en el artículo 35.1 que resulte necesaria para el adecuado ejercicio de sus funciones de supervisión sobre los bonos garantizados;\n\nb) el formato y el momento en el que debe ser suministrada la información prevista en el artículo 35.1, así como el contenido y periodicidad de la información específica que deba ser suministrada al Banco de España en caso de concurso o resolución de la entidad emisora.\n\nc) la información a remitir al Banco de España a los efectos de la supervisión del cumplimiento del colchón de liquidez definido en el artículo 11, así como en la disposición adicional tercera, y la periodicidad de la misma.\n\n4. Se habilita al Gobierno y a la persona titular del Ministerio de Hacienda y Función Pública, en el ámbito de sus competencias, para dictar las disposiciones y adoptar las medidas que sean necesarias para el desarrollo y ejecución de lo dispuesto en el Libro quinto de este real decreto-ley.\n\n5. Se habilita al Gobierno para que apruebe el Reglamento del procedimiento sancionador en materia de protección de los consumidores y usuarios, y el Reglamento para la creación y funcionamiento del Registro General de Infracciones y Sanciones en materia de consumo, en el que, a los efectos de aplicación de la reincidencia y otros que se determinen, se harán constar todas las sanciones impuestas por cualquier administración pública por comisión de infracciones lesivas de los intereses de los consumidores o usuarios contempladas en la legislación general destinada a la protección de los mismos.\n\n6. Se autoriza a los titulares de los Ministerios de Hacienda y Función Pública, de Transportes, Movilidad y Agenda Urbana y para la Transición Ecológica y el Reto Demográfico para modificar mediante Orden Ministerial conjunta el contenido del anexo de este real decreto-ley, con objeto de actualizar los objetivos mínimos de contratación pública para los siguientes períodos de referencia, posteriores al 1 de enero de 2030, que se adopten en la planificación nacional o en la Unión Europea."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-10",
+      "title": "Disposición final décima. Entrada en vigor.",
+      "content": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto en las regulaciones que a continuación se especifican:\n\na) El libro primero, las disposiciones adicionales primera a tercera, las disposiciones finales primera y cuarta y las letras a) a e) de la disposición derogatoria única del presente real decreto-ley entrarán en vigor el 8 de julio de 2022.\n\nb) El libro quinto tendrá efectos desde el 1 de enero de 2021.\n\nc) El libro sexto entrará en vigor el 28 de mayo de 2022, con la excepción de lo dispuesto en el apartado decimosexto del artículo 82 respecto a la modificación del apartado 5 del artículo 107 del texto refundido de la Ley General de Defensa de Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre, que entrará en vigor el 1 de enero de 2022 en lo referente a la resolución del contrato prevista en el apartado 5 del artículo 119 ter del mismo texto refundido.\n\nd) La disposición final tercera entrará en vigor a los veinte días de su publicación en el “Boletín Oficial del Estado”.",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2021-12-23",
+          "modifiedBy": {
+            "lawId": "real-decreto-ley-29-2021",
+            "title": "Real Decreto-ley 29/2021, de 21 de diciembre"
+          },
+          "content": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto en las regulaciones que a continuación se especifican:\n\na) El libro primero, las disposiciones adicionales primera a tercera, las disposiciones finales primera y cuarta y las letras a) a e) de la disposición derogatoria única del presente real decreto-ley entrarán en vigor el 8 de julio de 2022.\n\nb) El libro quinto tendrá efectos desde el 1 de enero de 2021.\n\nc) El libro sexto entrará en vigor el 28 de mayo de 2022, con la excepción de lo dispuesto en el apartado decimosexto del artículo 82 respecto a la modificación del apartado 5 del artículo 107 del texto refundido de la Ley General de Defensa de Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre, que entrará en vigor el 1 de enero de 2022 en lo referente a la resolución del contrato prevista en el apartado 5 del artículo 119 ter del mismo texto refundido.\n\nd) La disposición final tercera entrará en vigor a los veinte días de su publicación en el “Boletín Oficial del Estado”."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "2021-11-04",
+          "modifiedBy": null,
+          "content": "Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», excepto en las regulaciones que a continuación se especifican:\n\na) El libro primero, las disposiciones adicionales primera a tercera y las disposiciones finales primera y cuarta del presente real decreto-ley entrarán en vigor el 8 de julio de 2022.\n\nb) El libro quinto tendrá efectos desde el 1 de enero de 2021.\n\nc) El libro sexto entrará en vigor el 28 de mayo de 2022, con la excepción de lo dispuesto en el apartado decimosexto del artículo 82 respecto a la modificación del apartado 5 del artículo 107 del texto refundido de la Ley General de Defensa de Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre, que entrará en vigor el 1 de enero de 2022 en lo referente a la resolución del contrato prevista en el apartado 5 del artículo 119 ter del mismo texto refundido.\n\nd) La disposición final tercera entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado»."
+        }
+      ]
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Constitución Española, art. 86",
+        "relationship": "habilitante"
+      }
+    ],
+    "priorAffectations": [
+      {
+        "lawId": "real-decreto-legislativo-1-1996",
+        "title": "Real Decreto Legislativo 1/1996, de 12 de abril - Ley de Propiedad Intelectual",
+        "type": "modifica",
+        "articles": [
+          "art-20",
+          "art-32",
+          "art-47",
+          "art-48-bis",
+          "art-58",
+          "art-110",
+          "art-129-bis",
+          "art-130",
+          "art-194",
+          "dt-22"
+        ],
+        "date": "2021-11-04",
+        "description": "Contratos de autores e intérpretes, revocación y editoriales de prensa (art. 80)"
+      }
+    ],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-ley-29-2021",
+        "title": "Real Decreto-ley 29/2021, de 21 de diciembre",
+        "type": "modifica",
+        "articles": [
+          "dt-1",
+          "dt-2",
+          "df-10"
+        ],
+        "date": "2021-12-21",
+        "description": "Bonos garantizados y entrada en vigor (disposición final 10.ª)"
+      },
+      {
+        "lawId": "real-decreto-ley-11-2022",
+        "title": "Real Decreto-ley 11/2022, de 25 de junio",
+        "type": "modifica",
+        "articles": [
+          "dt-5"
+        ],
+        "date": "2022-06-25",
+        "description": "Bonos garantizados; no toca los derechos de autor"
+      },
+      {
+        "lawId": "real-decreto-ley-5-2023",
+        "title": "Real Decreto-ley 5/2023, de 28 de junio",
+        "type": "modifica",
+        "date": "2023-06-28",
+        "description": "Bonos garantizados; no toca los derechos de autor"
+      }
+    ],
+    "derogations": [],
+    "concordances": [
+      {
+        "lawId": "real-decreto-legislativo-1-1996",
+        "title": "Real Decreto Legislativo 1/1996 - Ley de Propiedad Intelectual",
+        "description": "El art. 32 regula el uso de obras en la enseñanza y excluye las partituras"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2021-11-02",
+    "signatories": [
+      {
+        "name": "Felipe VI",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Pedro Sánchez Pérez-Castejón",
+        "role": "Presidente del Gobierno"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

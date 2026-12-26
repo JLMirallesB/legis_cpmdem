@@ -23,7 +23,8 @@
     "enactedPursuantTo": [
       {
         "title": "Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals (arts. 14 i 16)",
-        "relationship": "habilitante"
+        "relationship": "habilitante",
+        "lawId": "ley-31-1995"
       },
       {
         "title": "Llei 7/2022, de 8 d'abril, de residus i sòls contaminats per a una economia circular",

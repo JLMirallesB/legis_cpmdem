@@ -692,6 +692,21 @@
         "da-4#2"
       ],
       "reason": "Centros hospitalarios"
+    },
+    {
+      "law": "real-decreto-legislativo-1-1996",
+      "items": [
+        "art-32#3",
+        "art-32#5"
+      ],
+      "reason": "«Centros integrados en el sistema educativo español»: no son los centros integrados de enseñanzas"
+    },
+    {
+      "law": "real-decreto-ley-24-2021",
+      "items": [
+        "art-68#1.a"
+      ],
+      "reason": "«Centros integrados en el sistema educativo español»: no son los centros integrados de enseñanzas"
     }
   ]
 }

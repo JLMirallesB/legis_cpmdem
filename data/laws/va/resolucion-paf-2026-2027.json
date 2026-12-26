@@ -220,7 +220,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-legislativo-1-1996",
+        "title": "Reial Decret Legislatiu 1/1996 - Llei de Propietat Intel·lectual",
+        "description": "Materials de la formació del professorat (disposició vint-i-cinquena)"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",
