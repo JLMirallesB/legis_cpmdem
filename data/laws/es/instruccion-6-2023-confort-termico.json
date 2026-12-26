@@ -110,7 +110,8 @@
       {
         "title": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (límites de la contratación menor)",
         "articles": [],
-        "relationship": "conformidad"
+        "relationship": "conformidad",
+        "lawId": "ley-9-2017"
       }
     ],
     "priorAffectations": [],

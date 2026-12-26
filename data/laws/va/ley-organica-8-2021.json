@@ -819,7 +819,32 @@
   ],
   "legalAnalysis": {
     "enactedPursuantTo": [],
-    "priorAffectations": [],
+    "priorAffectations": [
+      {
+        "lawId": "codigo-civil",
+        "title": "Reial Decret de 24 de juliol de 1889 - Codi Civil",
+        "type": "modifica",
+        "articles": [
+          "art-92",
+          "art-154",
+          "art-158",
+          "art-172"
+        ],
+        "description": "Custòdia, pàtria potestat i mesures judicials (disposició final 2a)"
+      },
+      {
+        "lawId": "ley-organica-1-1996",
+        "title": "Llei Orgànica 1/1996, de 15 de gener, de Protecció Jurídica del Menor",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-12",
+          "art-13",
+          "art-17"
+        ],
+        "description": "Situacions de risc i interés superior del menor, entre altres (disposició final 8a)"
+      }
+    ],
     "posteriorAffectations": [],
     "derogations": [],
     "concordances": [

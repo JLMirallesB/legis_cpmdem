@@ -225,6 +225,11 @@
         "lawId": "real-decreto-legislativo-1-1996",
         "title": "Reial Decret Legislatiu 1/1996 - Llei de Propietat Intel·lectual",
         "description": "Materials de la formació del professorat (disposició vint-i-cinquena)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Contractes per a activitats docents (art. 310)"
       }
     ]
   },

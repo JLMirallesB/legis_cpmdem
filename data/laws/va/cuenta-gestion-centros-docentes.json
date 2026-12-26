@@ -468,7 +468,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Contracte menor i límits per empresa (art. 118)"
+      }
+    ]
   },
   "scope": "general",
   "territory": "autonomico",

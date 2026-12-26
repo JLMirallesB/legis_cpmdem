@@ -4755,6 +4755,21 @@
         "lawId": "real-decreto-legislativo-1-1996",
         "title": "Reial Decret Legislatiu 1/1996 - Llei de Propietat Intel·lectual",
         "description": "Ús d'obres alienes en els centres i en els entorns digitals (art. 111 bis)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-2013",
+        "title": "Reial Decret Legislatiu 1/2013 - Llei General de Discapacitat",
+        "description": "Educació inclusiva i accessibilitat dels centres"
+      },
+      {
+        "lawId": "real-decreto-1721-2007",
+        "title": "Reial Decret 1721/2007 - Beques i ajudes a l'estudi",
+        "description": "Desplega l'art. 83, beques i ajudes a l'estudi"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Compres i contractes dels centres públics (art. 123)"
       }
     ]
   },

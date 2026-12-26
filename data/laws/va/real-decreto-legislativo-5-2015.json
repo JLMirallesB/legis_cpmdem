@@ -1898,6 +1898,11 @@
         "lawId": "ley-4-2021",
         "title": "Llei 4/2021 - Funció pública valenciana",
         "description": "Desplega l'Estatut Bàsic en la Comunitat Valenciana"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-2013",
+        "title": "Reial Decret Legislatiu 1/2013 - Llei General de Discapacitat",
+        "description": "Concepte de discapacitat per a la reserva de places (art. 59)"
       }
     ]
   },

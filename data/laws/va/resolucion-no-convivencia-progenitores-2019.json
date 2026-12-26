@@ -42,7 +42,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "codigo-civil",
+        "title": "Codi Civil",
+        "description": "Pàtria potestat, custòdia i visites (arts. 90 a 94 i 154 a 162)"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

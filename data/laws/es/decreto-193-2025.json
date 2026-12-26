@@ -517,6 +517,16 @@
         "lawId": "ley-organica-8-2021",
         "title": "Ley Orgánica 8/2021 - Protección de la infancia frente a la violencia",
         "description": "Arts. 30 a 35: protocolos y coordinación de bienestar y protección"
+      },
+      {
+        "lawId": "ley-organica-1-1996",
+        "title": "Ley Orgánica 1/1996 - Protección jurídica del menor",
+        "description": "Interés superior del menor en la convivencia escolar"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-2013",
+        "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
+        "description": "Igualdad y no discriminación por discapacidad en la convivencia"
       }
     ]
   },

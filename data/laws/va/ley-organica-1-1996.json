@@ -1,0 +1,1077 @@
+{
+  "id": "ley-organica-1-1996",
+  "slug": "ley-organica-1-1996",
+  "type": "ley_organica",
+  "number": "1/1996",
+  "date": "1996-01-15",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "15",
+    "date": "1996-01-17",
+    "url": "https://www.boe.es/eli/es/lo/1996/01/15/1",
+    "pdfUrl": "https://www.boe.es/boe/dias/1996/01/17/pdfs/A01225-01238.pdf"
+  },
+  "title": "Llei Orgànica 1/1996, de 15 de gener, de Protecció Jurídica del Menor, de modificació parcial del Codi Civil i de la Llei d'Enjudiciament Civil",
+  "titleShort": "LO 1/1996 - Protecció jurídica del menor",
+  "category": "alumnado_familias",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, LO 8/2021)",
+    "effectiveDate": "1996-02-16",
+    "lastModifiedDate": "2021-06-25"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE només n'ha publicat en català la redacció original, en un suplement en PDF.]\n\nJUAN CARLOS I\n\nREY DE ESPAÑA\n\nA todos los que la presente vieren y entendieren.\n\nSabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguiente Ley Orgánica.\n\nEXPOSICIÓN DE MOTIVOS\n\n1\n\nLa Constitución Española de 1978 al enumerar, en el capítulo III del Título I, los principios rectores de la política social y económica, hace mención en primer lugar a la obligación de los Poderes Públicos de asegurar la protección social, económica y jurídica de la familia y dentro de ésta, con carácter singular, la de los menores.\n\nEsta preocupación por dotar al menor de un adecuado marco jurídico de protección trasciende también de diversos Tratados Internacionales ratificados en los últimos años por España y, muy especialmente, de la Convención de Derechos del Niño, de Naciones Unidas, de 20 de noviembre de 1989, ratificada por España el 30 de noviembre de 1990, que marca el inicio de una nueva filosofía en relación con el menor, basada en un mayor reconocimiento del papel que éste desempeña en la sociedad y en la exigencia de un mayor protagonismo para el mismo.\n\nEsta necesidad ha sido compartida por otras instancias internacionales, como el Parlamento Europeo que, a través de la Resolución A 3-0172/92, aprobó la Carta Europea de los Derechos del Niño.\n\nConsecuente con el mandato constitucional y con la tendencia general apuntada, se ha llevado a cabo, en los últimos años, un importante proceso de renovación de nuestro ordenamiento jurídico en materia de menores.\n\nPrimero fue la Ley 11/1981, de 13 de mayo, de modificación de la Filiación, Patria Potestad y Régimen Económico del Matrimonio, que suprimió la distinción entre filiación legítima e ilegítima, equiparó al padre y a la madre a efectos del ejercicio de la patria potestad e introdujo la investigación de la paternidad.\n\nDespués se han promulgado, entre otras, las Leyes 13/1983, de 24 de octubre, sobre la tutela; la Ley 21/1987, de 11 de noviembre, por la que se modifican determinados artículos del Código Civil y de la Ley de Enjuiciamiento Civil en materia de adopción; la Ley Orgánica 5/1988, de 9 de junio, sobre exhibicionismo y provocación sexual en relación con los menores; la Ley Orgánica 4/1992, de 5 de junio, sobre reforma de la Ley reguladora de la competencia y el procedimiento de los Juzgados de Menores; y la Ley 25/1994, de 12 de julio, por la que se incorpora al ordenamiento jurídico español la Directiva 89/552/CEE, sobre la coordinación de disposiciones legales reglamentarias y administrativas de los Estados miembros relativas al ejercicio de actividades de radiodifusión televisiva.\n\nDe las Leyes citadas, la 21/1987, de 11 de noviembre, es la que, sin duda, ha introducido cambios más sustanciales en el ámbito de la protección del menor.\n\nA raíz de la misma, el anticuado concepto de abandono fue sustituido por la institución del desamparo, cambio que ha dado lugar a una considerable agilización de los procedimientos de protección del menor al permitir la asunción automática, por parte de la entidad pública competente, de la tutela de aquél en los supuestos de desprotección grave del mismo.\n\nAsimismo, introdujo la consideración de la adopción como un elemento de plena integración familiar, la configuración del acogimiento familiar como una nueva institución de protección del menor, la generalización del interés superior del menor como principio inspirador de todas las actuaciones relacionadas con aquél, tanto administrativas como judiciales; y el incremento de las facultades del Ministerio Fiscal en relación con los menores, así como de sus correlativas obligaciones.\n\nNo obstante, y pese al indudable avance que esta Ley supuso y a las importantes innovaciones que introdujo, su aplicación ha ido poniendo de manifiesto determinadas lagunas, a la vez que el tiempo transcurrido desde su promulgación ha hecho surgir nuevas necesidades y demandas en la sociedad.\n\nNumerosas instituciones, tanto públicas como privadas -las dos Cámaras Parlamentarias, el Defensor del Pueblo, el Fiscal General del Estado y diversas asociaciones relacionadas con los menores-, se han hecho eco de estas demandas, trasladando al Gobierno la necesidad de adecuar el ordenamiento a la realidad de nuestra sociedad actual.\n\n2\n\nLa presente Ley pretende ser la primera respuesta a estas demandas, abordando una reforma en profundidad de las tradicionales instituciones de protección del menor reguladas en el Código Civil.\n\nEn este sentido -y aunque el núcleo central de la Ley lo constituye, como no podía ser de otra forma, la modificación de los correspondientes preceptos del citado Código-, su contenido trasciende los límites de éste para construir un amplio marco jurídico de protección que vincula a todos los Poderes Públicos, a las instituciones específicamente relacionadas con los menores, a los padres y familiares y a los ciudadanos en general.\n\nLas transformaciones sociales y culturales operadas en nuestra sociedad han provocado un cambio en el status social del niño y como consecuencia de ello se ha dado un nuevo enfoque a la construcción del edificio de los derechos humanos de la infancia.\n\nEste enfoque reformula la estructura del derecho a la protección de la infancia vigente en España y en la mayoría de los países desarrollados desde finales del siglo XX, y consiste fundamentalmente en el reconocimiento pleno de la titularidad de derechos en los menores de edad y de una capacidad progresiva para ejercerlos.\n\nEl desarrollo legislativo postconstitucional refleja esta tendencia, introduciendo la condición de sujeto de derechos a las personas menores de edad. Así, el concepto «ser escuchado si tuviere suficiente juicio» se ha ido trasladando a todo el ordenamiento jurídico en todas aquellas cuestiones que le afectan. Este concepto introduce la dimensión del desarrollo evolutivo en el ejercicio directo de sus derechos.\n\nLas limitaciones que pudieran derivarse del hecho evolutivo deben interpretarse de forma restrictiva. Más aún, esas limitaciones deben centrarse más en los procedimientos, de tal manera que se adoptarán aquéllos que sean más adecuados a la edad del sujeto.\n\nEl ordenamiento jurídico, y esta Ley en particular, va reflejando progresivamente una concepción de las personas menores de edad como sujetos activos, participativos y creativos, con capacidad de modificar su propio medio personal y social; de participar en la búsqueda y satisfacción de sus necesidades y en la satisfacción de las necesidades de los demás.\n\nEl conocimiento científico actual nos permite concluir que no existe una diferencia tajante entre las necesidades de protección y las necesidades relacionadas con la autonomía del sujeto, sino que la mejor forma de garantizar social y jurídicamente la protección a la infancia es promover su autonomía como sujetos. De esta manera podrán ir construyendo progresivamente una percepción de control acerca de su situación personal y de su proyección de futuro. Este es el punto crítico de todos los sistemas de protección a la infancia en la actualidad. Y, por lo tanto, es el reto para todos los ordenamientos jurídicos y los dispositivos de promoción y protección de las personas menores de edad. Esta es la concepción del sujeto sobre la que descansa la presente Ley: las necesidades de los menores como eje de sus derechos y de su protección.\n\nEl Título I comienza enunciando un reconocimiento general de derechos contenidos en los Tratados Internacionales de los que España es parte, que además deben ser utilizados como mecanismo de interpretación de las distintas normas de aplicación a las personas menores de edad.\n\nPor otra parte, del conjunto de derechos de los menores, se ha observado la necesidad de matizar algunos de ellos, combinando, por una parte, la posibilidad de su ejercicio con la necesaria protección que, por razón de la edad, los menores merecen.\n\nAsí, con el fin de reforzar los mecanismos de garantía previstos en la Ley Orgánica 1/1982, de 5 de mayo, de Protección Civil del Derecho al Honor, a la Intimidad Personal y Familiar y a la Propia Imagen, se prohíbe la difusión de datos o imágenes referidos a menores de edad en los medios de comunicación cuando sea contrario a su interés, incluso cuando conste el consentimiento del menor. Con ello se pretende proteger al menor, que puede ser objeto de manipulación incluso por sus propios representantes legales o grupos en que se mueve. Completa esta modificación la legitimación activa al Ministerio Fiscal.\n\nEl derecho a la participación de los menores también se ha recogido expresamente en el articulado, con referencia al derecho a formar parte de asociaciones y a promover asociaciones infantiles y juveniles, con ciertos requisitos, que se completa con el derecho a participar en reuniones públicas y manifestaciones pacíficas, estableciéndose el requisito de la autorización de los padres, tutores o guardadores.\n\nLa Ley regula los principios generales de actuación frente a situaciones de desprotección social, incluyendo la obligación de la entidad pública de investigar los hechos que conozca para corregir la situación mediante la intervención de los Servicios Sociales o, en su caso, asumiendo la tutela del menor por ministerio de la ley.\n\nDe igual modo, se establece la obligación de toda persona que detecte una situación de riesgo o posible desamparo de un menor, de prestarle auxilio inmediato y de comunicar el hecho a la autoridad o sus agentes más próximos. Con carácter específico se prevé, asimismo, el deber de los ciudadanos de comunicar a las autoridades públicas competentes la ausencia del menor, de forma habitual o sin justificación, del centro escolar.\n\nDe innovadora se puede calificar la distinción, dentro de las situaciones de desprotección social del menor, entre situaciones de riesgo y de desamparo que dan lugar a un grado distinto de intervención de la entidad pública. Mientras en las situaciones de riesgo, caracterizadas por la existencia de un perjuicio para el menor que no alcanza la gravedad suficiente para justificar su separación del núcleo familiar, la citada intervención se limita a intentar eliminar, dentro de la institución familiar, los factores de riesgo, en las situaciones de desamparo, donde la gravedad de los hechos aconseja la extracción del menor de la familia, aquélla se concreta en la asunción por la entidad pública de la tutela del menor y la consiguiente suspensión de la patria potestad o tutela ordinaria.\n\nSubyace a lo largo de la Ley una preocupación basada en la experiencia extraída de la aplicación de la Ley 21/1987, por agilizar y clarificar los trámites de los procedimientos administrativos y judiciales que afectan al menor, con la finalidad de que éste no quede indefenso o desprotegido en ningún momento.\n\nEsta es la razón por la que, además de establecerse como principio general, el de que toda actuación habrá de tener fundamentalmente en cuenta el interés del menor y no interferir en su vida escolar, social o laboral, se determina que las resoluciones que aprecien la existencia de la situación de desamparo deberán notificarse a los padres, tutores y guardadores, en un plazo de cuarenta y ocho horas, informándoles, asimismo, y, a ser posible, de forma presencial y de modo claro y comprensible, de las causas que dieron lugar a la intervención de la Administración y de los posibles efectos de la decisión adoptada.\n\nRespecto a las medidas que los Jueces pueden adoptar para evitar situaciones perjudiciales para los hijos, que contempla actualmente el Código Civil en el artículo 158, se amplían a todos los menores, y a situaciones que exceden del ámbito de las relaciones paterno-filiales, haciéndose extensivas a las derivadas de la tutela y de la guarda, y se establece la posibilidad de que el Juez las adopte con carácter cautelar al inicio o en el curso de cualquier proceso civil o penal.\n\nEn definitiva, se trata de consagrar un principio de agilidad e inmediatez en todos los procedimientos tanto administrativos como judiciales que afectan a menores para evitar perjuicios innecesarios que puedan derivar de la rigidez de aquéllos.\n\nMención especial merece el acogimiento familiar, figura que introdujo la Ley 21/1987. Este puede constituirse por la entidad pública competente cuando concurre el consentimiento de los padres. En otro caso, debe dirigirse al Juez para que sea éste quien constituya el acogimiento. La aplicación de este precepto ha obligado, hasta ahora, a las entidades públicas a internar a los menores en algún centro, incluso en aquellos casos en los que la familia extensa ha manifestado su intención de acoger al menor, por no contar con la voluntad de los padres con el consiguiente perjuicio psicológico y emocional que ello lleva consigo para los niños, que se ven privados innecesariamente de la permanencia en un ambiente familiar.\n\nPara remediar esta situación, la presente Ley recoge la posibilidad de que la entidad pública pueda acordar en interés del menor un acogimiento provisional en familia. Este podrá ser acordado por la entidad pública cuando los padres no consientan o se opongan al acogimiento, y subsistirá mientras se tramita el necesario expediente, en tanto no se produzca resolución judicial. De esta manera, se facilita la constitución del acogimiento de aquellos niños sobre los que sus padres han mostrado el máximo desinterés.\n\nHasta ahora, la legislación concebía el acogimiento como una situación temporal y por tanto la regulación del mismo no hacía distinciones respecto a las distintas circunstancias en que podía encontrarse el menor, dando siempre a la familia acogedora una autonomía limitada en cuanto al cuidado del menor.\n\nUna reflexión que actualmente se está haciendo en muchos países es si las instituciones jurídicas de protección de menores dan respuesta a la diversidad de situaciones de desprotección en la que éstos se encuentran. La respuesta es que tanto la diversificación de instituciones jurídicas como la flexibilización de las prácticas profesionales, son indispensables para mejorar cualitativamente los sistemas de protección a la infancia. Esta Ley opta en esta dirección, flexibilizando la acogida familiar y adecuando el marco de relaciones entre los acogedores y el menor acogido en función de la estabilidad de la acogida.\n\nAtendiendo a la finalidad del mismo, se recogen tres tipos de acogimiento. Junto al acogimiento simple, cuando se dan las condiciones de temporalidad, en las que es relativamente previsible el retorno del menor a su familia, se introduce la posibilidad de constituirlo con carácter permanente, en aquellos casos en los que la edad u otras circunstancias del menor o su familia aconsejan dotarlo de una mayor estabilidad, ampliando la autonomía de la familia acogedora respecto a las funciones derivadas del cuidado del menor, mediante la atribución por el Juez de aquellas facultades de la tutela que faciliten el desempeño de sus responsabilidades. También se recoge expresamente la modalidad del acogimiento preadoptivo que en la Ley 21/1987 aparecía únicamente en la exposición de motivos, y que también existe en otras legislaciones. Esta Ley prevé la posibilidad de establecer un período preadoptivo, a través de la formalización de un acogimiento con esta finalidad, bien sea porque la entidad pública eleve la propuesta de adopción de un menor o cuando considere necesario establecer un período de adaptación del menor a la familia antes de elevar al Juez dicha propuesta.\n\nCon ello, se subsanan las insuficiencias de que adolecía el artículo 173.1 del Código Civil diferenciando entre los distintos tipos de acogimiento en función de que la situación de la familia pueda mejorar y que el retorno del menor no implique riesgos para éste, que las circunstancias aconsejen que se constituya con carácter permanente, o que convenga constituirlo con carácter preadoptivo. También se contemplan los extremos que deben recogerse en el documento de formalización que el Código Civil exige.\n\nEn materia de adopción, la Ley introduce la exigencia del requisito de idoneidad de los adoptantes, que habrá de ser apreciado por la entidad pública, si es ésta la que formula la propuesta, o directamente por el Juez, en otro caso. Este requisito, si bien no estaba expresamente establecido en nuestro derecho positivo, su exigencia aparece explícitamente en la Convención de los Derechos del Niño y en el Convenio de La Haya sobre protección de menores y cooperación en materia de adopción internacional y se tenía en cuenta en la práctica en los procedimientos de selección de familias adoptantes.\n\nLa Ley aborda la regulación de la adopción internacional. En los últimos años se ha producido un aumento considerable de las adopciones de niños extranjeros por parte de adoptantes españoles. En el momento de la elaboración de la Ley 21/1987 no era un fenómeno tan extendido y no había suficiente perspectiva para abordarlo en dicha reforma. La Ley diferencia las funciones que han de ejercer directamente las entidades públicas de aquellas funciones de mediación que puedan delegar en agencias privadas que gocen de la correspondiente acreditación. Asimismo, establece las condiciones y requisitos para la acreditación de estas agencias, entre los que es de destacar la ausencia de fin de lucro por parte de las mismas.\n\nAdemás se modifica el artículo 9.5 del Código Civil estableciendo la necesidad de la idoneidad de los adoptantes para la eficacia en nuestro país de las adopciones constituidas en el extranjero, dando de esta manera cumplimiento al compromiso adquirido en el momento de la ratificación de la Convención de Derechos del Niño de Naciones Unidas que obliga a los Estados Parte a velar porque los niños o niñas que sean adoptados en otro país gocen de los mismos derechos que los nacionales en la adopción.\n\nFinalmente, se abordan también en la presente Ley algunos aspectos de la tutela, desarrollando aquellos artículos del Código Civil que requieren matizaciones cuando afecten a menores de edad. Así, la tutela de un menor de edad debe tender, cuando sea posible, a la integración del menor en la familia del tutor. Además se introduce como causa de remoción la existencia de graves y reiterados problemas de convivencia y se da en este procedimiento audiencia al menor.\n\nEn todo el texto aparece reforzada la intervención del Ministerio Fiscal, siguiendo la tendencia iniciada con la Ley 21/1987, ampliando los cauces de actuación de esta institución, a la que, por su propio Estatuto, corresponde la representación de los menores e incapaces que carezcan de representación legal.\n\nOtra cuestión que se aborda en la Ley es el internamiento del menor en centro psiquiátrico y que con el objetivo de que se realice con las máximas garantías por tratarse de un menor de edad, se somete a la autorización judicial previa y a las reglas del artículo 211 del Código Civil, con informe preceptivo del Ministerio Fiscal, equiparando, a estos efectos, el menor al presunto incapaz y no considerando válido el consentimiento de sus padres para que el internamiento se considere voluntario, excepción hecha del internamiento de urgencia.\n\n3\n\nLa Ley pretende ser respetuosa con el reparto constitucional y estatutario de competencias entre Estado y Comunidades Autónomas.\n\nEn este sentido, la Ley regula aspectos relativos a la legislación civil y procesal y a la Administración de Justicia, para los que goza de habilitación constitucional específica en los apartados 5.º, 6.º y 8.º del artículo 149.1.\n\nNo obstante, se dejan a salvo, en una disposición final específica, las competencias de las Comunidades Autónomas que dispongan de Derecho Civil, Foral o especial propio, para las que la Ley se declara subsidiaria respecto de las disposiciones específicas vigentes en aquéllas.\n\nAsimismo, cuando se hace referencia a competencias de carácter administrativo, se especifica que las mismas corresponden a las Comunidades Autónomas y a las ciudades de Ceuta y Melilla, de conformidad con el reparto constitucional de competencias y las asumidas por aquéllas en sus respectivos Estatutos.\n\n4\n\nPor último se incorpora a la Ley la modificación de una serie de artículos del Código Civil con el fin de depurar los desajustes gramaticales y de contenido producidos por las sucesivas reformas parciales operadas en el Código.\n\nAl margen de otras reformas que tan sólo afectaron tangencialmente a la institución de la tutela, la Ley 13/1983, de 24 de octubre, modificó el Título X del Libro I del Código Civil, rubricado «De la tutela, de la curatela y de la guarda de los menores o incapacitados» y mejoró el régimen de la tutela ordinaria que ya contemplaba el Código Civil. Asimismo, la Ley 21/1987, de 11 de noviembre, dio una nueva redacción a los artículos que regulan la tutela asumida por ministerio de la ley por las entidades públicas y cuya reforma ahora se aborda.\n\nLa coexistencia de estas dos vertientes de la institución de la tutela demanda una armonía interna en el Código Civil que la Sección Primera, de Derecho Privado, de la Comisión General de Codificación ha cubierto a través de la modificación de los artículos citados que, tras la reforma de 1983, ya resultaban incoherentes o de compleja aplicación práctica.\n\nDe este modo, y dado que la Ley tiene como objetivo básico la protección de los menores de edad a través de la tutela administrativa se ha incorporado la modificación de otros artículos en su gran mayoría conexos con esta materia."
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-i",
+      "title": "Título I. De los derechos y deberes de los menores ",
+      "content": "",
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-i",
+          "title": "Capítulo I. Ámbito e interés superior del menor",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-1",
+              "number": "1",
+              "title": "Artículo 1. Ambito de aplicación.",
+              "content": "La presente Ley y sus disposiciones de desarrollo son de aplicación a los menores de dieciocho años que se encuentren en territorio español, salvo que en virtud de la ley que les sea aplicable hayan alcanzado anteriormente la mayoría de edad."
+            },
+            {
+              "type": "articulo",
+              "id": "art-2",
+              "number": "2",
+              "title": "Artículo 2. Interés superior del menor.",
+              "content": "1. Todo menor tiene derecho a que su interés superior sea valorado y considerado como primordial en todas las acciones y decisiones que le conciernan, tanto en el ámbito público como privado. En la aplicación de la presente ley y demás normas que le afecten, así como en las medidas concernientes a los menores que adopten las instituciones, públicas o privadas, los Tribunales, o los órganos legislativos primará el interés superior de los mismos sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas limitaciones a la capacidad de obrar de los menores se interpretarán de forma restrictiva y, en todo caso, siempre en el interés superior del menor.\n\n2. A efectos de la interpretación y aplicación en cada caso del interés superior del menor, se tendrán en cuenta los siguientes criterios generales, sin perjuicio de los establecidos en la legislación específica aplicable, así como de aquellos otros que puedan estimarse adecuados atendiendo a las circunstancias concretas del supuesto:\n\na) La protección del derecho a la vida, supervivencia y desarrollo del menor y la satisfacción de sus necesidades básicas, tanto materiales, físicas y educativas como emocionales y afectivas.\n\nb) La consideración de los deseos, sentimientos y opiniones del menor, así como su derecho a participar progresivamente, en función de su edad, madurez, desarrollo y evolución personal, en el proceso de determinación de su interés superior.\n\nc) La conveniencia de que su vida y desarrollo tenga lugar en un entorno familiar adecuado y libre de violencia. Se priorizará la permanencia en su familia de origen y se preservará el mantenimiento de sus relaciones familiares, siempre que sea posible y positivo para el menor. En caso de acordarse una medida de protección, se priorizará el acogimiento familiar frente al residencial. Cuando el menor hubiera sido separado de su núcleo familiar, se valorarán las posibilidades y conveniencia de su retorno, teniendo en cuenta la evolución de la familia desde que se adoptó la medida protectora y primando siempre el interés y las necesidades del menor sobre las de la familia.\n\nd) La preservación de la identidad, cultura, religión, convicciones, orientación e identidad sexual o idioma del menor, así como la no discriminación del mismo por éstas o cualesquiera otras condiciones, incluida la discapacidad, garantizando el desarrollo armónico de su personalidad.\n\n3. Estos criterios se ponderarán teniendo en cuenta los siguientes elementos generales:\n\na) La edad y madurez del menor.\n\nb) La necesidad de garantizar su igualdad y no discriminación por su especial vulnerabilidad, ya sea por la carencia de entorno familiar, sufrir maltrato, su discapacidad, su orientación e identidad sexual, su condición de refugiado, solicitante de asilo o protección subsidiaria, su pertenencia a una minoría étnica, o cualquier otra característica o circunstancia relevante.\n\nc) El irreversible efecto del transcurso del tiempo en su desarrollo.\n\nd) La necesidad de estabilidad de las soluciones que se adopten para promover la efectiva integración y desarrollo del menor en la sociedad, así como de minimizar los riesgos que cualquier cambio de situación material o emocional pueda ocasionar en su personalidad y desarrollo futuro.\n\ne) La preparación del tránsito a la edad adulta e independiente, de acuerdo con sus capacidades y circunstancias personales.\n\nf) Aquellos otros elementos de ponderación que, en el supuesto concreto, sean considerados pertinentes y respeten los derechos de los menores.\n\nLos anteriores elementos deberán ser valorados conjuntamente, conforme a los principios de necesidad y proporcionalidad, de forma que la medida que se adopte en el interés superior del menor no restrinja o limite más derechos que los que ampara.\n\n4. En caso de concurrir cualquier otro interés legítimo junto al interés superior del menor deberán priorizarse las medidas que, respondiendo a este interés, respeten también los otros intereses legítimos presentes.\n\nEn caso de que no puedan respetarse todos los intereses legítimos concurrentes, deberá primar el interés superior del menor sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas decisiones y medidas adoptadas en interés superior del menor deberán valorar en todo caso los derechos fundamentales de otras personas que pudieran verse afectados.\n\n5. Toda resolución de cualquier orden jurisdiccional y toda medida en el interés superior de la persona menor de edad deberá ser adoptada respetando las debidas garantías del proceso y, en particular:\n\na) Los derechos del menor a ser informado, oído y escuchado, y a participar en el proceso de acuerdo con la normativa vigente.\n\nb) La intervención en el proceso de profesionales cualificados o expertos. En caso necesario, estos profesionales han de contar con la formación suficiente para determinar las específicas necesidades de los niños con discapacidad. En las decisiones especialmente relevantes que afecten al menor se contará con el informe colegiado de un grupo técnico y multidisciplinar especializado en los ámbitos adecuados.\n\nc) La participación de progenitores, tutores o representantes legales del menor o de un defensor judicial si hubiera conflicto de interés o discrepancia con ellos y del Ministerio Fiscal en el proceso en defensa de sus intereses. Se presumirá que existe un conflicto de interés cuando la opinión de la persona menor de edad sea contraria a la medida que se adopte sobre ella o suponga una restricción de sus derechos.\n\nd) La adopción de una decisión que incluya en su motivación los criterios utilizados, los elementos aplicados al ponderar los criterios entre sí y con otros intereses presentes y futuros, y las garantías procesales respetadas.\n\ne) La existencia de recursos que permitan revisar la decisión adoptada que no haya considerado el interés superior del menor como primordial o en el caso en que el propio desarrollo del menor o cambios significativos en las circunstancias que motivaron dicha decisión hagan necesario revisarla. Los menores gozarán del derecho a la asistencia jurídica gratuita en los casos legalmente previstos.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2021-06-25",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2021",
+                    "title": "Llei Orgànica 8/2021, de 4 de juny"
+                  },
+                  "content": "1. Todo menor tiene derecho a que su interés superior sea valorado y considerado como primordial en todas las acciones y decisiones que le conciernan, tanto en el ámbito público como privado. En la aplicación de la presente ley y demás normas que le afecten, así como en las medidas concernientes a los menores que adopten las instituciones, públicas o privadas, los Tribunales, o los órganos legislativos primará el interés superior de los mismos sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas limitaciones a la capacidad de obrar de los menores se interpretarán de forma restrictiva y, en todo caso, siempre en el interés superior del menor.\n\n2. A efectos de la interpretación y aplicación en cada caso del interés superior del menor, se tendrán en cuenta los siguientes criterios generales, sin perjuicio de los establecidos en la legislación específica aplicable, así como de aquellos otros que puedan estimarse adecuados atendiendo a las circunstancias concretas del supuesto:\n\na) La protección del derecho a la vida, supervivencia y desarrollo del menor y la satisfacción de sus necesidades básicas, tanto materiales, físicas y educativas como emocionales y afectivas.\n\nb) La consideración de los deseos, sentimientos y opiniones del menor, así como su derecho a participar progresivamente, en función de su edad, madurez, desarrollo y evolución personal, en el proceso de determinación de su interés superior.\n\nc) La conveniencia de que su vida y desarrollo tenga lugar en un entorno familiar adecuado y libre de violencia. Se priorizará la permanencia en su familia de origen y se preservará el mantenimiento de sus relaciones familiares, siempre que sea posible y positivo para el menor. En caso de acordarse una medida de protección, se priorizará el acogimiento familiar frente al residencial. Cuando el menor hubiera sido separado de su núcleo familiar, se valorarán las posibilidades y conveniencia de su retorno, teniendo en cuenta la evolución de la familia desde que se adoptó la medida protectora y primando siempre el interés y las necesidades del menor sobre las de la familia.\n\nd) La preservación de la identidad, cultura, religión, convicciones, orientación e identidad sexual o idioma del menor, así como la no discriminación del mismo por éstas o cualesquiera otras condiciones, incluida la discapacidad, garantizando el desarrollo armónico de su personalidad.\n\n3. Estos criterios se ponderarán teniendo en cuenta los siguientes elementos generales:\n\na) La edad y madurez del menor.\n\nb) La necesidad de garantizar su igualdad y no discriminación por su especial vulnerabilidad, ya sea por la carencia de entorno familiar, sufrir maltrato, su discapacidad, su orientación e identidad sexual, su condición de refugiado, solicitante de asilo o protección subsidiaria, su pertenencia a una minoría étnica, o cualquier otra característica o circunstancia relevante.\n\nc) El irreversible efecto del transcurso del tiempo en su desarrollo.\n\nd) La necesidad de estabilidad de las soluciones que se adopten para promover la efectiva integración y desarrollo del menor en la sociedad, así como de minimizar los riesgos que cualquier cambio de situación material o emocional pueda ocasionar en su personalidad y desarrollo futuro.\n\ne) La preparación del tránsito a la edad adulta e independiente, de acuerdo con sus capacidades y circunstancias personales.\n\nf) Aquellos otros elementos de ponderación que, en el supuesto concreto, sean considerados pertinentes y respeten los derechos de los menores.\n\nLos anteriores elementos deberán ser valorados conjuntamente, conforme a los principios de necesidad y proporcionalidad, de forma que la medida que se adopte en el interés superior del menor no restrinja o limite más derechos que los que ampara.\n\n4. En caso de concurrir cualquier otro interés legítimo junto al interés superior del menor deberán priorizarse las medidas que, respondiendo a este interés, respeten también los otros intereses legítimos presentes.\n\nEn caso de que no puedan respetarse todos los intereses legítimos concurrentes, deberá primar el interés superior del menor sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas decisiones y medidas adoptadas en interés superior del menor deberán valorar en todo caso los derechos fundamentales de otras personas que pudieran verse afectados.\n\n5. Toda resolución de cualquier orden jurisdiccional y toda medida en el interés superior de la persona menor de edad deberá ser adoptada respetando las debidas garantías del proceso y, en particular:\n\na) Los derechos del menor a ser informado, oído y escuchado, y a participar en el proceso de acuerdo con la normativa vigente.\n\nb) La intervención en el proceso de profesionales cualificados o expertos. En caso necesario, estos profesionales han de contar con la formación suficiente para determinar las específicas necesidades de los niños con discapacidad. En las decisiones especialmente relevantes que afecten al menor se contará con el informe colegiado de un grupo técnico y multidisciplinar especializado en los ámbitos adecuados.\n\nc) La participación de progenitores, tutores o representantes legales del menor o de un defensor judicial si hubiera conflicto de interés o discrepancia con ellos y del Ministerio Fiscal en el proceso en defensa de sus intereses. Se presumirá que existe un conflicto de interés cuando la opinión de la persona menor de edad sea contraria a la medida que se adopte sobre ella o suponga una restricción de sus derechos.\n\nd) La adopción de una decisión que incluya en su motivación los criterios utilizados, los elementos aplicados al ponderar los criterios entre sí y con otros intereses presentes y futuros, y las garantías procesales respetadas.\n\ne) La existencia de recursos que permitan revisar la decisión adoptada que no haya considerado el interés superior del menor como primordial o en el caso en que el propio desarrollo del menor o cambios significativos en las circunstancias que motivaron dicha decisión hagan necesario revisarla. Los menores gozarán del derecho a la asistencia jurídica gratuita en los casos legalmente previstos."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-12",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2015",
+                    "title": "Llei Orgànica 8/2015, de 22 de juliol"
+                  },
+                  "content": "1. Todo menor tiene derecho a que su interés superior sea valorado y considerado como primordial en todas las acciones y decisiones que le conciernan, tanto en el ámbito público como privado. En la aplicación de la presente ley y demás normas que le afecten, así como en las medidas concernientes a los menores que adopten las instituciones, públicas o privadas, los Tribunales, o los órganos legislativos primará el interés superior de los mismos sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas limitaciones a la capacidad de obrar de los menores se interpretarán de forma restrictiva y, en todo caso, siempre en el interés superior del menor.\n\n2. A efectos de la interpretación y aplicación en cada caso del interés superior del menor, se tendrán en cuenta los siguientes criterios generales, sin perjuicio de los establecidos en la legislación específica aplicable, así como de aquellos otros que puedan estimarse adecuados atendiendo a las circunstancias concretas del supuesto:\n\na) La protección del derecho a la vida, supervivencia y desarrollo del menor y la satisfacción de sus necesidades básicas, tanto materiales, físicas y educativas como emocionales y afectivas.\n\nb) La consideración de los deseos, sentimientos y opiniones del menor, así como su derecho a participar progresivamente, en función de su edad, madurez, desarrollo y evolución personal, en el proceso de determinación de su interés superior.\n\nc) La conveniencia de que su vida y desarrollo tenga lugar en un entorno familiar adecuado y libre de violencia. Se priorizará la permanencia en su familia de origen y se preservará el mantenimiento de sus relaciones familiares, siempre que sea posible y positivo para el menor. En caso de acordarse una medida de protección, se priorizará el acogimiento familiar frente al residencial. Cuando el menor hubiera sido separado de su núcleo familiar, se valorarán las posibilidades y conveniencia de su retorno, teniendo en cuenta la evolución de la familia desde que se adoptó la medida protectora y primando siempre el interés y las necesidades del menor sobre las de la familia.\n\nd) La preservación de la identidad, cultura, religión, convicciones, orientación e identidad sexual o idioma del menor, así como la no discriminación del mismo por éstas o cualesquiera otras condiciones, incluida la discapacidad, garantizando el desarrollo armónico de su personalidad.\n\n3. Estos criterios se ponderarán teniendo en cuenta los siguientes elementos generales:\n\na) La edad y madurez del menor.\n\nb) La necesidad de garantizar su igualdad y no discriminación por su especial vulnerabilidad, ya sea por la carencia de entorno familiar, sufrir maltrato, su discapacidad, su orientación e identidad sexual, su condición de refugiado, solicitante de asilo o protección subsidiaria, su pertenencia a una minoría étnica, o cualquier otra característica o circunstancia relevante.\n\nc) El irreversible efecto del transcurso del tiempo en su desarrollo.\n\nd) La necesidad de estabilidad de las soluciones que se adopten para promover la efectiva integración y desarrollo del menor en la sociedad, así como de minimizar los riesgos que cualquier cambio de situación material o emocional pueda ocasionar en su personalidad y desarrollo futuro.\n\ne) La preparación del tránsito a la edad adulta e independiente, de acuerdo con sus capacidades y circunstancias personales.\n\nf) Aquellos otros elementos de ponderación que, en el supuesto concreto, sean considerados pertinentes y respeten los derechos de los menores.\n\nLos anteriores elementos deberán ser valorados conjuntamente, conforme a los principios de necesidad y proporcionalidad, de forma que la medida que se adopte en el interés superior del menor no restrinja o limite más derechos que los que ampara.\n\n4. En caso de concurrir cualquier otro interés legítimo junto al interés superior del menor deberán priorizarse las medidas que, respondiendo a este interés, respeten también los otros intereses legítimos presentes.\n\nEn caso de que no puedan respetarse todos los intereses legítimos concurrentes, deberá primar el interés superior del menor sobre cualquier otro interés legítimo que pudiera concurrir.\n\nLas decisiones y medidas adoptadas en interés superior del menor deberán valorar en todo caso los derechos fundamentales de otras personas que pudieran verse afectados.\n\n5. Toda medida en el interés superior del menor deberá ser adoptada respetando las debidas garantías del proceso y, en particular:\n\na) Los derechos del menor a ser informado, oído y escuchado, y a participar en el proceso de acuerdo con la normativa vigente.\n\nb) La intervención en el proceso de profesionales cualificados o expertos. En caso necesario, estos profesionales han de contar con la formación suficiente para determinar las específicas necesidades de los niños con discapacidad. En las decisiones especialmente relevantes que afecten al menor se contará con el informe colegiado de un grupo técnico y multidisciplinar especializado en los ámbitos adecuados.\n\nc) La participación de progenitores, tutores o representantes legales del menor o de un defensor judicial si hubiera conflicto o discrepancia con ellos y del Ministerio Fiscal en el proceso en defensa de sus intereses.\n\nd) La adopción de una decisión que incluya en su motivación los criterios utilizados, los elementos aplicados al ponderar los criterios entre sí y con otros intereses presentes y futuros, y las garantías procesales respetadas.\n\ne) La existencia de recursos que permitan revisar la decisión adoptada que no haya considerado el interés superior del menor como primordial o en el caso en que el propio desarrollo del menor o cambios significativos en las circunstancias que motivaron dicha decisión hagan necesario revisarla. Los menores gozarán del derecho a la asistencia jurídica gratuita en los casos legalmente previstos."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 2. Principios generales.».]\n\nEn la aplicación de la presente Ley primará el interés superior de los menores sobre cualquier otro interés legítimo que pudiera concurrir. Asimismo, cuantas medidas se adopten al amparo de la presente Ley deberán tener un carácter educativo.\n\nLas limitaciones a la capacidad de obrar de los menores se interpretarán de forma restrictiva."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-ii",
+          "title": "Capítulo II. Derechos del menor",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-3",
+              "number": "3",
+              "title": "Artículo 3. Referencia a Instrumentos Internacionales.",
+              "content": "Los menores gozarán de los derechos que les reconoce la Constitución y los Tratados Internacionales de los que España sea parte, especialmente la Convención de Derechos del Niño de Naciones Unidas y la Convención de Derechos de las Personas con Discapacidad, y de los demás derechos garantizados en el ordenamiento jurídico, sin discriminación alguna por razón de nacimiento, nacionalidad, raza, sexo, discapacidad o enfermedad, religión, lengua, cultura, opinión o cualquier otra circunstancia personal, familiar o social.\n\nLa presente ley, sus normas de desarrollo y demás disposiciones legales relativas a las personas menores de edad, se interpretarán de conformidad con los Tratados Internacionales de los que España sea parte y, especialmente, de acuerdo con la Convención de los Derechos del Niño de Naciones Unidas y la Convención de Derechos de las Personas con Discapacidad.\n\nLos poderes públicos garantizarán el respeto de los derechos de los menores y adecuarán sus actuaciones a la presente ley y a la mencionada normativa internacional.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-12",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2015",
+                    "title": "Llei Orgànica 8/2015, de 22 de juliol"
+                  },
+                  "content": "Los menores gozarán de los derechos que les reconoce la Constitución y los Tratados Internacionales de los que España sea parte, especialmente la Convención de Derechos del Niño de Naciones Unidas y la Convención de Derechos de las Personas con Discapacidad, y de los demás derechos garantizados en el ordenamiento jurídico, sin discriminación alguna por razón de nacimiento, nacionalidad, raza, sexo, discapacidad o enfermedad, religión, lengua, cultura, opinión o cualquier otra circunstancia personal, familiar o social.\n\nLa presente ley, sus normas de desarrollo y demás disposiciones legales relativas a las personas menores de edad, se interpretarán de conformidad con los Tratados Internacionales de los que España sea parte y, especialmente, de acuerdo con la Convención de los Derechos del Niño de Naciones Unidas y la Convención de Derechos de las Personas con Discapacidad.\n\nLos poderes públicos garantizarán el respeto de los derechos de los menores y adecuarán sus actuaciones a la presente ley y a la mencionada normativa internacional."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "Los menores gozarán de los derechos que les reconoce la Constitución y los Tratados Internacionales de los que España sea parte, especialmente la Convención de Derechos del Niño de Naciones Unidas y los demás derechos garantizados en el ordenamiento jurídico, sin discriminación alguna por razón de nacimiento, nacionalidad, raza, sexo, deficiencia o enfermedad, religión, lengua, cultura, opinión o cualquier otra circunstancia personal, familiar o social.\n\nLa presente Ley, sus normas de desarrollo y demás disposiciones legales relativas a las personas menores de edad, se interpretarán de conformidad con los Tratados Internacionales de los que España sea parte y, especialmente, de acuerdo con la Convención de los Derechos del Niño de Naciones Unidas de 20 de noviembre de 1989.\n\nLos poderes públicos garantizarán el respeto de los derechos de los menores y adecuarán sus actuaciones a la presente Ley y a la mencionada normativa internacional."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-4",
+              "number": "4",
+              "title": "Artículo 4. Derecho al honor, a la intimidad y a la propia imagen.",
+              "content": "1. Los menores tienen derecho al honor, a la intimidad personal y familiar y a la propia imagen. Este derecho comprende también la inviolabilidad del domicilio familiar y de la correspondencia, así como del secreto de las comunicaciones.\n\n2. La difusión de información o la utilización de imágenes o nombre de los menores en los medios de comunicación que puedan implicar una intromisión ilegítima en su intimidad, honra o reputación, o que sea contraria a sus intereses, determinará la intervención del Ministerio Fiscal, que instará de inmediato las medidas cautelares y de protección previstas en la Ley y solicitará las indemnizaciones que correspondan por los perjuicios causados.\n\n3. Se considera intromisión ilegítima en el derecho al honor, a la intimidad personal y familiar y a la propia imagen del menor, cualquier utilización de su imagen o su nombre en los medios de comunicación que pueda implicar menoscabo de su honra o reputación, o que sea contraria a sus intereses incluso si consta el consentimiento del menor o de sus representantes legales.\n\n4. Sin perjuicio de las acciones de las que sean titulares los representantes legales del menor, corresponde en todo caso al Ministerio Fiscal su ejercicio, que podrá actuar de oficio o a instancia del propio menor o de cualquier persona interesada, física, jurídica o entidad pública.\n\n5. Los padres o tutores y los poderes públicos respetarán estos derechos y los protegerán frente a posibles ataques de terceros."
+            },
+            {
+              "type": "articulo",
+              "id": "art-5",
+              "number": "5",
+              "title": "Artículo 5. Derecho a la información.",
+              "content": "1. Los menores tienen derecho a buscar, recibir y utilizar la información adecuada a su desarrollo. Se prestará especial atención a la alfabetización digital y mediática, de forma adaptada a cada etapa evolutiva, que permita a los menores actuar en línea con seguridad y responsabilidad y, en particular, identificar situaciones de riesgo derivadas de la utilización de las nuevas tecnologías de la información y la comunicación así como las herramientas y estrategias para afrontar dichos riesgos y protegerse de ellos.\n\n2. Los padres o tutores y los poderes públicos velarán porque la información que reciban los menores sea veraz, plural y respetuosa con los principios constitucionales.\n\n3. Las Administraciones Públicas incentivarán la producción y difusión de materiales informativos y otros destinados a los menores, que respeten los criterios enunciados, al mismo tiempo que facilitarán el acceso de los menores a los servicios de información, documentación, bibliotecas y demás servicios culturales incluyendo una adecuada sensibilización sobre la oferta legal de ocio y cultura en Internet y sobre la defensa de los derechos de propiedad intelectual.\n\nEn particular, velarán porque los medios de comunicación en sus mensajes dirigidos a menores promuevan los valores de igualdad, solidaridad, diversidad y respeto a los demás, eviten imágenes de violencia, explotación en las relaciones interpersonales, o que reflejen un trato degradante o sexista, o un trato discriminatorio hacia las personas con discapacidad. En el ámbito de la autorregulación, las autoridades y organismos competentes impulsarán entre los medios de comunicación, la generación y supervisión del cumplimiento de códigos de conducta destinados a salvaguardar la promoción de los valores anteriormente descritos, limitando el acceso a imágenes y contenidos digitales lesivos para los menores, a tenor de lo contemplado en los códigos de autorregulación de contenidos aprobados. Se garantizará la accesibilidad, con los ajustes razonables precisos, de dichos materiales y servicios, incluidos los de tipo tecnológico, para los menores con discapacidad.\n\nLos poderes públicos y los prestadores fomentarán el disfrute pleno de la comunicación audiovisual para los menores con discapacidad y el uso de buenas prácticas que evite cualquier discriminación o repercusión negativa hacia dichas personas.\n\n4. Para garantizar que la publicidad o mensajes dirigidos a menores o emitidos en la programación dirigida a éstos, no les perjudique moral o físicamente, podrá ser regulada por normas especiales.\n\n5. Sin perjuicio de otros sujetos legitimados, corresponde en todo caso al Ministerio Fiscal y a las Administraciones públicas competentes en materia de protección de menores el ejercicio de las acciones de cese y rectificación de publicidad ilícita.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Los menores tienen derecho a buscar, recibir y utilizar la información adecuada a su desarrollo. Se prestará especial atención a la alfabetización digital y mediática, de forma adaptada a cada etapa evolutiva, que permita a los menores actuar en línea con seguridad y responsabilidad y, en particular, identificar situaciones de riesgo derivadas de la utilización de las nuevas tecnologías de la información y la comunicación así como las herramientas y estrategias para afrontar dichos riesgos y protegerse de ellos.\n\n2. Los padres o tutores y los poderes públicos velarán porque la información que reciban los menores sea veraz, plural y respetuosa con los principios constitucionales.\n\n3. Las Administraciones Públicas incentivarán la producción y difusión de materiales informativos y otros destinados a los menores, que respeten los criterios enunciados, al mismo tiempo que facilitarán el acceso de los menores a los servicios de información, documentación, bibliotecas y demás servicios culturales incluyendo una adecuada sensibilización sobre la oferta legal de ocio y cultura en Internet y sobre la defensa de los derechos de propiedad intelectual.\n\nEn particular, velarán porque los medios de comunicación en sus mensajes dirigidos a menores promuevan los valores de igualdad, solidaridad, diversidad y respeto a los demás, eviten imágenes de violencia, explotación en las relaciones interpersonales, o que reflejen un trato degradante o sexista, o un trato discriminatorio hacia las personas con discapacidad. En el ámbito de la autorregulación, las autoridades y organismos competentes impulsarán entre los medios de comunicación, la generación y supervisión del cumplimiento de códigos de conducta destinados a salvaguardar la promoción de los valores anteriormente descritos, limitando el acceso a imágenes y contenidos digitales lesivos para los menores, a tenor de lo contemplado en los códigos de autorregulación de contenidos aprobados. Se garantizará la accesibilidad, con los ajustes razonables precisos, de dichos materiales y servicios, incluidos los de tipo tecnológico, para los menores con discapacidad.\n\nLos poderes públicos y los prestadores fomentarán el disfrute pleno de la comunicación audiovisual para los menores con discapacidad y el uso de buenas prácticas que evite cualquier discriminación o repercusión negativa hacia dichas personas.\n\n4. Para garantizar que la publicidad o mensajes dirigidos a menores o emitidos en la programación dirigida a éstos, no les perjudique moral o físicamente, podrá ser regulada por normas especiales.\n\n5. Sin perjuicio de otros sujetos legitimados, corresponde en todo caso al Ministerio Fiscal y a las Administraciones públicas competentes en materia de protección de menores el ejercicio de las acciones de cese y rectificación de publicidad ilícita."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. Los menores tienen derecho a buscar, recibir y utilizar la información adecuada a su desarrollo.\n\n2. Los padres o tutores y los poderes públicos velarán porque la información que reciban los menores sea veraz, plural y respetuosa con los principios constitucionales.\n\n3. Las Administraciones públicas incentivarán la producción y difusión de materiales informativos y otros destinados a los menores, que respeten los criterios enunciados, al mismo tiempo que facilitarán el acceso de los menores a los servicios de información, documentación, bibliotecas y demás servicios culturales.\n\nEn particular, velarán porque los medios de comunicación en sus mensajes dirigidos a menores promuevan los valores de igualdad, solidaridad y respeto a los demás, eviten imágenes de violencia, explotación en las relaciones interpersonales o que reflejen un trato degradante o sexista.\n\n4. Para garantizar que la publicidad o mensajes dirigidos a menores o emitidos en la programación dirigida a éstos, no les perjudique moral o físicamente, podrá ser regulada por normas especiales.\n\n5. Sin perjuicio de otros sujetos legitimados, corresponde en todo caso al Ministerio Fiscal y a las Administraciones públicas competentes en materia de protección de menores el ejercicio de las acciones de cese y rectificación de publicidad ilícita."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-6",
+              "number": "6",
+              "title": "Artículo 6. Libertad ideológica.",
+              "content": "1. El menor tiene derecho a la libertad de ideología, conciencia y religión.\n\n2. El ejercicio de los derechos dimanantes de esta libertad tiene únicamente las limitaciones prescritas por la Ley y el respeto de los derechos y libertades fundamentales de los demás.\n\n3. Los padres o tutores tienen el derecho y el deber de cooperar para que el menor ejerza esta libertad de modo que contribuya a su desarrollo integral."
+            },
+            {
+              "type": "articulo",
+              "id": "art-7",
+              "number": "7",
+              "title": "Artículo 7. Derecho de participación, asociación y reunión.",
+              "content": "1. Los menores tienen derecho a participar plenamente en la vida social, cultural, artística y recreativa de su entorno, así como a una incorporación progresiva a la ciudadanía activa.\n\nLos poderes públicos promoverán la constitución de órganos de participación de los menores y de las organizaciones sociales de infancia y adolescencia.\n\nSe garantizará la accesibilidad de los entornos y la provisión de ajustes razonables para que los menores con discapacidad puedan desarrollar su vida social, cultural, artística y recreativa.\n\n2. Los menores tienen el derecho de asociación que, en especial, comprende:\n\na) El derecho a formar parte de asociaciones y organizaciones juveniles de los partidos políticos y sindicatos, de acuerdo con la Ley y los Estatutos.\n\nb) El derecho a promover asociaciones infantiles y juveniles e inscribirlas de conformidad con la Ley. Los menores podrán formar parte de los órganos directivos de estas asociaciones.\n\nPara que las asociaciones infantiles y juveniles puedan obligarse civilmente, deberán haber nombrado, de acuerdo con sus Estatutos, un representante legal con plena capacidad.\n\nCuando la pertenencia de un menor o de sus padres a una asociación impida o perjudique al desarrollo integral del menor, cualquier interesado, persona física o jurídica, o entidad pública, podrá dirigirse al Ministerio Fiscal para que promueva las medidas jurídicas de protección que estime necesarias.\n\n3. Los menores tienen derecho a participar en reuniones públicas y manifestaciones pacíficas, convocadas en los términos establecidos por la Ley.\n\nEn iguales términos, tienen también derecho a promoverlas y convocarlas con el consentimiento expreso de sus padres, tutores o guardadores.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Los menores tienen derecho a participar plenamente en la vida social, cultural, artística y recreativa de su entorno, así como a una incorporación progresiva a la ciudadanía activa.\n\nLos poderes públicos promoverán la constitución de órganos de participación de los menores y de las organizaciones sociales de infancia y adolescencia.\n\nSe garantizará la accesibilidad de los entornos y la provisión de ajustes razonables para que los menores con discapacidad puedan desarrollar su vida social, cultural, artística y recreativa.\n\n2. Los menores tienen el derecho de asociación que, en especial, comprende:\n\na) El derecho a formar parte de asociaciones y organizaciones juveniles de los partidos políticos y sindicatos, de acuerdo con la Ley y los Estatutos.\n\nb) El derecho a promover asociaciones infantiles y juveniles e inscribirlas de conformidad con la Ley. Los menores podrán formar parte de los órganos directivos de estas asociaciones.\n\nPara que las asociaciones infantiles y juveniles puedan obligarse civilmente, deberán haber nombrado, de acuerdo con sus Estatutos, un representante legal con plena capacidad.\n\nCuando la pertenencia de un menor o de sus padres a una asociación impida o perjudique al desarrollo integral del menor, cualquier interesado, persona física o jurídica, o entidad pública, podrá dirigirse al Ministerio Fiscal para que promueva las medidas jurídicas de protección que estime necesarias.\n\n3. Los menores tienen derecho a participar en reuniones públicas y manifestaciones pacíficas, convocadas en los términos establecidos por la Ley.\n\nEn iguales términos, tienen también derecho a promoverlas y convocarlas con el consentimiento expreso de sus padres, tutores o guardadores."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. Los menores tienen derecho a participar plenamente en la vida social, cultural, artística y recreativa de su entorno, así como a una incorporación progresiva a la ciudadanía activa.\n\nLos poderes públicos promoverán la constitución de órganos de participación de los menores y de las organizaciones sociales de infancia.\n\n2. Los menores tienen el derecho de asociación que, en especial, comprende:\n\na) El derecho a formar parte de asociaciones y organizaciones juveniles de los partidos políticos y sindicatos, de acuerdo con la Ley y los Estatutos.\n\nb) El derecho a promover asociaciones infantiles y juveniles e inscribirlas de conformidad con la Ley. Los menores podrán formar parte de los órganos directivos de estas asociaciones.\n\nPara que las asociaciones infantiles y juveniles puedan obligarse civilmente, deberán haber nombrado, de acuerdo con sus Estatutos, un representante legal con plena capacidad.\n\nCuando la pertenencia de un menor o de sus padres a una asociación impida o perjudique al desarrollo integral del menor, cualquier interesado, persona física o jurídica, o entidad pública, podrá dirigirse al Ministerio Fiscal para que promueva las medidas jurídicas de protección que estime necesarias.\n\n3. Los menores tienen derecho a participar en reuniones públicas y manifestaciones pacíficas, convocadas en los términos establecidos por la Ley.\n\nEn iguales términos, tienen también derecho a promoverlas y convocarlas con el consentimiento expreso de sus padres, tutores o guardadores."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-8",
+              "number": "8",
+              "title": "Artículo 8. Derecho a la libertad de expresión.",
+              "content": "1. Los menores gozan del derecho a la libertad de expresión en los términos constitucionalmente previstos. Esta libertad de expresión tiene también su límite en la protección de la intimidad y la imagen del propio menor recogida en el artículo 4 de esta Ley.\n\n2. En especial, el derecho a la libertad de expresión de los menores se extiende:\n\na) A la publicación y difusión de sus opiniones.\n\nb) A la edición y producción de medios de difusión.\n\nc) Al acceso a las ayudas que las Administraciones públicas establezcan con tal fin.\n\n3. El ejercicio de este derecho podrá estar sujeto a las restricciones que prevea la Ley para garantizar el respeto de los derechos de los demás o la protección de la seguridad, salud, moral u orden público."
+            },
+            {
+              "type": "articulo",
+              "id": "art-9",
+              "number": "9",
+              "title": "Artículo 9. Derecho a ser oído y escuchado.",
+              "content": "1. El menor tiene derecho a ser oído y escuchado sin discriminación alguna por edad, discapacidad o cualquier otra circunstancia, tanto en el ámbito familiar como en cualquier procedimiento administrativo, judicial o de mediación en que esté afectado y que conduzca a una decisión que incida en su esfera personal, familiar o social, teniéndose debidamente en cuenta sus opiniones, en función de su edad y madurez. Para ello, el menor deberá recibir la información que le permita el ejercicio de este derecho en un lenguaje comprensible, en formatos accesibles y adaptados a sus circunstancias.\n\nEn los procedimientos judiciales o administrativos, las comparecencias o audiencias del menor tendrán carácter preferente, y se realizarán de forma adecuada a su situación y desarrollo evolutivo, con la asistencia, si fuera necesario, de profesionales cualificados o expertos, cuidando preservar su intimidad y utilizando un lenguaje que sea comprensible para él, en formatos accesibles y adaptados a sus circunstancias informándole tanto de lo que se le pregunta como de las consecuencias de su opinión, con pleno respeto a todas las garantías del procedimiento.\n\n2. Se garantizará que el menor, cuando tenga suficiente madurez, pueda ejercitar este derecho por sí mismo o a través de la persona que designe para que le represente. La madurez habrá de valorarse por personal especializado, teniendo en cuenta tanto el desarrollo evolutivo del menor como su capacidad para comprender y evaluar el asunto concreto a tratar en cada caso. Se considera, en todo caso, que tiene suficiente madurez cuando tenga doce años cumplidos.\n\nPara garantizar que el menor pueda ejercitar este derecho por sí mismo será asistido, en su caso, por intérpretes. El menor podrá expresar su opinión verbalmente o a través de formas no verbales de comunicación.\n\nNo obstante, cuando ello no sea posible o no convenga al interés del menor se podrá conocer la opinión del menor por medio de sus representantes legales, siempre que no tengan intereses contrapuestos a los suyos, o a través de otras personas que, por su profesión o relación de especial confianza con él, puedan transmitirla objetivamente.\n\n3. Siempre que en vía administrativa o judicial se deniegue la comparecencia o audiencia de los menores directamente o por medio de persona que le represente, la resolución será motivada en el interés superior del menor y comunicada al Ministerio Fiscal, al menor y, en su caso, a su representante, indicando explícitamente los recursos existentes contra tal decisión. En las resoluciones sobre el fondo habrá de hacerse constar, en su caso, el resultado de la audiencia al menor, así como su valoración.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-12",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2015",
+                    "title": "Llei Orgànica 8/2015, de 22 de juliol"
+                  },
+                  "content": "1. El menor tiene derecho a ser oído y escuchado sin discriminación alguna por edad, discapacidad o cualquier otra circunstancia, tanto en el ámbito familiar como en cualquier procedimiento administrativo, judicial o de mediación en que esté afectado y que conduzca a una decisión que incida en su esfera personal, familiar o social, teniéndose debidamente en cuenta sus opiniones, en función de su edad y madurez. Para ello, el menor deberá recibir la información que le permita el ejercicio de este derecho en un lenguaje comprensible, en formatos accesibles y adaptados a sus circunstancias.\n\nEn los procedimientos judiciales o administrativos, las comparecencias o audiencias del menor tendrán carácter preferente, y se realizarán de forma adecuada a su situación y desarrollo evolutivo, con la asistencia, si fuera necesario, de profesionales cualificados o expertos, cuidando preservar su intimidad y utilizando un lenguaje que sea comprensible para él, en formatos accesibles y adaptados a sus circunstancias informándole tanto de lo que se le pregunta como de las consecuencias de su opinión, con pleno respeto a todas las garantías del procedimiento.\n\n2. Se garantizará que el menor, cuando tenga suficiente madurez, pueda ejercitar este derecho por sí mismo o a través de la persona que designe para que le represente. La madurez habrá de valorarse por personal especializado, teniendo en cuenta tanto el desarrollo evolutivo del menor como su capacidad para comprender y evaluar el asunto concreto a tratar en cada caso. Se considera, en todo caso, que tiene suficiente madurez cuando tenga doce años cumplidos.\n\nPara garantizar que el menor pueda ejercitar este derecho por sí mismo será asistido, en su caso, por intérpretes. El menor podrá expresar su opinión verbalmente o a través de formas no verbales de comunicación.\n\nNo obstante, cuando ello no sea posible o no convenga al interés del menor se podrá conocer la opinión del menor por medio de sus representantes legales, siempre que no tengan intereses contrapuestos a los suyos, o a través de otras personas que, por su profesión o relación de especial confianza con él, puedan transmitirla objetivamente.\n\n3. Siempre que en vía administrativa o judicial se deniegue la comparecencia o audiencia de los menores directamente o por medio de persona que le represente, la resolución será motivada en el interés superior del menor y comunicada al Ministerio Fiscal, al menor y, en su caso, a su representante, indicando explícitamente los recursos existentes contra tal decisión. En las resoluciones sobre el fondo habrá de hacerse constar, en su caso, el resultado de la audiencia al menor, así como su valoración."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 9. Derecho a ser oído.».]\n\n1. El menor tiene derecho a ser oído, tanto en el ámbito familiar como en cualquier procedimiento administrativo o judicial en que esté directamente implicado y que conduzca a una decisión que afecte a su esfera personal, familiar o social.\n\nEn los procedimientos judiciales, las comparecencias del menor se realizarán de forma adecuada a su situación y al desarrollo evolutivo de éste, cuidando de preservar su intimidad.\n\n2. Se garantizará que el menor pueda ejercitar este derecho por sí mismo o a través de la persona que designe para que le represente, cuando tenga suficiente juicio.\n\nNo obstante, cuando ello no sea posible o no convenga al interés del menor, podrá conocerse su opinión por medio de sus representantes legales, siempre que no sean parte interesada ni tengan intereses contrapuestos a los del menor, o a través de otras personas que por su profesión o relación de especial confianza con él puedan transmitirla objetivamente.\n\n3. Cuando el menor solicite ser oído directamente o por medio de persona que le represente, la denegación de la audiencia será motivada y comunicada al Ministerio Fiscal y a aquéllos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-iii",
+          "title": "Capítulo III. Deberes del menor",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-9-bis",
+              "number": "9 bis",
+              "title": "Artículo 9 bis. Deberes de los menores.",
+              "content": "1. Los menores, de acuerdo a su edad y madurez, deberán asumir y cumplir los deberes, obligaciones y responsabilidades inherentes o consecuentes a la titularidad y al ejercicio de los derechos que tienen reconocidos en todos los ámbitos de la vida, tanto familiar, escolar como social.\n\n2. Los poderes públicos promoverán la realización de acciones dirigidas a fomentar el conocimiento y cumplimiento de los deberes y responsabilidades de los menores en condiciones de igualdad, no discriminación y accesibilidad universal.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-9-ter",
+              "number": "9 ter",
+              "title": "Artículo 9 ter. Deberes relativos al ámbito familiar.",
+              "content": "1. Los menores deben participar en la vida familiar respetando a sus progenitores y hermanos así como a otros familiares.\n\n2. Los menores deben participar y corresponsabilizarse en el cuidado del hogar y en la realización de las tareas domésticas de acuerdo con su edad, con su nivel de autonomía personal y capacidad, y con independencia de su sexo.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-9-quater",
+              "number": "9 quater",
+              "title": "Artículo 9 quáter. Deberes relativos al ámbito escolar.",
+              "content": "1. Los menores deben respetar las normas de convivencia de los centros educativos, estudiar durante las etapas de enseñanza obligatoria y tener una actitud positiva de aprendizaje durante todo el proceso formativo.\n\n2. Los menores tienen que respetar a los profesores y otros empleados de los centros escolares, así como al resto de sus compañeros, evitando situaciones de conflicto y acoso escolar en cualquiera de sus formas, incluyendo el ciberacoso.\n\n3. A través del sistema educativo se implantará el conocimiento que los menores deben tener de sus derechos y deberes como ciudadanos, incluyendo entre los mismos aquellos que se generen como consecuencia de la utilización en el entorno docente de las Tecnologías de la Información y Comunicación.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-9-quinquies",
+              "number": "9 quinquies",
+              "title": "Artículo 9 quinquies. Deberes relativos al ámbito social.",
+              "content": "1. Los menores deben respetar a las personas con las que se relacionan y al entorno en el que se desenvuelven.\n\n2. Los deberes sociales incluyen, en particular:\n\na) Respetar la dignidad, integridad e intimidad de todas las personas con las que se relacionen con independencia de su edad, nacionalidad, origen racial o étnico, religión, sexo, orientación e identidad sexual, discapacidad, características físicas o sociales o pertenencia a determinados grupos sociales, o cualquier otra circunstancia personal o social.\n\nb) Respetar las leyes y normas que les sean aplicables y los derechos y libertades fundamentales de las otras personas, así como asumir una actitud responsable y constructiva en la sociedad.\n\nc) Conservar y hacer un buen uso de los recursos e instalaciones y equipamientos públicos o privados, mobiliario urbano y cualesquiera otros en los que desarrollen su actividad.\n\nd) Respetar y conocer el medio ambiente y los animales, y colaborar en su conservación dentro de un desarrollo sostenible.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-iv",
+          "title": "Capítulo IV. Medidas y principios rectores de la acción administrativa",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-10",
+              "number": "10",
+              "title": "Artículo 10. Medidas para facilitar el ejercicio de los derechos.",
+              "content": "1. Los menores tienen derecho a recibir de las Administraciones Públicas, o a través de sus entidades colaboradoras, la información en formato accesible y asistencia adecuada para el efectivo ejercicio de sus derechos, así como a que se garantice su respeto.\n\n2. Para la defensa y garantía de sus derechos el menor puede:\n\na) Solicitar la protección y tutela de la entidad pública competente.\n\nb) Poner en conocimiento del Ministerio Fiscal las situaciones que considere que atentan contra sus derechos con el fin de que éste promueva las acciones oportunas.\n\nc) Plantear sus quejas ante el Defensor del Pueblo o ante las instituciones autonómicas homólogas. A tal fin, uno de los Adjuntos del Defensor del Pueblo se hará cargo de modo permanente de los asuntos relacionados con los menores facilitándoles el acceso a mecanismos adecuados y adaptados a sus necesidades y garantizándoles la confidencialidad.\n\nd) Solicitar los recursos sociales disponibles de las Administraciones públicas.\n\ne) Solicitar asistencia legal y el nombramiento de un defensor judicial, en su caso, para emprender las acciones judiciales y administrativas necesarias encaminadas a la protección y defensa de sus derechos e intereses. En todo caso el Ministerio Fiscal podrá actuar en defensa de los derechos de los menores.\n\nf) Presentar denuncias individuales al Comité de Derechos del Niño, en los términos de la Convención sobre los Derechos del Niño y de la normativa que la desarrolle.\n\n3. Los menores extranjeros que se encuentren en España tienen derecho a la educación, asistencia sanitaria y servicios y prestaciones sociales básicas, en las mismas condiciones que los menores españoles. Las Administraciones Públicas velarán por los grupos especialmente vulnerables como los menores extranjeros no acompañados, los que presenten necesidades de protección internacional, los menores con discapacidad y los que sean víctimas de abusos sexuales, explotación sexual, pornografía infantil, de trata o de tráfico de seres humanos, garantizando el cumplimiento de los derechos previstos en la ley.\n\nLos poderes públicos, en el diseño y elaboración de las políticas públicas, tendrán como objetivo lograr la plena integración de los menores extranjeros en la sociedad española, mientras permanezcan en el territorio del Estado español, en los términos establecidos en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.\n\n4. Cuando la Entidad Pública asuma la tutela de un menor extranjero que se encuentre en España, la Administración General del Estado le facilitará, si no la tuviere, a la mayor celeridad, y junto con la presentación del certificado de tutela expedido por dicha Entidad Pública, la documentación acreditativa de su situación y la autorización de residencia, una vez que haya quedado acreditada la imposibilidad de retorno con su familia o al país de origen, y según lo dispuesto en la normativa vigente en materia de extranjería e inmigración.\n\n5. Respecto de los menores tutelados o guardados por las Entidades Públicas, el reconocimiento de su condición de asegurado en relación con la asistencia sanitaria se realizará de oficio, previa presentación de la certificación de su tutela o guarda expedida por la Entidad Pública, durante el periodo de duración de las mismas.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Los menores tienen derecho a recibir de las Administraciones Públicas, o a través de sus entidades colaboradoras, la información en formato accesible y asistencia adecuada para el efectivo ejercicio de sus derechos, así como a que se garantice su respeto.\n\n2. Para la defensa y garantía de sus derechos el menor puede:\n\na) Solicitar la protección y tutela de la entidad pública competente.\n\nb) Poner en conocimiento del Ministerio Fiscal las situaciones que considere que atentan contra sus derechos con el fin de que éste promueva las acciones oportunas.\n\nc) Plantear sus quejas ante el Defensor del Pueblo o ante las instituciones autonómicas homólogas. A tal fin, uno de los Adjuntos del Defensor del Pueblo se hará cargo de modo permanente de los asuntos relacionados con los menores facilitándoles el acceso a mecanismos adecuados y adaptados a sus necesidades y garantizándoles la confidencialidad.\n\nd) Solicitar los recursos sociales disponibles de las Administraciones públicas.\n\ne) Solicitar asistencia legal y el nombramiento de un defensor judicial, en su caso, para emprender las acciones judiciales y administrativas necesarias encaminadas a la protección y defensa de sus derechos e intereses. En todo caso el Ministerio Fiscal podrá actuar en defensa de los derechos de los menores.\n\nf) Presentar denuncias individuales al Comité de Derechos del Niño, en los términos de la Convención sobre los Derechos del Niño y de la normativa que la desarrolle.\n\n3. Los menores extranjeros que se encuentren en España tienen derecho a la educación, asistencia sanitaria y servicios y prestaciones sociales básicas, en las mismas condiciones que los menores españoles. Las Administraciones Públicas velarán por los grupos especialmente vulnerables como los menores extranjeros no acompañados, los que presenten necesidades de protección internacional, los menores con discapacidad y los que sean víctimas de abusos sexuales, explotación sexual, pornografía infantil, de trata o de tráfico de seres humanos, garantizando el cumplimiento de los derechos previstos en la ley.\n\nLos poderes públicos, en el diseño y elaboración de las políticas públicas, tendrán como objetivo lograr la plena integración de los menores extranjeros en la sociedad española, mientras permanezcan en el territorio del Estado español, en los términos establecidos en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.\n\n4. Cuando la Entidad Pública asuma la tutela de un menor extranjero que se encuentre en España, la Administración General del Estado le facilitará, si no la tuviere, a la mayor celeridad, y junto con la presentación del certificado de tutela expedido por dicha Entidad Pública, la documentación acreditativa de su situación y la autorización de residencia, una vez que haya quedado acreditada la imposibilidad de retorno con su familia o al país de origen, y según lo dispuesto en la normativa vigente en materia de extranjería e inmigración.\n\n5. Respecto de los menores tutelados o guardados por las Entidades Públicas, el reconocimiento de su condición de asegurado en relación con la asistencia sanitaria se realizará de oficio, previa presentación de la certificación de su tutela o guarda expedida por la Entidad Pública, durante el periodo de duración de las mismas."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-12",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2015",
+                    "title": "Llei Orgànica 8/2015, de 22 de juliol"
+                  },
+                  "content": "1. Los menores tienen derecho a recibir de las Administraciones públicas la asistencia adecuada para el efectivo ejercicio de sus derechos y que se garantice su respeto.\n\n2. Para la defensa y garantía de sus derechos el menor puede:\n\na) Solicitar la protección y tutela de la entidad pública competente.\n\nb) Poner en conocimiento del Ministerio Fiscal las situaciones que considere que atentan contra sus derechos con el fin de que éste promueva las acciones oportunas.\n\nc) Plantear sus quejas ante el Defensor del Pueblo o ante las instituciones autonómicas homólogas. A tal fin, uno de los Adjuntos del Defensor del Pueblo se hará cargo de modo permanente de los asuntos relacionados con los menores facilitándoles el acceso a mecanismos adecuados y adaptados a sus necesidades y garantizándoles la confidencialidad.\n\nd) Solicitar los recursos sociales disponibles de las Administraciones públicas.\n\ne) Solicitar asistencia legal y el nombramiento de un defensor judicial, en su caso, para emprender las acciones judiciales y administrativas necesarias encaminadas a la protección y defensa de sus derechos e intereses. En todo caso el Ministerio Fiscal podrá actuar en defensa de los derechos de los menores.\n\n3. Los menores extranjeros que se encuentren en España tienen derecho a la educación. Tienen derecho a la asistencia sanitaria y a los demás servicios públicos los menores extranjeros que se hallen en situación de riesgo o bajo la tutela o guarda de la Administración pública competente, aun cuando no residieran legalmente en España.\n\n4. Una vez constituida la guarda o tutela a que se refiere el apartado anterior de este artículo, la Administración pública competente facilitará a los menores extranjeros la documentación acreditativa de su situación, en los términos que reglamentariamente se determinen."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. Los menores tienen derecho a recibir de las Administraciones públicas la asistencia adecuada para el efectivo ejercicio de sus derechos y que se garantice su respeto.\n\n2. Para la defensa y garantía de sus derechos el menor puede:\n\na) Solicitar la protección y tutela de la entidad pública competente.\n\nb) Poner en conocimiento del Ministerio Fiscal las situaciones que considere que atentan contra sus derechos con el fin de que éste promueva las acciones oportunas.\n\nc) Plantear sus quejas ante el Defensor del Pueblo. A tal fin, uno de los Adjuntos de dicha institución se hará cargo de modo permanente de los asuntos relacionados con los menores.\n\nd) Solicitar los recursos sociales disponibles de las Administraciones públicas.\n\n3. Los menores extranjeros que se encuentren en España tienen derecho a la educación. Tienen derecho a la asistencia sanitaria y a los demás servicios públicos los menores extranjeros que se hallen en situación de riesgo o bajo la tutela o guarda de la Administración pública competente, aun cuando no residieran legalmente en España.\n\n4. Una vez constituida la guarda o tutela a que se refiere el apartado anterior de este artículo, la Administración pública competente facilitará a los menores extranjeros la documentación acreditativa de su situación, en los términos que reglamentariamente se determinen."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-11",
+              "number": "11",
+              "title": "Artículo 11. Principios rectores de la acción administrativa.",
+              "content": "1. Las Administraciones Públicas facilitarán a los menores la asistencia adecuada para el ejercicio de sus derechos, incluyendo los recursos de apoyo que precisen.\n\nLas Administraciones Públicas, en los ámbitos que les son propios, articularán políticas integrales encaminadas al desarrollo de la infancia y la adolescencia y, de modo especial, las referidas a los derechos enumerados en esta ley. Los menores tendrán derecho a acceder a tales servicios por sí mismos o a través de sus progenitores, tutores, guardadores o acogedores, quienes a su vez tendrán el deber de utilizarlos en interés de los menores.\n\nSe impulsarán políticas compensatorias dirigidas a corregir las desigualdades sociales. En todo caso, el contenido esencial de los derechos del menor no podrá quedar afectado por falta de recursos sociales básicos. Se garantizará a los menores con discapacidad y a sus familias los servicios sociales especializados que su discapacidad precise.\n\nLas Administraciones Públicas deberán tener en cuenta las necesidades de los menores al ejercer sus competencias, especialmente en materia de control sobre productos alimenticios, consumo, vivienda, educación, sanidad, servicios sociales, cultura, deporte, espectáculos, medios de comunicación, transportes, tiempo libre, juego, espacios libres y nuevas tecnologías (TICs).\n\nLas Administraciones Públicas tendrán particularmente en consideración la adecuada regulación y supervisión de aquellos espacios, centros y servicios en los que permanezcan habitualmente menores, en lo que se refiere a sus condiciones físico-ambientales, higiénico-sanitarias, de accesibilidad y diseño universal y de recursos humanos, así como a sus proyectos educativos inclusivos, a la participación de los menores y a las demás condiciones que contribuyan a asegurar sus derechos.\n\n2. Serán principios rectores de la actuación de los poderes públicos en relación con los menores:\n\na) La supremacía de su interés superior.\n\nb) El mantenimiento en su familia de origen, salvo que no sea conveniente para su interés, en cuyo caso se garantizará la adopción de medidas de protección familiares y estables priorizando, en estos supuestos, el acogimiento familiar frente al institucional.\n\nc) Su integración familiar y social.\n\nd) La prevención y la detección precoz de todas aquellas situaciones que puedan perjudicar su desarrollo personal.\n\ne) La sensibilización de la población ante situaciones de desprotección.\n\nf) El carácter educativo de todas las medidas que se adopten.\n\ng) La promoción de la participación, voluntariado y solidaridad social.\n\nh) La objetividad, imparcialidad y seguridad jurídica en la actuación protectora, garantizando el carácter colegiado e interdisciplinar en la adopción de medidas que les afecten.\n\ni) La protección contra toda forma de violencia, incluido el maltrato físico o psicológico, los castigos físicos humillantes y denigrantes, el descuido o trato negligente, la explotación, la realizada a través de las nuevas tecnologías, los abusos sexuales, la corrupción, la violencia de género o en el ámbito familiar, sanitario, social o educativo, incluyendo el acoso escolar, así como la trata y el tráfico de seres humanos, la mutilación genital femenina y cualquier otra forma de abuso.\n\nj) La igualdad de oportunidades y no discriminación por cualquier circunstancia.\n\nk) La accesibilidad universal de los menores con discapacidad y los ajustes razonables, así como su inclusión y participación plenas y efectivas.\n\nl) El libre desarrollo de su personalidad conforme a su orientación e identidad sexual.\n\nm) El respeto y la valoración de la diversidad étnica y cultural.\n\n3. Los poderes públicos desarrollarán actuaciones encaminadas a la sensibilización, prevención, detección, notificación, asistencia y protección de cualquier forma de violencia contra la infancia y la adolescencia mediante procedimientos que aseguren la coordinación y la colaboración entre las distintas Administraciones, entidades colaboradoras y servicios competentes, tanto públicos como privados, para garantizar una actuación integral.\n\n4. Las Entidades Públicas dispondrán de programas y recursos destinados al apoyo y orientación de quienes, estando en acogimiento, alcancen la mayoría de edad y queden fuera del sistema de protección, con especial atención a los que presentan discapacidad.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Las Administraciones Públicas facilitarán a los menores la asistencia adecuada para el ejercicio de sus derechos, incluyendo los recursos de apoyo que precisen.\n\nLas Administraciones Públicas, en los ámbitos que les son propios, articularán políticas integrales encaminadas al desarrollo de la infancia y la adolescencia y, de modo especial, las referidas a los derechos enumerados en esta ley. Los menores tendrán derecho a acceder a tales servicios por sí mismos o a través de sus progenitores, tutores, guardadores o acogedores, quienes a su vez tendrán el deber de utilizarlos en interés de los menores.\n\nSe impulsarán políticas compensatorias dirigidas a corregir las desigualdades sociales. En todo caso, el contenido esencial de los derechos del menor no podrá quedar afectado por falta de recursos sociales básicos. Se garantizará a los menores con discapacidad y a sus familias los servicios sociales especializados que su discapacidad precise.\n\nLas Administraciones Públicas deberán tener en cuenta las necesidades de los menores al ejercer sus competencias, especialmente en materia de control sobre productos alimenticios, consumo, vivienda, educación, sanidad, servicios sociales, cultura, deporte, espectáculos, medios de comunicación, transportes, tiempo libre, juego, espacios libres y nuevas tecnologías (TICs).\n\nLas Administraciones Públicas tendrán particularmente en consideración la adecuada regulación y supervisión de aquellos espacios, centros y servicios en los que permanezcan habitualmente menores, en lo que se refiere a sus condiciones físico-ambientales, higiénico-sanitarias, de accesibilidad y diseño universal y de recursos humanos, así como a sus proyectos educativos inclusivos, a la participación de los menores y a las demás condiciones que contribuyan a asegurar sus derechos.\n\n2. Serán principios rectores de la actuación de los poderes públicos en relación con los menores:\n\na) La supremacía de su interés superior.\n\nb) El mantenimiento en su familia de origen, salvo que no sea conveniente para su interés, en cuyo caso se garantizará la adopción de medidas de protección familiares y estables priorizando, en estos supuestos, el acogimiento familiar frente al institucional.\n\nc) Su integración familiar y social.\n\nd) La prevención y la detección precoz de todas aquellas situaciones que puedan perjudicar su desarrollo personal.\n\ne) La sensibilización de la población ante situaciones de desprotección.\n\nf) El carácter educativo de todas las medidas que se adopten.\n\ng) La promoción de la participación, voluntariado y solidaridad social.\n\nh) La objetividad, imparcialidad y seguridad jurídica en la actuación protectora, garantizando el carácter colegiado e interdisciplinar en la adopción de medidas que les afecten.\n\ni) La protección contra toda forma de violencia, incluido el maltrato físico o psicológico, los castigos físicos humillantes y denigrantes, el descuido o trato negligente, la explotación, la realizada a través de las nuevas tecnologías, los abusos sexuales, la corrupción, la violencia de género o en el ámbito familiar, sanitario, social o educativo, incluyendo el acoso escolar, así como la trata y el tráfico de seres humanos, la mutilación genital femenina y cualquier otra forma de abuso.\n\nj) La igualdad de oportunidades y no discriminación por cualquier circunstancia.\n\nk) La accesibilidad universal de los menores con discapacidad y los ajustes razonables, así como su inclusión y participación plenas y efectivas.\n\nl) El libre desarrollo de su personalidad conforme a su orientación e identidad sexual.\n\nm) El respeto y la valoración de la diversidad étnica y cultural.\n\n3. Los poderes públicos desarrollarán actuaciones encaminadas a la sensibilización, prevención, detección, notificación, asistencia y protección de cualquier forma de violencia contra la infancia y la adolescencia mediante procedimientos que aseguren la coordinación y la colaboración entre las distintas Administraciones, entidades colaboradoras y servicios competentes, tanto públicos como privados, para garantizar una actuación integral.\n\n4. Las Entidades Públicas dispondrán de programas y recursos destinados al apoyo y orientación de quienes, estando en acogimiento, alcancen la mayoría de edad y queden fuera del sistema de protección, con especial atención a los que presentan discapacidad."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. Las Administraciones públicas facilitarán a los menores la asistencia adecuada para el ejercicio de sus derechos.\n\nLas Administraciones públicas, en los ámbitos que les son propios articularán políticas integrales encaminadas al desarrollo de la infancia por medio de los medios oportunos, de modo muy especial, cuanto se refiera a los derechos enumerados en esta Ley. Los menores tienen derecho a acceder a tales servicios por sí mismos o a través de sus padres o tutores o instituciones en posición equivalente, quienes a su vez, tienen el deber de utilizarlos en beneficio de los menores.\n\nSe impulsarán políticas compensatorias dirigidas a corregir las desigualdades sociales. En todo caso, el contenido esencial de los derechos del menor no podrá quedar afectado por falta de recursos sociales básicos.\n\nLas Administraciones públicas deberán tener en cuenta las necesidades del menor al ejercer sus competencias, especialmente en materia de control sobre productos alimenticios, consumo, vivienda, educación, sanidad, cultura, deporte, espectáculos, medios de comunicación, transportes y espacios libres en las ciudades.\n\nLas Administraciones públicas tendrán particularmente en cuenta la adecuada regulación y supervisión de aquellos espacios, centros y servicios, en los que permanecen habitualmente niños y niñas, en lo que se refiere a sus condiciones físico-ambientales, higiénico-sanitarias y de recursos humanos y a sus proyectos educativos, participación de los menores y demás condiciones que contribuyan a asegurar sus derechos.\n\n2. Serán principios rectores de la actuación de los poderes públicos, los siguientes:\n\na) La supremacía del interés del menor.\n\nb) El mantenimiento del menor en el medio familiar de origen salvo que no sea conveniente para su interés.\n\nc) Su integración familiar y social.\n\nd) La prevención de todas aquellas situaciones que puedan perjudicar su desarrollo personal.\n\ne) Sensibilizar a la población ante situaciones de indefensión del menor.\n\nf) Promover la participación y la solidaridad social.\n\ng) La objetividad, imparcialidad y seguridad jurídica en la actuación protectora garantizando el carácter colegiado e interdisciplinar en la adopción de medidas."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-ii",
+      "title": "Título II. Actuaciones en situación de desprotección social del menor e instituciones de protección de menores",
+      "content": "",
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-i",
+          "title": "Capítulo I. Actuaciones en situaciones de desprotección social del menor",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-12",
+              "number": "12",
+              "title": "Artículo 12. Actuaciones de protección.",
+              "content": "1. La protección de los menores por los poderes públicos se realizará mediante la prevención, detección y reparación de situaciones de riesgo, con el establecimiento de los servicios y recursos adecuados para tal fin, el ejercicio de la guarda y, en los casos de declaración de desamparo, la asunción de la tutela por ministerio de la ley. En las actuaciones de protección deberán primar, en todo caso, las medidas familiares frente a las residenciales, las estables frente a las temporales y las consensuadas frente a las impuestas.\n\n2. Los poderes públicos velarán para que los progenitores, tutores, guardadores o acogedores, desarrollen adecuadamente sus responsabilidades y les facilitarán servicios accesibles de prevención, asesoramiento y acompañamiento en todas las áreas que afectan al desarrollo de los menores.\n\n3. Cuando los menores se encuentren bajo la patria potestad, tutela, guarda o acogimiento de una víctima de violencia de género o doméstica, las actuaciones de los poderes públicos estarán encaminadas a garantizar el apoyo necesario para procurar la permanencia de los menores, con independencia de su edad, con aquella, así como su protección, atención especializada y recuperación.\n\n4. Cuando no pueda ser establecida la mayoría de edad de una persona, será considerada menor de edad a los efectos de lo previsto en esta ley, en tanto se determina su edad. A tal efecto, el Fiscal deberá realizar un juicio de proporcionalidad que pondere adecuadamente las razones por las que se considera que el pasaporte o documento equivalente de identidad presentado, en su caso, no es fiable. La realización de pruebas médicas para la determinación de la edad de los menores se someterá al principio de celeridad, exigirá el previo consentimiento informado del afectado y se llevará a cabo con respeto a su dignidad y sin que suponga un riesgo para su salud, no pudiendo aplicarse indiscriminadamente. No podrán realizarse, en ningún caso, desnudos integrales, exploraciones genitales u otras pruebas médicas especialmente invasivas.\n\nAsimismo, una vez adoptada la medida de guarda o tutela respecto a personas menores de edad que hayan llegado solas a España, las Entidades Públicas comunicarán la adopción de dicha medida al Ministerio del Interior, a efectos de inscripción en el Registro Estatal correspondiente.\n\n5. Las Entidades Públicas garantizarán los derechos reconocidos en esta ley a las personas menores de edad desde el momento que accede por primera vez a un recurso de protección y proporcionarán una atención inmediata integral y adecuada a sus necesidades, evitando la prolongación de las medidas de carácter provisional y de la estancia en los recursos de primera acogida.\n\n6. Cualquier medida de protección no permanente que se adopte respecto de menores de tres años se revisará cada tres meses, y respecto de mayores de esa edad se revisará cada seis meses. En los acogimientos permanentes la revisión tendrá lugar el primer año cada seis meses y, a partir del segundo año, cada doce meses.\n\n7. Además, de las distintas funciones atribuidas por ley, la Entidad Pública remitirá al Ministerio Fiscal informe justificativo de la situación de un determinado menor cuando este se haya encontrado en acogimiento residencial o acogimiento familiar temporal durante un periodo superior a dos años, debiendo justificar la Entidad Pública las causas por las que no se ha adoptado una medida protectora de carácter más estable en ese intervalo,\n\n8. Los poderes públicos garantizarán los derechos y obligaciones de los menores con discapacidad en lo que respecta a su custodia, tutela, guarda, adopción o instituciones similares, velando al máximo por el interés superior del menor. Asimismo, garantizarán que los menores con discapacidad tengan los mismos derechos respecto a la vida en familia. Para hacer efectivos estos derechos y a fin de prevenir su ocultación, abandono, negligencia o segregación velarán porque se proporcione con anticipación información, servicios y apoyo generales a los menores con discapacidad y a sus familias.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2021-06-25",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2021",
+                    "title": "Llei Orgànica 8/2021, de 4 de juny"
+                  },
+                  "content": "1. La protección de los menores por los poderes públicos se realizará mediante la prevención, detección y reparación de situaciones de riesgo, con el establecimiento de los servicios y recursos adecuados para tal fin, el ejercicio de la guarda y, en los casos de declaración de desamparo, la asunción de la tutela por ministerio de la ley. En las actuaciones de protección deberán primar, en todo caso, las medidas familiares frente a las residenciales, las estables frente a las temporales y las consensuadas frente a las impuestas.\n\n2. Los poderes públicos velarán para que los progenitores, tutores, guardadores o acogedores, desarrollen adecuadamente sus responsabilidades y les facilitarán servicios accesibles de prevención, asesoramiento y acompañamiento en todas las áreas que afectan al desarrollo de los menores.\n\n3. Cuando los menores se encuentren bajo la patria potestad, tutela, guarda o acogimiento de una víctima de violencia de género o doméstica, las actuaciones de los poderes públicos estarán encaminadas a garantizar el apoyo necesario para procurar la permanencia de los menores, con independencia de su edad, con aquella, así como su protección, atención especializada y recuperación.\n\n4. Cuando no pueda ser establecida la mayoría de edad de una persona, será considerada menor de edad a los efectos de lo previsto en esta ley, en tanto se determina su edad. A tal efecto, el Fiscal deberá realizar un juicio de proporcionalidad que pondere adecuadamente las razones por las que se considera que el pasaporte o documento equivalente de identidad presentado, en su caso, no es fiable. La realización de pruebas médicas para la determinación de la edad de los menores se someterá al principio de celeridad, exigirá el previo consentimiento informado del afectado y se llevará a cabo con respeto a su dignidad y sin que suponga un riesgo para su salud, no pudiendo aplicarse indiscriminadamente. No podrán realizarse, en ningún caso, desnudos integrales, exploraciones genitales u otras pruebas médicas especialmente invasivas.\n\nAsimismo, una vez adoptada la medida de guarda o tutela respecto a personas menores de edad que hayan llegado solas a España, las Entidades Públicas comunicarán la adopción de dicha medida al Ministerio del Interior, a efectos de inscripción en el Registro Estatal correspondiente.\n\n5. Las Entidades Públicas garantizarán los derechos reconocidos en esta ley a las personas menores de edad desde el momento que accede por primera vez a un recurso de protección y proporcionarán una atención inmediata integral y adecuada a sus necesidades, evitando la prolongación de las medidas de carácter provisional y de la estancia en los recursos de primera acogida.\n\n6. Cualquier medida de protección no permanente que se adopte respecto de menores de tres años se revisará cada tres meses, y respecto de mayores de esa edad se revisará cada seis meses. En los acogimientos permanentes la revisión tendrá lugar el primer año cada seis meses y, a partir del segundo año, cada doce meses.\n\n7. Además, de las distintas funciones atribuidas por ley, la Entidad Pública remitirá al Ministerio Fiscal informe justificativo de la situación de un determinado menor cuando este se haya encontrado en acogimiento residencial o acogimiento familiar temporal durante un periodo superior a dos años, debiendo justificar la Entidad Pública las causas por las que no se ha adoptado una medida protectora de carácter más estable en ese intervalo,\n\n8. Los poderes públicos garantizarán los derechos y obligaciones de los menores con discapacidad en lo que respecta a su custodia, tutela, guarda, adopción o instituciones similares, velando al máximo por el interés superior del menor. Asimismo, garantizarán que los menores con discapacidad tengan los mismos derechos respecto a la vida en familia. Para hacer efectivos estos derechos y a fin de prevenir su ocultación, abandono, negligencia o segregación velarán porque se proporcione con anticipación información, servicios y apoyo generales a los menores con discapacidad y a sus familias."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. La protección de los menores por los poderes públicos se realizará mediante la prevención, detección y reparación de situaciones de riesgo, con el establecimiento de los servicios y recursos adecuados para tal fin, el ejercicio de la guarda y, en los casos de declaración de desamparo, la asunción de la tutela por ministerio de la ley. En las actuaciones de protección deberán primar, en todo caso, las medidas familiares frente a las residenciales, las estables frente a las temporales y las consensuadas frente a las impuestas.\n\n2. Los poderes públicos velarán para que los progenitores, tutores, guardadores o acogedores, desarrollen adecuadamente sus responsabilidades y les facilitarán servicios accesibles de prevención, asesoramiento y acompañamiento en todas las áreas que afectan al desarrollo de los menores.\n\n3. Cuando los menores se encuentren bajo la patria potestad, tutela, guarda o acogimiento de una víctima de violencia de género o doméstica, las actuaciones de los poderes públicos estarán encaminadas a garantizar el apoyo necesario para procurar la permanencia de los menores, con independencia de su edad, con aquélla, así como su protección, atención especializada y recuperación.\n\n4. Cuando no pueda ser establecida la mayoría de edad de una persona, será considerada menor de edad a los efectos de lo previsto en esta ley, en tanto se determina su edad. A tal efecto, el Fiscal deberá realizar un juicio de proporcionalidad que pondere adecuadamente las razones por las que se considera que el pasaporte o documento equivalente de identidad presentado, en su caso, no es fiable. La realización de pruebas médicas para la determinación de la edad de los menores se someterá al principio de celeridad, exigirá el previo consentimiento informado del afectado y se llevará a cabo con respeto a su dignidad y sin que suponga un riesgo para su salud, no pudiendo aplicarse indiscriminadamente, especialmente si son invasivas.\n\n5. Cualquier medida de protección no permanente que se adopte respecto de menores de tres años se revisará cada tres meses, y respecto de mayores de esa edad se revisará cada seis meses. En los acogimientos permanentes la revisión tendrá lugar el primer año cada seis meses y, a partir del segundo año, cada doce meses.\n\n6. Además, de las distintas funciones atribuidas por ley, la Entidad Pública remitirá al Ministerio Fiscal informe justificativo de la situación de un determinado menor cuando éste se haya encontrado en acogimiento residencial o acogimiento familiar temporal durante un periodo superior a dos años, debiendo justificar la Entidad Pública las causas por las que no se ha adoptado una medida protectora de carácter más estable en ese intervalo.\n\n7. Los poderes públicos garantizarán los derechos y obligaciones de los menores con discapacidad en lo que respecta a su custodia, tutela, guarda, adopción o instituciones similares, velando al máximo por el interés superior del menor. Asimismo, garantizarán que los menores con discapacidad tengan los mismos derechos respecto a la vida en familia. Para hacer efectivos estos derechos y a fin de prevenir su ocultación, abandono, negligencia o segregación velarán porque se proporcione con anticipación información, servicios y apoyo generales a los menores con discapacidad y a sus familias."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. La protección del menor por los poderes públicos se realizará mediante la prevención y reparación de situaciones de riesgo, con el establecimiento de los servicios adecuados para tal fin, el ejercicio de la guarda, y, en los casos de desamparo, la asunción de la tutela por ministerio de la Ley.\n\n2. Los poderes públicos velarán para que los padres, tutores o guardadores desarrollen adecuadamente sus responsabilidades, y facilitarán servicios accesibles en todas las áreas que afectan al desarrollo del menor."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-13",
+              "number": "13",
+              "title": "Artículo 13. Obligaciones de los ciudadanos y deber de reserva.",
+              "content": "1. Toda persona o autoridad, especialmente aquellas que por su profesión, oficio o actividad detecten una situación de riesgo o posible desamparo de una persona menor de edad, lo comunicarán a la autoridad o sus agentes más próximos, sin perjuicio de prestarle el auxilio inmediato que precise.\n\n2. Cualquier persona o autoridad que tenga conocimiento de que un menor no está escolarizado o no asiste al centro escolar de forma habitual y sin justificación, durante el período obligatorio, deberá ponerlo en conocimiento de las autoridades públicas competentes, que adoptarán las medidas necesarias para su escolarización.\n\n3. Las autoridades y las personas que por su profesión o función conozcan el caso actuarán con la debida reserva.\n\nEn las actuaciones se evitará toda interferencia innecesaria en la vida del menor.\n\n[Nota de Legis CPMDEM: el personal d'un conservatori que detecte una situació de risc o de possible desemparament està inclòs en este deure. El canal i el procediment dels centres valencians els fixen la Llei Orgànica 8/2021 i la normativa de convivència. És una lectura de Legis, sense suport escrit.]",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2021-06-25",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2021",
+                    "title": "Llei Orgànica 8/2021, de 4 de juny"
+                  },
+                  "content": "1. Toda persona o autoridad, especialmente aquellas que por su profesión, oficio o actividad detecten una situación de riesgo o posible desamparo de una persona menor de edad, lo comunicarán a la autoridad o sus agentes más próximos, sin perjuicio de prestarle el auxilio inmediato que precise.\n\n2. Cualquier persona o autoridad que tenga conocimiento de que un menor no está escolarizado o no asiste al centro escolar de forma habitual y sin justificación, durante el período obligatorio, deberá ponerlo en conocimiento de las autoridades públicas competentes, que adoptarán las medidas necesarias para su escolarización.\n\n3. Las autoridades y las personas que por su profesión o función conozcan el caso actuarán con la debida reserva.\n\nEn las actuaciones se evitará toda interferencia innecesaria en la vida del menor.\n\n[Nota de Legis CPMDEM: el personal d'un conservatori que detecte una situació de risc o de possible desemparament està inclòs en este deure. El canal i el procediment dels centres valencians els fixen la Llei Orgànica 8/2021 i la normativa de convivència. És una lectura de Legis, sense suport escrit.]"
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Toda persona o autoridad y especialmente aquellos que por su profesión o función detecten una situación de maltrato, de riesgo o de posible desamparo de un menor, lo comunicarán a la autoridad o sus agentes más próximos, sin perjuicio de prestarle el auxilio inmediato que precise.\n\n2. Cualquier persona o autoridad que tenga conocimiento de que un menor no está escolarizado o no asiste al centro escolar de forma habitual y sin justificación, durante el período obligatorio, deberá ponerlo en conocimiento de las autoridades públicas competentes, que adoptarán las medidas necesarias para su escolarización.\n\n3. Las autoridades y las personas que por su profesión o función conozcan el caso actuarán con la debida reserva.\n\nEn las actuaciones se evitará toda interferencia innecesaria en la vida del menor.\n\n4. Toda persona que tuviera noticia, a través de cualquier fuente de información, de un hecho que pudiera constituir un delito contra la libertad e indemnidad sexual, de trata de seres humanos, o de explotación de menores, tendrá la obligación de ponerlo en conocimiento del Ministerio Fiscal sin perjuicio de lo dispuesto en la legislación procesal penal.\n\n5. Será requisito para el acceso y ejercicio a las profesiones, oficios y actividades que impliquen contacto habitual con menores, el no haber sido condenado por sentencia firme por algún delito contra la libertad e indemnidad sexual, que incluye la agresión y abuso sexual, acoso sexual, exhibicionismo y provocación sexual, prostitución y explotación sexual y corrupción de menores, así como por trata de seres humanos. A tal efecto, quien pretenda el acceso a tales profesiones, oficios o actividades deberá acreditar esta circunstancia mediante la aportación de una certificación negativa del Registro Central de delincuentes sexuales."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "1. Toda persona o autoridad, y especialmente aquellos que por su profesión o función, detecten una situación de riesgo o posible desamparo de un menor, lo comunicarán a la autoridad o sus agentes más próximos, sin perjuicio de prestarle el auxilio inmediato que precise.\n\n2. Cualquier persona o autoridad que tenga conocimiento de que un menor no está escolarizado o no asiste al centro escolar de forma habitual y sin justificación, durante el período obligatorio, deberá ponerlo en conocimiento de las autoridades públicas competentes, que adoptarán las medidas necesarias para su escolarización.\n\n3. Las autoridades y las personas que por su profesión o función conozcan el caso actuarán con la debida reserva.\n\nEn las actuaciones se evitará toda interferencia innecesaria en la vida del menor."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-14",
+              "number": "14",
+              "title": "Artículo 14. Atención inmediata.",
+              "content": "Las autoridades y servicios públicos tendrán la obligación de prestar la atención inmediata que precise cualquier menor, de actuar si corresponde a su ámbito de competencias o de dar traslado en otro caso al órgano competente y de poner los hechos en conocimiento de los representantes legales del menor o, cuando sea necesario, de la Entidad Pública y del Ministerio Fiscal.\n\nLa Entidad Pública podrá asumir, en cumplimiento de la obligación de prestar la atención inmediata, la guarda provisional de un menor prevista en el artículo 172.4 del Código Civil, que será comunicada al Ministerio Fiscal, procediendo simultáneamente a practicar las diligencias precisas para identificar al menor, investigar sus circunstancias y constatar, en su caso, la situación real de desamparo.",
+              "versions": [
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "Las autoridades y servicios públicos tendrán la obligación de prestar la atención inmediata que precise cualquier menor, de actuar si corresponde a su ámbito de competencias o de dar traslado en otro caso al órgano competente y de poner los hechos en conocimiento de los representantes legales del menor o, cuando sea necesario, de la Entidad Pública y del Ministerio Fiscal.\n\nLa Entidad Pública podrá asumir, en cumplimiento de la obligación de prestar la atención inmediata, la guarda provisional de un menor prevista en el artículo 172.4 del Código Civil, que será comunicada al Ministerio Fiscal, procediendo simultáneamente a practicar las diligencias precisas para identificar al menor, investigar sus circunstancias y constatar, en su caso, la situación real de desamparo."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "Las autoridades y servicios públicos tienen obligación de prestar la atención inmediata que precise cualquier menor, de actuar si corresponde a su ámbito de competencias o de dar traslado en otro caso al órgano competente y de poner los hechos en conocimiento de los representantes legales del menor, o cuando sea necesario, del Ministerio Fiscal."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-14-bis",
+              "number": "14 bis",
+              "title": "Artículo 14 bis. Actuaciones en casos de urgencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-15",
+              "number": "15",
+              "title": "Artículo 15. Principio de colaboración.",
+              "content": "En toda intervención se procurará contar con la colaboración del menor y su familia y no interferir en su vida escolar, social o laboral."
+            },
+            {
+              "type": "articulo",
+              "id": "art-16",
+              "number": "16",
+              "title": "Artículo 16. Evaluación de la situación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-17",
+              "number": "17",
+              "title": "Artículo 17. Actuaciones en situaciones de riesgo.",
+              "content": "1. Se considerará situación de riesgo aquella en la que, a causa de circunstancias, carencias o conflictos familiares, sociales o educativos, la persona menor de edad se vea perjudicada en su desarrollo personal, familiar, social o educativo, en su bienestar o en sus derechos de forma que, sin alcanzar la entidad, intensidad o persistencia que fundamentarían su declaración de situación de desamparo y la asunción de la tutela por ministerio de la ley, sea precisa la intervención de la administración pública competente, para eliminar, reducir o compensar las dificultades o inadaptación que le afectan y evitar su desamparo y exclusión social, sin tener que ser separado de su entorno familiar.\n\n2. Serán considerados como indicadores de riesgo, entre otros:\n\na) La falta de atención física o psíquica del niño, niña o adolescente por parte de los progenitores, o por las personas que ejerzan la tutela, guarda, o acogimiento, que comporte un perjuicio leve para la salud física o emocional del niño, niña o adolescente cuando se estime, por la naturaleza o por la repetición de los episodios, la posibilidad de su persistencia o el agravamiento de sus efectos.\n\nb) La negligencia en el cuidado de las personas menores de edad y la falta de seguimiento médico por parte de los progenitores, o por las personas que ejerzan la tutela, guarda o acogimiento.\n\nc) La existencia de un hermano o hermana declarado en situación de riesgo o desamparo, salvo que las circunstancias familiares hayan cambiado de forma evidente.\n\nd) La utilización, por parte de los progenitores, o de quienes ejerzan funciones de tutela, guarda o acogimiento, del castigo habitual y desproporcionado y de pautas de corrección violentas que, sin constituir un episodio severo o un patrón crónico de violencia, perjudiquen su desarrollo.\n\ne) La evolución negativa de los programas de intervención seguidos con la familia y la obstrucción a su desarrollo o puesta en marcha.\n\nf) Las prácticas discriminatorias, por parte de los responsables parentales, contra los niños, niñas y adolescentes que conlleven un perjuicio para su bienestar y su salud mental y física, en particular:\n\n1.º Las actitudes discriminatorias que por razón de género, edad o discapacidad puedan aumentar las posibilidades de confinamiento en el hogar, la falta de acceso a la educación, las escasas oportunidades de ocio, la falta de acceso al arte y a la vida cultural, así como cualquier otra circunstancia que por razón de género, edad o discapacidad, les impidan disfrutar de sus derechos en igualdad.\n\n2.º La no aceptación de la orientación sexual, identidad de género o las características sexuales de la persona menor de edad.\n\ng) El riesgo de sufrir ablación, mutilación genital femenina o cualquier otra forma de violencia en el caso de niñas y adolescentes basadas en el género, las promesas o acuerdos de matrimonio forzado.\n\nh) La identificación de las madres como víctimas de trata.\n\ni) Las niñas y adolescentes víctimas de violencia de género en los términos establecidos en el artículo 1.1 de la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género.\n\nj) Los ingresos múltiples de personas menores de edad en distintos hospitales con síntomas recurrentes, inexplicables y/o que no se confirman diagnósticamente.\n\nk) El consumo habitual de drogas tóxicas o bebidas alcohólicas por las personas menores de edad.\n\nl) La exposición de la persona menor de edad a cualquier situación de violencia doméstica o de género.\n\nm) Cualquier otra circunstancia que implique violencia sobre las personas menores de edad que, en caso de persistir, pueda evolucionar y derivar en el desamparo del niño, niña o adolescente.\n\n3. La intervención en la situación de riesgo corresponde a la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable, en coordinación con los centros escolares y servicios sociales y sanitarios y, en su caso, con las entidades colaboradoras del respectivo ámbito territorial o cualesquiera otras.\n\n4. La valoración de la situación de riesgo conllevará la elaboración y puesta en marcha de un proyecto de intervención social y educativo familiar que deberá recoger los objetivos, actuaciones, recursos y previsión de plazos, promoviendo los factores de protección del menor y manteniendo a éste en su medio familiar. Se procurará la participación de los progenitores, tutores, guardadores o acogedores en la elaboración del proyecto. En cualquier caso, será oída y tenida en cuenta la opinión de éstos en el intento de consensuar el proyecto, que deberá ser firmado por las partes, para lo que se les comunicará de manera comprensible y en formato accesible. También se comunicará y consultará con el menor si tiene suficiente madurez y, en todo caso, a partir de los doce años.\n\n5. Los progenitores, tutores, guardadores o acogedores, dentro de sus respectivas funciones, colaborarán activamente, según su capacidad, en la ejecución de las medidas indicadas en el referido proyecto. La omisión de la colaboración prevista en el mismo dará lugar a la declaración de la situación de riesgo del menor.\n\n6. La situación de riesgo será declarada por la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable mediante una resolución administrativa motivada, previa audiencia a los progenitores, tutores, guardadores o acogedores y del menor si tiene suficiente madurez y, en todo caso, a partir de los doce años. La resolución administrativa incluirá las medidas tendentes a corregir la situación de riesgo del menor, incluidas las atinentes a los deberes al respecto de los progenitores, tutores, guardadores o acogedores. Frente a la resolución administrativa que declare la situación de riesgo del menor, se podrá interponer recurso conforme a la Ley de Enjuiciamiento Civil.\n\n7. Cuando la administración pública competente esté desarrollando una intervención ante una situación de riesgo de un menor y tenga noticia de que va a ser trasladado al ámbito de otra entidad territorial, la administración pública de origen lo pondrá en conocimiento de la de destino al efecto de que, si procede, ésta continúe la intervención que se venía realizando, con remisión de la información y documentación necesaria. Si la administración pública de origen desconociera el lugar de destino, podrá solicitar el auxilio de las Fuerzas y Cuerpos de Seguridad a fin de que procedan a su averiguación. Una vez conocida la localización del menor, se pondrá en conocimiento de la Entidad Pública competente en dicho territorio, que continuará la intervención.\n\n8. En los supuestos en que la administración pública competente para apreciar e intervenir en la situación de riesgo estime que existe una situación de desprotección que puede requerir la separación del menor de su ámbito familiar o cuando, concluido el período previsto en el proyecto de intervención o Convenio, no se hayan conseguido cambios en el desempeño de los deberes de guarda que garanticen que el menor cuenta con la necesaria asistencia moral o material, lo pondrá en conocimiento de la Entidad Pública a fin de que valore la procedencia de declarar la situación de desamparo, comunicándolo al Ministerio Fiscal.\n\nCuando la Entidad Pública considere que no procede declarar la situación de desamparo, pese a la propuesta en tal sentido formulada por la administración pública competente para apreciar la situación de riesgo, lo pondrá en conocimiento de la administración pública que haya intervenido en la situación de riesgo y del Ministerio Fiscal. Este último hará una supervisión de la situación del menor, pudiendo para ello recabar la colaboración de los centros escolares y los servicios sociales, sanitarios o cualesquiera otros.\n\n9. La administración pública competente para intervenir en la situación de riesgo adoptará, en colaboración con los servicios de salud correspondientes, las medidas adecuadas de prevención, intervención y seguimiento, de las situaciones de posible riesgo prenatal, a los efectos de evitar con posterioridad una eventual declaración de situación de riesgo o desamparo del recién nacido. A tales efectos, se entenderá por situación de riesgo prenatal la falta de cuidado físico de la mujer gestante o el consumo abusivo de sustancias con potencial adictivo, así como cualquier otra acción propia de la mujer o de terceros tolerada por ésta, que perjudique el normal desarrollo o pueda provocar enfermedades o anomalías físicas, mentales o sensoriales al recién nacido. Los servicios de salud y el personal sanitario deberán notificar esta situación a la administración pública competente, así como al Ministerio Fiscal. Tras el nacimiento se mantendrá la intervención con el menor y su unidad familiar para que, si fuera necesario, se declare la situación de riesgo o desamparo del menor para su adecuada protección.\n\n10. La negativa de los progenitores, tutores, guardadores o acogedores a prestar el consentimiento respecto de los tratamientos médicos necesarios para salvaguardar la vida o integridad física o psíquica de un menor constituye una situación de riesgo. En tales casos, las autoridades sanitarias, pondrán inmediatamente en conocimiento de la autoridad judicial, directamente o a través del Ministerio Fiscal, tales situaciones a los efectos de que se adopte la decisión correspondiente en salvaguarda del mejor interés del menor.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2021-06-25",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2021",
+                    "title": "Llei Orgànica 8/2021, de 4 de juny"
+                  },
+                  "content": "1. Se considerará situación de riesgo aquella en la que, a causa de circunstancias, carencias o conflictos familiares, sociales o educativos, la persona menor de edad se vea perjudicada en su desarrollo personal, familiar, social o educativo, en su bienestar o en sus derechos de forma que, sin alcanzar la entidad, intensidad o persistencia que fundamentarían su declaración de situación de desamparo y la asunción de la tutela por ministerio de la ley, sea precisa la intervención de la administración pública competente, para eliminar, reducir o compensar las dificultades o inadaptación que le afectan y evitar su desamparo y exclusión social, sin tener que ser separado de su entorno familiar.\n\n2. Serán considerados como indicadores de riesgo, entre otros:\n\na) La falta de atención física o psíquica del niño, niña o adolescente por parte de los progenitores, o por las personas que ejerzan la tutela, guarda, o acogimiento, que comporte un perjuicio leve para la salud física o emocional del niño, niña o adolescente cuando se estime, por la naturaleza o por la repetición de los episodios, la posibilidad de su persistencia o el agravamiento de sus efectos.\n\nb) La negligencia en el cuidado de las personas menores de edad y la falta de seguimiento médico por parte de los progenitores, o por las personas que ejerzan la tutela, guarda o acogimiento.\n\nc) La existencia de un hermano o hermana declarado en situación de riesgo o desamparo, salvo que las circunstancias familiares hayan cambiado de forma evidente.\n\nd) La utilización, por parte de los progenitores, o de quienes ejerzan funciones de tutela, guarda o acogimiento, del castigo habitual y desproporcionado y de pautas de corrección violentas que, sin constituir un episodio severo o un patrón crónico de violencia, perjudiquen su desarrollo.\n\ne) La evolución negativa de los programas de intervención seguidos con la familia y la obstrucción a su desarrollo o puesta en marcha.\n\nf) Las prácticas discriminatorias, por parte de los responsables parentales, contra los niños, niñas y adolescentes que conlleven un perjuicio para su bienestar y su salud mental y física, en particular:\n\n1.º Las actitudes discriminatorias que por razón de género, edad o discapacidad puedan aumentar las posibilidades de confinamiento en el hogar, la falta de acceso a la educación, las escasas oportunidades de ocio, la falta de acceso al arte y a la vida cultural, así como cualquier otra circunstancia que por razón de género, edad o discapacidad, les impidan disfrutar de sus derechos en igualdad.\n\n2.º La no aceptación de la orientación sexual, identidad de género o las características sexuales de la persona menor de edad.\n\ng) El riesgo de sufrir ablación, mutilación genital femenina o cualquier otra forma de violencia en el caso de niñas y adolescentes basadas en el género, las promesas o acuerdos de matrimonio forzado.\n\nh) La identificación de las madres como víctimas de trata.\n\ni) Las niñas y adolescentes víctimas de violencia de género en los términos establecidos en el artículo 1.1 de la Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género.\n\nj) Los ingresos múltiples de personas menores de edad en distintos hospitales con síntomas recurrentes, inexplicables y/o que no se confirman diagnósticamente.\n\nk) El consumo habitual de drogas tóxicas o bebidas alcohólicas por las personas menores de edad.\n\nl) La exposición de la persona menor de edad a cualquier situación de violencia doméstica o de género.\n\nm) Cualquier otra circunstancia que implique violencia sobre las personas menores de edad que, en caso de persistir, pueda evolucionar y derivar en el desamparo del niño, niña o adolescente.\n\n3. La intervención en la situación de riesgo corresponde a la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable, en coordinación con los centros escolares y servicios sociales y sanitarios y, en su caso, con las entidades colaboradoras del respectivo ámbito territorial o cualesquiera otras.\n\n4. La valoración de la situación de riesgo conllevará la elaboración y puesta en marcha de un proyecto de intervención social y educativo familiar que deberá recoger los objetivos, actuaciones, recursos y previsión de plazos, promoviendo los factores de protección del menor y manteniendo a éste en su medio familiar. Se procurará la participación de los progenitores, tutores, guardadores o acogedores en la elaboración del proyecto. En cualquier caso, será oída y tenida en cuenta la opinión de éstos en el intento de consensuar el proyecto, que deberá ser firmado por las partes, para lo que se les comunicará de manera comprensible y en formato accesible. También se comunicará y consultará con el menor si tiene suficiente madurez y, en todo caso, a partir de los doce años.\n\n5. Los progenitores, tutores, guardadores o acogedores, dentro de sus respectivas funciones, colaborarán activamente, según su capacidad, en la ejecución de las medidas indicadas en el referido proyecto. La omisión de la colaboración prevista en el mismo dará lugar a la declaración de la situación de riesgo del menor.\n\n6. La situación de riesgo será declarada por la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable mediante una resolución administrativa motivada, previa audiencia a los progenitores, tutores, guardadores o acogedores y del menor si tiene suficiente madurez y, en todo caso, a partir de los doce años. La resolución administrativa incluirá las medidas tendentes a corregir la situación de riesgo del menor, incluidas las atinentes a los deberes al respecto de los progenitores, tutores, guardadores o acogedores. Frente a la resolución administrativa que declare la situación de riesgo del menor, se podrá interponer recurso conforme a la Ley de Enjuiciamiento Civil.\n\n7. Cuando la administración pública competente esté desarrollando una intervención ante una situación de riesgo de un menor y tenga noticia de que va a ser trasladado al ámbito de otra entidad territorial, la administración pública de origen lo pondrá en conocimiento de la de destino al efecto de que, si procede, ésta continúe la intervención que se venía realizando, con remisión de la información y documentación necesaria. Si la administración pública de origen desconociera el lugar de destino, podrá solicitar el auxilio de las Fuerzas y Cuerpos de Seguridad a fin de que procedan a su averiguación. Una vez conocida la localización del menor, se pondrá en conocimiento de la Entidad Pública competente en dicho territorio, que continuará la intervención.\n\n8. En los supuestos en que la administración pública competente para apreciar e intervenir en la situación de riesgo estime que existe una situación de desprotección que puede requerir la separación del menor de su ámbito familiar o cuando, concluido el período previsto en el proyecto de intervención o Convenio, no se hayan conseguido cambios en el desempeño de los deberes de guarda que garanticen que el menor cuenta con la necesaria asistencia moral o material, lo pondrá en conocimiento de la Entidad Pública a fin de que valore la procedencia de declarar la situación de desamparo, comunicándolo al Ministerio Fiscal.\n\nCuando la Entidad Pública considere que no procede declarar la situación de desamparo, pese a la propuesta en tal sentido formulada por la administración pública competente para apreciar la situación de riesgo, lo pondrá en conocimiento de la administración pública que haya intervenido en la situación de riesgo y del Ministerio Fiscal. Este último hará una supervisión de la situación del menor, pudiendo para ello recabar la colaboración de los centros escolares y los servicios sociales, sanitarios o cualesquiera otros.\n\n9. La administración pública competente para intervenir en la situación de riesgo adoptará, en colaboración con los servicios de salud correspondientes, las medidas adecuadas de prevención, intervención y seguimiento, de las situaciones de posible riesgo prenatal, a los efectos de evitar con posterioridad una eventual declaración de situación de riesgo o desamparo del recién nacido. A tales efectos, se entenderá por situación de riesgo prenatal la falta de cuidado físico de la mujer gestante o el consumo abusivo de sustancias con potencial adictivo, así como cualquier otra acción propia de la mujer o de terceros tolerada por ésta, que perjudique el normal desarrollo o pueda provocar enfermedades o anomalías físicas, mentales o sensoriales al recién nacido. Los servicios de salud y el personal sanitario deberán notificar esta situación a la administración pública competente, así como al Ministerio Fiscal. Tras el nacimiento se mantendrá la intervención con el menor y su unidad familiar para que, si fuera necesario, se declare la situación de riesgo o desamparo del menor para su adecuada protección.\n\n10. La negativa de los progenitores, tutores, guardadores o acogedores a prestar el consentimiento respecto de los tratamientos médicos necesarios para salvaguardar la vida o integridad física o psíquica de un menor constituye una situación de riesgo. En tales casos, las autoridades sanitarias, pondrán inmediatamente en conocimiento de la autoridad judicial, directamente o a través del Ministerio Fiscal, tales situaciones a los efectos de que se adopte la decisión correspondiente en salvaguarda del mejor interés del menor."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2015-08-18",
+                  "modifiedBy": {
+                    "lawId": "ley-26-2015",
+                    "title": "Llei 26/2015, de 28 de juliol"
+                  },
+                  "content": "1. Se considerará situación de riesgo aquella en la que, a causa de circunstancias, carencias o conflictos familiares, sociales o educativos, el menor se vea perjudicado en su desarrollo personal, familiar, social o educativo, en su bienestar o en sus derechos de forma que, sin alcanzar la entidad, intensidad o persistencia que fundamentarían su declaración de situación de desamparo y la asunción de la tutela por ministerio de la ley, sea precisa la intervención de la administración pública competente, para eliminar, reducir o compensar las dificultades o inadaptación que le afectan y evitar su desamparo y exclusión social, sin tener que ser separado de su entorno familiar. A tales efectos, se considerará indicador de riesgo, entre otros, el tener un hermano declarado en tal situación salvo que las circunstancias familiares hayan cambiado de forma evidente. La concurrencia de circunstancias o carencias materiales se considerará indicador de riesgo, pero nunca podrá desembocar en la separación del entorno familiar.\n\n2. En situación de riesgo de cualquier índole, la intervención de la administración pública competente deberá garantizar, en todo caso, los derechos del menor y se orientará a disminuir los indicadores de riesgo y dificultad que incidan en la situación personal, familiar y social en que se encuentra, y a promover medidas para su protección y preservación del entorno familiar.\n\n3. La intervención en la situación de riesgo corresponde a la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable, en coordinación con los centros escolares y servicios sociales y sanitarios y, en su caso, con las entidades colaboradoras del respectivo ámbito territorial o cualesquiera otras.\n\n4. La valoración de la situación de riesgo conllevará la elaboración y puesta en marcha de un proyecto de intervención social y educativo familiar que deberá recoger los objetivos, actuaciones, recursos y previsión de plazos, promoviendo los factores de protección del menor y manteniendo a éste en su medio familiar. Se procurará la participación de los progenitores, tutores, guardadores o acogedores en la elaboración del proyecto. En cualquier caso, será oída y tenida en cuenta la opinión de éstos en el intento de consensuar el proyecto, que deberá ser firmado por las partes, para lo que se les comunicará de manera comprensible y en formato accesible. También se comunicará y consultará con el menor si tiene suficiente madurez y, en todo caso, a partir de los doce años.\n\n5. Los progenitores, tutores, guardadores o acogedores, dentro de sus respectivas funciones, colaborarán activamente, según su capacidad, en la ejecución de las medidas indicadas en el referido proyecto. La omisión de la colaboración prevista en el mismo dará lugar a la declaración de la situación de riesgo del menor.\n\n6. La situación de riesgo será declarada por la administración pública competente conforme a lo dispuesto en la legislación estatal y autonómica aplicable mediante una resolución administrativa motivada, previa audiencia a los progenitores, tutores, guardadores o acogedores y del menor si tiene suficiente madurez y, en todo caso, a partir de los doce años. La resolución administrativa incluirá las medidas tendentes a corregir la situación de riesgo del menor, incluidas las atinentes a los deberes al respecto de los progenitores, tutores, guardadores o acogedores. Frente a la resolución administrativa que declare la situación de riesgo del menor, se podrá interponer recurso conforme a la Ley de Enjuiciamiento Civil.\n\n7. Cuando la administración pública competente esté desarrollando una intervención ante una situación de riesgo de un menor y tenga noticia de que va a ser trasladado al ámbito de otra entidad territorial, la administración pública de origen lo pondrá en conocimiento de la de destino al efecto de que, si procede, ésta continúe la intervención que se venía realizando, con remisión de la información y documentación necesaria. Si la administración pública de origen desconociera el lugar de destino, podrá solicitar el auxilio de las Fuerzas y Cuerpos de Seguridad a fin de que procedan a su averiguación. Una vez conocida la localización del menor, se pondrá en conocimiento de la Entidad Pública competente en dicho territorio, que continuará la intervención.\n\n8. En los supuestos en que la administración pública competente para apreciar e intervenir en la situación de riesgo estime que existe una situación de desprotección que puede requerir la separación del menor de su ámbito familiar o cuando, concluido el período previsto en el proyecto de intervención o Convenio, no se hayan conseguido cambios en el desempeño de los deberes de guarda que garanticen que el menor cuenta con la necesaria asistencia moral o material, lo pondrá en conocimiento de la Entidad Pública a fin de que valore la procedencia de declarar la situación de desamparo, comunicándolo al Ministerio Fiscal.\n\nCuando la Entidad Pública considere que no procede declarar la situación de desamparo, pese a la propuesta en tal sentido formulada por la administración pública competente para apreciar la situación de riesgo, lo pondrá en conocimiento de la administración pública que haya intervenido en la situación de riesgo y del Ministerio Fiscal. Este último hará una supervisión de la situación del menor, pudiendo para ello recabar la colaboración de los centros escolares y los servicios sociales, sanitarios o cualesquiera otros.\n\n9. La administración pública competente para intervenir en la situación de riesgo adoptará, en colaboración con los servicios de salud correspondientes, las medidas adecuadas de prevención, intervención y seguimiento, de las situaciones de posible riesgo prenatal, a los efectos de evitar con posterioridad una eventual declaración de situación de riesgo o desamparo del recién nacido. A tales efectos, se entenderá por situación de riesgo prenatal la falta de cuidado físico de la mujer gestante o el consumo abusivo de sustancias con potencial adictivo, así como cualquier otra acción propia de la mujer o de terceros tolerada por ésta, que perjudique el normal desarrollo o pueda provocar enfermedades o anomalías físicas, mentales o sensoriales al recién nacido. Los servicios de salud y el personal sanitario deberán notificar esta situación a la administración pública competente, así como al Ministerio Fiscal. Tras el nacimiento se mantendrá la intervención con el menor y su unidad familiar para que, si fuera necesario, se declare la situación de riesgo o desamparo del menor para su adecuada protección.\n\n10. La negativa de los progenitores, tutores, guardadores o acogedores a prestar el consentimiento respecto de los tratamientos médicos necesarios para salvaguardar la vida o integridad física o psíquica de un menor constituye una situación de riesgo. En tales casos, las autoridades sanitarias, pondrán inmediatamente en conocimiento de la autoridad judicial, directamente o a través del Ministerio Fiscal, tales situaciones a los efectos de que se adopte la decisión correspondiente en salvaguarda del mejor interés del menor."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "1996-02-16",
+                  "modifiedBy": null,
+                  "content": "En situaciones de riesgo de cualquier índole que perjudiquen el desarrollo personal o social del menor, que no requieran la asunción de la tutela por ministerio de la Ley, la actuación de los poderes públicos deberá garantizar en todo caso los derechos que le asisten y se orientará a disminuir los factores de riesgo y dificultad social que incidan en la situación personal y social en que se encuentra y a promover los factores de protección del menor y su familia.\n\nUna vez apreciada la situación de riesgo, la entidad pública competente en materia de protección de menores pondrá en marcha las actuaciones pertinentes para reducirla y realizará el seguimiento de la evolución del menor en la familia."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-17-bis",
+              "number": "17 bis",
+              "title": "Artículo 17 bis. Personas menores de catorce años en conflicto con la ley.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-18",
+              "number": "18",
+              "title": "Artículo 18. Actuaciones en situación de desamparo.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-19",
+              "number": "19",
+              "title": "Artículo 19. Guarda de menores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-19-bis",
+              "number": "19 bis",
+              "title": "Artículo 19 bis. Disposiciones comunes a la guarda y tutela.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20",
+              "number": "20",
+              "title": "Artículo 20. Acogimiento familiar.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20-bis",
+              "number": "20 bis",
+              "title": "Artículo 20 bis. Derechos y deberes de los acogedores familiares.",
+              "content": "1. Los acogedores familiares tendrán derecho a:\n\na) Recibir información acerca de la naturaleza y efectos del acogimiento, así como preparación previa, seguimiento y apoyo técnico especializado durante y al término del mismo. En el caso de menores con discapacidad, los acogedores tendrán derecho a orientación, acompañamiento y apoyo adaptados a la discapacidad del menor.\n\nb) Ser oídos por la Entidad Pública antes de que ésta adopte cualquier resolución que afecte al menor, especialmente antes de modificar o suspender temporalmente el régimen de visitas o de relación o comunicación con la familia de origen.\n\nc) Ser informados del plan individual de protección así como de las medidas de protección relacionadas con el acogimiento que se adopten respecto al menor acogido, de las revisiones periódicas y a obtener información del expediente de protección del menor que les resulte necesaria para el ejercicio de sus funciones, a excepción de aquellas cuestiones relacionadas con el derecho a la intimidad de terceros y a la protección de datos de carácter personal.\n\nd) Ser parte en todos los procesos de oposición a las medidas de protección y a la declaración de situación de desamparo del menor acogido y en todos los procesos de oposición relacionados con la medida de acogimiento familiar permanente con funciones de tutela que tenga formalizada.\n\ne) Cooperar con la Entidad Pública en los planes de actuación y seguimiento establecidos para el acogimiento.\n\nf) Disponer de la documentación identificativa, sanitaria y educativa del menor que acogen.\n\ng) Ejercer todos los derechos inherentes a la guarda.\n\nh) Ser respetados por el menor acogido.\n\ni) Recabar el auxilio de la Entidad Pública en el ejercicio de sus funciones.\n\nj) Realizar viajes con el menor siempre que se informe a la Entidad Pública y no exista oposición de ésta.\n\nk) Percibir una compensación económica y otro tipo de ayuda que se hubiera estipulado, en su caso.\n\nl) Facilitar al menor acogido las mismas condiciones que a los hijos biológicos o adoptados, a fin de hacer uso de derechos u obligaciones familiares durante el tiempo que el menor conviva con ellos.\n\nm) Relacionarse con el menor al cesar el acogimiento, si la Entidad Pública entiende que conviniere a su interés superior y lo consintieren la familia de origen o, en su caso, la familia adoptiva o de acogimiento permanente, y el menor si tuviere suficiente madurez y, en todo caso, si fuera mayor de doce años.\n\nn) Ser protegidos sus datos personales respecto de la familia de origen, de acuerdo con la legislación vigente.\n\nñ) Formular formalmente quejas o sugerencias ante la Entidad Pública que deberán ser tramitadas en un plazo inferior a los 30 días y, en caso de solicitar audiencia, ser escuchado con anterioridad a dicho plazo.\n\no) La familia acogedora tendrá los mismos derechos que la Administración reconoce al resto de unidades familiares.\n\n2. Los acogedores familiares tendrán los siguientes deberes:\n\na) Velar por el bienestar y el interés superior del menor, tenerlo en su compañía, alimentarlo, educarlo y procurarle una formación integral en un entorno afectivo. En el caso de menor con discapacidad, deberá continuar prestando los apoyos especializados que viniera recibiendo o adoptar otros más adecuados a sus necesidades.\n\nb) Oír al menor siempre antes de tomar decisiones que le afecten, si tuviere suficiente madurez y, en todo caso, si fuera mayor de 12 años, sin exclusión alguna por discapacidad, y a transmitir a la Entidad Pública las peticiones que éste pueda realizar dentro de su madurez.\n\nc) Asegurar la plena participación del menor en la vida de familia.\n\nd) Informar a la Entidad Pública de cualquier hecho de trascendencia en relación con el menor.\n\ne) Respetar y facilitar las relaciones con la familia de origen del menor, en la medida de las posibilidades de los acogedores familiares, en el marco del régimen de visitas establecido a favor de aquella y la reintegración familiar, en su caso.\n\nf) Colaborar activamente con las Entidades Públicas en el desarrollo de la intervención individualizada con el menor y seguimiento de la medida, observando las indicaciones y orientaciones de la misma.\n\ng) Respetar la confidencialidad de los datos relativos a los antecedentes personales y familiares del menor.\n\nh) Comunicar a la Entidad Publica cualquier cambio en la situación familiar relativo a los datos y circunstancias que se tomaron en consideración como base para el acogimiento.\n\ni) Garantizar el derecho a la intimidad y a la identidad de los menores acogidos y el respeto a su propia imagen, así como velar por el cumplimiento de sus derechos fundamentales.\n\nj) Participar en las acciones formativas que se propongan.\n\nk) Colaborar en el tránsito de la medida de protección del menor a la reintegración a su entorno de origen, la adopción, u otra modalidad de acogimiento, o al entorno que se establezca tras la adopción de una medida de protección más estable.\n\nl) Los acogedores familiares tendrán las mismas obligaciones respecto del menor acogido que aquellos que la ley establece para los titulares de la patria potestad.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20-ter",
+              "number": "20 ter",
+              "title": "Artículo 20 ter. Tramitación de las solicitudes de acogimiento transfronterizo de personas menores de edad en España remitidas por un Estado miembro de la Unión Europea o por un Estado parte del Convenio de La Haya de 1996.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20-quater",
+              "number": "20 quater",
+              "title": "Artículo 20 quater. Motivos de denegación de las solicitudes de acogimiento transfronterizo de personas menores de edad en España.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-20-quinquies",
+              "number": "20 quinquies",
+              "title": "Artículo 20 quinquies. Del procedimiento para la transmisión de las solicitudes de acogimiento transfronterizo de personas menores de edad desde España a otro Estado miembro de la Unión Europea o a un Estado parte del Convenio de La Haya de 1996.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-21",
+              "number": "21",
+              "title": "Artículo 21. Acogimiento residencial.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-21-bis",
+              "number": "21 bis",
+              "title": "Artículo 21 bis. Derechos de los menores acogidos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-21-ter",
+              "number": "21 ter",
+              "title": "Artículo 21 ter. Medidas para garantizar la convivencia y la seguridad en los centros de protección a la infancia y la adolescencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22",
+              "number": "22",
+              "title": "Artículo 22. Información a los familiares.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22-bis",
+              "number": "22 bis",
+              "title": "Artículo 22 bis. Programas de preparación para la vida independiente.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22-ter",
+              "number": "22 ter",
+              "title": "Artículo 22 ter. Sistema de información sobre la protección a la infancia y a la adolescencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22-quater",
+              "number": "22 quater",
+              "title": "Artículo 22 quáter. Tratamiento de datos de carácter personal.",
+              "content": "1. Para el cumplimiento de las finalidades previstas en el capítulo I del título II de esta ley, las Administraciones Públicas competentes podrán proceder, sin el consentimiento del interesado, a la recogida y tratamiento de los datos que resulten necesarios para valorar la situación del menor, incluyendo tanto los relativos al mismo como los relacionados con su entorno familiar o social.\n\nLos profesionales, las Entidades Públicas y privadas y, en general, cualquier persona facilitarán a las Administraciones Públicas los informes y antecedentes sobre los menores, sus progenitores, tutores, guardadores o acogedores, que les sean requeridos por ser necesarios para este fin, sin precisar del consentimiento del afectado.\n\n2. Las entidades a las que se refiere el artículo 13 podrán tratar sin consentimiento del interesado la información que resulte imprescindible para el cumplimiento de las obligaciones establecidas en dicho precepto con la única finalidad de poner dichos datos en conocimiento de las Administraciones Públicas competentes o del Ministerio Fiscal.\n\n3. Los datos recabados por las Administraciones Públicas podrán utilizarse única y exclusivamente para la adopción de las medidas de protección establecidas en la presente ley, atendiendo en todo caso a la garantía del interés superior del menor y sólo podrán ser comunicados a las Administraciones Públicas que hubieran de adoptar las resoluciones correspondientes, al Ministerio Fiscal y a los órganos judiciales.\n\n4. Los datos podrán ser igualmente cedidos sin consentimiento del interesado al Ministerio Fiscal, que los tratará para el ejercicio de las funciones establecidas en esta ley y en la normativa que le es aplicable.\n\n5. En todo caso, el tratamiento de los mencionados datos quedará sometido a lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal y sus disposición de desarrollo, siendo exigible la implantación de las medidas de seguridad de nivel alto previstas en dicha normativa.\n\n[Nota de Legis CPMDEM: article afegit per la Llei 26/2015, de 28 de juliol.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22-quinquies",
+              "number": "22 quinquies",
+              "title": "Artículo 22 quinquies. Impacto de las normas en la infancia y en la adolescencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-ii",
+          "title": "Capítulo II. De la tutela",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-23",
+              "number": "23",
+              "title": "Artículo 23. Indices de tutelas.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-iii",
+          "title": "Capítulo III. De la adopción",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-24",
+              "number": "24",
+              "title": "Artículo 24. Adopción de menores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-iv",
+          "title": "Capítulo IV. Centros de protección específicos de menores con problemas de conducta",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-25",
+              "number": "25",
+              "title": "Artículo 25. Acogimiento residencial en centros de protección específicos de menores con problemas de conducta.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-26",
+              "number": "26",
+              "title": "Artículo 26. Ingreso en centros de protección específicos de menores con problemas de conducta.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-27",
+              "number": "27",
+              "title": "Artículo 27. Medidas de seguridad.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-28",
+              "number": "28",
+              "title": "Artículo 28. Medidas de contención.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-29",
+              "number": "29",
+              "title": "Artículo 29. Aislamiento del menor.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-30",
+              "number": "30",
+              "title": "Artículo 30. Registros personales y materiales.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-31",
+              "number": "31",
+              "title": "Artículo 31. Régimen disciplinario.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-32",
+              "number": "32",
+              "title": "Artículo 32. Supervisión y control.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-33",
+              "number": "33",
+              "title": "Artículo 33. Administración de medicamentos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-34",
+              "number": "34",
+              "title": "Artículo 34. Régimen de visitas y permisos de salida.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35",
+              "number": "35",
+              "title": "Artículo 35. Régimen de comunicaciones del menor.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-unica",
+      "title": "Disposición transitoria única.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única.",
+      "content": "Queda derogado el Decreto de 2 de julio de 1948 por el que se aprueba el texto refundido de la Legislación sobre Protección de Menores y cuantas normas se opongan a la presente Ley."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-4",
+      "title": "Disposición final cuarta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-5",
+      "title": "Disposición final quinta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-6",
+      "title": "Disposición final sexta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-7",
+      "title": "Disposición final séptima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-8",
+      "title": "Disposición final octava.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-9",
+      "title": "Disposición final novena.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-10",
+      "title": "Disposición final décima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-11",
+      "title": "Disposición final undécima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-12",
+      "title": "Disposición final duodécima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-13",
+      "title": "Disposición final decimotercera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-14",
+      "title": "Disposición final decimocuarta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-15",
+      "title": "Disposición final decimoquinta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-16",
+      "title": "Disposición final decimosexta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-17",
+      "title": "Disposición final decimoséptima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-18",
+      "title": "Disposición final decimoctava.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-19",
+      "title": "Disposición final decimonovena.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-20",
+      "title": "Disposición final vigésima.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-21",
+      "title": "Disposición final vigésima primera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-22",
+      "title": "Disposición final vigésima segunda.",
+      "content": "Las entidades públicas mencionadas en esta Ley son las designadas por las Comunidades Autónomas y las ciudades de Ceuta y Melilla, de acuerdo con sus respectivas normas de organización."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-23",
+      "title": "Disposición final vigésima tercera.",
+      "content": "Tienen carácter de ley ordinaria los artículos 1; 5, apartados 3 y 4; 7, apartado 1; 8, apartado 2, párrafo c; 9 bis; 9 ter; 9 quáter; 9 quinquies; 10, apartados 1, 2, párrafos a, b, d y f, 3, 4 y 5; 11, 12, 13, 14, 15, 16, 17, 18, 19, 19 bis, 20, 20 bis, 21, 21 bis, 22, 22 bis, 22 ter, 22 quáter, 22 quinquies, 23 y 24; las disposiciones adicionales primera, segunda y tercera; la disposición transitoria; la disposición derogatoria, y las disposiciones finales primera a vigésima segunda y vigésima cuarta.\n\nLos preceptos relacionados en el párrafo anterior se aplicarán según lo previsto en la disposición final vigésima primera.",
+      "versions": [
+        {
+          "versionId": "v3",
+          "effectiveDate": "2015-08-12",
+          "modifiedBy": {
+            "lawId": "ley-organica-8-2015",
+            "title": "Llei Orgànica 8/2015, de 22 de juliol"
+          },
+          "content": "Tienen carácter de ley ordinaria los artículos 1; 5, apartados 3 y 4; 7, apartado 1; 8, apartado 2, párrafo c; 9 bis; 9 ter; 9 quáter; 9 quinquies; 10, apartados 1, 2, párrafos a, b, d y f, 3, 4 y 5; 11, 12, 13, 14, 15, 16, 17, 18, 19, 19 bis, 20, 20 bis, 21, 21 bis, 22, 22 bis, 22 ter, 22 quáter, 22 quinquies, 23 y 24; las disposiciones adicionales primera, segunda y tercera; la disposición transitoria; la disposición derogatoria, y las disposiciones finales primera a vigésima segunda y vigésima cuarta.\n\nLos preceptos relacionados en el párrafo anterior se aplicarán según lo previsto en la disposición final vigésima primera."
+        },
+        {
+          "versionId": "v2",
+          "effectiveDate": "2011-01-05",
+          "modifiedBy": {
+            "lawId": "stc-131-2010",
+            "title": "Sentència 131/2010, de 2 de desembre, del Tribunal Constitucional"
+          },
+          "content": "(Anulada)"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1996-02-16",
+          "modifiedBy": null,
+          "content": "Tienen carácter de Ley ordinaria los artículos 1; 2; 5, apartados 3 y 4; 7, apartado 1; 8, apartado 2 letra c; 10, apartados 1 y 2, letras a, b y d, 3 y 4, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 y 25; las disposiciones adicionales primera, segunda y tercera; la disposición transitoria; la disposición derogatoria, y las disposiciones finales primera a vigésima segunda y vigésima cuarta.\n\nLos preceptos relacionados en el párrafo anterior se aplicarán según lo previsto en la disposición adicional vigésima primera."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-24",
+      "title": "Disposición final vigésima cuarta.",
+      "content": "La presente Ley entrará en vigor a los treinta días de su publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Constitució Espanyola, art. 39",
+        "relationship": "habilitante"
+      }
+    ],
+    "priorAffectations": [
+      {
+        "lawId": "codigo-civil",
+        "title": "Reial Decret de 24 de juliol de 1889 - Codi Civil",
+        "type": "modifica",
+        "date": "1996-02-16",
+        "description": "Tutela, guarda, acolliment i adopció"
+      }
+    ],
+    "posteriorAffectations": [
+      {
+        "lawId": "ley-54-2007",
+        "title": "Llei 54/2007, de 28 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-25"
+        ],
+        "date": "2007-12-28"
+      },
+      {
+        "lawId": "stc-131-2010",
+        "title": "Sentència 131/2010, de 2 de desembre, del Tribunal Constitucional",
+        "type": "deroga_parcial",
+        "articles": [
+          "df-12",
+          "df-23"
+        ],
+        "date": "2010-12-02"
+      },
+      {
+        "lawId": "ley-organica-8-2015",
+        "title": "Llei Orgànica 8/2015, de 22 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-3",
+          "art-9",
+          "art-10",
+          "art-25",
+          "art-26",
+          "art-27",
+          "art-28",
+          "art-29",
+          "art-30",
+          "art-31",
+          "art-32",
+          "art-33",
+          "art-34",
+          "art-35",
+          "df-23"
+        ],
+        "date": "2015-07-22",
+        "description": "Interés superior del menor (art. 2) i dret a ser oït (art. 9)"
+      },
+      {
+        "lawId": "ley-26-2015",
+        "title": "Llei 26/2015, de 28 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-5",
+          "art-7",
+          "art-9-bis",
+          "art-9-ter",
+          "art-9-quater",
+          "art-9-quinquies",
+          "art-10",
+          "art-11",
+          "art-12",
+          "art-13",
+          "art-14",
+          "art-17",
+          "art-18",
+          "art-19",
+          "art-19-bis",
+          "art-20",
+          "art-20-bis",
+          "art-21",
+          "art-21-bis",
+          "art-22-bis",
+          "art-22-ter",
+          "art-22-quater",
+          "art-22-quinquies",
+          "art-23",
+          "art-24"
+        ],
+        "date": "2015-07-28",
+        "description": "Deures dels menors, també en l'àmbit escolar (arts. 9 bis a 9 quinquies), i sistema de protecció"
+      },
+      {
+        "lawId": "ley-organica-8-2021",
+        "title": "Llei Orgànica 8/2021, de 4 de juny",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-12",
+          "art-13",
+          "art-14-bis",
+          "art-17",
+          "art-17-bis",
+          "art-20",
+          "art-20-ter",
+          "art-20-quater",
+          "art-20-quinquies",
+          "art-21-ter",
+          "art-27",
+          "art-28",
+          "art-29",
+          "art-30"
+        ],
+        "date": "2021-06-04",
+        "description": "Protecció davant de la violència; indicadors de risc (art. 17)"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "decreto-02-07-1948",
+        "title": "Decret de 2 de juliol de 1948, text refós de la legislació sobre protecció de menors",
+        "type": "deroga"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "ley-organica-8-2021",
+        "title": "Llei Orgànica 8/2021 - Protecció de la infància davant de la violència",
+        "description": "Deure de comunicar la violència i coordinació en els centres"
+      },
+      {
+        "lawId": "decreto-193-2025",
+        "title": "D 193/2025 - Convivència en el sistema educatiu",
+        "description": "Interés superior del menor en la convivència escolar"
+      },
+      {
+        "lawId": "ley-organica-3-2018",
+        "title": "LO 3/2018 - Protecció de dades i drets digitals",
+        "description": "Protecció dels menors en internet (art. 84)"
+      },
+      {
+        "lawId": "real-decreto-1110-2015",
+        "title": "RD 1110/2015 - Certificat de delictes sexuals",
+        "description": "El certificat de delictes sexuals s'exigia en el seu art. 13.5; hui, en la Llei Orgànica 8/2021"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1996-01-15",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Felipe González Márquez",
+        "role": "President del Govern"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

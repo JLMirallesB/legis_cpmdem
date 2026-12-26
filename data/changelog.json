@@ -1,5 +1,71 @@
 [
   {
+    "version": "2.32.0",
+    "date": "2026-12-26",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Código Civil: los artículos útiles para un centro (patria potestad, custodia, tutela, mayoría de edad, apoyos a personas con discapacidad y responsabilidad por daños), con sus redacciones anteriores."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 1/1996, de protección jurídica del menor, y Ley General de Discapacidad (Real Decreto Legislativo 1/2013), al día con la reforma de octubre de 2026."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1721/2007: régimen de las becas y ayudas al estudio, que incluye las enseñanzas profesionales de música y danza."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 9/2017, de Contratos del Sector Público: los artículos útiles para un centro (contrato menor, actuaciones artísticas, cursos y conferencias, pagos)."
+        },
+        {
+          "type": "nuevo",
+          "description": "Orden ECD/1753/2015: los 45 temarios de oposición de Música y Danza."
+        },
+        {
+          "type": "nuevo",
+          "description": "Decreto 32/2014, del Consell: qué edificios necesitan un plan de autoprotección en la Comunitat Valenciana."
+        },
+        {
+          "type": "correccion",
+          "description": "Las circulares de contratación, las normas de convivencia e inclusión y otras enlazan ya con las leyes nuevas."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Codi Civil: els articles útils per a un centre (pàtria potestat, custòdia, tutela, majoria d'edat, suports a persones amb discapacitat i responsabilitat per danys), amb les seues redaccions anteriors."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 1/1996, de protecció jurídica del menor, i Llei General de Discapacitat (Reial Decret Legislatiu 1/2013), al dia amb la reforma d'octubre de 2026."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1721/2007: règim de les beques i ajudes a l'estudi, que inclou els ensenyaments professionals de música i dansa."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 9/2017, de Contractes del Sector Públic: els articles útils per a un centre (contracte menor, actuacions artístiques, cursos i conferències, pagaments)."
+        },
+        {
+          "type": "nou",
+          "description": "Orde ECD/1753/2015: els 45 temaris d'oposició de Música i Dansa."
+        },
+        {
+          "type": "nou",
+          "description": "Decret 32/2014, del Consell: quins edificis necessiten un pla d'autoprotecció en la Comunitat Valenciana."
+        },
+        {
+          "type": "correccio",
+          "description": "Les circulars de contractació, les normes de convivència i inclusió i altres enllacen ja amb les lleis noves."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.31.0",
     "date": "2026-12-26",
     "entries": {

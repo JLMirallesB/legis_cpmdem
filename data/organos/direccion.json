@@ -2315,6 +2315,37 @@
         "anexo-5#0"
       ],
       "reason": "Dirección del plan de autoprotección, que designa el titular de la actividad: no la atribuye a la dirección del centro"
+    },
+    {
+      "law": "codigo-civil",
+      "items": [
+        "art-161#0",
+        "art-172-ter#1"
+      ],
+      "reason": "Dirección de un centro o residencia de acogida de menores, no de un centro docente"
+    },
+    {
+      "law": "ley-9-2017",
+      "items": [
+        "art-62#2"
+      ],
+      "reason": "Director facultativo de una obra, no la dirección del centro"
+    },
+    {
+      "law": "orden-ecd-1753-2015",
+      "items": [
+        "esp-coro#0",
+        "esp-orquesta#0",
+        "esp-tenora-i-tible#0"
+      ],
+      "reason": "Temario de oposición: dirección de coro, de orquesta o de cobla, no la dirección del centro"
+    },
+    {
+      "law": "decreto-32-2014",
+      "items": [
+        "art-12-bis#4"
+      ],
+      "reason": "Dirección de la Agencia de Seguridad y Respuesta a las Emergencias, no la del centro"
     }
   ],
   "titleTerms": [

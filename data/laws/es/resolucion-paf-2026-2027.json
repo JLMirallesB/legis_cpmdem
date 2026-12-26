@@ -225,6 +225,11 @@
         "lawId": "real-decreto-legislativo-1-1996",
         "title": "Real Decreto Legislativo 1/1996 - Ley de Propiedad Intelectual",
         "description": "Materiales de la formación del profesorado (disposición vigésima quinta)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Ley 9/2017 - Contratos del Sector Público",
+        "description": "Contratos para actividades docentes (art. 310)"
       }
     ]
   },

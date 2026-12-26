@@ -325,7 +325,8 @@
       },
       {
         "title": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
-        "description": "Contratos plurianuales (G.8 del anexo II)"
+        "description": "Contratos plurianuales (G.8 del anexo II)",
+        "lawId": "ley-9-2017"
       },
       {
         "lawId": "resolucion-12-04-2007-seguro-escolar",

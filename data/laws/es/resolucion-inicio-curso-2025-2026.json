@@ -428,6 +428,11 @@
         "lawId": "ley-31-1995",
         "title": "Ley 31/1995 - Prevención de riesgos laborales",
         "description": "Adaptación de puestos, embarazo y lactancia (arts. 25 y 26)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Ley 9/2017 - Contratos del Sector Público",
+        "description": "Contrato menor en los centros (art. 118)"
       }
     ]
   },

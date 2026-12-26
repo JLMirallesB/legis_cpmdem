@@ -428,6 +428,11 @@
         "lawId": "ley-31-1995",
         "title": "Llei 31/1995 - Prevenció de riscos laborals",
         "description": "Adaptació de llocs, embaràs i lactància (arts. 25 i 26)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Contracte menor en els centres (art. 118)"
       }
     ]
   },

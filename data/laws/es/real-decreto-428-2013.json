@@ -220,7 +220,13 @@
       }
     ],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "orden-ecd-1753-2015",
+        "title": "Orden ECD/1753/2015 - Temarios de oposición de Música y Danza",
+        "description": "Temario de cada una de sus especialidades"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

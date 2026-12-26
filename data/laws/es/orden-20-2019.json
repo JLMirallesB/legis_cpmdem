@@ -692,6 +692,11 @@
         "lawId": "real-decreto-943-2003",
         "title": "Real Decreto 943/2003 (flexibilización alumnado superdotado)",
         "description": "Referenciado para flexibilización de la duración de etapas"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-2013",
+        "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
+        "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21)"
       }
     ]
   },

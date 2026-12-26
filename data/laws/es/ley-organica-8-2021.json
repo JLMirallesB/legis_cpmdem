@@ -819,7 +819,32 @@
   ],
   "legalAnalysis": {
     "enactedPursuantTo": [],
-    "priorAffectations": [],
+    "priorAffectations": [
+      {
+        "lawId": "codigo-civil",
+        "title": "Real Decreto de 24 de julio de 1889 - Código Civil",
+        "type": "modifica",
+        "articles": [
+          "art-92",
+          "art-154",
+          "art-158",
+          "art-172"
+        ],
+        "description": "Custodia, patria potestad y medidas judiciales (disposición final 2.ª)"
+      },
+      {
+        "lawId": "ley-organica-1-1996",
+        "title": "Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-12",
+          "art-13",
+          "art-17"
+        ],
+        "description": "Situaciones de riesgo e interés superior del menor, entre otros (disposición final 8.ª)"
+      }
+    ],
     "posteriorAffectations": [],
     "derogations": [],
     "concordances": [

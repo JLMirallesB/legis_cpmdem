@@ -465,7 +465,8 @@
     "concordances": [
       {
         "title": "Decret 32/2014, de 14 de febrer, del Consell, pel qual s'aprova el Catàleg d'Activitats amb Risc de la Comunitat Valenciana",
-        "description": "Llindars valencians per a centres docents, teatres i auditoris; remet encara al Reial Decret 393/2007"
+        "description": "Llindars valencians per a centres docents, teatres i auditoris; remet encara al Reial Decret 393/2007",
+        "lawId": "decreto-32-2014"
       },
       {
         "lawId": "ley-31-1995",

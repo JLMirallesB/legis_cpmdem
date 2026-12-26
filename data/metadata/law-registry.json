@@ -1007,7 +1007,56 @@
       "title": "Orden INT/1068/2026 - Directriz básica de autoprotección",
       "status": "ingested",
       "category": "prevencion_riesgos",
-      "notes": "BOE-A-2026-21144. Deja sin aplicación el RD 393/2007. Etiqueta en funciones de las administraciones, registros y actividades del anexo I ajenas a los centros. Nota en el anexo I, 2.D: el Decreto 32/2014 (no ingestado) mantiene en la Comunitat Valenciana el umbral de 2.000 personas o 28 m para docentes y remite al RD 393/2007; sin adaptar a 26/12/2026. Solo en castellano."
+      "notes": "BOE-A-2026-21144. Deja sin aplicación el RD 393/2007. Etiqueta en funciones de las administraciones, registros y actividades del anexo I ajenas a los centros. Nota en el anexo I, 2.D: el Decreto 32/2014 mantiene en la Comunitat Valenciana el umbral de 2.000 personas o 28 m para docentes y remite al RD 393/2007; sin adaptar a 26/12/2026. Solo en castellano."
+    },
+    {
+      "slug": "codigo-civil",
+      "title": "Código Civil",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-1889-4763, consolidado, con versions[] de lo que se muestra. SELECCIÓN de artículos: 1 a 7, 90, 92, 94, 103, 110, 154, 156, 158 a 163, 170, 172 a 173, 199, 200, 225, 227, 228, 237, 239, 240, 246, 247, 249, 250, 1089, 1101, 1104, 1105, 1902 a 1904, 1968 y 1969. El resto, agrupado en nodos «Artículos X a Y» con la etiqueta. posteriorAffectations: solo las que tocan lo mostrado. Notas: arts. 156, 1903 y 1904. Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-1-1996",
+      "title": "Ley Orgánica 1/1996 - Protección jurídica del menor",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-1996-1069, consolidado, con versions[]. Etiqueta en desamparo, guarda, acogimiento (salvo art. 20 bis), centros de protección, tutela, adopción y disposiciones que modifican otras leyes. Nota en el art. 13. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1721-2007",
+      "title": "Real Decreto 1721/2007 - Becas y ayudas al estudio",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-2008-821, consolidado, con versions[]. Etiqueta en infantil, FP básica, idiomas, universidad y superiores. Fórmula del art. 9 (imagen en el BOE) transcrita. El RDL 14/2022 solo cambió el curso 2022-2023. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-legislativo-1-2013",
+      "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-2013-12632, consolidado, con versions[], al día con la Ley 4/2026 (en vigor el 23/10/2026). Etiqueta en prestaciones, salud, transporte, vivienda, empresas, servicios sociales y procedimiento sancionador. Solo en castellano (hay suplemento en valenciano de la redacción original)."
+    },
+    {
+      "slug": "ley-9-2017",
+      "title": "Ley 9/2017 - Contratos del Sector Público",
+      "status": "ingested",
+      "category": "marco_administracion",
+      "notes": "BOE-A-2017-12902, consolidado, con versions[] de lo que se muestra. SELECCIÓN de artículos: 1, 3, 6, 12, 13, 16 a 18, 25, 26, 28, 29, 36, 37, 61 a 64, 99 a 103, 118, 131, 153, 168, 198, 210, 308, 310, 311 y DA 9.ª. El resto, agrupado con la etiqueta; sin preámbulo. posteriorAffectations: solo las que tocan lo mostrado. Notas: arts. 25, 118 y 310. Solo en castellano."
+    },
+    {
+      "slug": "orden-ecd-1753-2015",
+      "title": "Orden ECD/1753/2015 - Temarios de oposición de Música y Danza",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2015-9453, completa: 45 temarios, uno por nodo. La numeración de «Tenora i tible» es la del BOE (dos temas 5, falta el 18). Solo en castellano."
+    },
+    {
+      "slug": "decreto-32-2014",
+      "title": "Decreto 32/2014 - Catálogo de actividades con riesgo (autoprotección)",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "DOGV 7215, consolidado del DOGV en las dos lenguas, con versions[] por el Decreto 67/2020. Redacción original del art. 8, del PDF de 2014. Etiqueta en las actividades del anexo ajenas a los centros. Sigue remitiendo al RD 393/2007."
     }
   ]
 }

@@ -152,6 +152,21 @@
         "lawId": "ley-31-1995",
         "title": "Llei 31/1995 - Prevenció de riscos laborals",
         "description": "Adaptació de llocs, embaràs i lactància, delegats de prevenció (arts. 25, 26 i 34 a 40)"
+      },
+      {
+        "lawId": "codigo-civil",
+        "title": "Codi Civil",
+        "description": "Diligència deguda en atendre l'alumnat en una emergència sanitària (art. 1104)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Contracte menor en els centres (art. 118)"
+      },
+      {
+        "lawId": "decreto-32-2014",
+        "title": "Decret 32/2014 - Catàleg d'activitats amb risc (autoprotecció)",
+        "description": "Pla d'autoprotecció o mesures d'emergència (apartat 3.2)"
       }
     ]
   },

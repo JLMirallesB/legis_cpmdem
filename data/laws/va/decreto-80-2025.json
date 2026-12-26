@@ -284,6 +284,11 @@
         "lawId": "ley-53-1984",
         "title": "Llei 53/1984 - Incompatibilitats del personal públic",
         "description": "L'art. 15.6 remet al límit de l'art. 19.b) (cursos i conferències)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Llei 9/2017 - Contractes del Sector Públic",
+        "description": "Contractes per a activitats docents (art. 310)"
       }
     ]
   },

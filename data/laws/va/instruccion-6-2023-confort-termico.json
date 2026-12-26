@@ -110,7 +110,8 @@
       {
         "title": "Llei 9/2017, de 8 de novembre, de contractes del sector públic (límits de la contractació menor)",
         "articles": [],
-        "relationship": "conformidad"
+        "relationship": "conformidad",
+        "lawId": "ley-9-2017"
       }
     ],
     "priorAffectations": [],

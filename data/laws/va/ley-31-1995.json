@@ -1329,6 +1329,11 @@
         "lawId": "orden-int-1068-2026",
         "title": "Orde INT/1068/2026 - Directriu bàsica d'autoprotecció",
         "description": "Autoprotecció dels edificis davant d'emergències"
+      },
+      {
+        "lawId": "decreto-32-2014",
+        "title": "Decret 32/2014 - Catàleg d'activitats amb risc (autoprotecció)",
+        "description": "Autoprotecció dels edificis en la Comunitat Valenciana"
       }
     ]
   },

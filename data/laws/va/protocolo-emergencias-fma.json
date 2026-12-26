@@ -223,6 +223,11 @@
         "lawId": "orden-int-1068-2026",
         "title": "Orde INT/1068/2026 - Directriu bàsica d'autoprotecció",
         "description": "Quins centres necessiten, a més, un pla d'autoprotecció (annex I)"
+      },
+      {
+        "lawId": "decreto-32-2014",
+        "title": "Decret 32/2014 - Catàleg d'activitats amb risc (autoprotecció)",
+        "description": "Quins centres valencians necessiten un pla d'autoprotecció"
       }
     ]
   },

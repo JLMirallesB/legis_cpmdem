@@ -468,7 +468,13 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-9-2017",
+        "title": "Ley 9/2017 - Contratos del Sector Público",
+        "description": "Contrato menor y límites por empresa (art. 118)"
+      }
+    ]
   },
   "scope": "general",
   "territory": "autonomico",

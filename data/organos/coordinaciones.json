@@ -1345,6 +1345,29 @@
         "anexo-5#0"
       ],
       "reason": "Coordinación de los servicios de emergencia y de protección civil, no una coordinación del centro"
+    },
+    {
+      "law": "ley-organica-1-1996",
+      "items": [
+        "preambulo#0"
+      ],
+      "reason": "«Coordinación» de disposiciones legales de los Estados: no es una coordinación del centro"
+    },
+    {
+      "law": "real-decreto-1721-2007",
+      "items": [
+        "preambulo#0"
+      ],
+      "reason": "Coordinación de actuaciones entre administraciones, no una coordinación del centro"
+    },
+    {
+      "law": "orden-ecd-1753-2015",
+      "items": [
+        "esp-contrabajo#0",
+        "esp-viola#0",
+        "esp-viola-da-gamba#0"
+      ],
+      "reason": "Temario de oposición: coordinación de movimientos al tocar, no una coordinación del centro"
     }
   ],
   "titleTerms": [

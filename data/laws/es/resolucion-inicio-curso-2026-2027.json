@@ -152,6 +152,21 @@
         "lawId": "ley-31-1995",
         "title": "Ley 31/1995 - Prevención de riesgos laborales",
         "description": "Adaptación de puestos, embarazo y lactancia, delegados de prevención (arts. 25, 26 y 34 a 40)"
+      },
+      {
+        "lawId": "codigo-civil",
+        "title": "Código Civil",
+        "description": "Diligencia debida al atender al alumnado en una emergencia sanitaria (art. 1104)"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Ley 9/2017 - Contratos del Sector Público",
+        "description": "Contrato menor en los centros (art. 118)"
+      },
+      {
+        "lawId": "decreto-32-2014",
+        "title": "Decreto 32/2014 - Catálogo de actividades con riesgo (autoprotección)",
+        "description": "Plan de autoprotección o medidas de emergencia (apartado 3.2)"
       }
     ]
   },

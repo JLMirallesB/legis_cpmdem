@@ -1399,6 +1399,11 @@
         "lawId": "resolucion-03-11-2026-videovigilancia",
         "title": "Resolución de 3 de noviembre de 2026 - Videovigilancia en centros educativos",
         "description": "Desarrolla para los centros el art. 22 (videovigilancia)"
+      },
+      {
+        "lawId": "ley-organica-1-1996",
+        "title": "Ley Orgánica 1/1996 - Protección jurídica del menor",
+        "description": "Protección de los menores en internet (art. 84)"
       }
     ]
   },

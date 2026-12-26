@@ -465,7 +465,8 @@
     "concordances": [
       {
         "title": "Decreto 32/2014, de 14 de febrero, del Consell, por el que se aprueba el Catálogo de Actividades con Riesgo de la Comunitat Valenciana",
-        "description": "Umbrales valencianos para centros docentes, teatros y auditorios; remite todavía al Real Decreto 393/2007"
+        "description": "Umbrales valencianos para centros docentes, teatros y auditorios; remite todavía al Real Decreto 393/2007",
+        "lawId": "decreto-32-2014"
       },
       {
         "lawId": "ley-31-1995",

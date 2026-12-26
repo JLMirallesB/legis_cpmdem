@@ -4755,6 +4755,21 @@
         "lawId": "real-decreto-legislativo-1-1996",
         "title": "Real Decreto Legislativo 1/1996 - Ley de Propiedad Intelectual",
         "description": "Uso de obras ajenas en los centros y en los entornos digitales (art. 111 bis)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-1-2013",
+        "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
+        "description": "Educación inclusiva y accesibilidad de los centros"
+      },
+      {
+        "lawId": "real-decreto-1721-2007",
+        "title": "Real Decreto 1721/2007 - Becas y ayudas al estudio",
+        "description": "Desarrolla el art. 83, becas y ayudas al estudio"
+      },
+      {
+        "lawId": "ley-9-2017",
+        "title": "Ley 9/2017 - Contratos del Sector Público",
+        "description": "Compras y contratos de los centros públicos (art. 123)"
       }
     ]
   },

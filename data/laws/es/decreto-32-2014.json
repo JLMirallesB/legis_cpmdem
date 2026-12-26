@@ -1,0 +1,419 @@
+{
+  "id": "decreto-32-2014",
+  "slug": "decreto-32-2014",
+  "type": "decreto",
+  "number": "32/2014",
+  "date": "2014-02-14",
+  "publishedIn": {
+    "source": "DOGV",
+    "number": "7215",
+    "date": "2014-02-17",
+    "url": "https://dogv.gva.es/es/eli/es-vc/d/2014/02/14/32",
+    "pdfUrl": "https://dogv.gva.es/datos/2014/02/17/pdf/2014_1325.pdf"
+  },
+  "title": "Decreto 32/2014, de 14 de febrero, del Consell, por el que se aprueba el Catálogo de Actividades con Riesgo de la Comunitat Valenciana y se regula el Registro Autonómico de Planes de Autoprotección",
+  "titleShort": "D 32/2014 - Catálogo de actividades con riesgo (autoprotección)",
+  "category": "prevencion_riesgos",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigente con modificaciones (la última, D 67/2020)",
+    "effectiveDate": "2014-02-18",
+    "lastModifiedDate": "2020-06-16"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "[Nota de Legis CPMDEM: el texto es el consolidado del DOGV, con los cambios del Decreto 67/2020, en vigor desde el 16 de junio de 2020: donde dice «Registro Autonómico de Planes de Autoprotección» debe leerse «Registro autonómico de planes de autoprotección y planes de emergencia de ámbito local». Sigue citando la norma estatal de 2007 (Real Decreto 393/2007), que ya no se aplica: la sustituye la Orden INT/1068/2026.]\n\nEn desarrollo de las competencias establecidas en el artículo 49.3. 14ª del Estatut d’Autonomia de la Comunitat Valenciana, y según lo dispuesto en el apartado 3 del artículo 10 de la Ley 13/2010, de 23 de noviembre, de la Generalitat, de Protección Civil y Gestión de Emergencias, corresponde al Consell aprobar el Catálogo de Actividades con Riesgo de la Comunitat Valenciana.\n\nAsimismo, el artículo 8 de la citada ley indica que los titulares de los establecimientos comprendidos en el Catálogo deberán elaborar un Plan de Autoprotección, que tendrá que inscribirse en el Registro Autonómico de Planes de Autoprotección, y concertar los seguros u otras garantías financieras equivalentes necesarias para cubrir los riesgos, al menos, de incendio y responsabilidad civil.\n\nPor otra parte, la Norma Básica de Autoprotección aprobada por el Real Decreto 393/2007, de 23 de marzo, establece los criterios que han de seguirse para la elaboración de los planes de autoprotección por parte de los titulares de las actividades contenidas en el Catálogo de Actividades que figura en el anexo I de la citada Norma.\n\nEn cumplimiento de lo establecido en el artículo 5 del indicado Real Decreto, se creó, mediante el Decreto 83/2008, de 6 de junio, del Consell, el Registro Autonómico de Planes de Autoprotección, donde deben inscribirse los datos más relevantes para la protección civil de las actividades relacionadas en el anexo I de la citada Norma.\n\nTras estos años de aplicación del Registro, se hace necesaria la modificación de alguno de sus aspectos para facilitar el procedimiento de inscripción y ampliar el Catálogo a otras actividades con riesgo no contenidas en el Catálogo que figura en el anexo I de la Norma Básica.\n\nPor este motivo, en el anexo del presente Decreto se detalla el Catálogo de Actividades con Riesgo de la Comunitat Valenciana. Para la elaboración de este Catálogo se ha tomado como referencia el Catálogo que figura en el anexo I de la Norma Básica, al cual complementa.\n\nEn virtud de lo anterior, previo informe de la Comisión de Protección Civil de la Comunitat Valenciana, a propuesta del conseller de Gobernación y Justicia, conforme con el Consell Jurídic Consultiu de la Comunitat Valenciana y previa deliberación del Consell, en la reunión del día 14 de febrero de 2014,\n\nDECRETO"
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-i",
+      "title": "Título I. Del Catálogo de Actividades con Riesgo de la Comunitat Valenciana",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-1",
+          "number": "1",
+          "title": "Artículo 1. Aprobación del Catálogo",
+          "content": "Se aprueba el Catálogo de Actividades con Riesgo de la Comunitat Valenciana, que se incluye en el anexo del presente decreto."
+        },
+        {
+          "type": "articulo",
+          "id": "art-2",
+          "number": "2",
+          "title": "Artículo 2. Elaboración de Planes de Autoprotección",
+          "content": "1. Los centros, establecimientos y dependencias contempladas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana deberán elaborar su Plan de Autoprotección y presentar, para su inscripción en el Registro Autonómico de Planes de Autoprotección, la información establecida en el artículo 10 del presente decreto.\n\n2. El plazo para la elaboración del mencionado Plan, para aquellos establecimientos que no están afectados por la Norma Básica de Autoprotección y sí lo están por este decreto, será de un año desde la entrada en vigor del presente decreto."
+        },
+        {
+          "type": "articulo",
+          "id": "art-3",
+          "number": "3",
+          "title": "Artículo 3. Contenido de los planes de autoprotección",
+          "content": "Los planes de autoprotección que elaboren los centros, establecimientos y dependencias contemplados en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana deberán elaborarse de acuerdo con lo establecido en la Norma Básica de Autoprotección aprobada mediante el Real Decreto 393/2007, de 23 de marzo."
+        },
+        {
+          "type": "articulo",
+          "id": "art-4",
+          "number": "4",
+          "title": "Artículo 4. Unificación de los planes de autoprotección en un documento único",
+          "content": "1. En aquellos casos en los que una determinada actividad esté integrada por varias instalaciones de las citadas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana, los planes de autoprotección que deban efectuarse para cada una de estas instalaciones deberán refundirse en un único documento, de forma que se analice de una forma global toda la actividad y se eviten duplicidades, unificándose aquellos capítulos que tengan los mismos contenidos y aquellos procedimientos, como los de implantación y mantenimiento de la operatividad, que tengan aspectos comunes.\n\n2. En estos casos, los titulares de los establecimientos solo deberán presentar ante el Registro Autonómico de Planes de Autoprotección una única solicitud de inscripción, que aglutinará toda la información relevante del Plan de Autoprotección global de la instalación."
+        },
+        {
+          "type": "articulo",
+          "id": "art-5",
+          "number": "5",
+          "title": "Artículo 5. Presentación del Plan de Autoprotección",
+          "content": "1. Los planes de autoprotección deberán presentarse al ayuntamiento donde esté ubicada la actividad, así como al departamento de la administración pública que conceda la licencia, permiso o autorización necesaria para el comienzo de la misma.\n\n2. El departamento competente en materia de protección civil y gestión de emergencias de la Generalitat podrá requerir, en aquellos casos en los que lo considere necesario, la remisión de una copia del Plan de Autoprotección elaborado."
+        },
+        {
+          "type": "articulo",
+          "id": "art-6",
+          "number": "6",
+          "title": "Artículo 6. Obligación de elaboración del Plan de Autoprotección",
+          "content": "Si una determinada actividad no contemplada en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana, por el lugar donde esté ubicada, tuviera un nivel de riesgo sensible, el órgano que concede la licencia, permiso o autorización, el ayuntamiento, o el departamento competente en materia de protección civil y gestión de emergencias de la Generalitat, podrán requerir, al titular de la actividad sometida al riesgo, la elaboración de un Plan de Autoprotección."
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-ii",
+      "title": "Título II. Del Registro Autonómico de Planes de Autoprotección",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-7",
+          "number": "7",
+          "title": "Artículo 7. Adscripción del Registro",
+          "content": "El Registro Autonómico de Planes de Autoprotección estará adscrito a la conselleria competente en materia de protección civil y gestión de emergencias."
+        },
+        {
+          "type": "articulo",
+          "id": "art-8",
+          "number": "8",
+          "title": "Artículo 8. Objeto",
+          "content": "1. El Registro autonómico de planes de autoprotección y planes de emergencia de ámbito local tiene por objeto la inscripción de ciertos datos que son relevantes para la protección civil y que figuran en los planes de autoprotección de los centros, establecimientos y dependencias contempladas en el Catálogo de Actividades con riesgo de la Comunitat Valenciana, o de aquellas actividades para las que se haya requerido la elaboración del plan de autoprotección según lo establecido en el artículo 6.\n\n2. En el Registro se podrán inscribir los datos de aquellos otros establecimientos no contemplados en el Catálogo de actividades con riesgo de la Comunitat Valenciana pero que dispongan de un plan de autoprotección elaborado al efecto.\n\n3. En el presente Registro se inscribirán los también los planes de emergencia que aprueben las entidades de ámbito local.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2020-06-16",
+              "modifiedBy": {
+                "lawId": "decreto-67-2020",
+                "title": "Decreto 67/2020, de 12 de junio, del Consell"
+              },
+              "content": "1. El Registro autonómico de planes de autoprotección y planes de emergencia de ámbito local tiene por objeto la inscripción de ciertos datos que son relevantes para la protección civil y que figuran en los planes de autoprotección de los centros, establecimientos y dependencias contempladas en el Catálogo de Actividades con riesgo de la Comunitat Valenciana, o de aquellas actividades para las que se haya requerido la elaboración del plan de autoprotección según lo establecido en el artículo 6.\n\n2. En el Registro se podrán inscribir los datos de aquellos otros establecimientos no contemplados en el Catálogo de actividades con riesgo de la Comunitat Valenciana pero que dispongan de un plan de autoprotección elaborado al efecto.\n\n3. En el presente Registro se inscribirán los también los planes de emergencia que aprueben las entidades de ámbito local."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2014-02-18",
+              "modifiedBy": null,
+              "content": "1. El Registro Autonómico de Planes de Autoprotección tiene por objeto la inscripción de ciertos datos que son relevantes para la protección civil y que figuran en los Planes de Autoprotección de los centros, establecimientos y dependencias contempladas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana, o de aquellas actividades para las que se haya requerido la elaboración del Plan de Autoprotección según lo establecido en el artículo 6.\n\n2. En el Registro Autonómico de Planes de Autoprotección también se podrán inscribir los datos de aquellos otros establecimientos no contemplados en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana pero que dispongan de un Plan de Autoprotección elaborado al efecto."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-9",
+          "number": "9",
+          "title": "Artículo 9. Ámbito",
+          "content": "El Registro Autonómico de Planes de Autoprotección abarcará el ámbito de las tres provincias que integran la Comunitat Valenciana."
+        },
+        {
+          "type": "articulo",
+          "id": "art-10",
+          "number": "10",
+          "title": "Artículo 10. Contenido mínimo del asiento de inscripción de los planes de autoprotección",
+          "content": "El contenido mínimo del asiento de inscripción en el Registro Autonómico de Planes de Autoprotección será el siguiente:\n\n1. Datos generales:\n\na) Nombre del establecimiento.\n\nb) Dirección, código postal, población y provincia.\n\nc) Teléfono, fax y correo electrónico.\n\nd) Epígrafe de la actividad según el Catálogo de Actividades con Riesgo de la Comunitat Valenciana.\n\ne) Fecha de la licencia de actividad y fecha de presentación del plan en el ayuntamiento.\n\nf) Capacidad o aforo y número de empleados.\n\ng) Descripción de la actividad desarrollada en el establecimiento.\n\nh) Otras actividades o usos que convivan en la misma edificación y/o recinto.\n\ni) Datos del titular (nombre, dirección, código postal, población, provincia, teléfono y correo electrónico).\n\n2. Datos estructurales:\n\na) Número de edificios que integran la actividad y que están distribuidos en un mismo recinto.\n\nb) Tipo de estructura constructiva.\n\nc) Número de plantas sobre y bajo rasante.\n\nd) Altura del edificio.\n\ne) Número de salidas al exterior.\n\nf) Superficie total.\n\ng) Número de escaleras interiores.\n\nh) Número de escaleras exteriores.\n\ni) Sectorización de incendios.\n\nj) Ubicación de llaves de corte de suministros energéticos.\n\n3. Datos del entorno y accesibilidad:\n\na) Descripción del entorno.\n\nb) Elementos vulnerables existentes en el entorno (centros sanitarios, centros educativos, establecimientos de uso residencial y otros establecimientos de pública concurrencia, parajes naturales, importantes vías de comunicación, etc.).\n\nc) Descripción de los accesos al establecimiento.\n\nd) Otras características de accesibilidad al establecimiento de interés para los recursos de bomberos (fachadas accesibles, anchura de vías, ubicación de hidrantes, etc.).\n\n4. Focos de peligro y elementos vulnerables:\n\na) Tipos de riesgo más significativos que emanan o se presentan en el establecimiento.\n\nb) Productos peligrosos que se almacenan y/o procesan en el establecimiento (nombre, tipo y cantidad).\n\nc) Elementos vulnerables presentes en el interior del establecimiento.\n\n5. Descripción de las instalaciones técnicas de protección contra incendios.\n\nEste apartado contendrá una descripción de las instalaciones técnicas de protección contra incendios (detección y alarma de incendios, pulsadores, extintores, bocas de incendio equipadas, hidrantes, columna seca, red de extinción automática de incendios, alumbrados, señalización, grupos electrógenos, equipos de bombeo, aljibes o depósitos de agua, etc.).\n\n6. Planos.\n\nLos datos recogidos anteriormente quedarán plasmados gráficamente mediante planos con la correspondiente escala y simbología. Como mínimo, deberán presentarse en el Registro los siguientes planos:\n\na) Plano de ubicación y entorno del establecimiento.\n\nb) Plano de descripción de los accesos al establecimiento.\n\nc) Planos de los focos de peligro y los elementos vulnerables.\n\nd) Planos de las instalaciones técnicas de protección contra incendios.\n\nf) Planos de los itinerarios de evacuación, salidas de emergencia y puntos de concentración.\n\nCada uno de estos planos se presentará en documento individual y formato PDF.\n\n7. Datos complementarios.\n\nEn función de la complejidad del establecimiento, o en aquellos casos en los que este genere o esté afectados por un nivel de riesgo relevante, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de información complementaria.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2020-06-16",
+              "modifiedBy": {
+                "lawId": "decreto-67-2020",
+                "title": "Decreto 67/2020, de 12 de junio, del Consell"
+              },
+              "content": "El contenido mínimo del asiento de inscripción en el Registro Autonómico de Planes de Autoprotección será el siguiente:\n\n1. Datos generales:\n\na) Nombre del establecimiento.\n\nb) Dirección, código postal, población y provincia.\n\nc) Teléfono, fax y correo electrónico.\n\nd) Epígrafe de la actividad según el Catálogo de Actividades con Riesgo de la Comunitat Valenciana.\n\ne) Fecha de la licencia de actividad y fecha de presentación del plan en el ayuntamiento.\n\nf) Capacidad o aforo y número de empleados.\n\ng) Descripción de la actividad desarrollada en el establecimiento.\n\nh) Otras actividades o usos que convivan en la misma edificación y/o recinto.\n\ni) Datos del titular (nombre, dirección, código postal, población, provincia, teléfono y correo electrónico).\n\n2. Datos estructurales:\n\na) Número de edificios que integran la actividad y que están distribuidos en un mismo recinto.\n\nb) Tipo de estructura constructiva.\n\nc) Número de plantas sobre y bajo rasante.\n\nd) Altura del edificio.\n\ne) Número de salidas al exterior.\n\nf) Superficie total.\n\ng) Número de escaleras interiores.\n\nh) Número de escaleras exteriores.\n\ni) Sectorización de incendios.\n\nj) Ubicación de llaves de corte de suministros energéticos.\n\n3. Datos del entorno y accesibilidad:\n\na) Descripción del entorno.\n\nb) Elementos vulnerables existentes en el entorno (centros sanitarios, centros educativos, establecimientos de uso residencial y otros establecimientos de pública concurrencia, parajes naturales, importantes vías de comunicación, etc.).\n\nc) Descripción de los accesos al establecimiento.\n\nd) Otras características de accesibilidad al establecimiento de interés para los recursos de bomberos (fachadas accesibles, anchura de vías, ubicación de hidrantes, etc.).\n\n4. Focos de peligro y elementos vulnerables:\n\na) Tipos de riesgo más significativos que emanan o se presentan en el establecimiento.\n\nb) Productos peligrosos que se almacenan y/o procesan en el establecimiento (nombre, tipo y cantidad).\n\nc) Elementos vulnerables presentes en el interior del establecimiento.\n\n5. Descripción de las instalaciones técnicas de protección contra incendios.\n\nEste apartado contendrá una descripción de las instalaciones técnicas de protección contra incendios (detección y alarma de incendios, pulsadores, extintores, bocas de incendio equipadas, hidrantes, columna seca, red de extinción automática de incendios, alumbrados, señalización, grupos electrógenos, equipos de bombeo, aljibes o depósitos de agua, etc.).\n\n6. Planos.\n\nLos datos recogidos anteriormente quedarán plasmados gráficamente mediante planos con la correspondiente escala y simbología. Como mínimo, deberán presentarse en el Registro los siguientes planos:\n\na) Plano de ubicación y entorno del establecimiento.\n\nb) Plano de descripción de los accesos al establecimiento.\n\nc) Planos de los focos de peligro y los elementos vulnerables.\n\nd) Planos de las instalaciones técnicas de protección contra incendios.\n\nf) Planos de los itinerarios de evacuación, salidas de emergencia y puntos de concentración.\n\nCada uno de estos planos se presentará en documento individual y formato PDF.\n\n7. Datos complementarios.\n\nEn función de la complejidad del establecimiento, o en aquellos casos en los que este genere o esté afectados por un nivel de riesgo relevante, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de información complementaria."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2014-02-18",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacción, el artículo se titulaba «Contenido mínimo».]\n\nEl contenido mínimo del asiento de inscripción en el Registro Autonómico de Planes de Autoprotección será el siguiente:\n\n1. Datos generales:\n\na) Nombre del establecimiento.\n\nb) Dirección, código postal, población y provincia.\n\nc) Teléfono, fax y correo electrónico.\n\nd) Epígrafe de la actividad según el Catálogo de Actividades con Riesgo de la Comunitat Valenciana.\n\ne) Fecha de la licencia de actividad y fecha de presentación del plan en el ayuntamiento.\n\nf) Capacidad o aforo y número de empleados.\n\ng) Descripción de la actividad desarrollada en el establecimiento.\n\nh) Otras actividades o usos que convivan en la misma edificación y/o recinto.\n\ni) Datos del titular (nombre, dirección, código postal, población, provincia, teléfono y correo electrónico).\n\n2. Datos estructurales:\n\na) Número de edificios que integran la actividad y que están distribuidos en un mismo recinto.\n\nb) Tipo de estructura constructiva.\n\nc) Número de plantas sobre y bajo rasante.\n\nd) Altura del edificio.\n\ne) Número de salidas al exterior.\n\nf) Superficie total.\n\ng) Número de escaleras interiores.\n\nh) Número de escaleras exteriores.\n\ni) Sectorización de incendios.\n\nj) Ubicación de llaves de corte de suministros energéticos.\n\n3. Datos del entorno y accesibilidad:\n\na) Descripción del entorno.\n\nb) Elementos vulnerables existentes en el entorno (centros sanitarios, centros educativos, establecimientos de uso residencial y otros establecimientos de pública concurrencia, parajes naturales, importantes vías de comunicación, etc.).\n\nc) Descripción de los accesos al establecimiento.\n\nd) Otras características de accesibilidad al establecimiento de interés para los recursos de bomberos (fachadas accesibles, anchura de vías, ubicación de hidrantes, etc.).\n\n4. Focos de peligro y elementos vulnerables:\n\na) Tipos de riesgo más significativos que emanan o se presentan en el establecimiento.\n\nb) Productos peligrosos que se almacenan y/o procesan en el establecimiento (nombre, tipo y cantidad).\n\nc) Elementos vulnerables presentes en el interior del establecimiento.\n\n5. Descripción de las instalaciones técnicas de protección contra incendios.\n\nEste apartado contendrá una descripción de las instalaciones técnicas de protección contra incendios (detección y alarma de incendios, pulsadores, extintores, bocas de incendio equipadas, hidrantes, columna seca, red de extinción automática de incendios, alumbrados, señalización, grupos electrógenos, equipos de bombeo, aljibes o depósitos de agua, etc.).\n\n6. Planos.\n\nLos datos recogidos anteriormente quedarán plasmados gráficamente mediante planos con la correspondiente escala y simbología. Como mínimo, deberán presentarse en el Registro los siguientes planos:\n\na) Plano de ubicación y entorno del establecimiento.\n\nb) Plano de descripción de los accesos al establecimiento.\n\nc) Planos de los focos de peligro y los elementos vulnerables.\n\nd) Planos de las instalaciones técnicas de protección contra incendios.\n\nf) Planos de los itinerarios de evacuación, salidas de emergencia y puntos de concentración.\n\nCada uno de estos planos se presentará en documento individual y formato PDF.\n\n7. Datos complementarios.\n\nEn función de la complejidad del establecimiento, o en aquellos casos en los que este genere o esté afectados por un nivel de riesgo relevante, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de información complementaria."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-10-bis",
+          "number": "10 bis",
+          "title": "Artículo 10 bis. Asiento de inscripción de los planes de emergencia de ámbito local",
+          "content": "El contenido mínimo del asiento de inscripción será el siguiente: nombre de la entidad local, nombre del plan, riesgo frente al cual se elabora el plan, fecha de aprobación por el pleno, fecha de homologación / informe por la Comisión de protección civil de la Comunitat Valenciana.\n\n[Nota de Legis CPMDEM: artículo añadido por el Decreto 67/2020, de 12 de junio, del Consell.]",
+          "versions": [
+            {
+              "versionId": "v1",
+              "effectiveDate": "2020-06-16",
+              "modifiedBy": {
+                "lawId": "decreto-67-2020",
+                "title": "Decreto 67/2020, de 12 de junio, del Consell"
+              },
+              "content": "El contenido mínimo del asiento de inscripción será el siguiente: nombre de la entidad local, nombre del plan, riesgo frente al cual se elabora el plan, fecha de aprobación por el pleno, fecha de homologación / informe por la Comisión de protección civil de la Comunitat Valenciana.\n\n[Nota de Legis CPMDEM: artículo añadido por el Decreto 67/2020, de 12 de junio, del Consell.]"
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-11",
+          "number": "11",
+          "title": "Artículo 11. Órgano encargado de la gestión del Registro",
+          "content": "1. El órgano encargado de la gestión del Registro Autonómico de Planes de Autoprotección será la dirección general competente en materia de protección civil y gestión de emergencias.\n\n2. La tramitación de las solicitudes de inscripción se realizará por personal funcionario dependiente del referido órgano directivo."
+        },
+        {
+          "type": "articulo",
+          "id": "art-12",
+          "number": "12",
+          "title": "Artículo 12. Procedimiento de inscripción de los Planes de Autoprotección",
+          "content": "1. Los titulares de cualquier actividad de las contempladas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana o los directores, en los casos de los centros educativos, deberán solicitar la inscripción en el Registro Autonómico de Planes de Autoprotección con carácter previo al inicio de la actividad.\n\n2. Para facilitar y agilizar la tramitación de las solicitudes de inscripción, estas se realizarán de forma telemática. La tramitación telemática de las solicitudes permitirá a los usuarios remitir los datos que figuran en el artículo 10 y los planos en formato PDF. En aquellos casos en los que el usuario no pueda cumplimentar la documentación de forma telemática, podrá remitir los datos necesarios para la inscripción en el Registro al órgano encargado de su gestión por escrito. En este último caso, será necesario que toda la documentación se aporte también en soporte informático (CD con documentos en texto y planimetría en formato PDF).\n\n3. Tramitada la solicitud de forma telemática por el interesado, el órgano competente en la gestión del Registro Autonómico de Planes de Autoprotección procederá a revisar que se han cumplimentado todos los datos indicados en el artículo 10 por parte del interesado en el formulario telemático. En aquellos casos en los que la documentación se haya recibido por escrito, los datos facilitados en soporte informático, tras ser revisados, serán trasladados a las aplicaciones del Registro por parte del personal funcionario encargado de su gestión.\n\n4. Una vez revisada la documentación aportada por el titular del establecimiento, si esta no es completa o de apreciarse defectos subsanables, se requerirá al interesado para que subsane dichas deficiencias en el plazo de diez días a partir de la recepción de la notificación.\n\n5. En función de la complejidad del establecimiento, o en aquellos casos en los que presente un nivel de riesgo especial, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de la información complementaria indicada en el apartado 7 del artículo 10.\n\n6. En el caso de que fuera necesario efectuar notificaciones al titular, estas se efectuarán según lo indicado en el artículo 59.2 de la Ley 30/1992, de 26 de noviembre, y el artículo 28 de la Ley 11/2007, de 22 de junio.\n\n7. El órgano encargado de la gestión del Registro dictará resolución de inscripción en el Registro Autonómico de Planes de Autoprotección en el plazo máximo de tres meses desde la recepción de la solicitud. El plazo anterior podrá suspenderse en caso de que sea necesario completar la información contenida en el expediente, ampliándose durante el tiempo que dure la suspensión. La Resolución podrá tener dos sentidos: estimatoria y desestimatoria. En el primer caso, se indicará el número de referencia asignado en el Registro y, en el segundo caso, los motivos por los cuales no se ha registrado el Plan.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2020-06-16",
+              "modifiedBy": {
+                "lawId": "decreto-67-2020",
+                "title": "Decreto 67/2020, de 12 de junio, del Consell"
+              },
+              "content": "1. Los titulares de cualquier actividad de las contempladas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana o los directores, en los casos de los centros educativos, deberán solicitar la inscripción en el Registro Autonómico de Planes de Autoprotección con carácter previo al inicio de la actividad.\n\n2. Para facilitar y agilizar la tramitación de las solicitudes de inscripción, estas se realizarán de forma telemática. La tramitación telemática de las solicitudes permitirá a los usuarios remitir los datos que figuran en el artículo 10 y los planos en formato PDF. En aquellos casos en los que el usuario no pueda cumplimentar la documentación de forma telemática, podrá remitir los datos necesarios para la inscripción en el Registro al órgano encargado de su gestión por escrito. En este último caso, será necesario que toda la documentación se aporte también en soporte informático (CD con documentos en texto y planimetría en formato PDF).\n\n3. Tramitada la solicitud de forma telemática por el interesado, el órgano competente en la gestión del Registro Autonómico de Planes de Autoprotección procederá a revisar que se han cumplimentado todos los datos indicados en el artículo 10 por parte del interesado en el formulario telemático. En aquellos casos en los que la documentación se haya recibido por escrito, los datos facilitados en soporte informático, tras ser revisados, serán trasladados a las aplicaciones del Registro por parte del personal funcionario encargado de su gestión.\n\n4. Una vez revisada la documentación aportada por el titular del establecimiento, si esta no es completa o de apreciarse defectos subsanables, se requerirá al interesado para que subsane dichas deficiencias en el plazo de diez días a partir de la recepción de la notificación.\n\n5. En función de la complejidad del establecimiento, o en aquellos casos en los que presente un nivel de riesgo especial, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de la información complementaria indicada en el apartado 7 del artículo 10.\n\n6. En el caso de que fuera necesario efectuar notificaciones al titular, estas se efectuarán según lo indicado en el artículo 59.2 de la Ley 30/1992, de 26 de noviembre, y el artículo 28 de la Ley 11/2007, de 22 de junio.\n\n7. El órgano encargado de la gestión del Registro dictará resolución de inscripción en el Registro Autonómico de Planes de Autoprotección en el plazo máximo de tres meses desde la recepción de la solicitud. El plazo anterior podrá suspenderse en caso de que sea necesario completar la información contenida en el expediente, ampliándose durante el tiempo que dure la suspensión. La Resolución podrá tener dos sentidos: estimatoria y desestimatoria. En el primer caso, se indicará el número de referencia asignado en el Registro y, en el segundo caso, los motivos por los cuales no se ha registrado el Plan."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2014-02-18",
+              "modifiedBy": null,
+              "content": "[Nota de Legis CPMDEM: en esta redacción, el artículo se titulaba «Procedimiento de inscripción».]\n\n1. Los titulares de cualquier actividad de las contempladas en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana o los directores, en los casos de los centros educativos, deberán solicitar la inscripción en el Registro Autonómico de Planes de Autoprotección con carácter previo al inicio de la actividad.\n\n2. Para facilitar y agilizar la tramitación de las solicitudes de inscripción, estas se realizarán de forma telemática. La tramitación telemática de las solicitudes permitirá a los usuarios remitir los datos que figuran en el artículo 10 y los planos en formato PDF. En aquellos casos en los que el usuario no pueda cumplimentar la documentación de forma telemática, podrá remitir los datos necesarios para la inscripción en el Registro al órgano encargado de su gestión por escrito. En este último caso, será necesario que toda la documentación se aporte también en soporte informático (CD con documentos en texto y planimetría en formato PDF).\n\n3. Tramitada la solicitud de forma telemática por el interesado, el órgano competente en la gestión del Registro Autonómico de Planes de Autoprotección procederá a revisar que se han cumplimentado todos los datos indicados en el artículo 10 por parte del interesado en el formulario telemático. En aquellos casos en los que la documentación se haya recibido por escrito, los datos facilitados en soporte informático, tras ser revisados, serán trasladados a las aplicaciones del Registro por parte del personal funcionario encargado de su gestión.\n\n4. Una vez revisada la documentación aportada por el titular del establecimiento, si esta no es completa o de apreciarse defectos subsanables, se requerirá al interesado para que subsane dichas deficiencias en el plazo de diez días a partir de la recepción de la notificación.\n\n5. En función de la complejidad del establecimiento, o en aquellos casos en los que presente un nivel de riesgo especial, el órgano encargado de la gestión del Registro podrá requerir al interesado la presentación de la información complementaria indicada en el apartado 7 del artículo 10.\n\n6. En el caso de que fuera necesario efectuar notificaciones al titular, estas se efectuarán según lo indicado en el artículo 59.2 de la Ley 30/1992, de 26 de noviembre, y el artículo 28 de la Ley 11/2007, de 22 de junio.\n\n7. El órgano encargado de la gestión del Registro dictará resolución de inscripción en el Registro Autonómico de Planes de Autoprotección en el plazo máximo de tres meses desde la recepción de la solicitud. El plazo anterior podrá suspenderse en caso de que sea necesario completar la información contenida en el expediente, ampliándose durante el tiempo que dure la suspensión. La Resolución podrá tener dos sentidos: estimatoria y desestimatoria. En el primer caso, se indicará el número de referencia asignado en el Registro y, en el segundo caso, los motivos por los cuales no se ha registrado el Plan."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-12-bis",
+          "number": "12 bis",
+          "title": "Artículo 12 bis. Procedimiento de inscripción de los planes de emergencia de ámbito local",
+          "content": "1. Una vez elaborado y aprobado el plan, la entidad local lo remitirá junto con el certificado del acuerdo del Pleno a la Agencia Valenciana de Seguridad y Respuesta a las Emergencias.\n\n2. La Agencia lo presentará a la Comisión de Protección Civil para su homologación / informe.\n\n3. Una vez homologado / informado el plan, la Agencia Valenciana de Seguridad y Respuesta a las Emergencias procederá a su inscripción en el Registro de Planes de Autoprotección y Planes de Emergencia de ámbito local.\n\n4. Tras la inscripción del citado plan se remitirá al órgano competente de la entidad local Resolución del director de la Agencia en la que se comunicará el número de registro asignado al mismo.\n\n[Nota de Legis CPMDEM: artículo añadido por el Decreto 67/2020, de 12 de junio, del Consell.]",
+          "versions": [
+            {
+              "versionId": "v1",
+              "effectiveDate": "2020-06-16",
+              "modifiedBy": {
+                "lawId": "decreto-67-2020",
+                "title": "Decreto 67/2020, de 12 de junio, del Consell"
+              },
+              "content": "1. Una vez elaborado y aprobado el plan, la entidad local lo remitirá junto con el certificado del acuerdo del Pleno a la Agencia Valenciana de Seguridad y Respuesta a las Emergencias.\n\n2. La Agencia lo presentará a la Comisión de Protección Civil para su homologación / informe.\n\n3. Una vez homologado / informado el plan, la Agencia Valenciana de Seguridad y Respuesta a las Emergencias procederá a su inscripción en el Registro de Planes de Autoprotección y Planes de Emergencia de ámbito local.\n\n4. Tras la inscripción del citado plan se remitirá al órgano competente de la entidad local Resolución del director de la Agencia en la que se comunicará el número de registro asignado al mismo.\n\n[Nota de Legis CPMDEM: artículo añadido por el Decreto 67/2020, de 12 de junio, del Consell.]"
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-13",
+          "number": "13",
+          "title": "Artículo 13. Modificación de los datos del Registro",
+          "content": "1. Cuando se produzcan modificaciones en los establecimientos registrados y las mismas puedan afectar a los datos que figuran en el asiento de inscripción del Plan de Autoprotección del establecimiento, su titular remitirá la información necesaria al órgano encargado de la gestión del Registro.\n\n2. Para la comunicación de dichas modificaciones por parte del interesado se seguirá el mismo procedimiento que el indicado en el artículo 12.\n\n3. Para la incorporación de dichas modificaciones al Registro y la comunicación de la resolución al interesado se seguirá el mismo procedimiento que el indicado en el artículo 12."
+        },
+        {
+          "type": "articulo",
+          "id": "art-14",
+          "number": "14",
+          "title": "Artículo 14. Solicitud de cancelación",
+          "content": "1. En aquellos casos en que cese la actividad de un establecimiento cuyo Plan de Autoprotección haya sido inscrito en el Registro, el responsable del establecimiento estará obligado a solicitar la cancelación del asiento en el plazo máximo de 30 días desde el cese de la actividad.\n\n2. Una vez solicitada la cancelación en el Registro, el titular del órgano directivo competente en materia de protección civil y gestión de emergencias dictará resolución ordenando la cancelación del asiento de inscripción en el Registro Autonómico de Planes de Autoprotección, que notificará seguidamente al responsable del establecimiento."
+        },
+        {
+          "type": "articulo",
+          "id": "art-15",
+          "number": "15",
+          "title": "Artículo 15. Carácter del Registro y acceso a los datos del mismo",
+          "content": "1. El Registro Autonómico de Planes de Autoprotección es un instrumento para el conocimiento de los planes de autoprotección por parte de los servicios esenciales y complementarios de intervención en emergencias previstos en la Ley 13/2010, de 23 de noviembre, de la Generalitat, de Protección Civil y Gestión de Emergencias.\n\n2. El derecho de acceso al Registro se regirá por lo establecido en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común."
+        },
+        {
+          "type": "articulo",
+          "id": "art-16",
+          "number": "16",
+          "title": "Artículo 16. Protección de datos. Nivel de protección",
+          "content": "En relación con los datos de carácter personal que se almacenarán en el Registro Autonómico de Planes de Autoprotección, se estará a lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-unica",
+      "title": "Disposición adicional única. No incremento del gasto",
+      "content": "La aplicación de lo dispuesto en este decreto no implicará incremento de gasto en el presupuesto de la conselleria competente en materia de protección civil y gestión de emergencias, atendiéndose a cualquier obligación para con la hacienda de la Generalitat con cargo a los medios materiales y personales contemplados en el presupuesto de dicha conselleria."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Implantación del Registro",
+      "content": "En los seis meses siguientes a la entrada en vigor del presente decreto, se desarrollará el entorno telemático que permitirá a los titulares de los establecimientos la presentación de las solicitudes de inscripción. Mientras este entorno telemático no esté operativo, las solicitudes de inscripción se realizarán por escrito, aportando una copia de la misma en soporte informático (CD con documentos en texto y planimetría en formato PDF)."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Clasificación de las actividades ya inscritas",
+      "content": "El departamento competente en la gestión del Registro Autonómico de Planes de Autoprotección revisará la clasificación de todas las actividades ya inscritas en el Registro y las adecuará a la nueva clasificación establecida en el Catálogo de Actividades con Riesgo de la Comunitat Valenciana."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Establecimientos ya existentes",
+      "content": "Los establecimientos ya existentes a la entrada en vigor del presente decreto, que no estuvieran ya inscritos en el Registro, deberán formalizar su inscripción en el plazo de dos años."
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa",
+      "content": "1. Queda derogado el Decreto 83/2008, de 6 de junio, del Consell, por el que se creó el Registro Autonómico de Planes de Autoprotección.\n\n2. Asimismo, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en el presente decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Habilitación normativa",
+      "content": "Se faculta a la conselleria competente en materia de protección civil y gestión de emergencias para dictar cuantas disposiciones sean necesarias para el desarrollo de este decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Entrada en vigor",
+      "content": "El presente decreto entrará en vigor el día siguiente al de su publicación en el Diari Oficial de la Comunitat Valenciana."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-unico",
+      "title": "Anexo. Catálogo de Actividades con Riesgo de la Comunitat Valenciana",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "anexo-1",
+          "title": "1. Actividades industriales, de almacenamiento y de investigación",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-2",
+          "title": "2. Actividades de infraestructuras de transporte",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-3",
+          "title": "3. Actividades e infraestructuras energéticas",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-4",
+          "title": "4. Actividades sanitarias",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-5",
+          "title": "5. Actividades docentes",
+          "content": "5.A. Establecimientos de uso docente especialmente destinados a personas que no puedan realizar una evacuación por sus propios medios, como:\n\nPersonas discapacitadas físicas o psíquicas (centros de educación especial).\n\nNiños menores de 3 años (escuelas infantiles de primer ciclo).\n\n5.B. Cualquier otro establecimiento de uso docente siempre que disponga una altura de evacuación igual o superior a 28 m, o de una capacidad o aforo igual o superior a 2.000 personas.\n\n[Nota de Legis CPMDEM: un conservatorio entra en la letra B: necesita plan de autoprotección si llega a 2.000 personas de capacidad o a 28 metros de altura de evacuación. Si no llega, tiene que contar igualmente con sus medidas de emergencia (art. 20 de la Ley 31/1995). Es una lectura de Legis, sin respaldo escrito.]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-6",
+          "title": "6. Actividades residenciales públicas y de alojamiento",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-7",
+          "title": "7. Actividades de espectáculos públicos, recreativas y deportivas",
+          "content": "7. Actividades de espectáculos públicos, recreativas y deportivas: lugares, recintos e instalaciones en los que se celebren los eventos regulados por la Ley 14/2010, de 3 de diciembre, de la Generalitat, de Espectáculos Públicos, Actividades Recreativas y Establecimientos Públicos, así como lugares, recintos e instalaciones en los que se celebren actividades deportivas, siempre que cumplan con las siguientes características:\n\n7.A. En espacios cerrados: teatros, auditorios, salas de congresos, cines, discotecas, salas de fiesta, museos, etc. que tengan una capacidad o aforo igual o superior a 1.000 personas, una altura de evacuación igual o superior a 28 m. o una superficie útil igual o superior a 5.000 m².\n\n7.B. Instalaciones cerradas desmontables o de temporada: con capacidad o aforo igual o superior a 2.500 personas.\n\n7.C. Aire libre perímetro cerrado: actividades que se desarrollen al aire libre en espacios definidos por un perímetro cerrado, con o sin control de acceso y que tengan previsto un número de asistentes igual o superior a 10.000 personas.\n\n7.D. Aire libre perímetro abierto: actividades que se desarrollen al aire libre en espacios abiertos con perímetro no cerrado, y en la que se tenga previsto un número de asistentes igual o superior a 20.000 personas."
+        },
+        {
+          "type": "seccion",
+          "id": "anexo-8",
+          "title": "8. Otras actividades",
+          "content": "8.A. Actividades comerciales: lugares donde se desarrollan actividades comerciales que tengan una capacidad o aforo igual o superior a 1.000 personas, o una superficie útil igual o superior a 5.000 m², o una altura de evacuación igual o superior a 28 m.\n\n8.B. Garajes: actividades dedicadas al estacionamiento de vehículos con una capacidad igual o superior a 200 plazas, o una superficie útil igual o superior a 2.500 m², y que se desarrollen en el interior de un edificio o en otro tipo de espacio confinado.\n\n8.C. Todos aquellos edificios que alberguen actividades administrativas, de prestación de servicios o de cualquier otro tipo, que tengan una capacidad o aforo igual o superior a 2.000 personas, o una superficie útil igual o superior a 10.000 m², o una altura de evacuación igual o superior a 28 m."
+        }
+      ]
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Ley 13/2010, de 23 de noviembre, de Protección Civil y Gestión de Emergencias",
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "decreto-67-2020",
+        "title": "Decreto 67/2020, de 12 de junio, del Consell",
+        "type": "modifica",
+        "articles": [
+          "art-8",
+          "art-10",
+          "art-10-bis",
+          "art-12",
+          "art-12-bis"
+        ],
+        "date": "2020-06-16",
+        "description": "Incorpora al registro los planes de emergencia de ámbito local"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "decreto-83-2008",
+        "title": "Decreto 83/2008, de 6 de junio, del Consell",
+        "type": "deroga",
+        "description": "Creaba el registro autonómico de planes de autoprotección"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "orden-int-1068-2026",
+        "title": "Orden INT/1068/2026 - Directriz básica de autoprotección",
+        "description": "Norma estatal que sustituye al Real Decreto 393/2007"
+      },
+      {
+        "lawId": "ley-31-1995",
+        "title": "Ley 31/1995 - Prevención de riesgos laborales",
+        "description": "Medidas de emergencia de todo centro de trabajo (art. 20)"
+      },
+      {
+        "lawId": "protocolo-emergencias-fma",
+        "title": "Protocolo de emergencias exteriores por fenómenos meteorológicos adversos (FMA)",
+        "description": "Qué centros valencianos necesitan un plan de autoprotección"
+      },
+      {
+        "lawId": "resolucion-inicio-curso-2026-2027",
+        "title": "Res 29/07/2026 - Instrucciones inicio de curso 2026-2027",
+        "description": "Plan de autoprotección o medidas de emergencia (apartado 3.2)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Valencia",
+    "date": "2014-02-14",
+    "signatories": [
+      {
+        "name": "Alberto Fabra Part",
+        "role": "President de la Generalitat"
+      },
+      {
+        "name": "Serafín Castellano Gómez",
+        "role": "Conseller de Gobernación y Justicia"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "autonomico",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}
