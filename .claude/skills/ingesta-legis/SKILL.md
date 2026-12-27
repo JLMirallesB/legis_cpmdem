@@ -205,6 +205,22 @@ Las fichas de `/es/fichas/` se montan solas con el texto vigente, pero las expli
 
 Una norma que obligue a programar algo y no toque ninguna de esas leyes **no da aviso**: preguntarse en cada ingesta si va al marco. Formato: `docs/DATA-SCHEMA.md` §«Fichas para programar».
 
+#### 6 quater. ⚠️ Buscar choques con las normas que ya había (NO SALTAR)
+
+**Paso obligatorio de toda ingesta**, también al versionar una norma ya ingestada (decisión del usuario, 27/12/2026). Se busca si lo que dice la norma nueva es incompatible con lo que dice otra del repositorio sobre lo mismo. El registro es `docs/choques-normativos.md`, que solo está en el Mac (fuera de git): si no existe en esta máquina, dar los hallazgos en el resumen de la ingesta y decir que faltan por anotar.
+
+1. **Revisar los choques ya anotados.** `grep -n '<slug>' docs/choques-normativos.md` con la norma nueva y con **cada norma que modifica, deroga o desarrolla**. Un choque puede haberse resuelto, haber cambiado de sentido o llevar una cita que ya no es la vigente. El resuelto no se borra: se marca `Resuelto (fecha): por qué norma`.
+2. **Hacer la lista de lo que la norma nueva decide**: plazos, cifras (ratios, horas, días, importes, edades), quién decide o aprueba, requisitos, procedimiento, efectos y remisiones a otras normas.
+3. **Buscar cada punto en el resto del corpus**, por la materia y no solo por el número de la norma: `grep -rilE '<término>|<sinónimo>' data/laws/es/`. Leer el artículo entero de cada candidata, en su versión vigente (`versions[0]` si la hay). Mirar siempre las instrucciones anuales y las circulares: son las que más se quedan atrás.
+4. **Comprobar las remisiones** en los dos sentidos: que lo que cita la norma nueva exista y diga eso, y que nadie remita a un artículo que ella deroga, suprime o renumera.
+5. **Descartar lo que no es choque:** una norma especial que se aparta de la general porque puede, ámbitos distintos (otro cuerpo, otra enseñanza, otro tipo de centro), una mejora que la norma básica permite, y lo derogado expresamente o ya fuera de vigencia.
+6. **Anotar cada choque** con la numeración siguiente (C-NN) y el formato del registro: tipo, las dos citas literales con slug y ancla, por qué chocan, qué prevalece y por qué (rango, fecha, especialidad), confianza, y si afecta al día a día de un conservatorio. Las citas se copian del JSON, no de memoria. Si no está claro qué prevalece, se pone «dudoso».
+7. **Decirlo en el resumen de la ingesta**, aunque sea «revisado, ningún choque nuevo», con las normas con las que se ha comparado.
+
+Es lectura del repositorio, no criterio oficial. **Quién decide qué se ve en la web es el usuario:** se le proponen los choques nuevos como «aviso» (nota en el artículo) o «registro» (solo en el inventario), y no se escribe ningún aviso sin su visto bueno. El formato y las tres etiquetas están en `docs/DATA-SCHEMA.md` §«Avisos con etiqueta dentro del articulado».
+
+Al redactar un aviso: en los dos idiomas y en cada norma desde la que se pueda llegar a la duda; citar el artículo que corresponde a **cada** lugar donde va; no extender a todos lo que la norma dice de un caso (p. ej. «de diseño propio»); no dar causas que ninguna norma dice; y comprobar que nadie salga perjudicado por seguirlo. Antes de darlo por bueno, un subagente que no lo haya escrito coteja las citas con las normas (el 27/12/2026 encontró fallos en 31 de 103). Si la norma nueva resuelve un choque, se retira o se actualiza su aviso en todos los artículos donde esté.
+
 #### 7. ⚠️ Comprobar si la ley alimenta un dataset externo (NO SALTAR)
 
 **Este paso es obligatorio en toda ingesta.** Hay apps externas que leen datasets estáticos generados a partir de las leyes de este repo. Si la ley recién ingestada es una de sus fuentes y no se regenera el dataset, esas apps siguen sirviendo datos del curso pasado sin avisar de nada.

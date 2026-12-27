@@ -30,13 +30,20 @@ export function normalizeText(s) {
 }
 
 /**
+ * Avisos editoriales con etiqueta («[Nota de Legis CPMDEM · Choque entre normas: …]»).
+ * No son texto de la norma: ponerlos, quitarlos o retocarlos no debe marcar como
+ * cambiado el artículo que citan las fichas.
+ */
+const AVISO_ETIQUETADO = /(?:^|\n+)\[Nota de Legis CPMDEM · [^\n]*\](?=\n|$)/g;
+
+/**
  * Hash corto y estable del texto ya normalizado (FNV-1a de 32 bits).
  * Sin dependencias: funciona igual en Node y en el navegador.
  * @param {string} s
  * @returns {string} 8 dígitos hex
  */
 export function hashText(s) {
-  const t = normalizeText(s);
+  const t = normalizeText(String(s ?? '').replace(AVISO_ETIQUETADO, ''));
   let h = 0x811c9dc5;
   for (let i = 0; i < t.length; i++) {
     h ^= t.charCodeAt(i);

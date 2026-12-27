@@ -1,5 +1,39 @@
 [
   {
+    "version": "2.39.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "98 avisos dentro del articulado donde dos normas chocan, una se ha quedado atrás o hay una duda sin resolver. Son lecturas de Legis, no criterios oficiales."
+        },
+        {
+          "type": "mejora",
+          "description": "Al descargar una norma en Markdown, las notas de Legis salen como cita destacada, separadas del texto legal."
+        },
+        {
+          "type": "correccion",
+          "description": "Completados en valenciano 23 artículos que estaban cortados, en los decretos 156, 157, 158 y 159/2007, 109/2011, 148/2014 y 90/2015 y en la Orden 64/2013."
+        }
+      ],
+      "va": [
+        {
+          "type": "nuevo",
+          "description": "98 avisos dins de l’articulat on dos normes xoquen, una s’ha quedat arrere o hi ha un dubte sense resoldre. Són lectures de Legis, no criteris oficials."
+        },
+        {
+          "type": "mejora",
+          "description": "En descarregar una norma en Markdown, les notes de Legis ixen com a cita destacada, separades del text legal."
+        },
+        {
+          "type": "correccion",
+          "description": "Completats en valencià 23 articles que estaven tallats, en els decrets 156, 157, 158 i 159/2007, 109/2011, 148/2014 i 90/2015 i en l’Ordre 64/2013."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.38.0",
     "date": "2026-12-27",
     "entries": {

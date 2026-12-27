@@ -42,7 +42,7 @@
       "type": "articulo",
       "id": "art-3",
       "title": "Tercera. Comunicación al órgano competente en materia de protección civil",
-      "content": "Si en algún momento, en alguna de las aulas, la temperatura fuera superior a los máximos recomendados, se podrá continuar la actividad en otra dependencia del centro o incluso comunicarlo al jefe de protección civil de la localidad, que es quien tiene la potestad de suspender la actividad académica. En caso de producirse esta última comunicación, se trasladará esta también a la Dirección Territorial de Educación, Cultura y Universidades competente, bien directamente o a través de la Inspección de Educación."
+      "content": "Si en algún momento, en alguna de las aulas, la temperatura fuera superior a los máximos recomendados, se podrá continuar la actividad en otra dependencia del centro o incluso comunicarlo al jefe de protección civil de la localidad, que es quien tiene la potestad de suspender la actividad académica. En caso de producirse esta última comunicación, se trasladará esta también a la Dirección Territorial de Educación, Cultura y Universidades competente, bien directamente o a través de la Inspección de Educación.\n\n[Nota de Legis CPMDEM · Choque entre normas: para el personal, los máximos no son una recomendación: el anexo III del Real Decreto 486/1997 fija 27 ºC en trabajo sedentario y 25 ºC en trabajo ligero. Al superarlos hay que tomar medidas, como cambiar de aula. A nuestro entender, superarlos no supone por sí solo un riesgo grave e inminente (artículo 4 de la Ley 31/1995). Es una lectura de Legis, no un criterio oficial.]"
     },
     {
       "type": "articulo",
@@ -55,7 +55,9 @@
     "enactedPursuantTo": [
       {
         "title": "Decreto 68/2026, de 4 de mayo, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de Educación, Cultura y Universidades (art. 7)",
-        "articles": ["art-7"],
+        "articles": [
+          "art-7"
+        ],
         "relationship": "habilitante"
       },
       {

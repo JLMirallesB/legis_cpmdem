@@ -42,6 +42,20 @@ export function lawToMarkdownWithHistory(law: Law): string {
   return lines.join('\n');
 }
 
+/**
+ * Las notas editoriales («[Nota de Legis CPMDEM · etiqueta: …]») salen como cita
+ * destacada, para que en el archivo descargado no se confundan con la norma.
+ */
+function notesAsQuotes(content: string): string {
+  return content
+    .split('\n\n')
+    .map((block) => {
+      const m = block.match(/^\[(Nota de Legis CPMDEM(?: · [^:\]]+)?):\s*([\s\S]*)\]$/);
+      return m ? `> **${m[1]}:** ${m[2].replace(/\n/g, '\n> ')}` : block;
+    })
+    .join('\n\n');
+}
+
 function headingPrefix(level: number): string {
   return '#'.repeat(Math.min(level, 6)) + ' ';
 }
@@ -80,7 +94,7 @@ function renderNodesConsolidated(nodes: StructureNode[], lines: string[], headin
     lines.push('');
     const text = node.content ?? node.versions?.[0]?.content ?? '';
     if (text) {
-      lines.push(text);
+      lines.push(notesAsQuotes(text));
       lines.push('');
     }
     if (node.children) {
@@ -101,11 +115,11 @@ function renderNodesWithHistory(nodes: StructureNode[], lines: string[], heading
           : `Versión original (${v.effectiveDate})`;
         lines.push(`> **${label}**`);
         lines.push('');
-        lines.push(v.content);
+        lines.push(notesAsQuotes(v.content));
         lines.push('');
       }
     } else if (node.content) {
-      lines.push(node.content);
+      lines.push(notesAsQuotes(node.content));
       lines.push('');
     }
 

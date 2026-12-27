@@ -471,6 +471,25 @@ debajo de los enlaces citados (`src/lib/clarifications.ts`,
   **Criterio interpretativo** (lectura adoptada aquí, sin respaldo escrito).
 - Formato admitido: `## ` por precepto, párrafos, listas con `- ` y `**negrita**`.
 
+## Avisos con etiqueta dentro del articulado
+
+Un aviso sobre un choque entre normas va dentro del `content` del artículo (y de `versions[0].content` si hay versiones), en un párrafo propio, en castellano y en valenciano:
+
+```
+[Nota de Legis CPMDEM · Choque entre normas: … Es una lectura de Legis, no un criterio oficial.]
+[Nota de Legis CPMDEM · Xoc entre normes: … És una lectura de Legis, no un criteri oficial.]
+```
+
+| Castellano | Valenciano | Cuándo |
+| --- | --- | --- |
+| Choque entre normas | Xoc entre normes | Dos normas en vigor dicen cosas incompatibles |
+| Pendiente de actualización | Pendent d’actualització | Una norma se ha quedado atrás respecto a otra posterior |
+| Duda sin resolver | Dubte sense resoldre | No está claro qué prevalece |
+
+- El párrafo no lleva saltos de línea ni corchetes `]` antes del final. La etiqueta no lleva dos puntos.
+- `src/lib/content-renderer.ts` lo pinta en un recuadro y `src/lib/markdown-export.ts` lo exporta como cita destacada.
+- No es texto de la norma: `hashText()` (`src/lib/refs-core.mjs`) lo quita antes de calcular la huella, así que añadirlo o retocarlo no marca como cambiadas las referencias de las fichas. Las notas antiguas sin etiqueta (`[Nota de Legis CPMDEM: …]`) sí cuentan en la huella.
+
 ## Índice de los anexos de currículo (`data/curriculos/asignaturas.json`)
 
 Empareja los apartados de los anexos de currículo en los dos idiomas (los identificadores cambian: `anexo-1-acordeon` / `anexo-1-acordio`) y dice qué bloques lleva cada uno. No contiene texto legal. Lo usa `npm run validate` a través de `scripts/curriculo-check.mjs`.
