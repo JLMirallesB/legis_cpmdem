@@ -1,5 +1,63 @@
 [
   {
+    "version": "2.37.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Ley 23/2018, de igualdad de las personas LGTBI: qué tiene que hacer el centro y qué apartados del art. 24 están suspendidos."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 8/2017, de identidad y expresión de género: nombre elegido, documentos del centro y papel del equipo directivo, con los apartados suspendidos señalados."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 26/2018, de infancia y adolescencia: reunión del alumnado, deber de comunicar la desprotección e imagen de los menores."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 7/2012, contra la violencia sobre la mujer: escolarización y traslado de matrícula, deber de comunicar y acreditación para permisos y tasas."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 193/2025 y Ley 5/2026: se avisa de lo que ha suspendido el Tribunal Constitucional, y la ficha de la Ley 5/2026 recoge sus cambios en las leyes 23/2018 y 26/2018."
+        },
+        {
+          "type": "correccion",
+          "description": "Ley 20/2017, de tasas: el cuadro de importes de las enseñanzas superiores (art. 14.1-5) se lee como tabla y se añaden las leyes que la han modificado."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Llei 23/2018, d'igualtat de les persones LGTBI: què ha de fer el centre i quins apartats de l'art. 24 estan suspesos."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 8/2017, d'identitat i expressió de gènere: nom triat, documents del centre i paper de l'equip directiu, amb els apartats suspesos assenyalats."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 26/2018, d'infància i adolescència: reunió de l'alumnat, deure de comunicar la desprotecció i imatge dels menors."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 7/2012, contra la violència sobre la dona: escolarització i trasllat de matrícula, deure de comunicar i acreditació per a permisos i taxes."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 193/2025 i Llei 5/2026: s'avisa del que ha suspés el Tribunal Constitucional, i la fitxa de la Llei 5/2026 arreplega els seus canvis en les lleis 23/2018 i 26/2018."
+        },
+        {
+          "type": "correccio",
+          "description": "Llei 20/2017, de taxes: el quadre d'imports dels ensenyaments superiors (art. 14.1-5) es llig com a taula i s'afigen les lleis que l'han modificada."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.36.0",
     "date": "2026-12-27",
     "entries": {

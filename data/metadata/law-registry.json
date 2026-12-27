@@ -1232,6 +1232,34 @@
       "status": "ingested",
       "category": "alumnado_familias",
       "notes": "BOE-A-2000-544, consolidada. El BOE trae dos identificadores de norma con errata (2003 por 2000), corregidos al ingestar. Notas en los arts. 9, 10 y 33. El reglamento (RD 1155/2024) NO está ingestado. Articulado en castellano."
+    },
+    {
+      "slug": "ley-23-2018",
+      "title": "Ley 23/2018 - Igualdad LGTBI",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "DOGV 8436, consolidada (BOE-A-2019-281). Versiones es del BOE y va del DOGV. Art. 24 con apartados suspendidos (recurso 7784-2026): revisar cuando el TC levante o mantenga la suspensión. Decreto 101/2020 (desarrollo) NO ingestado."
+    },
+    {
+      "slug": "ley-8-2017",
+      "title": "Ley 8/2017 - Identidad y expresión de género",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "DOGV 8019, consolidada (BOE-A-2017-5118). Versiones es del BOE y va del DOGV. Arts. 8, 23.2, 24.1 y 24.3 suspendidos (recurso 1549-2026, ATC 45/2026): revisar con la sentencia. Art. 9: BOE y DOGV no coinciden (apdos. 2-6). La Ley 5/2025 renumeró desde el art. 46. Decreto 102/2018 (desarrollo) NO ingestado."
+    },
+    {
+      "slug": "ley-26-2018",
+      "title": "Ley 26/2018 - Infancia y adolescencia",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "DOGV 8450, consolidada (BOE-A-2019-1986). Versiones es del BOE y va del DOGV. Suspensión del recurso 7784-2026 solo en arts. 8 y 82, ocultos. Decretos 35/2021, 60/2021 y 95/2023 (desarrollo) NO ingestados."
+    },
+    {
+      "slug": "ley-7-2012",
+      "title": "Ley 7/2012 - Violencia sobre la mujer",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "DOGV 6912, consolidada (BOE-A-2012-14978). Versiones es del BOE y va del DOGV. Decreto 63/2014 (desarrollo) NO ingestado. No confundir con el Decreto Ley 7/2012 (decreto-ley-7-2012)."
     }
   ]
 }

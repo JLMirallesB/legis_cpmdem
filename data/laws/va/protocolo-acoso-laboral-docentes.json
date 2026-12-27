@@ -54,6 +54,16 @@
         "lawId": "ley-organica-3-2007",
         "title": "LO 3/2007 - Igualtat de dones i hòmens",
         "description": "Definició d'assetjament sexual i per raó de sexe (art. 7 de la LO 3/2007)"
+      },
+      {
+        "lawId": "ley-8-2017",
+        "title": "Llei 8/2017 - Identitat i expressió de gènere",
+        "description": "Una de les normes en què es basa el protocol"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Llei 7/2012 - Violència sobre la dona",
+        "description": "Una de les normes en què es basa el protocol"
       }
     ]
   },

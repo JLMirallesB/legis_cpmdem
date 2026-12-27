@@ -19,7 +19,7 @@
     "programacio general anual",
     "pga"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -670,6 +670,34 @@
         "va": "c8f0e90e"
       },
       "checkedAt": "2026-12-17"
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-21",
+      "apartado": "2",
+      "note": {
+        "es": "Incluye cada curso garantías para que no se discrimine a las personas trans",
+        "va": "Inclou cada curs garanties perquè no es discrimine les persones trans"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "98774b8d",
+        "va": "0386ed44"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-24",
+      "apartado": "4",
+      "note": {
+        "es": "Recoge los cursos del plan de formación del centro sobre diversidad sexual, familiar y de género",
+        "va": "Arreplega els cursos del pla de formació del centre sobre diversitat sexual, familiar i de gènere"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "1ddd365e",
+        "va": "362ddb26"
+      }
     }
   ],
   "discarded": [
@@ -897,6 +925,13 @@
         "anexo-unico#modulo-i-marco-normativo-aplicable-a-la-.c"
       ],
       "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
+    },
+    {
+      "law": "ley-8-2017",
+      "items": [
+        "art-21#6"
+      ],
+      "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 21.2, ya recogido"
     }
   ]
 }

@@ -419,6 +419,11 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
         "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21)"
+      },
+      {
+        "lawId": "ley-8-2017",
+        "title": "Ley 8/2017 - Identidad y expresión de género",
+        "description": "Identidad de género en la inclusión educativa"
       }
     ]
   },

@@ -697,6 +697,16 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Reial Decret Legislatiu 1/2013 - Llei General de Discapacitat",
         "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21)"
+      },
+      {
+        "lawId": "ley-23-2018",
+        "title": "Llei 23/2018 - Igualtat LGTBI",
+        "description": "Els centres han de desplegar les accions del capítol III de la Llei 23/2018 (disposició addicional 4a de l'Orde 20/2019)"
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Llei 26/2018 - Infància i adolescència",
+        "description": "Unitats educatives terapèutiques i hospitals de dia: art. 50 de la Llei 26/2018 i art. 51 de l'Orde 20/2019"
       }
     ]
   },

@@ -54,6 +54,16 @@
         "lawId": "ley-organica-3-2007",
         "title": "LO 3/2007 - Igualdad de mujeres y hombres",
         "description": "Definición de acoso sexual y por razón de sexo (art. 7 de la LO 3/2007)"
+      },
+      {
+        "lawId": "ley-8-2017",
+        "title": "Ley 8/2017 - Identidad y expresión de género",
+        "description": "Una de las normas en que se basa el protocolo"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Ley 7/2012 - Violencia sobre la mujer",
+        "description": "Una de las normas en que se basa el protocolo"
       }
     ]
   },

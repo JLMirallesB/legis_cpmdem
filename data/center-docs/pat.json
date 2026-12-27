@@ -20,7 +20,7 @@
     "accion tutorial",
     "accio tutorial"
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -369,6 +369,13 @@
       "article": "preambulo",
       "apartado": "0",
       "reason": "Mención en el preámbulo (línea estratégica de la orientación y la acción tutorial): no regula el plan"
+    },
+    {
+      "law": "ley-23-2018",
+      "items": [
+        "art-24#5"
+      ],
+      "reason": "Se dirige a infantil, primaria, secundaria, bachillerato y formación profesional, no a los conservatorios; además está suspendido"
     }
   ],
   "related": [

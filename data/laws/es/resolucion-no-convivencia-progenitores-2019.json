@@ -47,6 +47,16 @@
         "lawId": "codigo-civil",
         "title": "Código Civil",
         "description": "Patria potestad, custodia y visitas (arts. 90 a 94 y 154 a 162)"
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Ley 26/2018 - Infancia y adolescencia",
+        "description": "Interés del menor cuando los progenitores no conviven"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Ley 7/2012 - Violencia sobre la mujer",
+        "description": "Escolarización inmediata y confidencialidad de los datos (arts. 15 y 25 de la Ley 7/2012)"
       }
     ]
   },

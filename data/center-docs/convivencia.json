@@ -22,7 +22,7 @@
     "bienestar y proteccion",
     "benestar i proteccio"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -217,6 +217,20 @@
         "va": "4b3dabd6"
       },
       "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-21",
+      "apartado": "2",
+      "note": {
+        "es": "Incluye acciones contra la discriminación de las personas trans y medidas de prevención e intervención",
+        "va": "Inclou accions contra la discriminació de les persones trans i mesures de prevenció i intervenció"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "98774b8d",
+        "va": "0386ed44"
+      }
     }
   ],
   "discarded": [
@@ -313,6 +327,13 @@
         "anexo-unico#modulo-iv-participacion-y-convivencia-ge.e"
       ],
       "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
+    },
+    {
+      "law": "ley-8-2017",
+      "items": [
+        "art-23#3"
+      ],
+      "reason": "Líneas de formación del profesorado que crea la Generalitat"
     }
   ],
   "related": [

@@ -614,7 +614,7 @@
                   "id": "art-60",
                   "number": "60",
                   "title": "Artículo 60. Tratamiento del alumnado menor de edad conforme al nombre registral.",
-                  "content": "El alumnado menor de edad que haya obtenido el cambio de nombre en el Registro, de acuerdo con lo establecido en los artículos 48 y 51 de esta ley, tiene derecho a obtener un trato conforme a su identidad en todas las actividades que se desarrollen en el ámbito educativo.\n\n[Nota de Legis CPMDEM: este article parla de qui ja ha canviat el nom en el Registre. A la Comunitat Valenciana cal mirar a més la Llei 8/2017, de 7 d'abril, de la Generalitat, sobre identitat i expressió de gènere, i la Llei 23/2018, de 29 de novembre, d'igualtat de les persones LGTBI, a la qual remet la disposició addicional quarta de l'Orde 20/2019. Les dos lleis no estan en Legis. És una lectura de Legis, sense suport escrit.]"
+                  "content": "El alumnado menor de edad que haya obtenido el cambio de nombre en el Registro, de acuerdo con lo establecido en los artículos 48 y 51 de esta ley, tiene derecho a obtener un trato conforme a su identidad en todas las actividades que se desarrollen en el ámbito educativo.\n\n[Nota de Legis CPMDEM: este article parla de qui ja ha canviat el nom en el Registre. A la Comunitat Valenciana cal mirar a més la Llei 8/2017, de 7 d'abril, de la Generalitat, sobre identitat i expressió de gènere, i la Llei 23/2018, de 29 de novembre, d'igualtat de les persones LGTBI, a la qual remet la disposició addicional quarta de l'Orde 20/2019. De la primera interessa sobretot l'art. 22 (nom triat) i de la segona, l'art. 24. És una lectura de Legis, sense suport escrit.]"
                 },
                 {
                   "type": "articulo",
@@ -1048,6 +1048,16 @@
         "lawId": "ley-15-2022",
         "title": "Llei 15/2022 - Igualtat de tracte i no discriminació",
         "description": "Igualtat de tracte, en general i per a les persones LGTBI"
+      },
+      {
+        "lawId": "ley-23-2018",
+        "title": "Llei 23/2018 - Igualtat LGTBI",
+        "description": "Igualtat de les persones LGTBI: llei valenciana i llei estatal"
+      },
+      {
+        "lawId": "ley-8-2017",
+        "title": "Llei 8/2017 - Identitat i expressió de gènere",
+        "description": "Nom triat en el centre (art. 22 de la Llei 8/2017) i infraccions i sancions, que són les de la llei estatal (art. 46)"
       }
     ]
   },

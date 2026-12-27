@@ -1082,6 +1082,11 @@
         "lawId": "ley-organica-2-2006",
         "title": "LOE - Llei Orgànica d'Educació",
         "description": "Escolarització immediata (disposició addicional 21a de la LOE) i igualtat en els consells escolars (art. 126.2)"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Llei 7/2012 - Violència sobre la dona",
+        "description": "Violència sobre la dona: llei valenciana i llei estatal"
       }
     ]
   },

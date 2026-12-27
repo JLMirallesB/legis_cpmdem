@@ -697,6 +697,16 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
         "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21)"
+      },
+      {
+        "lawId": "ley-23-2018",
+        "title": "Ley 23/2018 - Igualdad LGTBI",
+        "description": "Los centros tienen que desarrollar las acciones del capítulo III de la Ley 23/2018 (disposición adicional 4.ª de la Orden 20/2019)"
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Ley 26/2018 - Infancia y adolescencia",
+        "description": "Unidades educativas terapéuticas y hospitales de día: art. 50 de la Ley 26/2018 y art. 51 de la Orden 20/2019"
       }
     ]
   },

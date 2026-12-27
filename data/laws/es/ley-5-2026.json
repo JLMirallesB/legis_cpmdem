@@ -15,9 +15,10 @@
   "titleShort": "Ley 5/2026 - Medidas fiscales y administrativas",
   "category": "leyes_modificadoras",
   "vigpiracy": {
-    "status": "vigente",
-    "statusLabel": "Vigente",
-    "effectiveDate": "2026-08-11"
+    "status": "vigente_parcial",
+    "statusLabel": "Vigente, con preceptos suspendidos (entre ellos, los arts. 52.Uno y 157)",
+    "effectiveDate": "2026-08-11",
+    "lastModifiedDate": "2026-12-23"
   },
   "structure": [
     {
@@ -100,7 +101,55 @@
             {
               "type": "articulo",
               "id": "titulo-2-cap-1-6-nota",
-              "title": "Artículos 30 a 151",
+              "title": "Artículos 30 a 51",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-52",
+              "title": "Artículo 52. Modificación de la Ley 23/2018, de igualdad de las personas LGTBI",
+              "content": "Se modifican los apartados 1, 2, 5, 6 y 7 del artículo 24 y el apartado 3 del artículo 25 de la Ley 23/2018, de 29 de noviembre, de igualdad de las personas LGTBI, que queda como sigue:\n\nUno. Se modifican los apartados 1, 2, 5, 6 y 7 del artículo 24:\n\n«Artículo 24. Actuaciones específicas en los centros educativos\n\n1. A petición de cada consejo escolar se podrá incluir en el proyecto educativo y en todos los documentos que regulan la vida del centro, la promoción de la igualdad de todas las personas.\n\n2. Durante el curso escolar, se garantizará la igualdad en la diversidad y la no discriminación, así como medidas preventivas, de acompañamiento e intervención que dan respuesta a posibles casos de vulneración de derechos o violencia infringida.\n\n[…]\n\n5. Se incluirá en los planes de acción tutorial de las etapas de educación infantil, primaria, secundaria obligatoria, bachillerato y formación profesional, al menos un programa que fomente el respeto y la igualdad real y efectiva de todas las personas además de la lucha contra la discriminación.\n\n6. Dentro del plan de formación de cada centro se podrán organizar cursos de formación sobre igualdad real y efectiva de las personas además de la lucha contra la discriminación.\n\n7. Se fomentarán actividades de sensibilización para visibilizar la igualdad real y efectiva de todas las personas además de luchar contra la discriminación.»\n\n[El apartado dos modifica el artículo 25, de ámbito universitario - ver PDF original]\n\n[Nota de Legis CPMDEM: el apartado uno de este artículo está suspendido. El recurso 7784-2026 del presidente del Gobierno, admitido por el Tribunal Constitucional, comporta la suspensión desde el 10 de noviembre de 2026 para las partes del proceso y desde el 23 de diciembre de 2026 para el resto (BOE-A-2026-26912).]"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-2",
+              "title": "Artículos 53 a 141",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-142",
+              "title": "Artículo 142. Modificación de la Ley 26/2018, de infancia y adolescencia: principios, identidad y educación",
+              "content": "Se modifican los apartados 5 y 9 del artículo 3, los apartados 10, 12 y 14 del artículo 4, el apartado 1 del artículo 15, el apartado 5 del artículo 38, el apartado 3 del artículo 34, el artículo 38 y los apartados 3 y 4 del artículo 43 de la Ley 26/2018, de 21 de diciembre, de derechos y garantías de la infancia y la adolescencia, que queda como sigue:\n\nUno. Se modifican los apartados 5 y 9 el artículo 3:\n\n«Artículo 3. Principios rectores\n\n[…]\n\n5. El principio constitucional contenido en el artículo 14 de la carta magna referido a la igualdad de trato y la no discriminación por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.\n\n[…]\n\n9. La introducción del principio de igualdad entre el hombre y la mujer en el diseño, desarrollo y evaluación de las medidas que se adopten en esta materia.»\n\nDos. Se modifican los apartados 10, 12, y 14 del artículo 4:\n\n«Artículo 4. Líneas de actuación\n\n[…]\n\n10. La valoración del respeto a la singularidad y a las circunstancias personales de cada menor en cualquiera de sus facetas.\n\n[…]\n\n12. El libre desarrollo de su personalidad, concorde con su identidad personal.\n\n[…]\n\n14. La protección especial de los hijos e hijas menores de edad de víctimas de violencia contra la mujer prevista en el ordenamiento jurídico.»\n\nTres. Se modifica el apartado 1 del artículo 15:\n\n«Artículo 15. Derecho a la identidad y al nombre\n\n1. Los menores tienen derecho a preservar y desarrollar su propia identidad personal e idiosincrasia.»\n\nCuatro. Se modifica el apartado 5 del artículo 28:\n\n«Artículo 28. Funcionamiento de los puntos de encuentro familiar\n\n[…]\n\n5. Todas las actuaciones que lleve a cabo el punto de encuentro familiar incluirán, de un modo transversal, el principio de igualdad entre hombres y mujeres.»\n\nCinco. Se modifica el apartado 3 del artículo 34:\n\n«Artículo 34. Publicidad protagonizada por niños, niñas o adolescentes.\n\n[…]\n\n3. Se difundirá una imagen ajustada y positiva hacia el respeto de las libertades, derechos humanos, la singularidad y circunstancias personales de cada menor, con especial atención a la discapacidad.»\n\nSeis. Se modifica el artículo 38:\n\n«Artículo 38. Educación afectivo-sexual\n\nLas consellerias competentes en materia de educación y salud pública, de manera conjunta y coordinada, proporcionarán a las personas menores de edad una educación afectivo-sexual que les permita desarrollar las habilidades y actitudes necesarias para tomar decisiones informadas en este ámbito, reconociendo el derecho a la sexualidad. Las acciones educativas se desarrollarán preferentemente en el ámbito escolar y adoptarán una perspectiva basada en el principio constitucional de la igualdad entre hombres y mujeres, reconociendo la singularidad de cada menor, atendiendo especialmente a personas con discapacidad y a otros colectivos que requieran una actuación educativa compensatoria.»\n\nSiete. Se modifican los apartados 3 y 4 del artículo 43:\n\n«Artículo 43. Derecho a la educación\n\n[…]\n\n3. La conselleria competente en materia de educación debe garantizar la existencia de un número de plazas adecuado y suficiente, que asegure la efectividad del derecho a la educación de los menores adolescentes en igualdad de condiciones.\n\n4. Para hacer efectivo este derecho a la educación también en la adolescencia, la Generalitat debe fomentar las enseñanzas postobligatorias y la formación continua.\n\nAsimismo, debe impulsar las actividades extraescolares, de juego, de tiempo libre, culturales y deportivas, como instrumentos de aprendizaje y desarrollo personal a través del respeto y no discriminación de todos los menores.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-3",
+              "title": "Artículos 143 a 144",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-145",
+              "title": "Artículo 145. Modificación de la Ley 26/2018: contenidos educativos",
+              "content": "Se modifican los apartados 1 y 2 del artículo 44 de la Ley 26/2018, de 21 de diciembre, de derechos y garantías de la infancia y la adolescencia, que queda como sigue:\n\nUno. Se modifican los apartados 1 y 2 del artículo 44\n\n«Artículo 44. Contenidos educativos\n\n1. Las enseñanzas y la formación que se ofrezcan a la infancia y la adolescencia fomentarán el ejercicio pleno de su ciudadanía, el conocimiento y difusión de los derechos y deberes, el respeto a los derechos humanos y a los valores democráticos y el desarrollo de una cultura participativa abierta al respeto de la singularidad de cada persona. Los programas serán coeducativos y promoverán la igualdad de oportunidades entre hombres y mujeres, el respeto y tolerancia, de modo que con ellos se favorezca la prevención de actitudes y situaciones violentas y el respeto a la singularidad de cada persona.\n\n2. La formación integral de los menores en los centros de enseñanza contemplará la educación social, emocional y afectivo-sexual con el objetivo de fomentar el respeto entre los alumnos.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-4",
+              "title": "Artículo 146",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-147",
+              "title": "Artículo 147. Modificación de la Ley 26/2018: inclusión social del alumnado",
+              "content": "Se modifican los apartados 2 y 3 del artículo 52 de la Ley 26/2018, de 21 de diciembre, de derechos y garantías de la infancia y la adolescencia, que queda como sigue:\n\nUno. Se modifican los apartados 2 y 3 del artículo 52:\n\n«Artículo 52. Inclusión social del alumnado\n\n[…]\n\n2. Se prestará atención a todos los alumnos por igual independientemente de su condición, con especial atención a las situaciones de vulnerabilidad que los menores puedan presentar. Se garantizará al alumnado el aprendizaje de la cultura arraigada, así como sus costumbres y tradiciones y las lenguas oficiales de la Comunitat Valenciana. Esta atención específica se extenderá a los menores con posible desarraigo en materia de identidad cultural, para prevenir las repercusiones en su rendimiento escolar y ajuste personal.\n\n3. La oferta de plazas se regirá por criterios de eficiencia y productividad escolar, procurando el equilibrio y beneficio de todos los alumnos.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-5",
+              "title": "Artículos 148 a 151",
               "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
             }
           ]
@@ -190,7 +239,7 @@
                   "id": "art-157",
                   "title": "Artículo 157. Modificación del Decreto 193/2025, de convivencia: faltas graves y deberes del alumnado",
                   "number": "157",
-                  "content": "Se añade una nueva letra r al apartado 1 del artículo 25 y se añade una nueva letra e al apartado 2 del artículo 30 del Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat Valenciana, que quedan como sigue:\n\nUno. Se debe añadir una nueva letra r al apartado 1 del artículo 25, Faltas graves\n\n«1.r) El incumplimiento de la obligación de mantener el rostro sustancialmente descubierto establecida en el artículo 30.2 e de este Decreto.»\n\nDos. Se debe añadir una nueva letra e al apartado 2 del artículo 30, Deberes del alumnado\n\n«2.e) El deber de mantener el rostro sustancialmente descubierto durante toda la jornada académica, tanto en el interior de las aulas como en el resto de las dependencias e instalaciones del recinto escolar. Este deber es un principio básico de respeto y convivencia, esencial para garantizar la interacción socioafectiva, la comunicación lingüística, el desarrollo del proceso de enseñanza-aprendizaje y la seguridad organizativa del centro.\n\nQuedan exceptuados de este deber los supuestos en los que el uso de elementos de cobertura facial responda a prescripciones médicas o sanitarias, o se enmarque en actividades pedagógicas, culturales o teatrales expresamente autorizadas por la dirección del centro.»"
+                  "content": "Se añade una nueva letra r al apartado 1 del artículo 25 y se añade una nueva letra e al apartado 2 del artículo 30 del Decreto 193/2025, de 12 de diciembre, del Consell, de la convivencia en el sistema educativo de la Comunitat Valenciana, que quedan como sigue:\n\nUno. Se debe añadir una nueva letra r al apartado 1 del artículo 25, Faltas graves\n\n«1.r) El incumplimiento de la obligación de mantener el rostro sustancialmente descubierto establecida en el artículo 30.2 e de este Decreto.»\n\nDos. Se debe añadir una nueva letra e al apartado 2 del artículo 30, Deberes del alumnado\n\n«2.e) El deber de mantener el rostro sustancialmente descubierto durante toda la jornada académica, tanto en el interior de las aulas como en el resto de las dependencias e instalaciones del recinto escolar. Este deber es un principio básico de respeto y convivencia, esencial para garantizar la interacción socioafectiva, la comunicación lingüística, el desarrollo del proceso de enseñanza-aprendizaje y la seguridad organizativa del centro.\n\nQuedan exceptuados de este deber los supuestos en los que el uso de elementos de cobertura facial responda a prescripciones médicas o sanitarias, o se enmarque en actividades pedagógicas, culturales o teatrales expresamente autorizadas por la dirección del centro.»\n\n[Nota de Legis CPMDEM: todo este artículo (rostro descubierto del alumnado) está suspendido. El Tribunal Constitucional admitió el recurso de inconstitucionalidad 7784-2026 del presidente del Gobierno, que comporta la suspensión de su vigencia y aplicación desde el 10 de noviembre de 2026 para las partes del proceso y desde el 23 de diciembre de 2026 para los demás (providencia de 15 de diciembre de 2026, BOE-A-2026-26912). Mientras no se levante la suspensión, no se aplica.]"
                 }
               ]
             }
@@ -355,9 +404,58 @@
         ],
         "date": "2026-08-11",
         "description": "Los arts. 84 a 106 cambian la función pública valenciana: aplicación al personal de la conselleria de educación (art. 3.4), interinos, concursos, cambio de puesto por salud y carrera vertical. Los arts. 99.11 y 171.1.u (rostro descubierto) están suspendidos por el Tribunal Constitucional desde el 23 de diciembre de 2026"
+      },
+      {
+        "lawId": "ley-23-2018",
+        "title": "Ley 23/2018, de 29 de noviembre, de la Generalitat, de igualdad de las personas LGTBI",
+        "type": "modifica",
+        "articles": [
+          "art-14",
+          "art-24",
+          "art-25",
+          "art-38"
+        ],
+        "date": "2026-08-11",
+        "description": "El artículo 51 deroga el artículo 14. El artículo 52 modifica el artículo 24 (actuaciones de los centros educativos, suspendido por el Tribunal Constitucional) y el 25. El artículo 53 modifica el 38."
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Ley 26/2018, de 21 de diciembre, de la Generalitat, de derechos y garantías de la infancia y la adolescencia",
+        "type": "modifica",
+        "articles": [
+          "art-3",
+          "art-4",
+          "art-8",
+          "art-14",
+          "art-15",
+          "art-28",
+          "art-34",
+          "art-38",
+          "art-43",
+          "art-44",
+          "art-45",
+          "art-52",
+          "art-70",
+          "art-82",
+          "art-122"
+        ],
+        "date": "2026-08-11",
+        "description": "Los artículos 142 a 151 modifican, entre otros, los artículos 3 (principios), 15 (identidad y nombre), 38, 43, 44, 45 y 52 (educación). La suspensión del Tribunal Constitucional solo alcanza a un inciso del artículo 8 y al artículo 82."
       }
     ],
-    "posteriorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "recurso-inconstitucionalidad-7784-2026",
+        "title": "Providencia de 15 de diciembre de 2026, del Tribunal Constitucional (recurso 7784-2026)",
+        "type": "modifica",
+        "articles": [
+          "art-52",
+          "art-157"
+        ],
+        "date": "2026-12-15",
+        "description": "Suspende, entre otros preceptos, el art. 52.Uno (Ley 23/2018), el art. 157 (Decreto 193/2025) y el art. 89 (Ley 4/2021) desde el 23 de diciembre de 2026 para terceros"
+      }
+    ],
     "derogations": [
       {
         "lawId": "ley-20-2017",

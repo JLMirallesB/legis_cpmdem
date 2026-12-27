@@ -1685,6 +1685,11 @@
         "lawId": "ley-organica-2-2006",
         "title": "Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE)",
         "description": "Las referencias a niveles educativos de la LODE se entienden sustituidas por las denominaciones de la LOE (DA 16ª LOE)"
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Ley 26/2018 - Infancia y adolescencia",
+        "description": "Derecho de reunión del alumnado: art. 21 de la Ley 26/2018 y art. 8 de la LODE"
       }
     ]
   },

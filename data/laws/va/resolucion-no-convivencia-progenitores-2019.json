@@ -47,6 +47,16 @@
         "lawId": "codigo-civil",
         "title": "Codi Civil",
         "description": "Pàtria potestat, custòdia i visites (arts. 90 a 94 i 154 a 162)"
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Llei 26/2018 - Infància i adolescència",
+        "description": "Interés del menor quan els progenitors no conviuen"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Llei 7/2012 - Violència sobre la dona",
+        "description": "Escolarització immediata i confidencialitat de les dades (arts. 15 i 25 de la Llei 7/2012)"
       }
     ]
   },

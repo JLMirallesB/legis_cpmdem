@@ -855,6 +855,48 @@
         "es": "d37dd9fc",
         "va": "d37dd9fc"
       }
+    },
+    {
+      "law": "ley-23-2018",
+      "article": "art-24",
+      "apartado": "1",
+      "note": {
+        "es": "Puede pedir que el proyecto educativo incluya la promoción de la igualdad (suspendido por el Tribunal Constitucional)",
+        "va": "Pot demanar que el projecte educatiu incloga la promoció de la igualtat (suspés pel Tribunal Constitucional)"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "74d19a8a",
+        "va": "000feb58"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-23",
+      "apartado": "2",
+      "note": {
+        "es": "Supervisa el proyecto educativo en lo relativo a la identidad de género (suspendido por el Tribunal Constitucional)",
+        "va": "Supervisa el projecte educatiu en el que toca a la identitat de gènere (suspés pel Tribunal Constitucional)"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "0df96d4b",
+        "va": "5bc1b98d"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-24",
+      "apartado": "3",
+      "note": {
+        "es": "Acuerda con las familias las acciones de respeto a la diversidad (suspendido por el Tribunal Constitucional)",
+        "va": "Acorda amb les famílies les accions de respecte a la diversitat (suspés pel Tribunal Constitucional)"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "2c6500d0",
+        "va": "1c94b5f0"
+      }
     }
   ],
   "discarded": [
@@ -1289,6 +1331,13 @@
         "preambulo#0"
       ],
       "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
+    },
+    {
+      "law": "ley-8-2017",
+      "items": [
+        "art-24#4"
+      ],
+      "reason": "La coincidencia está en la nota de Legis; no asigna funciones al consejo escolar"
     }
   ],
   "titleTerms": [

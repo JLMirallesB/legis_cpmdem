@@ -30,7 +30,7 @@
     "tutoras o los tutores",
     "tutoras y tutores"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "decreto-156-2007",
@@ -1026,6 +1026,15 @@
         "art-18#3"
       ],
       "reason": "«Tutores» en el sentido de representantes legales, no la tutoría docente"
+    },
+    {
+      "law": "ley-23-2018",
+      "items": [
+        "art-23#2.a",
+        "art-23#2.b",
+        "art-24#5"
+      ],
+      "reason": "Formación que organiza la conselleria y un programa para etapas que no son las del conservatorio; no asigna funciones a la tutoría"
     }
   ],
   "titleTerms": [

@@ -1051,6 +1051,48 @@
         "es": "0673ca88",
         "va": "0673ca88"
       }
+    },
+    {
+      "law": "ley-23-2018",
+      "article": "art-24",
+      "apartado": "1",
+      "note": {
+        "es": "A petición del consejo escolar, puede incluir la promoción de la igualdad (suspendido por el Tribunal Constitucional)",
+        "va": "A petició del consell escolar, pot incloure la promoció de la igualtat (suspés pel Tribunal Constitucional)"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "74d19a8a",
+        "va": "000feb58"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-21",
+      "apartado": "2",
+      "note": {
+        "es": "Incluye garantías para que no se discrimine a las personas trans",
+        "va": "Inclou garanties perquè no es discrimine les persones trans"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "98774b8d",
+        "va": "0386ed44"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-23",
+      "apartado": "2",
+      "note": {
+        "es": "No tendría que abordar de forma específica la identidad de género (suspendido por el Tribunal Constitucional)",
+        "va": "No hauria d'abordar de manera específica la identitat de gènere (suspés pel Tribunal Constitucional)"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "0df96d4b",
+        "va": "5bc1b98d"
+      }
     }
   ],
   "discarded": [
@@ -1294,6 +1336,13 @@
         "art-21#2"
       ],
       "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 21.1.b, ya recogido"
+    },
+    {
+      "law": "ley-8-2017",
+      "items": [
+        "art-23#3"
+      ],
+      "reason": "Líneas de formación del profesorado: la coincidencia está en la nota de Legis"
     }
   ],
   "parts": [

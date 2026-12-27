@@ -465,6 +465,48 @@
         "es": "0673ca88",
         "va": "0673ca88"
       }
+    },
+    {
+      "law": "ley-23-2018",
+      "article": "art-24",
+      "apartado": "3",
+      "note": {
+        "es": "Tienen que catalogar las faltas por LGTBIfobia y sus medidas disciplinarias",
+        "va": "Han de catalogar les faltes per LGTBIfòbia i les seues mesures disciplinàries"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "84782343",
+        "va": "ac3b2e13"
+      }
+    },
+    {
+      "law": "ley-8-2017",
+      "article": "art-21",
+      "apartado": "2",
+      "note": {
+        "es": "El reglamento de régimen interno (hoy, estas normas) regula las faltas por discriminación de las personas trans",
+        "va": "El reglament de règim intern (hui, estes normes) regula les faltes per discriminació de les persones trans"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "98774b8d",
+        "va": "0386ed44"
+      }
+    },
+    {
+      "law": "ley-26-2018",
+      "article": "art-21",
+      "apartado": "0",
+      "note": {
+        "es": "Regulan cómo se reúne el alumnado y cuándo hace falta autorización de la familia; no la exigen a partir de los 14 años, salvo que la ley diga otra cosa",
+        "va": "Regulen com es reunix l'alumnat i quan fa falta autorització de la família; no l'exigixen a partir dels 14 anys, llevat que la llei diga una altra cosa"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "7f183fe4",
+        "va": "9e0e035e"
+      }
     }
   ],
   "discarded": [
@@ -593,6 +635,20 @@
         "art-21#2"
       ],
       "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 21.1.b, ya recogido"
+    },
+    {
+      "law": "ley-23-2018",
+      "items": [
+        "art-24#7"
+      ],
+      "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 24.3, ya recogido"
+    },
+    {
+      "law": "ley-8-2017",
+      "items": [
+        "art-21#6"
+      ],
+      "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 21.2, ya recogido"
     }
   ]
 }

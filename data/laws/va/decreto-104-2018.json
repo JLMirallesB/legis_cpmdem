@@ -419,6 +419,11 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Reial Decret Legislatiu 1/2013 - Llei General de Discapacitat",
         "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21)"
+      },
+      {
+        "lawId": "ley-8-2017",
+        "title": "Llei 8/2017 - Identitat i expressió de gènere",
+        "description": "Identitat de gènere en la inclusió educativa"
       }
     ]
   },

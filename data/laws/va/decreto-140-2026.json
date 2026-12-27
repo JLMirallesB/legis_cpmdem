@@ -214,6 +214,11 @@
         "lawId": "ley-31-1995",
         "title": "Llei 31/1995 - Prevenció de riscos laborals",
         "description": "Canvi de lloc per salut (art. 25)"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Llei 7/2012 - Violència sobre la dona",
+        "description": "Comissió de servicis per violència de gènere (art. 5.2 del Decret 140/2026)"
       }
     ]
   },

@@ -688,6 +688,11 @@
         "lawId": "ley-organica-1-2004",
         "title": "LO 1/2004 - Violència de gènere",
         "description": "Com s'acredita la condició de víctima (art. 23 de la LO 1/2004)"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Llei 7/2012 - Violència sobre la dona",
+        "description": "Com s'acredita la condició de víctima (art. 9 de la Llei 7/2012)"
       }
     ]
   },

@@ -214,6 +214,11 @@
         "lawId": "ley-31-1995",
         "title": "Ley 31/1995 - Prevención de riesgos laborales",
         "description": "Cambio de puesto por salud (art. 25)"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Ley 7/2012 - Violencia sobre la mujer",
+        "description": "Comisión de servicios por violencia de género (art. 5.2 del Decreto 140/2026)"
       }
     ]
   },

@@ -1082,6 +1082,11 @@
         "lawId": "ley-organica-2-2006",
         "title": "LOE - Ley Orgánica de Educación",
         "description": "Escolarización inmediata (disposición adicional 21.ª de la LOE) e igualdad en los consejos escolares (art. 126.2)"
+      },
+      {
+        "lawId": "ley-7-2012",
+        "title": "Ley 7/2012 - Violencia sobre la mujer",
+        "description": "Violencia sobre la mujer: ley valenciana y ley estatal"
       }
     ]
   },

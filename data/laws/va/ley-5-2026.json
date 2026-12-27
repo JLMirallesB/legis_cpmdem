@@ -15,9 +15,10 @@
   "titleShort": "Llei 5/2026 - Mesures fiscals i administratives",
   "category": "leyes_modificadoras",
   "vigpiracy": {
-    "status": "vigente",
-    "statusLabel": "Vigent",
-    "effectiveDate": "2026-08-11"
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent, amb preceptes suspesos (entre ells, els arts. 52.U i 157)",
+    "effectiveDate": "2026-08-11",
+    "lastModifiedDate": "2026-12-23"
   },
   "structure": [
     {
@@ -100,7 +101,55 @@
             {
               "type": "articulo",
               "id": "titulo-2-cap-1-6-nota",
-              "title": "Articles 30 a 151",
+              "title": "Articles 30 a 51",
+              "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-52",
+              "title": "Article 52. Modificació de la Llei 23/2018, d'igualtat de les persones LGTBI",
+              "content": "Es modifiquen els apartats 1, 2, 5, 6 i 7 de l’article 24 i l’apartat 3 de l’article 25 de la Llei 23/2018, de 29 de novembre, d’igualtat de les persones LGTBI, que queda com seguix:\n\nU. Es modifiquen els apartats 1, 2, 5, 6 i 7 de l’article 24:\n\n«Article 24. Actuacions específiques en els centres educatius\n\n1. A petició de cada consell escolar es podrà incloure en el projecte educatiu i en tots els documents que regulen la vida del centre, la promoció de la igualtat de totes les persones.\n\n2. Durant el curs escolar, es garantirà la igualtat en la diversitat i la no-discriminació, així com mesures preventives, d’acompanyament i intervenció que donen resposta a possibles casos de vulneració de drets o violència infringida.\n\n[…]\n\n5. S’inclourà en els plans d’acció tutorial de les etapes d’educació infantil, primària, secundària obligatòria, batxillerat i formació professional, almenys un programa que fomente el respecte i la igualtat real i efectiva de totes les persones a més de la lluita contra la discriminació.\n\n6. Dins del pla de formació de cada centre es podran organitzar cursos de formació sobre igualtat real i efectiva de les persones a més de la lluita contra la discriminació.\n\n7. Es fomentaran activitats de sensibilització per a visibilitzar la igualtat real i efectiva de totes les persones a més de lluitar contra la discriminació.»\n\n[L'apartat dos modifica l'article 25, d'àmbit universitari - vegeu PDF original]\n\n[Nota de Legis CPMDEM: l'apartat u d'este article està suspés. El recurs 7784-2026 del president del Govern, admés pel Tribunal Constitucional, comporta la suspensió des del 10 de novembre de 2026 per a les parts del procés i des del 23 de desembre de 2026 per a la resta (BOE-A-2026-26912).]"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-2",
+              "title": "Articles 53 a 141",
+              "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-142",
+              "title": "Article 142. Modificació de la Llei 26/2018, d'infància i adolescència: principis, identitat i educació",
+              "content": "Es modifiquen els apartats 5 i 9 de l’article 3, els apartats 10, 12 i 14 de l’article 4, l’apartat 1 de l’article 15, l’apartat 5 de l’article 38, l’apartat 3 de l’article 34, l’article 38 i els apartats 3 i 4 de l’article 43 de la Llei 26/2018, de 21 de desembre, de drets i garanties de la infància i l’adolescència, que queda com seguix:\n\nU. Es modifiquen els apartats 5 i 9 l’article 3:\n\n«Article 3. Principis rectors\n\n[…]\n\n5. El principi constitucional contingut en l’article 14 de la carta magna referit a la igualtat de tracte i la no-discriminació per raó de naixement, raça, sexe, religió, opinió o qualsevol altra condició o circumstància personal o social.\n\n[…]\n\n9. La introducció del principi d’igualtat entre l’home i la dona en el disseny, desenrotllament i avaluació de les mesures que s’adopten en esta matèria.»\n\nDos. Es modifiquen els apartats 10, 12, i 14 de l’article 4:\n\n«Article 4. Línies d’actuació\n\n[…]\n\n10. La valoració del respecte a la singularitat i a les circumstàncies personals de cada menor en qualsevol de les seues facetes.\n\n[…]\n\n12. El lliure desenrotllament de la seua personalitat, d’acord amb la seua identitat personal.\n\n[…]\n\n14. La protecció especial dels fills i filles menors d’edat de víctimes de violència contra la dona prevista en l’ordenament jurídic.»\n\nTres. Es modifica l’apartat 1 de l’article 15:\n\n«Article 15. Dret a la identitat i al nom\n\n1. Els menors tenen dret a preservar i desenrotllar la seua pròpia identitat personal i idiosincràsia.»\n\nQuatre. Es modifica l’apartat 5 de l’article 28:\n\n«Article 28. Funcionament dels punts de trobada familiar\n\n[…]\n\n5. Totes les actuacions que duga a terme el punt de trobada familiar inclouran, d’un mode transversal, el principi d’igualtat entre homes i dones.»\n\nCinc. Es modifica l’apartat 3 de l’article 34:\n\n«Article 34. Publicitat protagonitzada per xiquets, xiquetes o adolescents.\n\n[…]\n\n3. Es difondrà una imatge ajustada i positiva cap al respecte de les llibertats, els drets humans, la singularitat i circumstàncies personals de cada menor, amb especial atenció a la discapacitat.»\n\nSis. Es modifica l’article 38:\n\n«Article 38. Educació afectivosexual\n\nLes conselleries competents en matèria d’educació i salut pública, de manera conjunta i coordinada, proporcionaran a les persones menors d’edat una educació afectivosexual que els permeta desenrotllar les habilitats i les actituds necessàries per a prendre decisions informades en este àmbit, reconeixent el dret a la sexualitat. Les accions educatives es desenrotllaran preferentment en l’àmbit escolar i adoptaran una perspectiva basada en el principi constitucional de la igualtat entre hòmens i dones, reconeixent la singularitat de cada menor, atenent especialment persones amb discapacitat i altres col·lectius que requerisquen una actuació educativa compensatòria.»\n\nSet. Es modifiquen els apartats 3 i 4 de l’article 43:\n\n«Article 43. Dret a l’educació\n\n[…]\n\n3. La conselleria competent en matèria d’educació ha de garantir l’existència d’un nombre de places adequat i suficient, que assegure l’efectivitat del dret a l’educació dels menors adolescents en igualtat de condicions.\n\n4. Per a fer efectiu este dret a l’educació també en l’adolescència, la Generalitat ha de fomentar les ensenyances postobligatòries i la formació contínua.\n\nAixí mateix, ha d’impulsar les activitats extraescolars, de joc, de temps lliure, culturals i esportives, com a instruments d’aprenentatge i desenrotllament personal a través del respecte i no-discriminació de tots els menors.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-3",
+              "title": "Articles 143 a 144",
+              "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-145",
+              "title": "Article 145. Modificació de la Llei 26/2018: continguts educatius",
+              "content": "Es modifiquen els apartats 1 i 2 de l’article 44 de la Llei 26/2018, de 21 de desembre, de drets i garanties de la infància i l’adolescència, que queda com seguix:\n\nU. Es modifiquen els apartats 1 i 2 de l’article 44\n\n«Article 44. Continguts educatius\n\n1. Les ensenyances i la formació que s’oferisquen a la infància i l’adolescència fomentaran l’exercici ple de la seua ciutadania, el coneixement i difusió dels drets i deures, el respecte als drets humans i als valors democràtics i el desenrotllament d’una cultura participativa oberta al respecte de la singularitat de cada persona. Els programes seran coeducatius i promouran la igualtat d’oportunitats entre hòmens i dones, el respecte i tolerància, de manera que amb estos s’afavorisca la prevenció d’actituds i situacions violentes i el respecte a la singularitat de cada persona.\n\n2. La formació integral dels menors en els centres d’ensenyança contemplarà l’educació social, emocional i afectivosexual amb l’objectiu de fomentar el respecte entre els alumnes.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-4",
+              "title": "Article 146",
+              "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-147",
+              "title": "Article 147. Modificació de la Llei 26/2018: inclusió social de l'alumnat",
+              "content": "Es modifiquen els apartats 2 i 3 de l’article 52 de la Llei 26/2018, de 21 de desembre, de drets i garanties de la infància i l’adolescència, que queda com seguix:\n\nU. Es modifiquen els apartats 2 i 3 de l’article 52:\n\n«Article 52. Inclusió social de l’alumnat\n\n[…]\n\n2. Es pararà atenció a tots els alumnes per igual independentment de la seua condició, amb especial atenció a les situacions de vulnerabilitat que els menors puguen presentar. Es garantirà a l’alumnat l’aprenentatge de la cultura arrelada, així com els seus costums i tradicions i les llengües oficials de la Comunitat Valenciana. Esta atenció específica s’estendrà als menors amb possible desarrelament en matèria d’identitat cultural, per a previndre les repercussions en el seu rendiment escolar i ajust personal.\n\n3. L’oferta de places es regirà per criteris d’eficiència i productivitat escolar, procurant l’equilibri i el benefici de tots els alumnes.»"
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-2-cap-1-6-nota-5",
+              "title": "Articles 148 a 151",
               "content": "[No relatiu a conservatoris professionals de música i dansa - vegeu PDF original]"
             }
           ]
@@ -190,7 +239,7 @@
                   "id": "art-157",
                   "title": "Article 157. Modificació del Decret 193/2025, de convivència: faltes greus i deures de l’alumnat",
                   "number": "157",
-                  "content": "S’afig una nova lletra r a l’apartat 1 de l’article 25 i s’afig una nova lletra e a l’apartat 2 de l’article 30 del Decret 193/2025, de 12 de desembre, del Consell, de la convivència en el sistema educatiu de la Comunitat Valenciana, que queden com seguix:\n\nU. S’ha d’afegir una nova lletra r a l’apartat 1 de l’article 25, Faltes greus\n\n«1.r) L’incompliment de l’obligació de mantindre el rostre substancialment descobert establida en l’article 30.2 e d’este Decret.»\n\nDos. S’ha d’afegir una nova lletra e a l’apartat 2 de l’article 30, Deures de l’alumnat\n\n«2.e) El deure de mantindre el rostre substancialment descobert durant tota la jornada acadèmica, tant a l’interior de les aules com en la resta de les dependències i instal·lacions del recinte escolar. Este deure és un principi bàsic de respecte i convivència, essencial per a garantir la interacció socioafectiva, la comunicació lingüística, el desenrotllament del procés d’ensenyança-aprenentatge i la seguretat organitzativa del centre.\n\nQueden exceptuats d’este deure els supòsits en els quals l’ús d’elements de cobertura facial responga a prescripcions mèdiques o sanitàries, o s’emmarque en activitats pedagògiques, culturals o teatrals expressament autoritzades per la direcció del centre.»"
+                  "content": "S’afig una nova lletra r a l’apartat 1 de l’article 25 i s’afig una nova lletra e a l’apartat 2 de l’article 30 del Decret 193/2025, de 12 de desembre, del Consell, de la convivència en el sistema educatiu de la Comunitat Valenciana, que queden com seguix:\n\nU. S’ha d’afegir una nova lletra r a l’apartat 1 de l’article 25, Faltes greus\n\n«1.r) L’incompliment de l’obligació de mantindre el rostre substancialment descobert establida en l’article 30.2 e d’este Decret.»\n\nDos. S’ha d’afegir una nova lletra e a l’apartat 2 de l’article 30, Deures de l’alumnat\n\n«2.e) El deure de mantindre el rostre substancialment descobert durant tota la jornada acadèmica, tant a l’interior de les aules com en la resta de les dependències i instal·lacions del recinte escolar. Este deure és un principi bàsic de respecte i convivència, essencial per a garantir la interacció socioafectiva, la comunicació lingüística, el desenrotllament del procés d’ensenyança-aprenentatge i la seguretat organitzativa del centre.\n\nQueden exceptuats d’este deure els supòsits en els quals l’ús d’elements de cobertura facial responga a prescripcions mèdiques o sanitàries, o s’emmarque en activitats pedagògiques, culturals o teatrals expressament autoritzades per la direcció del centre.»\n\n[Nota de Legis CPMDEM: tot este article (rostre descobert de l'alumnat) està suspés. El Tribunal Constitucional va admetre el recurs d'inconstitucionalitat 7784-2026 del president del Govern, que comporta la suspensió de la seua vigència i aplicació des del 10 de novembre de 2026 per a les parts del procés i des del 23 de desembre de 2026 per a la resta (providència de 15 de desembre de 2026, BOE-A-2026-26912). Mentre no s'alce la suspensió, no s'aplica.]"
                 }
               ]
             }
@@ -355,9 +404,58 @@
         ],
         "date": "2026-08-11",
         "description": "Els arts. 84 a 106 canvien la funció pública valenciana: aplicació al personal de la conselleria d'educació (art. 3.4), interins, concursos, canvi de lloc per salut i carrera vertical. Els arts. 99.11 i 171.1.u (rostre descobert) estan suspesos pel Tribunal Constitucional des del 23 de desembre de 2026"
+      },
+      {
+        "lawId": "ley-23-2018",
+        "title": "Llei 23/2018, de 29 de novembre, de la Generalitat, d'igualtat de les persones LGTBI",
+        "type": "modifica",
+        "articles": [
+          "art-14",
+          "art-24",
+          "art-25",
+          "art-38"
+        ],
+        "date": "2026-08-11",
+        "description": "L'article 51 deroga l'article 14. L'article 52 modifica l'article 24 (actuacions dels centres educatius, suspés pel Tribunal Constitucional) i el 25. L'article 53 modifica el 38."
+      },
+      {
+        "lawId": "ley-26-2018",
+        "title": "Llei 26/2018, de 21 de desembre, de la Generalitat, de drets i garanties de la infància i l'adolescència",
+        "type": "modifica",
+        "articles": [
+          "art-3",
+          "art-4",
+          "art-8",
+          "art-14",
+          "art-15",
+          "art-28",
+          "art-34",
+          "art-38",
+          "art-43",
+          "art-44",
+          "art-45",
+          "art-52",
+          "art-70",
+          "art-82",
+          "art-122"
+        ],
+        "date": "2026-08-11",
+        "description": "Els articles 142 a 151 modifiquen, entre altres, els articles 3 (principis), 15 (identitat i nom), 38, 43, 44, 45 i 52 (educació). La suspensió del Tribunal Constitucional només arriba a un incís de l'article 8 i a l'article 82."
       }
     ],
-    "posteriorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "recurso-inconstitucionalidad-7784-2026",
+        "title": "Providència de 15 de desembre de 2026, del Tribunal Constitucional (recurs 7784-2026)",
+        "type": "modifica",
+        "articles": [
+          "art-52",
+          "art-157"
+        ],
+        "date": "2026-12-15",
+        "description": "Suspén, entre altres preceptes, l'art. 52.U (Llei 23/2018), l'art. 157 (Decret 193/2025) i l'art. 89 (Llei 4/2021) des del 23 de desembre de 2026 per a tercers"
+      }
+    ],
     "derogations": [
       {
         "lawId": "ley-20-2017",

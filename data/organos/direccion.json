@@ -1687,6 +1687,20 @@
         "es": "b12f3b17",
         "va": "b12f3b17"
       }
+    },
+    {
+      "law": "ley-7-2012",
+      "article": "art-40",
+      "apartado": "1",
+      "note": {
+        "es": "Comunica a la conselleria las situaciones de violencia sobre la mujer que detecta el profesorado; si hay indicios de delito, se da cuenta también a la autoridad competente",
+        "va": "Comunica a la conselleria les situacions de violència sobre la dona que detecta el professorat; si hi ha indicis de delicte, es dona compte també a l'autoritat competent"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "9d0e9edd",
+        "va": "761df381"
+      }
     }
   ],
   "discarded": [

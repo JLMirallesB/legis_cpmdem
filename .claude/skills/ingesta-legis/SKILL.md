@@ -23,6 +23,7 @@ curl -s -H 'Accept: application/xml' https://www.boe.es/datosabiertos/api/legisl
 - Mirar `estado_consolidacion` y `fecha_actualizacion` en `/metadatos`: si no está «Finalizado», buscar aparte lo más reciente.
 - Comprobar que la modificadora sigue en vigor antes de citarla en una nota.
 - Si la norma no está en la API de consolidada, usar la pestaña «Análisis» de `https://www.boe.es/buscar/doc.php?id=…`; en las valencianas, además, el análisis del DOGV.
+- **Recursos y suspensiones del Tribunal Constitucional:** abrir la providencia, auto o sentencia y llevar **cada** precepto de su lista a **todas** las fichas afectadas, no solo a la ley que se ingesta. Los decretos valencianos no tienen análisis propio en la consolidada del BOE: lo que les pasa sale en el de la ley que los modificó. (El 26/12/2026 el recurso 7784-2026 se anotó en la Ley 4/2021 y no en el Decreto 193/2025 ni en la Ley 5/2026, aunque la providencia los nombraba.)
 - Al terminar, el recuento de `posteriorAffectations` tiene que cuadrar con la lista del BOE; lo que se deje fuera, se dice.
 
 #### 1. Descargar y extraer texto
