@@ -172,6 +172,45 @@ function checkUrls(text, file, where) {
   }
 }
 
+// ── Textos cortados y avisos con etiqueta ───────────────────────────
+// La extracción del DOGV se comió el texto que seguía a un enlace («d’acord amb
+// l’») en 23 artículos en valenciano y nadie lo vio hasta el 27/12/2026.
+const NOTA_LEGIS = /^\[Nota de Legis CPMDEM/;
+const ACABA_EN_APOSTROFO = /(?:^|[\s(])(?:l|d|s|n|m|t)[’']$/i;
+const ACABA_A_MEDIAS = /(?:^|\s)(?:de|del|al|la|el|els|les|los|las|amb|con|en|per|por|para|que|y|i|o)$/i;
+
+function checkTextoCortado(text, file, where) {
+  if (!text) return;
+  const parrafos = text.split('\n\n').filter(p => p.trim() && !NOTA_LEGIS.test(p));
+  parrafos.forEach((p, i) => {
+    const t = p.trim();
+    if (ACABA_EN_APOSTROFO.test(t)) {
+      error(file, `${where}: texto cortado, un párrafo acaba en «${t.slice(-40)}»`);
+    } else if (i === parrafos.length - 1 && !t.startsWith('|') && ACABA_A_MEDIAS.test(t)) {
+      warn(file, `${where}: el texto parece cortado, acaba en «${t.slice(-40)}»`);
+    }
+  });
+}
+
+const ETIQUETAS_AVISO = new Set([
+  'Choque entre normas', 'Pendiente de actualización', 'Duda sin resolver',
+  'Xoc entre normes', 'Pendent d’actualització', 'Dubte sense resoldre',
+]);
+const etiquetasDe = text => [...(text || '').matchAll(/\[Nota de Legis CPMDEM · ([^:\]\n]+):/g)].map(m => m[1]);
+
+// Los avisos van en el texto vigente. En una versión antigua hablarían de un
+// articulado que ya no está en vigor.
+function checkAvisos(node, file, ctx) {
+  for (const e of etiquetasDe(node.content)) {
+    if (!ETIQUETAS_AVISO.has(e)) error(file, `${ctx} (${node.id}): etiqueta de aviso desconocida: «${e}»`);
+  }
+  (node.versions || []).slice(1).forEach(v => {
+    if (etiquetasDe(v.content).length) {
+      warn(file, `${ctx} (${node.id}): hay un aviso con etiqueta en la versión antigua ${v.versionId}`);
+    }
+  });
+}
+
 function validateStructure(nodes, file, ids, parentContext = 'structure') {
   if (!Array.isArray(nodes)) {
     error(file, `${parentContext} no es un array`);
@@ -187,6 +226,9 @@ function validateStructure(nodes, file, ids, parentContext = 'structure') {
     requireString(node, 'title', file, ctx);
 
     checkUrls(node.content, file, `${ctx} (${node.id})`);
+
+    checkTextoCortado(node.content, file, `${ctx} (${node.id})`);
+    checkAvisos(node, file, ctx);
 
     // Check unique IDs
     if (node.id) {
@@ -525,6 +567,18 @@ function validateRefs() {
               warn(`${slug}/${n.id}`, `apartados desiguales entre idiomas: ${a} en es, ${b} en va`);
             }
           }
+        }
+        // Un idioma con mucho menos texto que el otro, o con distintos avisos.
+        const gemelo = c ? findNode(otro.structure, n.id) : null;
+        if (gemelo) {
+          const cVa = currentContent(gemelo) || '';
+          const sinNotas = s => s.split('\n\n').filter(p => !NOTA_LEGIS.test(p)).join('\n\n').length;
+          const [lEs, lVa] = [sinNotas(c), sinNotas(cVa)];
+          if (Math.max(lEs, lVa) > 300 && Math.min(lEs, lVa) < 0.6 * Math.max(lEs, lVa)) {
+            warn(`${slug}/${n.id}`, `texto desigual entre idiomas: ${lEs} caracteres en es, ${lVa} en va`);
+          }
+          const [aEs, aVa] = [etiquetasDe(c).length, etiquetasDe(cVa).length];
+          if (aEs !== aVa) error(`${slug}/${n.id}`, `avisos con etiqueta desiguales: ${aEs} en es, ${aVa} en va`);
         }
         if (n.children) walk(n.children);
       }

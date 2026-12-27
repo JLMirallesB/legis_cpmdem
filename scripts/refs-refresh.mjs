@@ -5,7 +5,8 @@
  * fecha de revisión a hoy.
  *
  *   node scripts/refs-refresh.mjs           informe de qué cambiaría
- *   node scripts/refs-refresh.mjs --write   aplica
+ *   … --ley <slug> [--articulo <id>] [--ficha <slug>] --write   sella solo esas
+ *   … --todas --write                       sella todas (solo si se han mirado todas)
  *
  * OJO: esto da por bueno el texto actual. Ejecutarlo solo DESPUÉS de mirar qué
  * ha cambiado y comprobar que la cita sigue diciendo lo que se quería citar;
@@ -18,6 +19,18 @@ import { findNode, currentContent, resolveApartado, resolveApartadoTree, hashTex
 
 const DATA = join(import.meta.dirname, '..', 'data');
 const WRITE = process.argv.includes('--write');
+const opcion = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+const [LEY, ARTICULO, FICHA] = ['--ley', '--articulo', '--ficha'].map(opcion);
+for (const [n, v] of [['--ley', LEY], ['--articulo', ARTICULO], ['--ficha', FICHA]]) {
+  if (process.argv.includes(n) && (!v || v.startsWith('--'))) {
+    console.error(`Falta el valor de ${n}.`);
+    process.exit(1);
+  }
+}
+if (WRITE && !LEY && !FICHA && !process.argv.includes('--todas')) {
+  console.error('Di qué has revisado: --ley <slug> [--articulo <id>] o --ficha <slug>. Para todas, --todas.');
+  process.exit(1);
+}
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const laws = {};
@@ -50,7 +63,10 @@ for (const dir of fuentes) for (const file of readdirSync(dir).filter(f => f.end
   const nb = JSON.parse(readFileSync(path, 'utf8'));
   let tocado = false;
 
+  if (FICHA && nb.slug !== FICHA) continue;
+
   for (const ref of nb.refs || []) {
+    if ((LEY && ref.law !== LEY) || (ARTICULO && ref.article !== ARTICULO)) continue;
     total++;
     const nuevo = {};
     let roto = false;
@@ -69,7 +85,10 @@ for (const dir of fuentes) for (const file of readdirSync(dir).filter(f => f.end
     }
 
     const antes = JSON.stringify(ref.hash || {});
-    if (antes !== JSON.stringify(nuevo)) {
+    // Si se dice cuál se ha revisado, cuenta la revisión aunque el texto no haya
+    // cambiado: es lo que apaga el aviso de «le afecta una norma posterior».
+    const revisada = (LEY || FICHA) && ref.checkedAt !== TODAY;
+    if (antes !== JSON.stringify(nuevo) || revisada) {
       console.log(`  ↻ ${donde}`);
       ref.hash = nuevo;
       ref.checkedAt = TODAY;
@@ -82,4 +101,4 @@ for (const dir of fuentes) for (const file of readdirSync(dir).filter(f => f.end
 }
 
 console.log(`\n${total} referencias · ${cambiados} resselladas · ${rotos} sin resolver`);
-if (!WRITE) console.log('(informe: añade --write para aplicar)');
+if (!WRITE) console.log('(informe: para aplicar: --write con --ley, --ficha o --todas)');

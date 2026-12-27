@@ -26,12 +26,14 @@ grep -ril "<término>" data/
 ## Ingesta de leyes y datasets
 Para ingestar una ley («Ingesta esta ley: [URL]», «Añade este decreto: [URL]»), re-extraer, corregir o versionar una ya ingestada, o tocar los datasets externos (`scripts/gen-*-dataset.py`, `public/data/`): **carga antes la skill `ingesta-legis`** (`.claude/skills/ingesta-legis/`). Tiene el proceso paso a paso y, en `referencias/`, las lecciones de las ingestas anteriores.
 
-Cinco pasos de toda ingesta que no se saltan nunca (el detalle, en la skill):
+Siete pasos de toda ingesta que no se saltan nunca (el detalle, en la skill):
 - **Revisar las afectaciones en el BOE antes de ingestar** (paso 0): todas las normas que la modifican, derogan, desarrollan o corrigen, y las que ella cambia.
 - **Cribar la ley nueva contra las fichas** de `data/center-docs/`, `data/organos/` y `data/notebooks/`: `node scripts/refs-triage.mjs --todas --ley <slug>` (paso 6).
-- **Revisar las referencias con ancla** que avise `npm run validate`, y solo después de mirar cada aviso `npm run refs:refresh` (paso 6 bis).
+- **Revisar las referencias con ancla** que avise `npm run validate`, y sellar solo las que se hayan mirado: `npm run refs:refresh -- --ley <slug> --write` (paso 6 bis).
 - **Buscar choques con las normas que ya había**, y revisar los ya anotados que toquen a la norma nueva o a las que ella cambia; se apuntan en `docs/choques-normativos.md` (solo en el Mac) y se dicen en el resumen (paso 6 quater).
+- **Si es una norma anual, hacer el cambio de curso** en fichas, órganos y cuadernos (paso 6 quinquies).
 - **Comprobar si la ley alimenta un dataset externo** (calendario escolar, laboral o fiestas locales → `gen-calendario-dataset.py`; sorteo o convocatoria de admisión → `gen-sorteo-dataset.py`): si no se regenera y se publica, las apps externas siguen sirviendo datos del curso pasado (paso 7).
+- **Cerrar con la lista de cierre**, punto por punto, también lo que no se ha hecho (paso 8).
 
 ## Configuración importante
 - `base` en `astro.config.mjs` DEBE tener trailing slash: `/legis_cpmdem/`

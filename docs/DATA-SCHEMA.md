@@ -371,7 +371,7 @@ Ninguna señal se escribe a mano: todas salen de `vigpiracy`, `versions[]`,
 | Comando | Para qué |
 |---|---|
 | `npm run validate` | comprueba que todas las anclas resuelven y avisa de las que necesitan revisión |
-| `npm run refs:refresh` | vuelve a sellar hash y fecha **después** de revisar un cambio (nunca a ciegas: silencia el aviso) |
+| `npm run refs:refresh` | vuelve a sellar hash y fecha **después** de revisar un cambio (nunca a ciegas: silencia el aviso). Pide decir cuáles: `-- --ley <slug> [--articulo <id>]` o `--ficha <slug>`, con `--write` |
 | `npm run fix:apartados` | separa en párrafos los apartados que quedaron pegados en una ingesta |
 | `node scripts/migrate-notebooks.mjs` | migración puntual de cuadernos con `excerpt` a referencias |
 
@@ -486,6 +486,7 @@ Un aviso sobre un choque entre normas va dentro del `content` del artículo (y d
 | Pendiente de actualización | Pendent d’actualització | Una norma se ha quedado atrás respecto a otra posterior |
 | Duda sin resolver | Dubte sense resoldre | No está claro qué prevalece |
 
+- Va solo en el texto vigente, nunca en versiones antiguas, y el mismo número de avisos en los dos idiomas (lo comprueba `npm run validate`).
 - El párrafo no lleva saltos de línea ni corchetes `]` antes del final. La etiqueta no lleva dos puntos.
 - `src/lib/content-renderer.ts` lo pinta en un recuadro y `src/lib/markdown-export.ts` lo exporta como cita destacada.
 - No es texto de la norma: `hashText()` (`src/lib/refs-core.mjs`) lo quita antes de calcular la huella, así que añadirlo o retocarlo no marca como cambiadas las referencias de las fichas. Las notas antiguas sin etiqueta (`[Nota de Legis CPMDEM: …]`) sí cuentan en la huella.

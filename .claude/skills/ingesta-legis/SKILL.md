@@ -93,9 +93,11 @@ Usar un script Python que:
 
 #### 4. Validar y compilar
 ```bash
-npm run validate  # 0 errores obligatorio, avisos OK para leyes no ingresadas
+npm run validate  # 0 errores obligatorio; de los avisos, solo se dejan pasar los de leyes no ingestadas
 npm run build     # debe compilar sin errores
 ```
+
+**Textos cortados.** El validador da error si un párrafo acaba en «l’» o parecido, y aviso si un texto termina a medias o un idioma tiene mucho menos texto que el otro. Cada uno se coteja con el PDF oficial. No ve un corte que caiga justo en un punto: comparar también el último artículo y el último anexo con el PDF, en los dos idiomas. (Hasta el 27/12/2026 hubo 23 artículos en valenciano cortados sin que nada avisara.)
 
 Si la norma trae o cambia un anexo de currículo, actualizar también `data/curriculos/asignaturas.json` (pareja es/va de cada asignatura y sus bloques; ver `docs/DATA-SCHEMA.md`). Los párrafos repetidos que avise se cotejan con el PDF antes de admitirlos.
 
@@ -174,7 +176,7 @@ reencuentra las refs que ya tiene, no sirve de red y va a manual.
 
 **Órganos y cargos (`data/organos/`) no se criban por mención**: a la dirección la nombran cientos de apartados, casi siempre como firmante o destinataria. `node scripts/organos-clasificar.mjs <slug>` (informe; `--write` escribe la ficha) propone incluir cuando el órgano es sujeto de un deber o el artículo entero va de él, y agrupa el resto como menciones incidentales. Cada ficha lleva `titleTerms` (para reconocer sus artículos) y `exclude` (homónimos: «dirección del departamento», «dirección territorial»…). Lo que el clasificador se deja es sistemático: las relaciones **entre** órganos («el claustro elige a sus representantes en el Consejo Escolar»), porque el sujeto de la frase es el otro órgano. Revisa esa clase primero.
 
-Tras tocar una ficha: `npm run validate` y `npm run refs:refresh` si procede.
+Tras tocar una ficha: `npm run validate` y, si procede, sellar **solo** lo revisado (paso 6 bis).
 
 #### 6 bis. ⚠️ Revisar las referencias con ancla que apunten a lo que has tocado
 
@@ -187,8 +189,14 @@ Tras tocar una ficha: `npm run validate` y `npm run refs:refresh` si procede.
   si le afecta una norma posterior o si venció el curso de una norma anual.
 
 Ante un aviso: abrir la cita, comprobar que sigue diciendo lo que se quería
-citar y solo entonces `npm run refs:refresh` para volver a sellarla. Lanzarlo
-sin mirar silencia justo el aviso que hacía falta.
+citar y solo entonces volver a sellarla, diciendo cuál se ha revisado:
+
+```bash
+npm run refs:refresh -- --ley <slug> --articulo <id> --write   # o --ficha <slug>
+```
+
+Sin decir cuáles no escribe nada. `--todas --write` solo vale si se han mirado
+todas: sellar sin mirar silencia justo el aviso que hacía falta.
 
 Si la ley nueva llega con los apartados pegados en un solo párrafo (defecto
 recurrente de extracción), `npm run fix:apartados` los separa: solo corta donde
@@ -205,6 +213,8 @@ Las fichas de `/es/fichas/` se montan solas con el texto vigente, pero las expli
 
 Una norma que obligue a programar algo y no toque ninguna de esas leyes **no da aviso**: preguntarse en cada ingesta si va al marco. Formato: `docs/DATA-SCHEMA.md` §«Fichas para programar».
 
+**Aclaraciones de aplicación.** Si existe `data/aclaraciones/<slug>.md` de la norma nueva o de alguna que ella modifica, deroga o sustituye, leerlo entero y comprobar que cada nota sigue valiendo: que el artículo citado existe, dice lo mismo y no se ha resuelto la duda. Buscar también las menciones: `grep -rl '<número de la norma>' data/aclaraciones/`. Lo que ya no valga se corrige o se retira, **con el visto bueno del usuario** si es una «Aclaración» comunicada por escrito.
+
 #### 6 quater. ⚠️ Buscar choques con las normas que ya había (NO SALTAR)
 
 **Paso obligatorio de toda ingesta**, también al versionar una norma ya ingestada (decisión del usuario, 27/12/2026). Se busca si lo que dice la norma nueva es incompatible con lo que dice otra del repositorio sobre lo mismo. El registro es `docs/choques-normativos.md`, que solo está en el Mac (fuera de git): si no existe en esta máquina, dar los hallazgos en el resumen de la ingesta y decir que faltan por anotar.
@@ -220,6 +230,23 @@ Una norma que obligue a programar algo y no toque ninguna de esas leyes **no da 
 Es lectura del repositorio, no criterio oficial. **Quién decide qué se ve en la web es el usuario:** se le proponen los choques nuevos como «aviso» (nota en el artículo) o «registro» (solo en el inventario), y no se escribe ningún aviso sin su visto bueno. El formato y las tres etiquetas están en `docs/DATA-SCHEMA.md` §«Avisos con etiqueta dentro del articulado».
 
 Al redactar un aviso: en los dos idiomas y en cada norma desde la que se pueda llegar a la duda; citar el artículo que corresponde a **cada** lugar donde va; no extender a todos lo que la norma dice de un caso (p. ej. «de diseño propio»); no dar causas que ninguna norma dice; y comprobar que nadie salga perjudicado por seguirlo. Antes de darlo por bueno, un subagente que no lo haya escrito coteja las citas con las normas (el 27/12/2026 encontró fallos en 31 de 103). Si la norma nueva resuelve un choque, se retira o se actualiza su aviso en todos los artículos donde esté.
+
+**Avisos que ya estaban puestos.** Al re-extraer una norma o crear una versión se pierden con facilidad:
+
+- **Antes**, sacar los que tiene: `grep -o '\[Nota de Legis CPMDEM[^]]*\]' data/laws/{es,va}/<slug>.json | sort -u`.
+- **Al re-extraer**, volver a ponerlos en el mismo sitio, en los dos idiomas.
+- **Al crear una versión**, el aviso va solo en el texto vigente (`content` y `versions[0]`): se quita de la versión que pasa a ser antigua, y en la nueva se pone únicamente si el choque continúa. Si se ha resuelto, se marca en el inventario.
+- **Después**, `git diff data/laws | grep '^-.*Nota de Legis'`: cada aviso que desaparezca tiene que tener su explicación. El validador comprueba que haya los mismos en los dos idiomas, que la etiqueta exista y que no queden en versiones antiguas.
+
+#### 6 quinquies. ⚠️ Norma anual nueva: cambio de curso (NO SALTAR si la norma es anual)
+
+Cuando llega la edición nueva de una norma anual (inicio de curso, admisión, plantillas, calendario, instrucciones de la Inspección…):
+
+1. **Sacar la lista de citas a la edición anterior:** `npm run validate 2>&1 | grep curso-caducado` y, como el aviso no sale hasta que vence, también `grep -rn '"<slug-anterior>"' data/center-docs data/organos data/notebooks`.
+2. **Buscar el equivalente por el contenido, no por el número:** los apartados se renumeran cada año. Leer los dos textos.
+3. **Decidir cada cita:** *sustituir* si la norma nueva dice lo mismo o lo actualiza; *quitar* si la ficha ya cita el equivalente; *dejar como histórico*, con nota bilingüe que lo diga, si no tiene equivalente y sigue sirviendo. Una regla que desaparece no se da por vigente: se dice al usuario.
+4. **Revisar las notas y textos escritos a mano** que hablen de «este curso» o citen la edición anterior: fichas, `data/fichas/marco.json`, avisos con etiqueta y aclaraciones.
+5. Enseñarle la propuesta al usuario, por fichas, antes de aplicarla.
 
 #### 7. ⚠️ Comprobar si la ley alimenta un dataset externo (NO SALTAR)
 
@@ -244,6 +271,23 @@ Después: `npm run build` (Astro copia `public/` a `dist/`), release normal y **
 
 **Se publica la cita de la norma, no el algoritmo.** El consumidor tiene que poder separar ante su usuario qué es texto legal y qué es su propia lectura (lo pidió una app consumidora después de que un error suyo de interpretación afectara a actas ya emitidas). Si la norma base no está ingestada, el dataset lo dice (`procedure.sourceIngested: false` en el del sorteo) en vez de aparentar una fuente que no está.
 
+
+#### 8. ⚠️ Lista de cierre (NO SALTAR)
+
+El resumen de la ingesta lleva **todos** estos puntos, cada uno con lo que se hizo, «no procede» y por qué, o «sin hacer». Ninguno se omite en silencio.
+
+1. Afectaciones revisadas en el BOE o el DOGV, y si el recuento cuadra (paso 0).
+2. Texto completo y cotejado en los dos idiomas (paso 4).
+3. Normas que cambia: versiones creadas, `posteriorAffectations` y registro (paso 5).
+4. Fichas de documentos, órganos y cuadernos cribados, incluidos los que se miran a mano; y si hace falta una ficha nueva (paso 6).
+5. Citas revisadas y selladas (paso 6 bis).
+6. Fichas para programar y currículos (pasos 4 y 6 ter).
+7. Aclaraciones (paso 6 ter).
+8. Cambio de curso, si es anual (paso 6 quinquies).
+9. Choques nuevos, anotados y resueltos; avisos conservados (paso 6 quater).
+10. Datasets (paso 7).
+11. Validación, build y páginas miradas, con qué páginas.
+12. Lo que se ha dejado fuera o queda por decidir.
 
 ### Errores conocidos y lecciones aprendidas
 
