@@ -1,5 +1,71 @@
 [
   {
+    "version": "2.34.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 865/2025, Real Decreto 798/2005 y Orden ECI/1082/2006: equivalencia de los estudios de danza anteriores a la LOGSE, primero para dar clase y después a todos los efectos."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 427/2013: especialidades de los catedráticos de conservatorio superior y materias de superior que puede dar el Cuerpo de Profesores de Música y Artes Escénicas."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1834/2008: el máster del profesorado como formación pedagógica, también para las enseñanzas artísticas profesionales."
+        },
+        {
+          "type": "nuevo",
+          "description": "Orden de 24 de agosto de 1988: expedición de títulos de planes anteriores a la LOGSE."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 1/2024: notas que distinguen los tres cuerpos de catedráticos de música y danza (el antiguo de superior y los dos nuevos, de superior y de profesional) y cómo se accede a cada uno."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 706/2002: citaba el Real Decreto 169/2004, derogado en 2005; ahora enlaza con el que lo sustituyó, el 798/2005."
+        },
+        {
+          "type": "correccion",
+          "description": "Fichas de dirección y de secretaría: certificación de estudios antiguos de danza y títulos de planes antiguos."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Reial Decret 865/2025, Reial Decret 798/2005 i Orde ECI/1082/2006: equivalència dels estudis de dansa anteriors a la LOGSE, primer per a fer classe i després a tots els efectes."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 427/2013: especialitats dels catedràtics de conservatori superior i matèries de superior que pot fer el Cos de Professors de Música i Arts Escèniques."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1834/2008: el màster del professorat com a formació pedagògica, també per als ensenyaments artístics professionals."
+        },
+        {
+          "type": "nou",
+          "description": "Orde de 24 d'agost de 1988: expedició de títols de plans anteriors a la LOGSE."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 1/2024: notes que distingixen els tres cossos de catedràtics de música i dansa (l'antic de superior i els dos nous, de superior i de professional) i com s'accedix a cada un."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 706/2002: citava el Reial Decret 169/2004, derogat en 2005; ara enllaça amb el que el va substituir, el 798/2005."
+        },
+        {
+          "type": "correccio",
+          "description": "Fitxes de direcció i de secretaria: certificació d'estudis antics de dansa i títols de plans antics."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.33.0",
     "date": "2026-12-27",
     "entries": {

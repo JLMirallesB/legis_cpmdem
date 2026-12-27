@@ -1254,6 +1254,16 @@
         "lawId": "orden-ecd-1753-2015",
         "title": "Orde ECD/1753/2015 - Temaris d'oposició de Música i Dansa",
         "description": "Temaris previstos en l'art. 19"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedràtics de conservatori superior: especialitats",
+        "description": "Ingrés i accés al Cos de Catedràtics de Música i Arts Escèniques (superiors)"
+      },
+      {
+        "lawId": "real-decreto-1834-2008",
+        "title": "RD 1834/2008 - Formació pedagògica per a fer classe",
+        "description": "Formació pedagògica exigida per a ingressar i el seu ajornament (disposició transitòria 1a)"
       }
     ]
   },

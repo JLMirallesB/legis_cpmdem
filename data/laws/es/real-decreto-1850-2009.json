@@ -434,7 +434,14 @@
         "description": "Cambia el nombre del real decreto, modifica los arts. 1 a 4, suprime el modelo de título profesional básico y renumera los demás anexos I"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "orden-24-08-1988-titulos",
+        "title": "Orden de 24 de agosto de 1988, de expedición de títulos",
+        "type": "deroga_parcial",
+        "description": "Número duodécimo, apartado 2, y su mención en el 3"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-1577-2006",
@@ -450,6 +457,11 @@
         "lawId": "ley-20-2017",
         "title": "Ley 20/2017 - Tasas",
         "description": "Tasa por expedir títulos (título XIV, capítulo V)"
+      },
+      {
+        "lawId": "orden-24-08-1988-titulos",
+        "title": "O 24/08/1988 - Expedición de títulos de planes antiguos",
+        "description": "Títulos anteriores a la LOGSE (disposición adicional 2.ª del RD 1850/2009)"
       }
     ]
   },

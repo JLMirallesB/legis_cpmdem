@@ -131,8 +131,9 @@
         "description": "Calendari de la LOGSE, amb les equivalències generals de música i dansa (annexos III i IV)"
       },
       {
-        "title": "Reial Decret 169/2004, de 30 de gener",
-        "description": "Requisits per a obtindre l'equivalència dels estudis complets de dansa"
+        "lawId": "real-decreto-798-2005",
+        "title": "RD 798/2005 - Dansa anterior a la LOGSE: equivalència per a fer classe",
+        "description": "Estudis complets de dansa anteriors a la LOGSE"
       }
     ]
   },

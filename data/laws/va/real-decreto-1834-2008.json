@@ -1,0 +1,385 @@
+{
+  "id": "real-decreto-1834-2008",
+  "slug": "real-decreto-1834-2008",
+  "type": "real_decreto",
+  "number": "1834/2008",
+  "date": "2008-11-08",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "287",
+    "date": "2008-11-28",
+    "url": "https://www.boe.es/eli/es/rd/2008/11/08/1834",
+    "pdfUrl": "https://www.boe.es/boe/dias/2008/11/28/pdfs/A47586-47591.pdf"
+  },
+  "title": "Reial Decret 1834/2008, de 8 de novembre, pel qual es definixen les condicions de formació per a l'exercici de la docència en l'educació secundària obligatòria, el batxillerat, la formació professional i els ensenyaments de règim especial i s'establixen les especialitats dels cossos docents d'ensenyament secundari",
+  "titleShort": "RD 1834/2008 - Formació pedagògica per a fer classe",
+  "category": "profesorado",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, RD 1051/2026)",
+    "effectiveDate": "2008-11-29",
+    "lastModifiedDate": "2026-11-28"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE només n'ha publicat en català la redacció original, en un suplement en PDF.]\n\nLa Ley Orgánica 2/2006, de 3 de mayo, de Educación establece en sus artículos 91 al 99 las funciones del profesorado de las distintas enseñanzas que se regulan en ella, así como sus respectivas condiciones de titulación y formación pedagógica y didáctica. En la disposición adicional séptima, a su vez, se especifican las funciones de los diferentes cuerpos en los que se ordena la función pública docente.\n\nEl Real Decreto 1631/2006, de 29 de diciembre, establece las enseñanzas mínimas correspondientes a la educación secundaria obligatoria, que deberán formar parte del currículo que las distintas Administraciones educativas definan para esta etapa del sistema. Por otra parte, el Real Decreto 1467/2007, de 2 de noviembre, regula la estructura del bachillerato sobre la base de lo dispuesto a este respecto en la Ley Orgánica 2/2006, de 3 de mayo, de Educación y concreta la relación de materias de sus diferentes modalidades. Además, el Gobierno ha establecido, previa consulta a las Comunidades Autónomas, la ordenación general de la formación profesional del sistema educativo en el Real Decreto 1538/2006, de 15 de diciembre, cuya disposición adicional décima remite a las normas que regulen los títulos respectivos la definición de las titulaciones y especialidades del profesorado, atribución docente y equivalencia a efectos de docencia. Diferentes reales decretos han regulado asimismo las enseñanzas mínimas a las que deberán ajustarse los currículos de las enseñanzas profesionales de música y de danza, así como los de las enseñanzas de idiomas de régimen especial y las enseñanzas deportivas.\n\nEstablecidas en las normas citadas las necesidades docentes en las diferentes etapas del sistema educativo, procede iniciar el desarrollo de lo previsto en la citada disposición adicional séptima de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en relación con las especialidades de los cuerpos docentes que tienen atribuidas en los centros docentes públicos las enseñanzas respectivas.\n\nPor otra parte, el Real Decreto 1393/2007, de 29 de octubre, por el que se establece la ordenación de las enseñanzas universitarias oficiales, ha permitido establecer, mediante la Orden ECI/3858/2007, del 27 de diciembre, los requisitos para la verificación de los títulos oficiales de máster en los que se concretan las previsiones de la Ley Orgánica 2/2006, de 3 de mayo, de Educación sobre la formación pedagógica y didáctica exigible para ejercer la docencia en determinadas etapas del sistema educativo.\n\nAsí pues, en virtud de la competencia estatal reconocida por la Constitución Española para establecer las bases del régimen jurídico de las Administraciones Públicas y el régimen estatutario de los funcionarios, para la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y para establecer normas básicas para el desarrollo del artículo 27 de la Constitución, y con el fin de garantizar una enseñanza común de calidad impartida por el profesorado más idóneo, procede establecer las especialidades docentes de los cuerpos de funcionarios que tienen a su cargo la enseñanza en la educación secundaria obligatoria, el bachillerato y la formación profesional, así como definir la asignación de materias y módulos que deberá impartir el profesorado respectivo en dichas etapas del sistema educativo, así como determinar la validez de los títulos universitarios oficiales de máster para acreditar la formación pedagógica y didáctica exigida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, para ejercer la docencia en determinadas enseñanzas del sistema educativo.\n\nEn la elaboración del presente real decreto han sido consultadas las comunidades autónomas a través de la Conferencia de Educación, y ha informado el Ministerio de Administraciones Públicas. Asimismo, cuenta con el informe la Comisión Superior de Personal y con el dictamen del Consejo Escolar del Estado.\n\nEn su virtud, a propuesta de la Ministra de Educación, Política Social y Deporte, con la aprobación previa de la Ministra de Administraciones Públicas, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 8 de noviembre de 2008,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1. Objeto de la norma.",
+      "content": "1. Este real decreto tiene por objeto establecer las especialidades docentes de los cuerpos de funcionarios que tienen a su cargo la enseñanza en la educación secundaria obligatoria, el bachillerato y la formación profesional\n\n2. Asimismo, este real decreto tiene por objeto determinar la validez de los títulos universitarios oficiales de máster para acreditar la formación pedagógica y didáctica exigida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación para ejercer la docencia en determinadas enseñanzas del sistema educativo.",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2023-04-20",
+          "modifiedBy": {
+            "lawId": "real-decreto-286-2023",
+            "title": "Reial Decret 286/2023, de 18 d'abril"
+          },
+          "content": "1. Este real decreto tiene por objeto establecer las especialidades docentes de los cuerpos de funcionarios que tienen a su cargo la enseñanza en la educación secundaria obligatoria, el bachillerato y la formación profesional\n\n2. Asimismo, este real decreto tiene por objeto determinar la validez de los títulos universitarios oficiales de máster para acreditar la formación pedagógica y didáctica exigida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación para ejercer la docencia en determinadas enseñanzas del sistema educativo."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "2008-11-29",
+          "modifiedBy": null,
+          "content": "1. Este real decreto tiene por objeto establecer las especialidades docentes de los cuerpos de funcionarios que tienen a su cargo la enseñanza en la educación secundaria obligatoria, el bachillerato y la formación profesional, así como definir la asignación de materias y módulos que deberá impartir el profesorado respectivo en dichas etapas del sistema educativo.\n\n2. Asimismo, este real decreto tiene por objeto determinar la validez de los títulos universitarios oficiales de máster para acreditar la formación pedagógica y didáctica exigida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación para ejercer la docencia en determinadas enseñanzas del sistema educativo."
+        }
+      ]
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2. Especialidades docentes.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo 3. Asignación de materias en educación secundaria obligatoria y bachillerato.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Artículo 4. Asignación de módulos profesionales en formación profesional.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Artículo 5. Asignación de materias de libre configuración autonómica.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-6",
+      "number": "6",
+      "title": "Artículo 6. Ampliación de la atribución de docencia.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-7",
+      "number": "7",
+      "title": "Artículo 7. Docencia en otras enseñanzas.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-8",
+      "number": "8",
+      "title": "Artículo 8. Docentes de otros cuerpos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-9",
+      "number": "9",
+      "title": "Artículo 9. Formación pedagógica y didáctica.",
+      "content": "Para ejercer la docencia en la educación secundara obligatoria, el bachillerato, la formación profesional y la enseñanza de idiomas, será necesario estar en posesión de un título oficial de máster que acredite la formación pedagógica y didáctica de acuerdo con lo exigido por los artículos 94, 95 y 97 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación. Para ello, será necesario que el correspondiente título de máster cumpla las condiciones establecidas en el Acuerdo de Consejo de Ministros de 14 de diciembre de 2007, por el que se establecen las condiciones a las que deberán adecuarse los planes de estudios conducentes a la obtención de títulos que habiliten para el ejercicio de las profesiones reguladas de Profesor de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas y haya sido verificado de acuerdo con lo dispuesto en la Orden ECI/3858/2007, de 27 de diciembre, por la que se establecen los requisitos de verificación de los títulos universitarios oficiales que habiliten para el ejercicio de las profesiones de profesor de educación secundaria Obligatoria y bachillerato, Formación profesional y Enseñanza de Idiomas."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Formación pedagógica y didáctica del profesorado que no puede acceder a los estudios de máster.",
+      "content": "La formación pedagógica y didáctica del profesorado que, por razones derivadas de su titulación, no pueda acceder a los estudios de máster a los que se refiere este real decreto, se acreditará mediante una formación equivalente a la exigida en el artículo 100 de la Ley Orgánica 2/2006, de 3 de mayo, en las condiciones que establezca el Ministerio de Educación, Política Social y Deporte."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Profesorado de cuerpos declarados a extinguir.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Atribución docente para la materia de Cultura audiovisual.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Especialidad de «Psicología y pedagogía».",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Docencia en una lengua extranjera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-6",
+      "title": "Disposición adicional sexta. Especialidades sin asignación de funciones.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-7",
+      "title": "Disposición adicional séptima. Formación pedagógica y didáctica para ejercer la docencia en las Enseñanzas Artísticas profesionales y en las Enseñanzas Deportivas.",
+      "content": "Los títulos universitarios oficiales de máster a los que se refiere el artículo 9.1, acreditan asimismo la formación pedagógica y didáctica que en los artículos 96 y 98, en relación con el artículo 100 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se exigen para ejercer la docencia en las enseñanzas artísticas profesionales y en las enseñanzas deportivas. El Ministerio de Educación, Política Social y Deporte completará a estos efectos el contenido de la citada Orden ECI/3858/2007, de 27 de diciembre.\n\n[Nota de Legis CPMDEM: el màster del professorat servix també per als ensenyaments artístics professionals. Però per a ingressar en el Cos de Professors de Música i Arts Escèniques l'exigència d'esta formació està ajornada fins que es regule per a estos ensenyaments (disposició transitòria primera, apartat 3, del Reial Decret 276/2007). No hem trobat eixe desplegament. Convé mirar sempre el que demane cada convocatòria. És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-8",
+      "title": "Disposición adicional octava. Profesorado de los centros docentes militares.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-9",
+      "title": "Disposición adicional novena. Ciclos formativos de Formación Profesional Básica.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-10",
+      "title": "Disposición adicional décima. Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Profesorado de centros privados.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Especialidades de otros cuerpos docentes.",
+      "content": "En tanto no se regulen las especialidades y consiguiente atribución de docencia en los cuerpos que tienen a su cargo las enseñanzas artísticas, las enseñanzas de idiomas y las enseñanzas deportivas, seguirán siendo de aplicación las normas vigentes en cada caso en la fecha de entrada en vigor de este real decreto."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Acreditación de formación pedagógica y didáctica.",
+      "content": "1. De acuerdo con lo que establece el Real Decreto 806/2006, de 30 de junio, por el que se establece el calendario de aplicación de la nueva ordenación del sistema educativo, establecida por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su disposición adicional primera, las Administraciones educativas podrán seguir organizando las enseñanzas conducentes al Certificado de Aptitud Pedagógica hasta el año académico 2008-2009.\n\n2. Asimismo los títulos profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica organizados por las universidades al amparo de lo establecido en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, obtenidos antes del 1 de octubre de 2009 acreditarán la formación pedagógica y didáctica a la que se refiere el artículo 100 de la citada Ley Orgánica.\n\n3. A partir de la citada fecha de 1 de octubre de 2009, los títulos que habilitan para el ejercicio de las profesiones reguladas de Profesor de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Escuelas Oficiales de Idiomas deberán ajustarse a la Resolución de 17 de diciembre de 2007, de la Secretaría de Estado de Universidades e Investigación, por la que se publica el Acuerdo de Consejo de Ministros de 14 de diciembre de 2007."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-4",
+      "title": "Disposición transitoria cuarta. Equivalencia de la docencia impartida a la formación pedagógica y didáctica.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-5",
+      "title": "Disposición transitoria quinta. Sobre especialidades del Cuerpo de Profesores de Enseñanza Secundaria.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "Queda derogado el Real Decreto 1701/1991, de 29 de noviembre, por el que se establecen especialidades del cuerpo de profesores de enseñanza secundaria, se adscriben a ellas a los profesores correspondientes de dicho cuerpo y se determinan las áreas y materias que deberá impartir el profesorado respectivo."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Título competencial.",
+      "content": "Este Real Decreto tiene carácter básico y se dicta al amparo del artículo 149.1.18.ª y 30.ª de la Constitución, que reserva al Estado la competencia para establecer las bases del régimen jurídico de las Administraciones Públicas y el régimen estatutario de los funcionarios, la competencia de regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y la competencia para establecer normas básicas para el desarrollo del artículo 27 de la Constitución."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Actualización de anexos.",
+      "content": "Se habilita al Ministro de Educación, Política Social y Deporte, previo informe del Consejo Escolar del Estado y de la Comisión Superior de Personal, para modificar, corregir o actualizar, cuando ello sea preciso, los anexos del presente real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Entrada en vigor.",
+      "content": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-i",
+      "title": "Anexo I. Especialidades docentes de los Cuerpos de Catedráticos de Enseñanza Secundaria y de Profesores de Enseñanza Secundaria",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-ii",
+      "title": "Anexo II. Especialidades docentes del Cuerpo de Profesores especialistas en Sectores Singulares de Formación Profesional",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-iii",
+      "title": "Anexo III. Asignación de materias de la Educación Secundaria Obligatoria a las especialidades docentes de los cuerpos de catedráticos de enseñanza secundaria y de profesores de enseñanza secundaria",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-iv",
+      "title": "Anexo IV. Asignación de materias del Bachillerato a las especialidades docentes de los cuerpos de catedráticos de enseñanza secundaria y de profesores de enseñanza secundaria",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-v",
+      "title": "Anexo V. Asignación de materias a la que se refiere el apartado 3 del artículo 3",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-vi",
+      "title": "Anexo VI. Asignación de módulos profesionales de los bloques comunes de los ciclos de Formación Profesional Básica a las especialidades docentes de los cuerpos de catedráticos de enseñanza secundaria y de profesores de enseñanza secundaria",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "lawId": "ley-organica-2-2006",
+        "title": "Llei Orgànica 2/2006, de 3 de maig, d'Educació",
+        "articles": [
+          "da-7",
+          "art-100"
+        ],
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-1146-2011",
+        "title": "Reial Decret 1146/2011, de 29 de juliol",
+        "type": "modifica",
+        "articles": [
+          "anexo-iii",
+          "anexo-v"
+        ],
+        "date": "2011-07-29",
+        "description": "Assignació de matèries en l'ESO"
+      },
+      {
+        "lawId": "real-decreto-665-2015",
+        "title": "Reial Decret 665/2015, de 17 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-3",
+          "art-5",
+          "da-9",
+          "anexo-iii",
+          "anexo-iv",
+          "anexo-v",
+          "anexo-vi"
+        ],
+        "date": "2015-07-17",
+        "description": "Assignació de matèries en secundària i FP Bàsica"
+      },
+      {
+        "lawId": "real-decreto-800-2022",
+        "title": "Reial Decret 800/2022, de 4 d'octubre",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-4",
+          "da-10",
+          "dt-5",
+          "anexo-i",
+          "anexo-ii"
+        ],
+        "date": "2022-10-04",
+        "description": "Especialitats de Formació Professional"
+      },
+      {
+        "lawId": "real-decreto-286-2023",
+        "title": "Reial Decret 286/2023, de 18 d'abril",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-1",
+          "art-3",
+          "art-5",
+          "art-6",
+          "art-8",
+          "da-3",
+          "da-6",
+          "da-9",
+          "anexo-iii",
+          "anexo-iv",
+          "anexo-v",
+          "anexo-vi"
+        ],
+        "date": "2023-04-18",
+        "description": "Lleva de l'objecte l'assignació de matèries (art. 1) i deroga els articles i annexos que la regulaven"
+      },
+      {
+        "lawId": "real-decreto-1051-2026",
+        "title": "Reial Decret 1051/2026, de 26 de novembre",
+        "type": "modifica",
+        "articles": [
+          "art-2"
+        ],
+        "date": "2026-11-26",
+        "description": "Especialitat de llengües no oficials en secundària (art. 2.4)"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "real-decreto-1701-1991",
+        "title": "Reial Decret 1701/1991, de 29 de novembre",
+        "type": "deroga",
+        "description": "Especialitats anteriors de professorat de secundària"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "real-decreto-276-2007",
+        "title": "RD 276/2007 - Ingrés, accessos i especialitats docents",
+        "description": "Formació pedagògica exigida per a ingressar i el seu ajornament (disposició transitòria 1a)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2008-11-08",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Mercedes Cabrera Calvo-Sotelo",
+        "role": "Ministra d'Educació, Política Social i Esport"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

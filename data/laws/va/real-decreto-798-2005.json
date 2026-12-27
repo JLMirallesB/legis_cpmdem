@@ -1,0 +1,172 @@
+{
+  "id": "real-decreto-798-2005",
+  "slug": "real-decreto-798-2005",
+  "type": "real_decreto",
+  "number": "798/2005",
+  "date": "2005-07-01",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "172",
+    "date": "2005-07-20",
+    "url": "https://www.boe.es/eli/es/rd/2005/07/01/798",
+    "pdfUrl": "https://www.boe.es/boe/dias/2005/07/20/pdfs/A25793-25794.pdf"
+  },
+  "title": "Reial Decret 798/2005, d'1 de juliol, pel qual s'establixen els requisits per a obtindre l'equivalència, als efectes de docència, entre els estudis complets de dansa anteriors a la Llei Orgànica 1/1990, de 3 d'octubre, d'Ordenació General del Sistema Educatiu, i els estudis superiors de dansa regulats en ella",
+  "titleShort": "RD 798/2005 - Dansa anterior a la LOGSE: equivalència per a fer classe",
+  "category": "convalidaciones",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigent",
+    "effectiveDate": "2005-07-21"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nLa Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, determina en su disposición adicional primera.2.c) que corresponde al Estado la regulación de las condiciones para la obtención, expedición y homologación de títulos académicos y profesionales válidos en todo el territorio español.\n\nLa Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, establece en su artículo 42.3 el título superior de Danza y lo declara equivalente a todos los efectos al título universitario de Licenciado. Asimismo, en su disposición adicional cuarta.7 prevé que el Gobierno establecerá las equivalencias de los títulos afectados por la ley que no se encuentren establecidas en ella. Como consecuencia de esta previsión, se aprobó el Real Decreto 169/2004, de 30 de enero, por el que se establecen los requisitos para obtener la equivalencia entre los estudios completos de danza anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y los estudios superiores de danza regulados en ella, y se establecen los complementos de formación para la obtención del título superior de Danza.\n\nSe ha evidenciado, sin embargo, que el sistema diseñado por el mencionado real decreto no es el adecuado para dar solución satisfactoria a las cuestiones que trataba de resolver. Por ello resulta necesaria su sustitución por una nueva norma que responda a dichas cuestiones, con el objeto de culminar el proceso de adaptación de las enseñanzas de danza a la regulación producida por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.\n\nEste real decreto ha sido consultado a las comunidades autónomas e informado por el Consejo Escolar del Estado.\n\nEn su virtud, a propuesta de la Ministra de Educación y Ciencia, con la aprobación previa del Ministro de Administraciones Públicas, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 1 de julio de 2005,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1. Objeto.",
+      "content": "Este real decreto tiene por objeto regular las condiciones y los requisitos para declarar la equivalencia, a los efectos de docencia, entre los estudios oficiales completos de danza anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y los estudios superiores de danza establecidos en ella que conducen a la obtención del título superior de Danza.\n\n[Nota de Legis CPMDEM: esta equivalència és amb el títol superior de Dansa, a efectes de docència. Per a fer classe en els ensenyaments elementals i professionals de dansa, els documents d'estudis complets anteriors a la LOGSE ja valen per si mateixos com a titulació, sense este tràmit (Reial Decret 899/2010). És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2. Ámbito de aplicación.",
+      "content": "Lo dispuesto en este real decreto es de aplicación a los estudios oficiales completos de bailes folclóricos, de danza española, de ballet clásico y de danza contemporánea anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, realizados en conservatorios de música y declamación, conservatorios de música, escuelas de arte dramático, escuelas de arte dramático y danza y conservatorios de danza."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo 3. Requisitos.",
+      "content": "Quienes hayan realizado los estudios a los que se refiere el artículo 2 y deseen obtener la declaración de su equivalencia, a los efectos de docencia, con los estudios conducentes al título superior de Danza deberán acreditarlos mediante las correspondientes certificaciones expedidas por los conservatorios o escuelas indicados en dicho artículo y cumplir, además, uno de los requisitos siguientes:\n\na) Acreditar documentalmente una experiencia profesional de al menos tres años de duración realizada con anterioridad al curso 2002-2003 en las condiciones que establezca el Ministerio de Educación y Ciencia. En cualquier caso, esta experiencia deberá estar referida al ámbito profesional docente en centros públicos, en centros privados no oficiales reconocidos o autorizados o en centros privados autorizados, o bien al ámbito profesional artístico o, en su caso, a los dos ámbitos.\n\nb) Superar en un conservatorio superior de danza los complementos de formación que se regulan en el artículo siguiente."
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Artículo 4. Complementos de formación.",
+      "content": "1. Los complementos de formación a los que se refiere el artículo 3.b) se estructurarán en dos módulos:\n\na) Módulo de Pedagogía de la danza. Constituyen este módulo las siguientes materias: Metodología y didáctica de la danza; Pedagogía; Psicología evolutiva y de la educación.\n\nb) Módulo de Coreografía y técnicas de interpretación de la danza. Constituyen este módulo las siguientes materias: Lenguaje escénico y dramaturgia; Coreografía; Producción y gestión cultural.\n\nCada uno de los módulos estará configurado por asignaturas correspondientes a las tres materias que se indican en los párrafos anteriores, cuyos contenidos y tiempos lectivos se regulan en el Real Decreto 1463/1999, de 17 de septiembre, por el que se establecen los aspectos básicos del currículo de las enseñanzas del grado superior de danza y se regula la prueba de acceso a estos estudios.\n\n2. Los alumnos elegirán un módulo de formación y deberán superar, de cada una de las materias integrantes del módulo elegido, al menos una asignatura de las que se oferten en el conservatorio superior de danza en que se realice dicho módulo, hasta completar un mínimo de 135 horas de formación.\n\n3. Para la superación del módulo, cada alumno dispondrá de un máximo de cuatro convocatorias correspondientes a dos cursos académicos. Se considerará que un alumno ha superado el módulo y, consecuentemente, los complementos de formación exigidos cuando haya cumplido las horas mínimas de formación y haya aprobado todas las asignaturas elegidas y cursadas. La superación de cualquier asignatura tendrá validez en las convocatorias siguientes.\n\n4. Las Administraciones educativas podrán dictar las instrucciones que sean precisas para la organización de las enseñanzas de los módulos de formación complementaria."
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Artículo 5. Calendario para la realización de los módulos de formación.",
+      "content": "Los módulos de formación complementaria podrán ser cursados en los siete años siguientes a la publicación por el Ministerio de Educación y Ciencia de la orden de desarrollo de este real decreto.\n\n[Nota de Legis CPMDEM: l'orde de desplegament és l'Orde ECI/1082/2006, publicada el 14 d'abril de 2006. El termini de set anys per a cursar els mòduls va acabar, per tant, a l'abril de 2013. Queda la via dels tres anys d'experiència (art. 3.a). És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-6",
+      "number": "6",
+      "title": "Artículo 6. Comisión de valoración.",
+      "content": "El Ministerio de Educación y Ciencia nombrará una comisión de valoración encargada de estudiar y evaluar la documentación aportada por los solicitantes, de comprobar que se acredita el cumplimiento de los requisitos establecidos para obtener la declaración de equivalencia y, en su caso, para determinar la especialidad de los estudios superiores de danza a la que ha de referirse dicha declaración."
+    },
+    {
+      "type": "articulo",
+      "id": "art-7",
+      "number": "7",
+      "title": "Artículo 7. Reconocimiento de la equivalencia.",
+      "content": "1. Quienes acrediten el cumplimiento de los requisitos establecidos en este real decreto obtendrán del Ministerio de Educación y Ciencia la declaración de equivalencia, a los efectos de docencia, con el título superior de Danza establecido en el artículo 42.3 de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.\n\n2. La equivalencia respecto a la especialidad de dicho titulo será determinada por la comisión de valoración a la que se refiere el artículo 6 a la vista de la documentación presentada, excepto en el caso de quienes se encuentren en el supuesto previsto en el artículo 3.b), cuya equivalencia será referida a la especialidad del módulo de formación elegido."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-unica",
+      "title": "Disposición transitoria única. Aplicación a expedientes en curso.",
+      "content": "Este real decreto será también de aplicación a las solicitudes de declaración de equivalencia que, antes de su entrada en vigor, se hubieran presentado al amparo de lo dispuesto en el Real Decreto 169/2004, de 30 de enero."
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "Queda derogado el Real Decreto 169/2004, de 30 de enero, por el que se establecen los requisitos para obtener la equivalencia entre los estudios completos de danza anteriores a la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y los estudios superiores de danza regulados en ella, y se establecen los complementos de formación para la obtención del título superior de Danza."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Título competencial.",
+      "content": "Este real decreto, que se dicta al amparo de lo previsto en el artículo 149.1.1.ª y 30.ª de la Constitución y en la disposición adicional primera.2.c) de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, es de aplicación en todo el Estado."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Habilitación para el desarrollo.",
+      "content": "Corresponde al Ministro de Educación y Ciencia dictar las disposiciones necesarias para el desarrollo de lo establecido en este real decreto, sin perjuicio de lo previsto en el artículo 4.4."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Entrada en vigor.",
+      "content": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Llei Orgànica 1/1990, de 3 d'octubre, d'Ordenació General del Sistema Educatiu",
+        "articles": [
+          "art-42"
+        ],
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [],
+    "derogations": [
+      {
+        "lawId": "real-decreto-169-2004",
+        "title": "Reial Decret 169/2004, de 30 de gener",
+        "type": "deroga",
+        "description": "Regulació anterior d'esta equivalència"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "real-decreto-865-2025",
+        "title": "RD 865/2025 - Dansa anterior a la LOGSE: equivalència plena",
+        "description": "Pas previ: primer l'equivalència per a fer classe, després la plena"
+      },
+      {
+        "lawId": "orden-eci-1082-2006",
+        "title": "O ECI/1082/2006 - Dansa anterior a la LOGSE: com demanar l'equivalència",
+        "description": "Procediment i models de sol·licitud"
+      },
+      {
+        "lawId": "real-decreto-899-2010",
+        "title": "RD 899/2010 - Documents antics de dansa per a fer classe",
+        "description": "Estudis de dansa anteriors a la LOGSE: per a fer classe en elemental i professional basta el RD 899/2010"
+      },
+      {
+        "lawId": "real-decreto-706-2002",
+        "title": "RD 706/2002 - Equivalències del pla de 1966 amb la LOGSE",
+        "description": "Estudis complets de dansa anteriors a la LOGSE"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Valencia",
+    "date": "2005-07-01",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "María Jesús San Segundo Gómez de Cadiñanos",
+        "role": "Ministra d'Educació i Ciència"
+      }
+    ]
+  },
+  "scope": "danza",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

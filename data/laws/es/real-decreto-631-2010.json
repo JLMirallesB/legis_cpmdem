@@ -264,6 +264,11 @@
         "lawId": "real-decreto-1577-2006",
         "title": "Real Decreto 1577/2006 - Currículo básico EEPP Música",
         "description": "La nota media de profesionales, hasta el 50 % de la prueba (disposición adicional 2.ª)"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedráticos de conservatorio superior: especialidades",
+        "description": "Profesorado que imparte las materias de los estudios superiores"
       }
     ]
   },

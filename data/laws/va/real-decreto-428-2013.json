@@ -225,6 +225,16 @@
         "lawId": "orden-ecd-1753-2015",
         "title": "Orde ECD/1753/2015 - Temaris d'oposició de Música i Dansa",
         "description": "Temari de cada una de les seues especialitats"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedràtics de conservatori superior: especialitats",
+        "description": "Especialitats docents: el RD 428/2013, les de professors; el RD 427/2013, les de catedràtics de superior"
+      },
+      {
+        "lawId": "real-decreto-1834-2008",
+        "title": "RD 1834/2008 - Formació pedagògica per a fer classe",
+        "description": "Formació pedagògica per a fer classe en ensenyaments professionals (disposició addicional 7a)"
       }
     ]
   },

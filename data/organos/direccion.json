@@ -1617,6 +1617,62 @@
         "va": "3e5dd704"
       },
       "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "orden-eci-1082-2006",
+      "article": "art-3",
+      "apartado": "2.b",
+      "note": {
+        "es": "Da el visto bueno a la certificación de los estudios antiguos de danza",
+        "va": "Dona el vistiplau a la certificació dels estudis antics de dansa"
+      },
+      "hash": {
+        "es": "64ac668d",
+        "va": "64ac668d"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "orden-eci-1082-2006",
+      "article": "art-4",
+      "apartado": "1",
+      "note": {
+        "es": "Da el visto bueno a la certificación de servicios docentes que se aporta para esta equivalencia",
+        "va": "Dona el vistiplau a la certificació de servicis docents que s'aporta per a esta equivalència"
+      },
+      "hash": {
+        "es": "883c3600",
+        "va": "883c3600"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "orden-24-08-1988-titulos",
+      "article": "art-5",
+      "apartado": "2",
+      "note": {
+        "es": "Responde de que el alumnado propuesto cumple los requisitos del título, en planes anteriores a la LOGSE",
+        "va": "Respon que l'alumnat proposat complix els requisits del títol, en plans anteriors a la LOGSE"
+      },
+      "hash": {
+        "es": "52dbfcc7",
+        "va": "52dbfcc7"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "orden-24-08-1988-titulos",
+      "article": "art-5",
+      "apartado": "3",
+      "note": {
+        "es": "Responde de recaudar y liquidar las tasas de los títulos de planes anteriores a la LOGSE",
+        "va": "Respon de recaptar i liquidar les taxes dels títols de plans anteriors a la LOGSE"
+      },
+      "hash": {
+        "es": "e795886d",
+        "va": "e795886d"
+      },
+      "checkedAt": "2026-12-27"
     }
   ],
   "discarded": [
@@ -2434,6 +2490,20 @@
         "art-6#0"
       ],
       "reason": "Obligaciones del empresario titular, que no es la dirección; esta solo aparece en la nota de Legis"
+    },
+    {
+      "law": "orden-eci-1082-2006",
+      "items": [
+        "art-5#1"
+      ],
+      "reason": "Centros privados"
+    },
+    {
+      "law": "orden-eci-1082-2006",
+      "items": [
+        "dt-unica#2.b"
+      ],
+      "reason": "Matrícula en los módulos de formación: el plazo acabó en 2013"
     }
   ],
   "titleTerms": [

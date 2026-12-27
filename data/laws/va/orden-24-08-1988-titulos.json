@@ -1,0 +1,267 @@
+{
+  "id": "orden-24-08-1988-titulos",
+  "slug": "orden-24-08-1988-titulos",
+  "type": "orden",
+  "number": "24/08/1988",
+  "date": "1988-08-24",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "208",
+    "date": "1988-08-30",
+    "url": "https://www.boe.es/eli/es/o/1988/08/24/(1)",
+    "pdfUrl": "https://www.boe.es/boe/dias/1988/08/30/pdfs/A26376-26378.pdf"
+  },
+  "title": "Orde de 24 d'agost de 1988 per la qual es regula el procediment d'expedició dels títols, diplomes i certificats corresponents als estudis d'Educació General Bàsica, Batxillerat, Formació Professional i Ensenyaments Artístics",
+  "titleShort": "O 24/08/1988 - Expedició de títols de plans antics",
+  "category": "convalidaciones",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, RD 1850/2009)",
+    "effectiveDate": "1988-08-31",
+    "lastModifiedDate": "2009-12-23"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nEl Real Decreto 1564/1982, de 18 de junio («Boletín Oficial del Estado» de 17 de julio) reguló las condiciones para la obtención, expedición y homologación de los títulos académicos y profesionales no universitarios. En desarrollo del citado Real Decreto se dictaron las Órdenes de 17 de noviembre de 1982 («Boletín Oficial del Estado» de 1 de diciembre) sobre procedimiento de expedición de títulos de Graduado Escolar, Bachiller, Formación Profesional de primero y segundo grados y certificados de Escolaridad, y de 2 de abril de 1986 («Boletín Oficial del Estado» del 12) por la que se reguló el procedimiento de expedición y se aprobaron los modelos de los títulos y diplomas correspondientes a estudios cursados en Centros de Enseñanzas Artísticas.\n\nLa experiencia adquirida en la aplicación de las Órdenes citadas, especialmente en lo relativo al tratamiento informático previsto en una y otra, así como la publicación del Real Decreto 2352/1986, de 7 de noviembre («Boletín Oficial del Estado» del 8) que determina la estructura básica del Ministerio de Educación y Ciencia y crea, dentro de la Secretaría General Técnica del Departamento, la Subdirección General de Títulos, Convalidaciones y Homologaciones, aconsejan la actualización del procedimiento establecido en aquellas disposiciones.\n\nEn su virtud y en uso de la atribución conferida en la disposición final primera del mencionado Real Decreto 1564/1982, de 18 de junio, previo informe de las Comunidades Autónomas que se hallan en el pleno ejercicio de sus competencias en materia de educación,\n\nEste Ministerio, ha dispuesto:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Primero.",
+      "content": "Los títulos correspondientes a los estudios de Educación General Básica, Bachillerato y Formación Profesional de primero y segundo grados, los títulos y diplomas correspondientes a estudios cursados en Conservatorios de Música, Escuela Superior de Canto, Escuelas de Artes Aplicadas y Oficios Artísticos, Escuelas Oficiales de Cerámica y Escuelas de Artes Aplicadas a la Restauración, así como los certificados de Escolaridad de Educación General Básica y de Formación Profesional, serán expedidos por el Ministerio de Educación y Ciencia, en nombre del Rey, previo el cumplimiento de las condiciones que para la obtención de los mismos exige el ordenamiento jurídico general del Estado y de acuerdo con el procedimiento que en la presente Orden se establece.\n\n[Nota de Legis CPMDEM: esta orde continua regint els títols dels plans anteriors a la LOGSE, també els de conservatori, com el de 1966 (disposició addicional segona del Reial Decret 1850/2009 i transitòria primera del Reial Decret 733/1995). Els títols LOGSE es regixen pel Reial Decret 733/1995 i els actuals, pel Reial Decret 1850/2009. L'orde es va escriure quan el Ministeri expedia els títols: abans de tramitar-ne un d'antic, convé preguntar a la Conselleria com es fa hui. És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Segundo.",
+      "content": "1. El Ministerio de Educación y Ciencia llevará a cabo el tratamiento informático del proceso al que se refiere la presente Orden y expedirá los títulos, diplomas y certificados, de acuerdo con los modelos establecidos en las Órdenes de 15 de enero de 1986 («Boletín Oficial del Estado» del 24) y 2 de abril de 1986 («Boletín Oficial del Estado» del 12).\n\n2. Los modelos a los que se refiere el párrafo anterior serán objeto de las modificaciones necesarias para adaptar su contenido a las características especiales de los estudios cursados en los Centros extranjeros en España acogidos al régimen de plena validez regulado por el Decreto 1110/1978, de 12 de mayo («Boletín Oficial del Estado» del 30), así como, en su caso, de los estudios cursados en los Centros a los que se refiere el Real Decreto 564/1987, de 15 de abril («Boletín Oficial del Estado» del 29) por el que se regula la acción educativa en el exterior."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Tercero.",
+      "content": "Los titulos, diplomas y certificados se expedirán previa la adopción de las medidas técnicas precisas para garantizar su autenticidad. En todos ellos deberán figurar impresas las firmas del Ministro y del Subsecretario del Departamento."
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Cuarto.",
+      "content": "1. Los Centros docentes dependientes del Ministerio de Educación y Ciencia remitirán a las Direcciones Provinciales respectivas las relaciones certificadas de los alumnos con derecho a la obtención de los títulos, diplomas y certificados, a los que se refiere la presente Orden, dentro de los plazos que las citadas Direcciones Provinciales establezcan a tal efecto.\n\n2. Los Centros docentes situados en las Comunidades Autónomas que se hallan en el pleno ejercicio de sus competencias educativas remitirán las relaciones certificadas mencionadas en el párrafo anterior a los Órganos de las Comunidades Autónomas respectivas que los Centros directivos de las mismas establezcan y dentro de los plazos que dichos Centros directivos definan a tal efecto.\n\n3. Los plazos a que se refieren los párrafos anteriores deberán definirse en términos tales que permitan cumplir, en todo caso, los establecidos en el número sexto de la presente Orden, en relación con las fases subsiguientes del procedimiento que en la misma se regula."
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Quinto.",
+      "content": "1. Las Direcciones Provinciales de Educación y Ciencia y los Órganos correspondientes de las Comunidades Autónomas comprobarán las relaciones certificadas a las que se refiere el número anterior y procederán a su visado antes de grabarlas en los soportes magnéticos respectivos.\n\n2. Los Directores de los Centros que certifiquen las propuestas, los Inspectores que las conformen y los Directores provinciales o autoridades correspondientes de las Comunidades Autónomas que las visen y den trámite se responsabilizarán del cumplimiento por los alumnos de los requisitos de obtención de los respectivos títulos, diplomas o certificados, así como de la veracidad de los datos incluídos en las relaciones certificadas de alumnos.\n\n3. Los Directores de los Institutos de Bachillerato, Institutos de Formación Profesional y Centros de Enseñanzas Artísticas se responsabilizarán además de la correcta recaudación y liquidación a las Direcciones Provinciales de Educación y Ciencia o a los Órganos correspondientes de las Comunidades Autónomas de las tasas previstas por la legislación vigente para la expedición e impresión de los títulos, diplomas o certificados.\n\n4. Los Directores provinciales de Educación y Ciencia y las autoridades respectivas de las Comunidades Autónomas se responsabilizarán asimismo de la exacta incorporación de los datos incluidos en las relaciones certificadas de alumnos a los soportes magnéticos a los que se refiere el párrafo uno del presente número quinto."
+    },
+    {
+      "type": "articulo",
+      "id": "art-6",
+      "number": "6",
+      "title": "Sexto.",
+      "content": "1. Las Direcciones Provinciales de Educación y Ciencia y los Órganos correspondientes de las Comunidades Autónomas remitirán las relaciones certificadas de los alumnos a los que deban ser expedidos los respectivos títulos, diplomas y certificados, así como los correspondientes soportes magnéticos a la Subdirección General de Títulos, Convalidaciones y Homologaciones del Departamento (Servicio de Títulos) en los plazos que se especifican a continuación:\n\na) Antes del 30 de noviembre de cada año, para los titulos de Graduado Escolar y certificados de Escolaridad, de Educación General Básica correspondientes a estudios terminados en el curso académico anterior.\n\nb) Antes del 31 de diciembre para los demás títulos, diplomas y certificados a los que se refiere la presente Orden, correspondientes a estudios terminados en el curso académico anterior.\n\n2. A los efectos previstos en el párrafo anterior, los Centros docentes adoptarán las medidas precisas para propiciar que los alumnos a los que deban ser expedidos los títulos, diplomas y certificados cuya expedición exija la solicitud previa de los interesados y el abono de la tasa correspondiente, cumplimenten tales trámites en plazos que permitan cumplir los mencionados en el número cuarto de la presente Orden.\n\n3. Los alumnos que no se acomoden a lo previsto en el párrafo anterior serán incluidos en relaciones certificadas y en soportes magnéticos, cuya remisión, por parte de las Direcciones Provinciales de Educación y Ciencia y de los Órganos correspondientes de las Comunidades Autónomas, se efectuará mediante envíos trimestrales, durante los meses de febrero, mayo y agosto de cada año. En este contexto se tramitará asimismo la expedición de los duplicados a los que se refieren los números undécimo y duodécimo de la presente Orden."
+    },
+    {
+      "type": "articulo",
+      "id": "art-7",
+      "number": "7",
+      "title": "Séptimo.",
+      "content": "1. La Subdirección General de Títulos, Convalidaciones y Homologaciones y el Centro de Proceso de Datos del Departamento programarán conjuntamente la grabación, verificación y tratamiento informático de las propuestas recibidas. El Centro de Proceso de Datos procederá a la expedición material de los títulos, diplomas y certificados.\n\n2. En todo caso, la Subdirección General de Títulos, Convalidaciones y Homologaciones coordinará la aplicación del procedimiento de expedición de títulos regulado por la presente Orden, asumirá la comunicación a tales efectos con las Direcciones Provinciales de Educación y Ciencia y con los Órganos correspondientes de las Comunidades Autónomas, y propiciará las soluciones pertinentes a los problemas concretos que pudieran suscitarse."
+    },
+    {
+      "type": "articulo",
+      "id": "art-8",
+      "number": "8",
+      "title": "Octavo.",
+      "content": "Las relaciones certificadas de alumnos se ajustarán, a efectos de su posterior tratamiento informático, a los modelos reglamentariamente establecidos, que serán facilitados por la Secretaria General Técnica del Departamento a las Direcciones Provinciales de Educación y Ciencia y a los pertinentes Centros directivos de las Comunidades Autónomas."
+    },
+    {
+      "type": "articulo",
+      "id": "art-9",
+      "number": "9",
+      "title": "Noveno.",
+      "content": "Los títulos, diplomas y certificados obtenidos en las Comunidades Autónomas cuya lengua propia sea cooficial con la castellana podrán expedirse en ambas lenguas, a instancias de las autoridades correspondientes de dichas Comunidades Autónomas. Se actuará de igual modo en el caso de las zonas bilingües de la Comunidad Foral de Navarra establecidas en la Ley Foral del Vascuence."
+    },
+    {
+      "type": "articulo",
+      "id": "art-10",
+      "number": "10",
+      "title": "Décimo.",
+      "content": "1. La expedición de los títulos, diplomas y certificados a que se refiere la presente Orden deberá realizarse antes de que concluya el curso académico dentro del cual se hayan presentado las correspondientes propuestas.\n\n2. Dentro del plazo señalado en el párrafo anterior, el Centro de Proceso de Datos remitirá los títulos, diplomas y certificados a las Direcciones Provinciales o a los pertinentes Centros directivos de las Comunidades Autónomas, los cuales darán traslado inmediato de los mismos a los respectivos Centros docentes para su entrega a los interesados. Simultáneamente, el Centro de Proceso de Datos facilitará a la Subdirección General de Títulos, Convalidaciones y Homologaciones una relación de dichos titulos, diplomas y certificados, a los efectos previstos en el párrafo 2 del número séptimo de la presente Orden.\n\n3. Los Centros docentes comunicarán a los interesados que pueden recoger los títulos, diplomas o certificados en la Secretaría de los mismos. Los interesados podrán retirarlos bien directamente, acreditando de modo suficiente su personalidad, bien mediante persona válidamente autorizada.\n\n4. Por la Subsecretaría del Departamento se dictarán instrucciones en relación con el control de los títulos que no hayan sido retirados al cabo de los cinco años de su expedición y sobre su posterior destrucción."
+    },
+    {
+      "type": "articulo",
+      "id": "art-11",
+      "number": "11",
+      "title": "Undécimo.",
+      "content": "Los títulos, diplomas y certificados cuya expedición se regula por la presente Orden no podrán ser objeto de modificaciones, alteraciones o enmiendas. Cualquier alteración derivada de eventuales modificaciones que afecten a su contenido –cambio de nombre o de nacionalidad del titular, etc.– exigirá la expedición de un duplicado, en las mismas condiciones reguladas para los títulos, diplomas y certificados originales."
+    },
+    {
+      "type": "articulo",
+      "id": "art-12",
+      "number": "12",
+      "title": "Duodécimo.",
+      "content": "1. El extravio de un título, diploma o certificado, su destrucción o el deterioro que comporte la pérdida de su identificación podrán dar lugar a la expedición de un duplicado. El procedimiento se iniciará en el Centro donde se hubiere tramitado .la expedición del titulo, diploma o certificado primitivo.\n\n2. (Derogado).\n\n3. Cuando la expedición de un duplicado se deba a causas imputables al interesado, correrá a su cargo el abono, en su caso, de la tasa por expedición del duplicado.",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2009-12-23",
+          "modifiedBy": {
+            "lawId": "real-decreto-1850-2009",
+            "title": "Reial Decret 1850/2009, de 4 de desembre"
+          },
+          "content": "1. El extravio de un título, diploma o certificado, su destrucción o el deterioro que comporte la pérdida de su identificación podrán dar lugar a la expedición de un duplicado. El procedimiento se iniciará en el Centro donde se hubiere tramitado .la expedición del titulo, diploma o certificado primitivo.\n\n2. (Derogado).\n\n3. Cuando la expedición de un duplicado se deba a causas imputables al interesado, correrá a su cargo el abono, en su caso, de la tasa por expedición del duplicado."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1988-08-31",
+          "modifiedBy": null,
+          "content": "1. El extravio de un título, diploma o certificado, su destrucción o el deterioro que comporte la pérdida de su identificación podrán dar lugar a la expedición de un duplicado. El procedimiento se iniciará en el Centro donde se hubiere tramitado .la expedición del titulo, diploma o certificado primitivo.\n\n2. En el supuesto de extravío y a los efectos previstos en el párrafo anterior, será requisito indispensable la publicación de un anuncio, en el «Boletín Oficial del Estado» o en el «Diario Oficial» de la Comunidad Autónoma correspondiente, mediante el cual se haga constar el supuesto extravío, con objeto de propiciar, en su caso, las oportunas reclamaciones. Si éstas no se hubieran producido en el plazo de treinta días a partir de la fecha de publicación del anuncio, se iniciará el trámite para la expedición del duplicado correspondiente.\n\n3. Cuando la expedición de un duplicado se deba a causas imputables al interesado, correrá a su cargo el abono, en su caso, de la tasa por expedición del duplicado y, en el supuesto previsto en el párrafo anterior, el abono del coste del anuncio al que se hace referencia."
+        }
+      ]
+    },
+    {
+      "type": "articulo",
+      "id": "art-13",
+      "number": "13",
+      "title": "Decimotercero.",
+      "content": "1. La Subsecretaria del Departamento dispondrá lo necesario para el funcionamiento del Registro Nacional de los títulos, certificados y diplomas cuyo procedimiento de expedición se regula en la presente Orden.\n\n2. En cada Centro existirá un libro-registro en el que deberán constar los datos de expedición y correspondiente entrega a los interesados de los títulos, certificados y diplomas obtenidos en el mismo."
+    },
+    {
+      "type": "articulo",
+      "id": "art-14",
+      "number": "14",
+      "title": "Decimocuarto.",
+      "content": "Los diferentes Servicios de Inspección del Departamento y, en su caso, los Servicios de Alta Inspección del Estado, de acuerdo con las funciones que tienen atribuidas por la legislación vigente, llevarán a cabo las actuaciones que estimen precisas para el exacto cumplimiento de las condiciones de obtención y expedición de los títulos, diplomas y certificados a los que se refiere la presente Orden, sin perjuicio de las actuaciones inspectoras que estimen oportuno realizar los órganos correspondientes de las Comunidades Autónomas en el ámbito de sus competencias."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera.",
+      "content": "En tanto no se complete la infraestructura informática, tanto de la Subdirección General de Título, Convalidaciones y Homologaciones, como de las Direcciones Provinciales de Educación y Ciencia y, en su caso, de los Órganos correspondientes de las Comunidades Autónomas, en términos que pueda hacerse efectivo lo dispuesto en el número sexto de la presente Orden, la remisión a la que el mismo se refiere será realizada al Centro de Proceso de Datos del Ministerio de Educación y Ciencia, que podrá asimismo suplir el proceso de grabación de datos cuando no haya podido ser hecho por los mencionados Servicios."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda.",
+      "content": "Con objeto de hacer posible la adopción, por parte de las autoridades respectivas de las Comunidades Autónomas, de la decisión relativa a la expedición de títulos, diplomas y certificados en texto bilingüe, a que se refiere el número noveno de la presente Orden, y con objeto asimismo de permitir la introducción de las modificaciones precisas en el procedimiento informático y la concreción del texto que deba fijarse para los mismos, la expedición de títulos, diplomas y certificados en texto bilingüe comenzará a producirse con respecto a los que se obtengan al término del curso académico 1988-1989."
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria.",
+      "content": "Quedan derogados la Orden de 17 de noviembre de 1982 («Boletín Oficial del Estado» de 1 de diciembre), los números primero al sexto, ambos inclusive, y diez de la Orden de 2 de abril de 1986 («Boletín Oficial del Estado» del 12), el número sexto de la Orden de 15 de enero de 1986 («Boletín Oficial del Estado» del 24) y cuantas disposiciones de igual o de inferior rango se opongan a lo dispuesto en la presente Orden."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera.",
+      "content": "Se autoriza a la Subsecretaria del Departamento para dictar las instrucciones que resulten necesarias en desarrollo de lo establecido por la presente Orden."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda.",
+      "content": "La presente Orden entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Reial Decret 1564/1982, de 18 de juny",
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-1850-2009",
+        "title": "Reial Decret 1850/2009, de 4 de desembre",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-12"
+        ],
+        "date": "2009-12-04",
+        "description": "Lleva l'anunci en el butlletí per a demanar un duplicat (número dotzé, apartat 2, i la seua menció en el 3)"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "orden-17-11-1982",
+        "title": "Orde de 17 de novembre de 1982",
+        "type": "deroga",
+        "description": "Procediment anterior d'expedició de títols"
+      },
+      {
+        "lawId": "orden-02-04-1986",
+        "title": "Orde de 2 d'abril de 1986 (números 1 a 6 i 10)",
+        "type": "deroga",
+        "description": "Títols de centres d'ensenyaments artístics"
+      },
+      {
+        "lawId": "orden-15-01-1986",
+        "title": "Orde de 15 de gener de 1986 (número 6)",
+        "type": "deroga"
+      }
+    ],
+    "concordances": [
+      {
+        "title": "Reial Decret 733/1995, de 5 de maig",
+        "description": "Expedició dels títols LOGSE; manté esta orde per als anteriors (transitòria primera)"
+      },
+      {
+        "lawId": "real-decreto-1850-2009",
+        "title": "RD 1850/2009 - Expedició de títols",
+        "description": "Títols anteriors a la LOGSE (disposició addicional 2a del RD 1850/2009)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1988-08-24",
+    "signatories": [
+      {
+        "name": "Javier Solana Madariaga",
+        "role": "Ministre d'Educació i Ciència"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

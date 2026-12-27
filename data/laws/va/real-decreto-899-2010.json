@@ -85,6 +85,11 @@
         "lawId": "real-decreto-900-2010",
         "title": "Reial Decret 900/2010 - Títol de Professor de 1966 i Cantant d'Òpera",
         "description": "La norma equivalent per a música"
+      },
+      {
+        "lawId": "real-decreto-798-2005",
+        "title": "RD 798/2005 - Dansa anterior a la LOGSE: equivalència per a fer classe",
+        "description": "Estudis de dansa anteriors a la LOGSE: per a fer classe en elemental i professional basta el RD 899/2010"
       }
     ]
   },

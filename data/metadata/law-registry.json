@@ -1106,6 +1106,48 @@
       "status": "ingested",
       "category": "convalidaciones",
       "notes": "BOE-A-2002-15996 (sin consolidar), completo, con sus cinco cuadros. La doble cabecera de las tablas se funde en una. Notas en el art. 3 (choque con la da-3 de los D. 156 y 158/2007) y en el anexo I (errata del BOE). Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-865-2025",
+      "title": "RD 865/2025 - Danza anterior a la LOGSE: equivalencia plena",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-2025-19415 (sin consolidar), completo. Nota en el art. 2. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-798-2005",
+      "title": "RD 798/2005 - Danza anterior a la LOGSE: equivalencia para dar clase",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-2005-12459 (sin consolidar), completo. Deroga el RD 169/2004. Notas en los arts. 1 y 5 (plazo de los módulos acabado en abril de 2013). Solo en castellano."
+    },
+    {
+      "slug": "orden-eci-1082-2006",
+      "title": "O ECI/1082/2006 - Danza anterior a la LOGSE: cómo pedir la equivalencia",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-2006-6690 (sin consolidar), completa; los anexos I a IV son formularios en imagen. Notas en el art. 3 y la dt única. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-427-2013",
+      "title": "RD 427/2013 - Catedráticos de conservatorio superior: especialidades",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2013-6484, consolidado, sin modificaciones. Es el cuerpo antiguo de catedráticos de superior, a extinguir por la Ley 1/2024; no confundir con el nuevo de Catedráticos de Enseñanzas Artísticas Profesionales (nota en el art. 2 y en el art. 69 de la Ley 1/2024). Etiqueta en los anexos II y III. Interesan el art. 6 y el anexo IV. REVISAR cuando se publique el reglamento de los cuerpos nuevos (plazo: antes del 31/05/2027). Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1834-2008",
+      "title": "RD 1834/2008 - Formación pedagógica para dar clase",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2008-19174, consolidado. Etiqueta en lo de secundaria y FP. Interesan el art. 9 y la da-7. La dt-4 es solo de secundaria y FP: para música y danza, la dt-1.2 del RD 276/2007. Nota en la da-7. Solo en castellano."
+    },
+    {
+      "slug": "orden-24-08-1988-titulos",
+      "title": "O 24/08/1988 - Expedición de títulos de planes antiguos",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-1988-20875, consolidada; incluye la corrección de erratas de 17/09/1988. Anterior a 1990: excepción. Etiqueta en las adicionales. Nota en el número primero. Solo en castellano."
     }
   ]
 }

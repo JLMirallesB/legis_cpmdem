@@ -225,6 +225,16 @@
         "lawId": "orden-ecd-1753-2015",
         "title": "Orden ECD/1753/2015 - Temarios de oposición de Música y Danza",
         "description": "Temario de cada una de sus especialidades"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedráticos de conservatorio superior: especialidades",
+        "description": "Especialidades docentes: el RD 428/2013, las de profesores; el RD 427/2013, las de catedráticos de superior"
+      },
+      {
+        "lawId": "real-decreto-1834-2008",
+        "title": "RD 1834/2008 - Formación pedagógica para dar clase",
+        "description": "Formación pedagógica para dar clase en enseñanzas profesionales (disposición adicional 7.ª)"
       }
     ]
   },

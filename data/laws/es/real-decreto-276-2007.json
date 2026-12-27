@@ -1254,6 +1254,16 @@
         "lawId": "orden-ecd-1753-2015",
         "title": "Orden ECD/1753/2015 - Temarios de oposición de Música y Danza",
         "description": "Temarios previstos en el art. 19"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedráticos de conservatorio superior: especialidades",
+        "description": "Ingreso y acceso al Cuerpo de Catedráticos de Música y Artes Escénicas (superiores)"
+      },
+      {
+        "lawId": "real-decreto-1834-2008",
+        "title": "RD 1834/2008 - Formación pedagógica para dar clase",
+        "description": "Formación pedagógica exigida para ingresar y su aplazamiento (disposición transitoria 1.ª)"
       }
     ]
   },

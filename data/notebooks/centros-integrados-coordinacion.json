@@ -724,6 +724,25 @@
         "art-4#2"
       ],
       "reason": "Convalidación entre planes de estudios: no trata de los centros integrados"
+    },
+    {
+      "law": "orden-eci-1082-2006",
+      "items": [
+        "art-11#3"
+      ],
+      "reason": "Silencio administrativo de una equivalencia: no trata de los centros integrados"
+    },
+    {
+      "law": "orden-24-08-1988-titulos",
+      "items": [
+        "preambulo#0",
+        "art-6#1",
+        "art-7#1",
+        "art-7#2",
+        "art-10#2",
+        "dt-1#0"
+      ],
+      "reason": "Expedición de títulos: no trata de los centros integrados"
     }
   ]
 }

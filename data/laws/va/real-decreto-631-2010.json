@@ -264,6 +264,11 @@
         "lawId": "real-decreto-1577-2006",
         "title": "Reial Decret 1577/2006 - Currículum bàsic EEPP Música",
         "description": "La nota mitjana de professionals, fins al 50 % de la prova (disposició addicional 2a)"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedràtics de conservatori superior: especialitats",
+        "description": "Professorat que impartix les matèries dels estudis superiors"
       }
     ]
   },

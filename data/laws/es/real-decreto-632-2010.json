@@ -252,6 +252,11 @@
         "lawId": "real-decreto-85-2007",
         "title": "Real Decreto 85/2007 - Currículo básico EEPP Danza",
         "description": "Título profesional de danza y nota media en la prueba de acceso"
+      },
+      {
+        "lawId": "real-decreto-427-2013",
+        "title": "RD 427/2013 - Catedráticos de conservatorio superior: especialidades",
+        "description": "Profesorado que imparte las materias de los estudios superiores"
       }
     ]
   },

@@ -131,8 +131,9 @@
         "description": "Calendario de la LOGSE, con las equivalencias generales de música y danza (anexos III y IV)"
       },
       {
-        "title": "Real Decreto 169/2004, de 30 de enero",
-        "description": "Requisitos para obtener la equivalencia de los estudios completos de danza"
+        "lawId": "real-decreto-798-2005",
+        "title": "RD 798/2005 - Danza anterior a la LOGSE: equivalencia para dar clase",
+        "description": "Estudios completos de danza anteriores a la LOGSE"
       }
     ]
   },

@@ -434,7 +434,14 @@
         "description": "Canvia el nom del reial decret, modifica els arts. 1 a 4, suprimix el model de títol professional bàsic i renumera la resta d'annexos I"
       }
     ],
-    "derogations": [],
+    "derogations": [
+      {
+        "lawId": "orden-24-08-1988-titulos",
+        "title": "Orde de 24 d'agost de 1988, d'expedició de títols",
+        "type": "deroga_parcial",
+        "description": "Número dotzé, apartat 2, i la seua menció en el 3"
+      }
+    ],
     "concordances": [
       {
         "lawId": "real-decreto-1577-2006",
@@ -450,6 +457,11 @@
         "lawId": "ley-20-2017",
         "title": "Llei 20/2017 - Taxes",
         "description": "Taxa per expedir títols (títol XIV, capítol V)"
+      },
+      {
+        "lawId": "orden-24-08-1988-titulos",
+        "title": "O 24/08/1988 - Expedició de títols de plans antics",
+        "description": "Títols anteriors a la LOGSE (disposició addicional 2a del RD 1850/2009)"
       }
     ]
   },
