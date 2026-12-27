@@ -466,6 +466,11 @@
         "lawId": "real-decreto-1050-2026",
         "title": "Reial Decret 1050/2026 - Ensenyances artístiques superiors",
         "description": "Nova prova d'accés als superiors, des de l'accés al curs 2028-2029 (arts. 17 a 28)"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Pas dels cursos LOGSE a la LOE",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
       }
     ]
   },

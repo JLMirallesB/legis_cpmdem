@@ -804,6 +804,11 @@
       {
         "lawId": "decreto-158-2007",
         "title": "Decret 158/2007, de 21 de setembre, del Consell, pel qual s'establix el currículum de les ensenyances professionals de música"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Pas dels cursos LOGSE a la LOE",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
       }
     ]
   },

@@ -1057,6 +1057,55 @@
       "status": "ingested",
       "category": "prevencion_riesgos",
       "notes": "DOGV 7215, consolidado del DOGV en las dos lenguas, con versions[] por el Decreto 67/2020. Redacción original del art. 8, del PDF de 2014. Etiqueta en las actividades del anexo ajenas a los centros. Sigue remitiendo al RD 393/2007."
+    },
+    {
+      "slug": "real-decreto-957-2026",
+      "title": "RD 957/2026 - Cuidado de menores con cáncer o enfermedad grave",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2026-23176, consolidado. En vigor el 05/01/2027. Etiqueta en la gestión de la prestación (arts. 7 a 19) y en el modelo del anexo II (imagen). Interesa por el anexo I, al que remiten las circulares de permisos. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-486-1997",
+      "title": "RD 486/1997 - Lugares de trabajo: temperatura, luz y aseos",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-1997-8669, consolidado y completo, con versions[] de los anexos I (RD 2177/2004) y III (RDL 4/2023). Nota en el anexo III. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-171-2004",
+      "title": "RD 171/2004 - Coordinación con otras empresas en el centro",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-2004-1848, consolidado y completo; incluye la corrección de errores de 10/03/2004. Nota en el art. 6. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-443-2001",
+      "title": "RD 443/2001 - Transporte escolar y de menores en autobús",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-2001-8503, consolidado. Etiqueta en los requisitos técnicos del vehículo (art. 4), sanciones (art. 14, con un párrafo anulado por el TS) y transitorias. Notas en los arts. 1 y 8. Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-1-1982",
+      "title": "LO 1/1982 - Honor, intimidad y propia imagen",
+      "status": "ingested",
+      "category": "tic",
+      "notes": "BOE-A-1982-11196, consolidada y completa, con versions[]. El art. 2 conserva, como el BOE, el inciso anulado por la STC 9/1990, con nota. Notas en los arts. 2 y 3. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-806-2006",
+      "title": "RD 806/2006 - Paso de los cursos LOGSE a la LOE",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-2006-12687, consolidado; incluye la corrección de errores de 14/09/2006. Etiqueta en las demás enseñanzas. Interesan el art. 21.4 y los anexos I y II. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-706-2002",
+      "title": "RD 706/2002 - Equivalencias del plan de 1966 con la LOGSE",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-2002-15996 (sin consolidar), completo, con sus cinco cuadros. La doble cabecera de las tablas se funde en una. Notas en el art. 3 (choque con la da-3 de los D. 156 y 158/2007) y en el anexo I (errata del BOE). Solo en castellano."
     }
   ]
 }

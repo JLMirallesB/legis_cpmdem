@@ -932,6 +932,11 @@
         "lawId": "decreto-57-2020",
         "title": "Decreto 57/2020, de 8 de mayo, del Consell, de regulación de la organización y el funcionamiento de los conservatorios profesionales",
         "description": "Organización y funcionamiento de conservatorios profesionales de Música y Danza"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Paso de los cursos LOGSE a la LOE",
+        "description": "Calendario de implantación y equivalencias con el plan LOGSE"
       }
     ]
   },

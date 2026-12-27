@@ -86,7 +86,8 @@
       },
       {
         "title": "Real Decreto 957/2026, de 4 de noviembre (BOE núm. 276, de 05/11/2026)",
-        "description": "Sustituye desde el 5 de enero de 2027 al Real Decreto 1148/2011 y a la Orden TMS/103/2019, de donde sale el listado de enfermedades graves (apartado 12)"
+        "description": "Sustituye desde el 5 de enero de 2027 al Real Decreto 1148/2011 y a la Orden TMS/103/2019, de donde sale el listado de enfermedades graves (apartado 12)",
+        "lawId": "real-decreto-957-2026"
       }
     ]
   },

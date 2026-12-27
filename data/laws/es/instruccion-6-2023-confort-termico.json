@@ -142,6 +142,11 @@
       {
         "title": "Decreto 67/2018, de 25 de mayo, del Consell, por el que se regula el procedimiento de los informes para el ejercicio por las entidades locales de competencias diferentes a las propias o delegadas",
         "description": "Aplicable cuando el gasto lo asume el ayuntamiento titular del centro."
+      },
+      {
+        "lawId": "real-decreto-486-1997",
+        "title": "RD 486/1997 - Lugares de trabajo: temperatura, luz y aseos",
+        "description": "Temperatura en los lugares de trabajo (anexo III del real decreto)"
       }
     ]
   },

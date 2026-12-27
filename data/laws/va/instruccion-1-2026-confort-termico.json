@@ -144,6 +144,11 @@
         "title": "Llei 9/2017, de 8 de novembre, de contractes del sector públic",
         "description": "Límit de contracte menor de subministrament: 15.000 euros (IVA exclòs) i prohibició de fraccionament indegut.",
         "lawId": "ley-9-2017"
+      },
+      {
+        "lawId": "real-decreto-486-1997",
+        "title": "RD 486/1997 - Llocs de treball: temperatura, llum i lavabos",
+        "description": "Temperatura en els llocs de treball (annex III del reial decret)"
       }
     ]
   },

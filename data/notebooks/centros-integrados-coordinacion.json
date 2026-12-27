@@ -715,6 +715,15 @@
         "esp-lenguaje-musical#0"
       ],
       "reason": "Temario de oposición: no regula los centros integrados"
+    },
+    {
+      "law": "real-decreto-706-2002",
+      "items": [
+        "preambulo#0",
+        "art-4#1",
+        "art-4#2"
+      ],
+      "reason": "Convalidación entre planes de estudios: no trata de los centros integrados"
     }
   ]
 }

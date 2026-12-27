@@ -142,6 +142,11 @@
       {
         "title": "Decret 67/2018, de 25 de maig, del Consell, pel qual es regula el procediment dels informes per a l'exercici per les entitats locals de competències diferents a les pròpies o delegades",
         "description": "Aplicable quan la despesa l'assumeix l'ajuntament titular del centre."
+      },
+      {
+        "lawId": "real-decreto-486-1997",
+        "title": "RD 486/1997 - Llocs de treball: temperatura, llum i lavabos",
+        "description": "Temperatura en els llocs de treball (annex III del reial decret)"
       }
     ]
   },

@@ -144,6 +144,11 @@
         "title": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
         "description": "Límite de contrato menor de suministro: 15.000 euros (IVA excluido) y prohibición de fraccionamiento indebido.",
         "lawId": "ley-9-2017"
+      },
+      {
+        "lawId": "real-decreto-486-1997",
+        "title": "RD 486/1997 - Lugares de trabajo: temperatura, luz y aseos",
+        "description": "Temperatura en los lugares de trabajo (anexo III del real decreto)"
       }
     ]
   },

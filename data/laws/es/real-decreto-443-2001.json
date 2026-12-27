@@ -1,0 +1,266 @@
+{
+  "id": "real-decreto-443-2001",
+  "slug": "real-decreto-443-2001",
+  "type": "real_decreto",
+  "number": "443/2001",
+  "date": "2001-04-27",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "105",
+    "date": "2001-05-02",
+    "url": "https://www.boe.es/eli/es/rd/2001/04/27/443",
+    "pdfUrl": "https://www.boe.es/boe/dias/2001/05/02/pdfs/A15964-15970.pdf"
+  },
+  "title": "Real Decreto 443/2001, de 27 de abril, sobre condiciones de seguridad en el transporte escolar y de menores",
+  "titleShort": "RD 443/2001 - Transporte escolar y de menores en autobús",
+  "category": "alumnado_familias",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigente con modificaciones (la última, RD 965/2006)",
+    "effectiveDate": "2001-09-01",
+    "lastModifiedDate": "2006-09-06"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "Las normas de seguridad aplicables en el transporte colectivo de menores por carretera estaban recogidas en el Real Decreto 2296/1983, de 25 de agosto, sobre tráfico y circulación de vehículos escolares y de menores.\n\nDesde la entrada en vigor de dicho Real Decreto se han producido cambios importantes a nivel legislativo y reglamentario de carácter general tanto en materia de ordenación de los transportes terrestres, como de tráfico, circulación y seguridad vial de los vehículos a motor, y de las normas sobre condiciones técnicas de los vehículos, que afectan de forma directa a la materia que en aquél se regulaba.\n\nEllo hacía precisa, en todo caso, una modificación del referido Real Decreto que adaptase su contenido a las modificaciones operadas en el marco del ordenamiento jurídico general en que se encuadraba.\n\nEn tal tesitura, no ha parecido razonable desatender la posibilidad de adaptar las condiciones de seguridad exigidas en el transporte de menores a los cambios que ha experimentado la situación social y económica desde 1983, introduciendo una puesta al día de los elementos de seguridad que deben reunir los vehículos en que aquél se realice.\n\nAsimismo, se ha considerado oportuno recoger algunos elementos destinados a facilitar el acceso y utilización de los vehículos a los escolares y menores de movilidad reducida.\n\nEsta disposición ha sido sometida al procedimiento de información en materia de normas y reglamentaciones técnicas y de reglamentos relativos a los servicios de la sociedad de la información, previsto en la Directiva 98/34/CE, del Parlamento Europeo y del Consejo, de 22 de junio, modificada por la Directiva 98/48/CE, de 20 de junio, así como en el Real Decreto 1337/1999, de 31 de julio, que incorpora estas Directivas al ordenamiento jurídico español.\n\nEn su virtud, a propuesta del Vicepresidente Primero y Ministro del Interior, y de los Ministros de Fomento, de Educación, Cultura y Deporte, y de Ciencia y Tecnología, oídos el Comité Nacional del Transporte por Carretera y el Consejo Nacional de Transportes Terrestres, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 27 de abril de 2001,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1. Ámbito de aplicación.",
+      "content": "Las condiciones de seguridad previstas en este Real Decreto se aplicarán:\n\na) A los transportes públicos regulares de uso especial de escolares por carretera, cuando al menos la tercera parte, o más, de los alumnos transportados tuviera una edad inferior a dieciséis años en el momento en que comenzó el correspondiente curso escolar.\n\nb) A aquellas expediciones de transportes públicos regulares de viajeros de uso general por carretera en que la mitad, o más, de las plazas del vehículo hayan sido previamente reservadas para viajeros menores de dieciséis años.\n\nc) A los transportes públicos discrecionales de viajeros en autobús, cuando tres cuartas partes, o más, de los viajeros sean menores de dieciséis años.\n\nd) A los transportes privados complementarios de viajeros por carretera, cuando la tercera parte, o más, de los viajeros sean menores de dieciséis años.\n\n[Nota de Legis CPMDEM: un autocar contratado para un concierto o una salida del conservatorio es transporte discrecional: entra en la letra c) si tres cuartas partes o más de los viajeros tienen menos de 16 años. Es una lectura de Legis, sin respaldo escrito.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2. Autorizaciones de transporte.",
+      "content": "Los transportes reseñados en el artículo anterior sólo podrán ser realizados por aquellas empresas que cuenten con la correspondiente concesión o autorización administrativa que, conforme a lo dispuesto en las normas de ordenación de los transportes terrestres, habilite para llevar a cabo el transporte regular o discrecional de que en cada caso se trate.\n\nPara el otorgamiento de la preceptiva autorización de transporte regular de uso especial para la realización de los transportes incluidos en el párrafo a) de dicho artículo, se exigirá, en todo caso, que el transportista solicitante acredite el cumplimiento de los requisitos exigidos en los artículos 3, 4, 6 y 12, junto a los demás que resulten exigibles por razones de ordenación del transporte, con especial atención a todos aquellos destinados a garantizar un mayor nivel de seguridad en el transporte."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo 3. Antigüedad de los vehículos.",
+      "content": "1. Como regla general, sólo podrán prestarse los servicios comprendidos en el párrafo a) del artículo 1, y adscribirse, en su caso, a las autorizaciones de transporte regular de uso especial, aquellos vehículos que no superen, al inicio del curso escolar, la antigüedad de diez años, contados desde su primera matriculación.\n\nNo obstante, se admitirá la adscripción de vehículos de antigüedad superior, siempre que se cumplan conjuntamente los siguientes requisitos:\n\n1.º Que el vehículo no rebase la antigüedad de dieciséis años, contados desde su primera matriculación, al inicio del curso escolar.\n\n2.º Que el solicitante acredite que el vehículo se venía dedicando con anterioridad a la realización de esta misma clase de transporte, o bien presente el certificado de desguace de otro vehículo que en el corriente curso escolar o en el anterior hubiese estado adscrito a una autorización de transporte regular de uso especial de escolares.\n\n2. Los transportes objeto de este Real Decreto no podrán ser realizados por vehículos cuya antigüedad al comienzo del curso escolar, contada desde su primera matriculación o puesta en servicio, sea superior a dieciséis años.\n\n3. A los efectos del cómputo de antigüedad se considerará el día 1 de septiembre como fecha de inicio del curso escolar."
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Artículo 4. Características técnicas de los vehículos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Artículo 5. Distintivo indicativo de transporte de menores.",
+      "content": "1. Durante la realización de los servicios a que se refiere el artículo 1, los vehículos deberán encontrarse identificados mediante la señal V-10 que figura en el anexo XI del Reglamento General de Vehículos.\n\nLa señal deberá colocarse dentro del vehículo, en la parte frontal y en la parte posterior del mismo, de forma que resulte visible desde el exterior.\n\n2. El distintivo a que se refiere el apartado anterior podrá ser sustituido por el que se incluye en el anexo de este Real Decreto, en el que el pictograma estará provisto de un dispositivo luminoso que habrá de cumplir las especificaciones que reglamentariamente se determinen.\n\nLas dimensiones, color y características de esta señal serán las establecidas en el Reglamento General de Vehículos para el distintivo a que se refiere el apartado anterior.\n\nLa silueta de la figura no deberá estar iluminada más que durante las paradas que el vehículo realice para que los menores lo aborden o lo abandonen, tolerándose, no obstante, que el dispositivo permanezca iluminado durante un máximo de veinte segundos después de la puesta en marcha del vehículo."
+    },
+    {
+      "type": "articulo",
+      "id": "art-6",
+      "number": "6",
+      "title": "Artículo 6. Inspección técnica de los vehículos.",
+      "content": "Para la realización de los servicios previstos en el artículo 1, será requisito necesario que los correspondientes vehículos hayan superado favorablemente una inspección técnica en una estación ITV, según lo previsto en la disposición adicional primera del Real Decreto 2042/1994, de 14 de octubre, por el que se regula la inspección técnica de vehículos, que versará sobre el cumplimiento de los requisitos técnicos exigibles. El órgano que realice dicha inspección efectuará, cuando proceda, la oportuna anotación en la tarjeta ITV del vehículo.\n\nÚnicamente se otorgará la autorización, a que hace referencia el segundo párrafo del artículo 2, necesaria para la realización de los transportes de escolares incluidos en el párrafo a) del artículo 1, cuando los vehículos con los que hayan de prestarse hubieran superado favorablemente la citada inspección.\n\nEn todas las inspecciones técnicas obligatorias que se realicen a los vehículos a que se refieren el párrafo primero de este artículo se revisará, además del cumplimiento de las prescripciones exigidas en la legislación general, el de las específicas establecidas en el artículo 4."
+    },
+    {
+      "type": "articulo",
+      "id": "art-7",
+      "number": "7",
+      "title": "Artículo 7. Conductores.",
+      "content": "Los conductores de los vehículos con que se realicen las distintas clases de transporte reseñadas en el artículo 1 deberán cumplir las condiciones establecidas en el artículo 32 del Reglamento General de Conductores, aprobado por Real Decreto 772/1997, de 30 de mayo."
+    },
+    {
+      "type": "articulo",
+      "id": "art-8",
+      "number": "8",
+      "title": "Artículo 8. Acompañante.",
+      "content": "1. Será obligatoria la presencia a bordo del vehículo durante la realización del transporte de, al menos, una persona mayor de edad idónea, distinta del conductor, acreditada por la entidad organizadora del servicio, salvo que expresamente se hubiera pactado que la acredite el transportista, que conozca el funcionamiento de los mecanismos de seguridad del vehículo, encargada del cuidado de los menores durante su transporte y las operaciones de acceso y abandono del vehículo, así como, en su caso, de la recogida y acompañamiento de los alumnos desde y hasta el interior del recinto escolar, en los siguientes supuestos:\n\na) En los transportes incluidos en el párrafo a) del artículo 1, cuando así se especifique en la correspondiente autorización de transporte regular de uso especial y, en todo caso, siempre que se transporten alumnos de centros de educación especial, debiendo, en este supuesto, contar el acompañante con la cualificación laboral necesaria para la adecuada atención a este alumnado de necesidades educativas especiales.\n\nb) En los transportes incluidos en el párrafo c) del artículo 1, siempre.\n\nc) En los transportes incluidos en el párrafo d) del artículo 1, cuando se transporten alumnos de centros de educación especial o se trate de transportes cuyo origen o destino sean distintos del domicilio de los menores o del centro docente en que cursan estudios.\n\nd) En cualquiera de los transportes incluidos en el artículo 1 realizados en autobús, cuando, al menos, el 50 por 100 de los viajeros sean menores de doce años.\n\nEl acompañante deberá ocupar plaza en las inmediaciones de la puerta de servicio central o trasera.\n\n2. En los casos en que, conforme a lo previsto en el apartado anterior, resulte obligatoria la presencia de un acompañante, no podrá realizarse el transporte sin que éste se encuentre a bordo del vehículo, salvo que la no realización del transporte implicase un riesgo mayor para los menores. No obstante, la reiteración de esta circunstancia podrá ser considerada como incumplimiento del contrato. El transportista será responsable del cumplimiento de esta obligación con independencia de a quién corresponda aportar el acompañante conforme a lo que se hubiere especificado en el correspondiente contrato.\n\n3. La acreditación del acompañante a que hace referencia el apartado 1 no supone necesariamente relación laboral con la entidad organizadora del servicio.\n\n[Nota de Legis CPMDEM: en los viajes de la letra c) del art. 1 el acompañante es siempre obligatorio. Lo acredita quien organiza el viaje, es decir, el centro, salvo que pacte que lo ponga la empresa. Puede ser una profesora o un profesor si conoce los mecanismos de seguridad del vehículo. Es una lectura de Legis, sin respaldo escrito.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-9",
+      "number": "9",
+      "title": "Artículo 9. Limitación de velocidad.",
+      "content": "La velocidad máxima a la que podrán circular los vehículos que realicen los transportes incluidos en el artículo 1 será la establecida al efecto en el artículo 48.1.2 del Reglamento General de Circulación, aprobado por Real Decreto 13/1992, de 17 de enero."
+    },
+    {
+      "type": "articulo",
+      "id": "art-10",
+      "number": "10",
+      "title": "Artículo 10. Itinerario y paradas.",
+      "content": "1. El itinerario y las paradas de los transportes incluidos en el párrafo a) del artículo 1 se encontrarán determinados en la correspondiente autorización de transporte regular de uso especial.\n\nLa ubicación de dichas paradas será comunicada, previamente, por el órgano que haya de otorgar la autorización al competente sobre la regulación del tráfico, el cual podrá proponer las rectificaciones que estime oportunas. Transcurridos tres días desde dicha comunicación sin que dicho órgano hubiera propuesto ninguna modificación, podrá otorgarse la autorización con arreglo al itinerario y paradas inicialmente previstos. No obstante, si con posterioridad se recibiese alguna observación al respecto del órgano competente en materia de tráfico, se procederá a la modificación de la autorización que, en atención a aquélla, resulte pertinente.\n\nCuando no resulte posible que la parada correspondiente al centro escolar esté ubicada dentro del recinto de éste, se fijará de modo que las condiciones de acceso desde dicha parada al centro resulten lo más seguras posible, situándose siempre a la derecha en el sentido de la marcha.\n\nCuando no resulte posible que la parada esté situada en el mismo lado de la vía en que se encuentre el centro escolar, se arbitrarán las señalizaciones y medidas pertinentes, incluso la presencia de un agente de la circulación, en su caso, para posibilitar su cruce por los alumnos con las máximas condiciones de seguridad.\n\n2. El itinerario y las paradas de los transportes incluidos en el párrafo b) serán los que el transporte regular de uso general de que se trate tenga fijados en la concesión o autorización en que se ampara; si bien, el órgano otorgante de ésta podrá, a petición de la empresa transportista o de la entidad que reserva las plazas destinadas a menores, autorizar aquellas modificaciones en las paradas de las expediciones en que se transporte a dichos menores que resulten precisas para garantizar análogas condiciones de seguridad a las reseñadas en el apartado anterior, siempre que con ello no se desvirtúen las prohibiciones de tráfico que, en su caso, se encontrarán establecidas en la referida concesión o autorización.\n\n3. La empresa transportista, en el caso de los transportes incluidos en el párrafo c) del artículo 1, y la entidad que realice el transporte complementario, en el de los incluidos en el párrafo d) del mismo artículo, procurarán que las paradas que hayan de efectuarse se realicen en las condiciones más seguras posibles, y que, en todo caso, aquellas que tengan lugar en un centro escolar, cultural, deportivo o de esparcimiento reúnan las características establecidas en el apartado 1 de este artículo.\n\n4. El acceso y abandono de los menores a los vehículos que realicen cualquiera de los transportes incluidos en el artículo 1 deberá realizarse por la puerta más cercana al conductor o, en su caso, al acompañante.\n\nEn todo caso, dicho acceso y abandono deberá realizarse bajo la vigilancia de una persona mayor de edad que deberá asegurarse de que aquél se efectúa de manera ordenada, en los dos supuestos siguientes:\n\na) Cuando el acceso o abandono se produzca en las inmediaciones de un centro escolar.\n\nb) Cuando, tratándose de un transporte de los definidos en el párrafo a) del artículo 1, la autorización de transporte regular de uso especial establezca expresamente esta obligación en relación con la parada de que se trate."
+    },
+    {
+      "type": "articulo",
+      "id": "art-11",
+      "number": "11",
+      "title": "Artículo 11. Duración máxima del viaje.",
+      "content": "Los itinerarios y horarios de aquellos transportes incluidos en el artículo 1 que tengan por objeto el traslado de los menores entre su domicilio y el centro escolar en que cursan estudios, deberán establecerse de tal forma que en circunstancias normales resulte posible que el tiempo máximo que aquéllos permanezcan en el vehículo no alcance una hora por cada sentido del viaje, previniéndose únicamente que se alcance esta duración máxima en casos excepcionales debidamente justificados.\n\nEn todo caso, en la realización de cualquiera de los transportes incluidos en el artículo 1 deberán respetarse las normas relativas a los tiempos de conducción y descanso de los conductores, establecidas en el Real Decreto 2242/1996, de 18 de octubre, en aplicación de los Reglamentos (CEE) números 3820/85 y 3821/85."
+    },
+    {
+      "type": "articulo",
+      "id": "art-12",
+      "number": "12",
+      "title": "Artículo 12. Seguros.",
+      "content": "Sin perjuicio del cumplimiento de la legislación vigente en materia de seguros obligatorios, las empresas que realicen cualquiera de los transportes incluidos en el artículo 1 deberán tener cubierta de forma ilimitada su responsabilidad civil por los daños que puedan sufrir los ocupantes de los vehículos en que aquéllos se realicen."
+    },
+    {
+      "type": "articulo",
+      "id": "art-13",
+      "number": "13",
+      "title": "Artículo 13. Obligaciones de la entidad organizadora del transporte.",
+      "content": "Las entidades que contraten la realización de alguno de los transportes incluidos en los párrafos a), b) y c) del artículo 1, además de acreditar, en su caso, al acompañante y configurar las rutas de manera que no excedan del tiempo máximo permitido, deberán exigir al transportista que acredite los siguientes extremos:\n\n1. Ser titular de la correspondiente autorización de transporte discrecional de viajeros, en el caso de los transportes incluidos en los párrafos a) y c), o de la concesión o autorización de transporte regular de uso general de que se trate, en el de los incluidos en el párrafo b).\n\n2. Estar en posesión de la correspondiente tarjeta ITV en vigor, acreditativa de que los vehículos en que ha de realizarse el transporte cumplen lo dispuesto en este Real Decreto en materia de inspección técnica.\n\n3. Haber suscrito los contratos de seguro a que se refiere el artículo 12."
+    },
+    {
+      "type": "articulo",
+      "id": "art-14",
+      "number": "14",
+      "title": "Artículo 14. Infracciones y sanciones.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Ámbito de aplicación de las condiciones de seguridad.",
+      "content": "Las condiciones de seguridad establecidas en este Real Decreto en relación con los transportes incluidos en el artículo 1, cuya definición corresponde a las dis tintas categorías de transporte de viajeros establecidas en la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres, serán asimismo de aplicación a todas aquellas clases de transporte que, en su caso, se contemplen en las normas dictadas por las Comunidades Autónomas en uso de sus competencias que, aun identificándose en aquéllas con distinta nomenclatura, incluyan transportes cuyas características coincidan con las de los contemplados en la referida Ley y el presente Real Decreto."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Modificación de las normas reguladoras de las características técnicas de los vehículos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Colaboración formativa del Ministerio del Interior.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Excepciones de aplicación de la normativa.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Normativa aplicable a los vehículos procedentes de la Unión Europea o del Espacio Económico Europeo.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Aplicación temporal de la normativa anterior.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Régimen transitorio en materia de antigüedad de los vehículos de transporte.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Competencia de aplicación progresiva.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "Queda derogado el Real Decreto 2296/1983, de 25 de agosto, sobre tráfico y circulación de vehículos escolares y de menores, así como cuantas otras disposiciones de igual o inferior rango se opongan a lo dispuesto en este Real Decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Habilitación normativa.",
+      "content": "Se faculta a los Ministros de Fomento, del Interior, de Educación, Cultura y Deporte, y de Ciencia y Tecnología para dictar, dentro del ámbito de sus respectivas competencias, las disposiciones necesarias para el desarrollo de este Real Decreto.\n\nSin perjuicio de lo anterior, la Ministra de Ciencia y Tecnología establecerá las especificaciones técnicas a que hacen referencia los apartados 4.5.º y 4.6.º del artículo 4 de este Real Decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Entrada en vigor.",
+      "content": "Este Real Decreto entrará en vigor el día 1 de septiembre de 2001."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-unico",
+      "title": "Anexo. Distintivo de transporte escolar",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-894-2002",
+        "title": "Real Decreto 894/2002, de 30 de agosto",
+        "type": "modifica",
+        "articles": [
+          "dt-3"
+        ],
+        "date": "2002-08-30",
+        "description": "Plazos de adaptación de los vehículos"
+      },
+      {
+        "lawId": "sts-11-04-2003-rd-443-2001",
+        "title": "Sentencia de 11 de abril de 2003, de la Sala Tercera del Tribunal Supremo",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-14"
+        ],
+        "date": "2003-04-11",
+        "description": "Anula el párrafo segundo"
+      },
+      {
+        "lawId": "real-decreto-965-2006",
+        "title": "Real Decreto 965/2006, de 1 de septiembre",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-4"
+        ],
+        "date": "2006-09-01",
+        "description": "Deroga parte de los requisitos técnicos del vehículo"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "real-decreto-2296-1983",
+        "title": "Real Decreto 2296/1983, de 25 de agosto",
+        "type": "deroga",
+        "description": "Regulación anterior del transporte escolar y de menores"
+      }
+    ],
+    "concordances": []
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2001-04-27",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Juan José Lucas Giménez",
+        "role": "Ministro de la Presidencia"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

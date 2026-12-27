@@ -26,7 +26,8 @@
     "del director",
     "de la directora",
     "director o directora",
-    "directora o director"
+    "directora o director",
+    "al director"
   ],
   "updatedAt": "2026-12-26",
   "refs": [
@@ -1588,6 +1589,34 @@
         "va": "5fd7b850"
       },
       "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "decreto-252-2019",
+      "article": "art-89",
+      "apartado": "3",
+      "note": {
+        "es": "Decide sobre el uso del centro fuera del horario escolar cuando lo piden el consejo escolar, las asociaciones de familias, el alumnado u organismos de la Conselleria. Se aplica de forma supletoria a los conservatorios",
+        "va": "Decidix sobre l'ús del centre fora de l'horari escolar quan ho demanen el consell escolar, les associacions de famílies, l'alumnat o organismes de la Conselleria. S'aplica de manera supletòria als conservatoris"
+      },
+      "hash": {
+        "es": "89ed4cea",
+        "va": "71814b37"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "real-decreto-706-2002",
+      "article": "art-3",
+      "apartado": "2",
+      "note": {
+        "es": "Reconoce las equivalencias de quien viene de los planes de 1966 y 1970, aunque los decretos valencianos 156 y 158/2007 piden que antes convalide el Ministerio",
+        "va": "Reconeix les equivalències de qui ve dels plans de 1966 i 1970, encara que els decrets valencians 156 i 158/2007 demanen que abans convalide el Ministeri"
+      },
+      "hash": {
+        "es": "1a475055",
+        "va": "3e5dd704"
+      },
+      "checkedAt": "2026-12-27"
     }
   ],
   "discarded": [
@@ -2346,6 +2375,65 @@
         "art-12-bis#4"
       ],
       "reason": "Dirección de la Agencia de Seguridad y Respuesta a las Emergencias, no la del centro"
+    },
+    {
+      "law": "circular-1-2025-permisos",
+      "items": [
+        "sec-1-13#2",
+        "sec-1-13#3"
+      ],
+      "reason": "Dirección territorial y dirección general, no la del centro"
+    },
+    {
+      "law": "decreto-234-2022",
+      "items": [
+        "art-4#2",
+        "art-4#3"
+      ],
+      "reason": "Dirección territorial y dirección general, no la del centro"
+    },
+    {
+      "law": "codigo-civil",
+      "items": [
+        "art-200#0"
+      ],
+      "reason": "Director de un centro residencial de menores, no de un centro docente"
+    },
+    {
+      "law": "decreto-158-2007",
+      "items": [
+        "anexo-1-conjunto#contenidos",
+        "anexo-1-orquestabanda#contenidos",
+        "anexo-1-orquestabanda#criterios-de-evaluacion.1",
+        "anexo-1-orquestabanda#criterios-de-evaluacion.3",
+        "anexo-1-orquestabanda#criterios-de-evaluacion.5",
+        "anexo-1-instrumentos#introduccion",
+        "anexo-1-complemento-coral#objetivos",
+        "anexo-1-complemento-coral#contenidos"
+      ],
+      "reason": "Currículo: director de orquesta, banda o coro, no la dirección del centro"
+    },
+    {
+      "law": "ley-organica-8-2021",
+      "items": [
+        "df-8#11.7",
+        "df-8#12.3"
+      ],
+      "reason": "Dirección de un centro de protección de menores, no de un centro docente"
+    },
+    {
+      "law": "resolucion-20-12-2024-agresiones",
+      "items": [
+        "apartado-1#3"
+      ],
+      "reason": "Regla para los centros privados"
+    },
+    {
+      "law": "real-decreto-171-2004",
+      "items": [
+        "art-6#0"
+      ],
+      "reason": "Obligaciones del empresario titular, que no es la dirección; esta solo aparece en la nota de Legis"
     }
   ],
   "titleTerms": [

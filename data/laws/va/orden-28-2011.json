@@ -562,6 +562,11 @@
       {
         "lawId": "real-decreto-242-2009",
         "title": "Reial Decret 242/2009, de 27 de febrer (convalidacions EEPP Música i Dansa amb ESO i Batxillerat)"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Pas dels cursos LOGSE a la LOE",
+        "description": "Incorporació d'alumnat del pla LOGSE (art. 24 de l'orde)"
       }
     ]
   }

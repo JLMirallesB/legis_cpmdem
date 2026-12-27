@@ -621,6 +621,11 @@
         "lawId": "decreto-158-2007",
         "title": "Decreto 158/2007 - Currículo EEPP de música",
         "description": "Currículo de las enseñanzas profesionales de música"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Paso de los cursos LOGSE a la LOE",
+        "description": "Calendario de implantación; las equivalencias de elemental están en el anexo IV del decreto"
       }
     ]
   },

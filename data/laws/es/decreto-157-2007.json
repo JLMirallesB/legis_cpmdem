@@ -491,6 +491,11 @@
       {
         "lawId": "decreto-156-2007",
         "title": "Decreto 156/2007, de 21 de septiembre, del Consell, por el que se establece el currículo de las enseñanzas profesionales de danza"
+      },
+      {
+        "lawId": "real-decreto-806-2006",
+        "title": "RD 806/2006 - Paso de los cursos LOGSE a la LOE",
+        "description": "Calendario de implantación; las equivalencias de elemental están en el anexo IV del decreto"
       }
     ]
   },

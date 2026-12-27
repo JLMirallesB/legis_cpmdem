@@ -1334,6 +1334,16 @@
         "lawId": "decreto-32-2014",
         "title": "Decreto 32/2014 - Catálogo de actividades con riesgo (autoprotección)",
         "description": "Autoprotección de los edificios en la Comunitat Valenciana"
+      },
+      {
+        "lawId": "real-decreto-486-1997",
+        "title": "RD 486/1997 - Lugares de trabajo: temperatura, luz y aseos",
+        "description": "Desarrolla el art. 6: condiciones de los edificios y locales"
+      },
+      {
+        "lawId": "real-decreto-171-2004",
+        "title": "RD 171/2004 - Coordinación con otras empresas en el centro",
+        "description": "Desarrolla el art. 24: coordinación con las empresas que trabajan en el centro"
       }
     ]
   },

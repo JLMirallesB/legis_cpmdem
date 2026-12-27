@@ -1,0 +1,553 @@
+{
+  "id": "real-decreto-806-2006",
+  "slug": "real-decreto-806-2006",
+  "type": "real_decreto",
+  "number": "806/2006",
+  "date": "2006-06-30",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "167",
+    "date": "2006-07-14",
+    "url": "https://www.boe.es/eli/es/rd/2006/06/30/806",
+    "pdfUrl": "https://www.boe.es/boe/dias/2006/07/14/pdfs/A26488-26494.pdf"
+  },
+  "title": "Reial Decret 806/2006, de 30 de juny, pel qual s'establix el calendari d'aplicació de la nova ordenació del sistema educatiu, establida per la Llei Orgànica 2/2006, de 3 de maig, d'Educació",
+  "titleShort": "RD 806/2006 - Pas dels cursos LOGSE a la LOE",
+  "category": "convalidaciones",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, RD 1467/2007)",
+    "effectiveDate": "2006-07-15",
+    "lastModifiedDate": "2007-11-07"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nLa Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en su disposición adicional primera que el Gobierno, previa consulta a las comunidades autónomas, aprobará su calendario de aplicación. Según la disposición citada, dicho calendario tendrá un ámbito temporal de cinco años a partir de la entrada en vigor de la Ley y en él se establecerá la implantación de los currículos de las enseñanzas correspondientes. Para ello, el calendario incluye, asimismo, la extinción gradual de los planes de estudios en vigor y la equivalencia de los títulos académicos.\n\nEl calendario concede prioridad a la implantación de las etapas educativas que constituyen la educación básica (educación primaria y educación secundaria obligatoria) y a las medidas contempladas en la Ley Orgánica 2/2006, de 3 de mayo, de Educación, para mejorar los resultados en estas etapas educativas, reducir el fracaso escolar y promover la equidad del sistema. Con la misma finalidad, el calendario incluye un razonable margen de flexibilidad para que las Administraciones educativas anticipen la implantación del primer ciclo de la educación infantil y los programas de cualificación profesional inicial. Asimismo el calendario vincula a la ordenación académica de las nuevas enseñanzas la implantación de las previsiones de la Ley en materia de evaluación, promoción y obtención del título de graduado en educación secundaria obligatoria y anticipa los requisitos para la incorporación del alumnado a los programas de diversificación curricular.\n\nEl calendario tiene por objeto, en fin, proporcionar a los diferentes sectores de la comunidad escolar una referencia clara sobre la que orientar sus expectativas y planificar su gestión en el horizonte temporal de cinco años en el que se plantea.\n\nEn el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas y ha emitido dictamen el Consejo Escolar del Estado.\n\nEn su virtud, a propuesta de la Ministra de Educación y Ciencia, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 30 de junio de 2006,\n\nDISPONGO:"
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-i",
+      "title": "Capítulo I. Disposiciones generales",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-1",
+          "number": "1",
+          "title": "Artículo 1. Objeto.",
+          "content": "El calendario de aplicación de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, que tendrá un ámbito temporal de cinco años, se regirá por lo dispuesto en este real decreto."
+        },
+        {
+          "type": "articulo",
+          "id": "art-2",
+          "number": "2",
+          "title": "Artículo 2. Ámbito.",
+          "content": "La implantación de las nuevas enseñanzas, la extinción gradual de los planes de estudios en vigor y la equivalencia, a efectos académicos, de las enseñanzas se ajustarán al calendario que establece este real decreto."
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-ii",
+      "title": "Capítulo II. Educación infantil",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-3",
+          "number": "3",
+          "title": "Artículo 3. Enseñanzas mínimas e implantación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-4",
+          "number": "4",
+          "title": "Artículo 4. Requisitos de los centros de primer ciclo de educación infantil.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iii",
+      "title": "Capítulo III. Educación primaria",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-5",
+          "number": "5",
+          "title": "Artículo 5. Enseñanzas mínimas e implantación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-6",
+          "number": "6",
+          "title": "Artículo 6. Informe de aprendizaje.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-7",
+          "number": "7",
+          "title": "Artículo 7. Evaluación de diagnóstico.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iv",
+      "title": "Capítulo IV. Educación secundaria obligatoria",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-8",
+          "number": "8",
+          "title": "Artículo 8. Enseñanzas mínimas e implantación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-9",
+          "number": "9",
+          "title": "Artículo 9. Implantación de la evaluación y promoción en la educación secundaria obligatoria.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-10",
+          "number": "10",
+          "title": "Artículo 10. Implantación de los requisitos de obtención del Título de graduado en educación secundaria obligatoria.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-11",
+          "number": "11",
+          "title": "Artículo 11. Anticipación de los requisitos para realizar programas de diversificación curricular.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-12",
+          "number": "12",
+          "title": "Artículo 12. Programas de cualificación profesional inicial.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-13",
+          "number": "13",
+          "title": "Artículo 13. Evaluación de diagnóstico.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-14",
+          "number": "14",
+          "title": "Artículo 14. Equivalencias de títulos.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-v",
+      "title": "Capítulo V. Bachillerato",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-15",
+          "number": "15",
+          "title": "Artículo 15. Enseñanzas mínimas e implantación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-16",
+          "number": "16",
+          "title": "Artículo 16. Título de Bachiller.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-17",
+          "number": "17",
+          "title": "Artículo 17. Prueba de acceso a la universidad.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-vi",
+      "title": "Capítulo VI. Formación profesional",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-18",
+          "number": "18",
+          "title": "Artículo 18. Currículos e implantación de las titulaciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-19",
+          "number": "19",
+          "title": "Artículo 19. Pruebas de acceso.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-vii",
+      "title": "Capítulo VII. Enseñanzas artísticas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-20",
+          "number": "20",
+          "title": "Artículo 20. Implantación de las enseñanzas elementales de música y danza.",
+          "content": "1. En el año académico 2007-2008 se implantarán con carácter general las enseñanzas elementales de música y de danza. Las Administraciones educativas podrán anticipar dicha implantación al año académico 2006-2007 y, en todo caso, regularán el proceso de sustitución de las enseñanzas vigentes hasta ese momento.\n\n2. Las certificaciones acreditativas del grado elemental de música y danza que se extinguen tendrán los mismos efectos que los propios de las certificaciones que pudieran establecer las Administraciones educativas para las nuevas enseñanzas elementales."
+        },
+        {
+          "type": "articulo",
+          "id": "art-21",
+          "number": "21",
+          "title": "Artículo 21. Implantación de las enseñanzas artísticas profesionales.",
+          "content": "1. En el año académico 2007-2008 se implantarán los cuatro primeros cursos de las enseñanzas profesionales de música y de danza y quedarán extinguidos los dos primeros ciclos de las enseñanzas de grado medio vigentes hasta ese momento.\n\n2. En el año académico 2008-2009 se implantarán los cursos quinto y sexto de las enseñanzas profesionales de música y de danza y quedará extinguido el tercer ciclo de las enseñanzas de grado medio vigentes hasta el momento.\n\n3. La implantación de las enseñanzas profesionales de artes plásticas y de diseño de grado medio se iniciará en el año académico 2008-2009 y la de las enseñanzas de grado superior en el año académico 2009-2010. A partir de dichas fechas se dejará de impartir el respectivo primer curso de las enseñanzas vigentes hasta el momento, realizándose progresivamente curso a curso la extinción de las mismas. No obstante lo anterior, los alumnos que hayan superado todos los cursos y tengan pendiente la realización de la obra final o el proyecto final para la obtención del título correspondiente, podrán finalizar el ciclo formativo conforme el plan de estudios iniciado, en los dos años académicos siguientes a la extinción del último curso.\n\n4. La incorporación del alumnado procedente del sistema que se extingue a los diferentes cursos de las enseñanzas artísticas profesionales reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se hará de acuerdo con el cuadro de equivalencias que se acompaña como Anexos I, II y III a este real decreto.\n\n[Nota de Legis CPMDEM: el calendari està complit. El que continua servint és l'apartat 4: per a qui torna amb estudis del pla LOGSE, els annexos I (música) i II (dansa) diuen a quin curs actual equival cada curs de grau mitjà. En quin curs entra depén a més de les assignatures pendents: amb dos o més, en el mateix; amb una, en el següent, llevat que siga l'últim (art. 24.4 de l'Orde 28/2011). Les taules del grau elemental estan en l'annex IV dels decrets 159/2007 (música) i 157/2007 (dansa). És una lectura de Legis, sense suport escrit.]",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2007-11-07",
+              "modifiedBy": {
+                "lawId": "real-decreto-1467-2007",
+                "title": "Reial Decret 1467/2007, de 2 de novembre"
+              },
+              "content": "1. En el año académico 2007-2008 se implantarán los cuatro primeros cursos de las enseñanzas profesionales de música y de danza y quedarán extinguidos los dos primeros ciclos de las enseñanzas de grado medio vigentes hasta ese momento.\n\n2. En el año académico 2008-2009 se implantarán los cursos quinto y sexto de las enseñanzas profesionales de música y de danza y quedará extinguido el tercer ciclo de las enseñanzas de grado medio vigentes hasta el momento.\n\n3. La implantación de las enseñanzas profesionales de artes plásticas y de diseño de grado medio se iniciará en el año académico 2008-2009 y la de las enseñanzas de grado superior en el año académico 2009-2010. A partir de dichas fechas se dejará de impartir el respectivo primer curso de las enseñanzas vigentes hasta el momento, realizándose progresivamente curso a curso la extinción de las mismas. No obstante lo anterior, los alumnos que hayan superado todos los cursos y tengan pendiente la realización de la obra final o el proyecto final para la obtención del título correspondiente, podrán finalizar el ciclo formativo conforme el plan de estudios iniciado, en los dos años académicos siguientes a la extinción del último curso.\n\n4. La incorporación del alumnado procedente del sistema que se extingue a los diferentes cursos de las enseñanzas artísticas profesionales reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se hará de acuerdo con el cuadro de equivalencias que se acompaña como Anexos I, II y III a este real decreto.\n\n[Nota de Legis CPMDEM: el calendari està complit. El que continua servint és l'apartat 4: per a qui torna amb estudis del pla LOGSE, els annexos I (música) i II (dansa) diuen a quin curs actual equival cada curs de grau mitjà. En quin curs entra depén a més de les assignatures pendents: amb dos o més, en el mateix; amb una, en el següent, llevat que siga l'últim (art. 24.4 de l'Orde 28/2011). Les taules del grau elemental estan en l'annex IV dels decrets 159/2007 (música) i 157/2007 (dansa). És una lectura de Legis, sense suport escrit.]"
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2006-07-15",
+              "modifiedBy": null,
+              "content": "1. En el año académico 2007-2008 se implantarán los cuatro primeros cursos de las enseñanzas profesionales de música y de danza y quedarán extinguidos los dos primeros ciclos de las enseñanzas de grado medio vigentes hasta ese momento.\n\n2. En el año académico 2008-2009 se implantarán los cursos quinto y sexto de las enseñanzas profesionales de música y de danza y quedará extinguido el tercer ciclo de las enseñanzas de grado medio vigentes hasta el momento.\n\n3. La implantación de las enseñanzas profesionales de artes plásticas y de diseño de grado medio se iniciará en el año académico 2007-2008 y la de las enseñanzas de grado superior en el año académico 2008-2009. A partir de dichas fechas se dejará de impartir el respectivo primer curso de las enseñanzas vigentes hasta el momento, realizándose progresivamente curso a curso la extinción de las mismas. No obstante lo anterior, los alumnos que hayan superado todos los cursos y tengan pendiente la realización de la obra final o el proyecto final para la obtención del título correspondiente, podrán finalizar el ciclo formativo conforme el plan de estudios iniciado, en los dos años académicos siguientes a la extinción del último curso.\n\n4. La incorporación del alumnado procedente del sistema que se extingue a los diferentes cursos de las enseñanzas artísticas profesionales reguladas por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se hará de acuerdo con el cuadro de equivalencias que se acompaña como Anexos I, II y III a este real decreto."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-22",
+          "number": "22",
+          "title": "Artículo 22. Consejo Superior de Enseñanzas Artísticas.",
+          "content": "El Consejo Superior de Enseñanzas Artísticas deberá estar constituido antes del 30 de abril del año 2007."
+        },
+        {
+          "type": "articulo",
+          "id": "art-23",
+          "number": "23",
+          "title": "Artículo 23. Estructura y contenidos de los estudios de las enseñanzas artísticas superiores.",
+          "content": "La estructura y el contenido básicos de los diferentes estudios de enseñanzas artísticas superiores, en los términos establecidos en los artículos 46 y 58 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, deberán estar definidos de manera que su implantación progresiva se haya completado en el plazo establecido en la disposición adicional primera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación."
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-viii",
+      "title": "Capítulo VIII. Enseñanzas de idiomas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-24",
+          "number": "24",
+          "title": "Artículo 24. Implantación de las enseñanzas de idiomas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-25",
+          "number": "25",
+          "title": "Artículo 25. Enseñanzas de idiomas durante el año académico 2006-2007.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-ix",
+      "title": "Capítulo IX. Enseñanzas deportivas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-26",
+          "number": "26",
+          "title": "Artículo 26. Ordenación general de las enseñanzas deportivas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-27",
+          "number": "27",
+          "title": "Artículo 27. Implantación de las nuevas titulaciones de enseñanzas deportivas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-x",
+      "title": "Capítulo X. Educación de personas adultas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-28",
+          "number": "28",
+          "title": "Artículo 28. Pruebas para la obtención del título de graduado en educación secundaria obligatoria, bachillerato y formación profesional.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Certificado de Aptitud Pedagógica.",
+      "content": "Las Administraciones educativas podrán seguir organizando las enseñanzas conducentes al Certificado de Aptitud Pedagógica, que será equivalente a la formación pedagógica establecida en el artículo 100.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, hasta tanto se regule para cada enseñanza."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Acceso a la universidad sin necesidad de realizar prueba.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Equivalencia de la formación profesional específica y la formación profesional inicial.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Adaptación de los centros de primer ciclo de infantil a los nuevos requisitos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Promoción de un curso del sistema que se extingue a otro del nuevo sistema.",
+      "content": "El Ministerio de Educación y Ciencia regulará las condiciones de promoción desde un curso del sistema que se extingue a otro del nuevo sistema, cuando aquél no hubiera sido superado en su totalidad."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Vigencia del Real Decreto 831/2003, de 27 de junio, por el que se establece la ordenación general y las enseñanzas comunes de la Educación Secundaria Obligatoria.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Modificación de los conciertos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "Quedan derogadas las siguientes disposiciones:\n\nReal Decreto 827/2003, de 27 de junio, por el que se establece el calendario de aplicación de la nueva ordenación del sistema educativo, establecida por la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación.\n\nReal Decreto 1318/2004, de 28 de mayo, por el que se modifica el Real Decreto 827/2003 por el que se establece el calendario de aplicación de la nueva ordenación del sistema educativo, establecida por la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación.\n\nReal Decreto 829/2003, de 27 de junio, por el que se establecen las enseñanzas comunes de la Educación Infantil.\n\nReal Decreto 830/2003, de 27 de junio, por el que se establecen las enseñanzas comunes de la Educación Primaria.\n\nReal Decreto 831/2003, de 27 de junio, por el que se establece la ordenación general y las enseñanzas comunes de la Educación Secundaria Obligatoria, de acuerdo con lo establecido la disposición transitoria primera de este real decreto.\n\nReal Decreto 832/2003, de 27 de junio, por el que se establece la ordenación general y las enseñanzas comunes del Bachillerato.\n\nReal Decreto 1741/2003, de 19 de diciembre, por el que se regula la prueba general de Bachillerato.\n\nReal Decreto 118/2004, de 23 de enero, por el que se regula el Título de Especialización Didáctica.\n\nReal Decreto 1538/2003, de 5 de diciembre, por el que se establecen las especialidades básicas de inspección educativa.\n\nReal Decreto 1472/2004, de 18 de junio, por el que se amplía el plazo establecido en la disposición adicional segunda del Real Decreto 1538/2003 por el que se establecen las especialidades básicas de inspección educativa.\n\nIgualmente, quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Título competencial.",
+      "content": "Este real decreto, que se dicta al amparo de lo dispuesto en el artículo 149.1.1.ª y 30.ª de la Constitución Española, la disposición adicional primera.2 de la Ley Orgánica 8/1985, de 3 de julio, reguladora del Derecho a la Educación, en virtud de la habilitación que confiere al Gobierno la Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su disposición adicional primera, tiene carácter de norma básica."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Habilitación para el desarrollo normativo.",
+      "content": "Corresponde al Ministerio de Educación y Ciencia, sin perjuicio de lo que dispongan las Comunidades Autónomas en el ámbito de sus competencias, dictar cuantas disposiciones sean precisas para el desarrollo y ejecución de lo dispuesto en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Entrada en vigor.",
+      "content": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-i",
+      "title": "Anexo I. Equivalencias, a efectos académicos, de las enseñanzas de música del Plan de Estudios regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con las correspondientes al Plan de Estudios regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+      "content": "| Plan de estudios regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo |  | Plan de estudios regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación |\n|---|---|---|\n| 1.er Ciclo. | 1.er curso de grado medio de Música. | 1.er curso de las enseñanzas profesionales de Música. |\n| 1.er Ciclo. | 2.º curso de grado medio de Música. | 2.º curso de las enseñanzas profesionales de Música. |\n| 2.º Ciclo. | 3.er curso de grado medio de Música. | 3.er curso de las enseñanzas profesionales de Música. |\n| 2.º Ciclo. | 4.º curso de grado medio de Música. | 4.º curso de las enseñanzas profesionales de Música. |\n| 3.er Ciclo. | 5.º curso de grado medio de Música. | 5.º curso de las enseñanzas profesionales de Música. |\n| 3.er Ciclo. | 6.º curso de grado medio de Música y título profesional de Música. | 6.º curso de las enseñanzas profesionales de Música y título profesional de Música. |"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-ii",
+      "title": "Anexo II. Equivalencias, a efectos académicos, de las enseñanzas de Danza del plan de estudios regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con las correspondientes al plan de estudios regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+      "content": "| Plan de estudios regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo |  | Plan de estudios regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación |\n|---|---|---|\n| 1.er Ciclo. | 1.er curso de grado medio de Danza. | 1.er curso de las enseñanzas profesionales de Danza. |\n| 1.er Ciclo. | 2.º curso de grado medio de Danza. | 2.º curso de las enseñanzas profesionales de Danza. |\n| 2.º Ciclo | 3.er curso de grado medio de Danza. | 3.er curso de las enseñanzas profesionales de Danza. |\n| 2.º Ciclo | 4.º curso de grado medio de Danza. | 4.º curso de las enseñanzas profesionales de Danza. |\n| 3.er Ciclo. | 5.º curso de grado medio de Danza. | 5.º curso de las enseñanzas profesionales de Danza. |\n| 3.er Ciclo. | 6.º curso de grado medio de Danza y título profesional de Danza. | 6.º curso de las enseñanzas profesionales de Danza y título profesional de Danza. |"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-iii",
+      "title": "Anexo III. Equivalencias, a efectos académicos, de las enseñanzas de los ciclos formativos de Artes Plásticas y Diseño del plan de estudios regulado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con las enseñanzas profesionales de grado medio y grado superior de Artes Plásticas y Diseño correspondientes al plan de estudios regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "lawId": "ley-organica-2-2006",
+        "title": "Llei Orgànica 2/2006, de 3 de maig, d'Educació",
+        "articles": [
+          "da-1"
+        ],
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-1467-2007",
+        "title": "Reial Decret 1467/2007, de 2 de novembre",
+        "type": "modifica",
+        "articles": [
+          "art-17",
+          "art-21"
+        ],
+        "date": "2007-11-02",
+        "description": "Prova d'accés a la universitat i calendari d'arts plàstiques i disseny"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "real-decreto-827-2003",
+        "title": "Reial Decret 827/2003, de 27 de juny",
+        "type": "deroga",
+        "description": "Calendari d'aplicació de la LOCE"
+      },
+      {
+        "lawId": "real-decreto-1318-2004",
+        "title": "Reial Decret 1318/2004, de 28 de maig",
+        "type": "deroga",
+        "description": "Modificació del calendari de la LOCE"
+      },
+      {
+        "lawId": "real-decreto-829-2003",
+        "title": "Reial Decret 829/2003, de 27 de juny",
+        "type": "deroga",
+        "description": "Ensenyaments comuns d'Educació Infantil"
+      },
+      {
+        "lawId": "real-decreto-830-2003",
+        "title": "Reial Decret 830/2003, de 27 de juny",
+        "type": "deroga",
+        "description": "Ensenyaments comuns d'Educació Primària"
+      },
+      {
+        "lawId": "real-decreto-831-2003",
+        "title": "Reial Decret 831/2003, de 27 de juny",
+        "type": "deroga",
+        "description": "Ensenyaments comuns de l'ESO, amb el que preveu la disposició transitòria primera"
+      },
+      {
+        "lawId": "real-decreto-832-2003",
+        "title": "Reial Decret 832/2003, de 27 de juny",
+        "type": "deroga",
+        "description": "Ensenyaments comuns de Batxillerat"
+      },
+      {
+        "lawId": "real-decreto-1741-2003",
+        "title": "Reial Decret 1741/2003, de 19 de desembre",
+        "type": "deroga",
+        "description": "Prova general de Batxillerat"
+      },
+      {
+        "lawId": "real-decreto-118-2004",
+        "title": "Reial Decret 118/2004, de 23 de gener",
+        "type": "deroga",
+        "description": "Títol d'Especialització Didàctica"
+      },
+      {
+        "lawId": "real-decreto-1538-2003",
+        "title": "Reial Decret 1538/2003, de 5 de desembre",
+        "type": "deroga",
+        "description": "Especialitats de la inspecció educativa"
+      },
+      {
+        "lawId": "real-decreto-1472-2004",
+        "title": "Reial Decret 1472/2004, de 18 de juny",
+        "type": "deroga",
+        "description": "Termini de les especialitats de la inspecció"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "decreto-156-2007",
+        "title": "D 156/2007 - Currículum de les ensenyances professionals de dansa",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
+      },
+      {
+        "lawId": "decreto-158-2007",
+        "title": "D 158/2007 - Currículum dels ensenyaments professionals de música",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
+      },
+      {
+        "lawId": "real-decreto-1577-2006",
+        "title": "RD 1577/2006 - Currículum bàsic EEPP Música",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
+      },
+      {
+        "lawId": "real-decreto-85-2007",
+        "title": "RD 85/2007 - Currículum bàsic EEPP Dansa",
+        "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
+      },
+      {
+        "lawId": "decreto-157-2007",
+        "title": "D 157/2007 - Currículum de les ensenyances elementals de dansa",
+        "description": "Calendari d'implantació; les equivalències d'elemental estan en l'annex IV del decret"
+      },
+      {
+        "lawId": "decreto-159-2007",
+        "title": "D 159/2007 - Currículum dels ensenyaments elementals de música",
+        "description": "Calendari d'implantació; les equivalències d'elemental estan en l'annex IV del decret"
+      },
+      {
+        "lawId": "orden-28-2011",
+        "title": "O 28/2011 - Admissió, accés, matrícula i ordenació en EE i EEPP de Música i Dansa",
+        "description": "Incorporació d'alumnat del pla LOGSE (art. 24 de l'orde)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2006-06-30",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Mercedes Cabrera Calvo-Sotelo",
+        "role": "Ministra d'Educació i Ciència"
+      }
+    ]
+  },
+  "scope": "musica_y_danza",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

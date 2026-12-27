@@ -1,5 +1,71 @@
 [
   {
+    "version": "2.33.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 957/2026: listado de enfermedades graves que usan los permisos por cuidado de hijos desde el 5 de enero de 2027. Las circulares de permisos ya enlazan con él."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 486/1997: condiciones de los lugares de trabajo (temperatura, luz, ventilación, aseos y evacuación)."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 171/2004: coordinación de la prevención cuando otras empresas trabajan en el centro."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 443/2001: transporte escolar y de menores en autobús, con acompañante obligatorio si tres cuartas partes o más de los viajeros tienen menos de 16 años."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 1/1982: derecho al honor, a la intimidad y a la propia imagen, con sus redacciones anteriores."
+        },
+        {
+          "type": "nuevo",
+          "description": "Reales Decretos 806/2006 y 706/2002: tablas de equivalencias para quien retoma los estudios con el plan LOGSE o el de 1966."
+        },
+        {
+          "type": "correccion",
+          "description": "Ficha de dirección: se añade el reconocimiento de equivalencias de planes antiguos, con el aviso de que la norma valenciana pide convalidación previa del Ministerio, y el uso social del centro fuera del horario escolar."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Reial Decret 957/2026: llistat de malalties greus que usen els permisos per cura de fills des del 5 de gener de 2027. Les circulars de permisos ja hi enllacen."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 486/1997: condicions dels llocs de treball (temperatura, llum, ventilació, lavabos i evacuació)."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 171/2004: coordinació de la prevenció quan altres empreses treballen en el centre."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 443/2001: transport escolar i de menors en autobús, amb acompanyant obligatori si tres quartes parts o més dels viatgers tenen menys de 16 anys."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 1/1982: dret a l'honor, a la intimitat i a la pròpia imatge, amb les seues redaccions anteriors."
+        },
+        {
+          "type": "nou",
+          "description": "Reials Decrets 806/2006 i 706/2002: taules d'equivalències per a qui reprén els estudis amb el pla LOGSE o el de 1966."
+        },
+        {
+          "type": "correccio",
+          "description": "Fitxa de direcció: s'hi afig el reconeixement d'equivalències de plans antics, amb l'avís que la norma valenciana demana convalidació prèvia del Ministeri, i l'ús social del centre fora de l'horari escolar."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.32.1",
     "date": "2026-12-27",
     "entries": {

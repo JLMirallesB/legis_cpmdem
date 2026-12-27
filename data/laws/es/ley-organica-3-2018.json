@@ -1404,6 +1404,11 @@
         "lawId": "ley-organica-1-1996",
         "title": "Ley Orgánica 1/1996 - Protección jurídica del menor",
         "description": "Protección de los menores en internet (art. 84)"
+      },
+      {
+        "lawId": "ley-organica-1-1982",
+        "title": "LO 1/1982 - Honor, intimidad y propia imagen",
+        "description": "Consentimiento para captar y publicar la imagen de una persona, también la de un menor (arts. 2 y 3)"
       }
     ]
   },

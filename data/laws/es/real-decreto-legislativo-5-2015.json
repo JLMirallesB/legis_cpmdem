@@ -1903,6 +1903,11 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
         "description": "Concepto de discapacidad para la reserva de plazas (art. 59)"
+      },
+      {
+        "lawId": "real-decreto-957-2026",
+        "title": "RD 957/2026 - Cuidado de menores con cáncer o enfermedad grave",
+        "description": "Permiso del personal funcionario por hijo con cáncer o enfermedad grave (art. 49.e del Estatuto Básico)"
       }
     ]
   },
