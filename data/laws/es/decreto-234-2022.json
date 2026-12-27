@@ -404,6 +404,16 @@
         "lawId": "instruccion-1-2026-asuntos-particulares",
         "title": "Instrucción 1/2026 - Asuntos particulares retribuidos del personal docente",
         "description": "Regula el permiso por asuntos particulares, que este decreto no recoge."
+      },
+      {
+        "lawId": "ley-organica-1-2004",
+        "title": "LO 1/2004 - Violencia de género",
+        "description": "Permiso de la docente víctima de violencia de género o sexual (art. 23 del Decreto 234/2022)"
+      },
+      {
+        "lawId": "ley-organica-10-2022",
+        "title": "LO 10/2022 - Libertad sexual",
+        "description": "Permiso de la docente víctima de violencia de género o sexual (art. 23 del Decreto 234/2022)"
       }
     ]
   },

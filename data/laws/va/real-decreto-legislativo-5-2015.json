@@ -1908,6 +1908,16 @@
         "lawId": "real-decreto-957-2026",
         "title": "RD 957/2026 - Cura de menors amb càncer o malaltia greu",
         "description": "Permís del personal funcionari per fill amb càncer o malaltia greu (art. 49.e de l'Estatut Bàsic)"
+      },
+      {
+        "lawId": "ley-organica-1-2004",
+        "title": "LO 1/2004 - Violència de gènere",
+        "description": "Drets de les funcionàries víctimes: arts. 49.d, 82 i 89.5 de l'Estatut Bàsic"
+      },
+      {
+        "lawId": "ley-organica-4-2000",
+        "title": "LO 4/2000 - Drets de les persones estrangeres",
+        "description": "Accés a l'ocupació pública de persones estrangeres (art. 57 de l'Estatut Bàsic)"
       }
     ]
   },

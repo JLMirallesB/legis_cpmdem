@@ -480,6 +480,16 @@
         "lawId": "ley-40-2015",
         "title": "Llei 40/2015 (LRJSP)",
         "description": "Arts. 23-24 (òrgans col·legiats per a tribunals)"
+      },
+      {
+        "lawId": "ley-15-2022",
+        "title": "Llei 15/2022 - Igualtat de tracte i no discriminació",
+        "description": "No discriminar en l'admissió (art. 13 de la Llei 15/2022)"
+      },
+      {
+        "lawId": "real-decreto-193-2023",
+        "title": "RD 193/2023 - Accessibilitat i adaptacions per discapacitat",
+        "description": "Adaptacions per discapacitat en la prova d'accés: art. 21.2 del RD 193/2023 i arts. 16.6 i 26 i annex X de l'Orde 8/2026"
       }
     ]
   },

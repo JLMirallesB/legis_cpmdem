@@ -29,7 +29,7 @@
     "directora o director",
     "al director"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "circular-1-2025-permisos",
@@ -1673,6 +1673,20 @@
         "va": "e795886d"
       },
       "checkedAt": "2026-12-27"
+    },
+    {
+      "law": "ley-4-2023",
+      "article": "art-20",
+      "apartado": "2",
+      "note": {
+        "es": "La ley manda que el proyecto de dirección del concurso de méritos incluya contenidos sobre la diversidad de las personas LGTBI",
+        "va": "La llei mana que el projecte de direcció del concurs de mèrits incloga continguts sobre la diversitat de les persones LGTBI"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "b12f3b17",
+        "va": "b12f3b17"
+      }
     }
   ],
   "discarded": [

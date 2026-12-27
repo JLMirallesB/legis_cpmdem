@@ -1262,7 +1262,13 @@
         "description": "Pago de becas a través de entidades de crédito"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-organica-4-2000",
+        "title": "LO 4/2000 - Derechos de las personas extranjeras",
+        "description": "Becas para el alumnado extranjero (art. 9 de la LO 4/2000)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

@@ -4770,6 +4770,21 @@
         "lawId": "ley-9-2017",
         "title": "Ley 9/2017 - Contratos del Sector Público",
         "description": "Compras y contratos de los centros públicos (art. 123)"
+      },
+      {
+        "lawId": "ley-organica-1-2004",
+        "title": "LO 1/2004 - Violencia de género",
+        "description": "Escolarización inmediata (disposición adicional 21.ª de la LOE) e igualdad en los consejos escolares (art. 126.2)"
+      },
+      {
+        "lawId": "ley-organica-3-2007",
+        "title": "LO 3/2007 - Igualdad de mujeres y hombres",
+        "description": "Igualdad en la educación (disposición adicional 25.ª de la LOE)"
+      },
+      {
+        "lawId": "ley-organica-4-2000",
+        "title": "LO 4/2000 - Derechos de las personas extranjeras",
+        "description": "Alumnado extranjero (disposición adicional 19.ª de la LOE)"
       }
     ]
   },

@@ -452,7 +452,13 @@
         "type": "deroga"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-organica-4-2000",
+        "title": "LO 4/2000 - Derechos de las personas extranjeras",
+        "description": "Estudios extranjeros: inscripción mientras se tramitan"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

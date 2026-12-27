@@ -527,6 +527,21 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Real Decreto Legislativo 1/2013 - Ley General de Discapacidad",
         "description": "Igualdad y no discriminación por discapacidad en la convivencia"
+      },
+      {
+        "lawId": "ley-15-2022",
+        "title": "Ley 15/2022 - Igualdad de trato y no discriminación",
+        "description": "Igualdad de trato en la convivencia de los centros"
+      },
+      {
+        "lawId": "ley-4-2023",
+        "title": "Ley 4/2023 - Personas trans y derechos LGTBI",
+        "description": "Respeto a la diversidad LGTBI en la convivencia de los centros"
+      },
+      {
+        "lawId": "ley-organica-10-2022",
+        "title": "LO 10/2022 - Libertad sexual",
+        "description": "Sin mediación ni conciliación en los casos de violencia sexual (art. 29.5.g del Decreto 193/2025)"
       }
     ]
   },

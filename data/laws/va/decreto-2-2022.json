@@ -700,7 +700,18 @@
         "description": "Derogat íntegrament per este decret"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-15-2022",
+        "title": "Llei 15/2022 - Igualtat de tracte i no discriminació",
+        "description": "Igualtat de tracte en l'educació no formal (art. 14 de la Llei 15/2022)"
+      },
+      {
+        "lawId": "real-decreto-193-2023",
+        "title": "RD 193/2023 - Accessibilitat i adaptacions per discapacitat",
+        "description": "Ensenyament no reglat: ajustos raonables (art. 21.5 del RD 193/2023)"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

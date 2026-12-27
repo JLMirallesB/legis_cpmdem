@@ -667,7 +667,13 @@
     ],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "ley-organica-3-2007",
+        "title": "LO 3/2007 - Igualtat de dones i hòmens",
+        "description": "Presència equilibrada en els òrgans del conservatori (arts. 19.2 i 23.3 del Decret 57/2020)"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

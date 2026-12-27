@@ -18,7 +18,7 @@
     "consejo escolar",
     "consell escolar"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -842,6 +842,19 @@
         "va": "fe40aa2f"
       },
       "checkedAt": "2026-12-26"
+    },
+    {
+      "law": "ley-organica-1-2004",
+      "article": "art-8",
+      "note": {
+        "es": "Impulsa medidas educativas que fomenten la igualdad entre hombres y mujeres",
+        "va": "Impulsa mesures educatives que fomenten la igualtat entre hòmens i dones"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "d37dd9fc",
+        "va": "d37dd9fc"
+      }
     }
   ],
   "discarded": [

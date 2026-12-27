@@ -4770,6 +4770,21 @@
         "lawId": "ley-9-2017",
         "title": "Llei 9/2017 - Contractes del Sector Públic",
         "description": "Compres i contractes dels centres públics (art. 123)"
+      },
+      {
+        "lawId": "ley-organica-1-2004",
+        "title": "LO 1/2004 - Violència de gènere",
+        "description": "Escolarització immediata (disposició addicional 21a de la LOE) i igualtat en els consells escolars (art. 126.2)"
+      },
+      {
+        "lawId": "ley-organica-3-2007",
+        "title": "LO 3/2007 - Igualtat de dones i hòmens",
+        "description": "Igualtat en l'educació (disposició addicional 25a de la LOE)"
+      },
+      {
+        "lawId": "ley-organica-4-2000",
+        "title": "LO 4/2000 - Drets de les persones estrangeres",
+        "description": "Alumnat estranger (disposició addicional 19a de la LOE)"
       }
     ]
   },

@@ -527,6 +527,21 @@
         "lawId": "real-decreto-legislativo-1-2013",
         "title": "Reial Decret Legislatiu 1/2013 - Llei General de Discapacitat",
         "description": "Igualtat i no discriminació per discapacitat en la convivència"
+      },
+      {
+        "lawId": "ley-15-2022",
+        "title": "Llei 15/2022 - Igualtat de tracte i no discriminació",
+        "description": "Igualtat de tracte en la convivència dels centres"
+      },
+      {
+        "lawId": "ley-4-2023",
+        "title": "Llei 4/2023 - Persones trans i drets LGTBI",
+        "description": "Respecte a la diversitat LGTBI en la convivència dels centres"
+      },
+      {
+        "lawId": "ley-organica-10-2022",
+        "title": "LO 10/2022 - Llibertat sexual",
+        "description": "Sense mediació ni conciliació en els casos de violència sexual (art. 29.5.g del Decret 193/2025)"
       }
     ]
   },

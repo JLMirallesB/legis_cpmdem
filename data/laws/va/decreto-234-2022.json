@@ -404,6 +404,16 @@
         "lawId": "instruccion-1-2026-asuntos-particulares",
         "title": "Instrucció 1/2026 - Assumptes particulars retribuïts del personal docent",
         "description": "Regula el permís per assumptes particulars, que este decret no arreplega."
+      },
+      {
+        "lawId": "ley-organica-1-2004",
+        "title": "LO 1/2004 - Violència de gènere",
+        "description": "Permís de la docent víctima de violència de gènere o sexual (art. 23 del Decret 234/2022)"
+      },
+      {
+        "lawId": "ley-organica-10-2022",
+        "title": "LO 10/2022 - Llibertat sexual",
+        "description": "Permís de la docent víctima de violència de gènere o sexual (art. 23 del Decret 234/2022)"
       }
     ]
   },

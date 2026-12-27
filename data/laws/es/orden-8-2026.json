@@ -480,6 +480,16 @@
         "lawId": "ley-40-2015",
         "title": "Ley 40/2015 (LRJSP)",
         "description": "Arts. 23-24 (órganos colegiados para tribunales)"
+      },
+      {
+        "lawId": "ley-15-2022",
+        "title": "Ley 15/2022 - Igualdad de trato y no discriminación",
+        "description": "No discriminar en la admisión (art. 13 de la Ley 15/2022)"
+      },
+      {
+        "lawId": "real-decreto-193-2023",
+        "title": "RD 193/2023 - Accesibilidad y adaptaciones por discapacidad",
+        "description": "Adaptaciones por discapacidad en la prueba de acceso: art. 21.2 del RD 193/2023 y arts. 16.6 y 26 y anexo X de la Orden 8/2026"
       }
     ]
   },

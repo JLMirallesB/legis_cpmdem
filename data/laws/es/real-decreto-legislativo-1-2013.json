@@ -1716,6 +1716,16 @@
         "lawId": "ley-organica-2-2006",
         "title": "LOE - Ley Orgánica de Educación",
         "description": "Educación inclusiva y accesibilidad de los centros"
+      },
+      {
+        "lawId": "ley-15-2022",
+        "title": "Ley 15/2022 - Igualdad de trato y no discriminación",
+        "description": "Ajustes razonables e igualdad en la educación: art. 13 de la Ley 15/2022 y arts. 7 ter y 18 de la Ley General de Discapacidad"
+      },
+      {
+        "lawId": "real-decreto-193-2023",
+        "title": "RD 193/2023 - Accesibilidad y adaptaciones por discapacidad",
+        "description": "El RD 193/2023 desarrolla la accesibilidad de los servicios al público"
       }
     ]
   },

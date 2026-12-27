@@ -24,7 +24,7 @@
     "concrecion del curriculo",
     "concrecio del curriculum"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -1037,6 +1037,20 @@
         "es": "ba7a3e56",
         "va": "f7596b16"
       }
+    },
+    {
+      "law": "ley-4-2023",
+      "article": "art-21",
+      "apartado": "1.b",
+      "note": {
+        "es": "La Administración promueve que incluya protocolos contra el acoso y el ciberacoso, también por LGTBIfobia",
+        "va": "L'Administració promou que incloga protocols contra l'assetjament i el ciberassetjament, també per LGTBIfòbia"
+      },
+      "checkedAt": "2026-12-27",
+      "hash": {
+        "es": "0673ca88",
+        "va": "0673ca88"
+      }
     }
   ],
   "discarded": [
@@ -1273,6 +1287,13 @@
         "anexo-unico#modulo-i-marco-normativo-aplicable-a-la-.c"
       ],
       "reason": "Contenido del curso de formación para la dirección, no regulación del centro"
+    },
+    {
+      "law": "ley-4-2023",
+      "items": [
+        "art-21#2"
+      ],
+      "reason": "La coincidencia está en la nota de Legis; lo que regula es el art. 21.1.b, ya recogido"
     }
   ],
   "parts": [

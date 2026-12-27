@@ -1183,6 +1183,55 @@
       "status": "ingested",
       "category": "convalidaciones",
       "notes": "BOE-A-1988-6938, consolidada. Anterior a 1990: excepción. Arts. 2 (cuándo no hace falta convalidar) y 4.2 (régimen especial). Los anexos vigentes son imagen. La Orden de 30/04/1996 (BOE-A-1996-10210) NO se ingesta: sus tablas son de ESO y Bachillerato; las tres reglas generales se resumen en las concordancias del RD 104/1988. Solo en castellano."
+    },
+    {
+      "slug": "ley-15-2022",
+      "title": "Ley 15/2022 - Igualdad de trato y no discriminación",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2022-11589, consolidada, sin modificaciones. Notas en los arts. 13, 14 y 30. Solo en castellano."
+    },
+    {
+      "slug": "ley-4-2023",
+      "title": "Ley 4/2023 - Personas trans y derechos LGTBI",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2023-5366, consolidada, sin modificaciones. Recursos 2428-2023 y 3679-2023 ante el TC sin sentencia anotada en el BOE a 27/12/2026: revisar los arts. 3, 23 y 24 cuando la haya. Notas en los arts. 20, 21, 23, 24, 49, 51 y 60. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-193-2023",
+      "title": "RD 193/2023 - Accesibilidad y adaptaciones por discapacidad",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-2023-7417, consolidado, sin modificaciones. Notas en los arts. 21 y 23 y en la df-6 (plazos). Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-1-2004",
+      "title": "LO 1/2004 - Violencia de género",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2004-21760, consolidada. Notas en los arts. 5 y 24. Articulado en castellano."
+    },
+    {
+      "slug": "ley-organica-3-2007",
+      "title": "LO 3/2007 - Igualdad de mujeres y hombres",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2007-6115, consolidada. Notas en los arts. 7 y 24 (presencia equilibrada en el Decreto 57/2020). El art. 62 (protocolo de acoso) es de la Administración del Estado. Articulado en castellano."
+    },
+    {
+      "slug": "ley-organica-10-2022",
+      "title": "LO 10/2022 - Libertad sexual",
+      "status": "ingested",
+      "category": "orientacion_convivencia",
+      "notes": "BOE-A-2022-14630, consolidada. Notas en los arts. 18 y 40. Solo en castellano."
+    },
+    {
+      "slug": "ley-organica-4-2000",
+      "title": "LO 4/2000 - Derechos de las personas extranjeras",
+      "status": "ingested",
+      "category": "alumnado_familias",
+      "notes": "BOE-A-2000-544, consolidada. El BOE trae dos identificadores de norma con errata (2003 por 2000), corregidos al ingestar. Notas en los arts. 9, 10 y 33. El reglamento (RD 1155/2024) NO está ingestado. Articulado en castellano."
     }
   ]
 }

@@ -1,0 +1,1636 @@
+{
+  "id": "ley-organica-4-2000",
+  "slug": "ley-organica-4-2000",
+  "type": "ley_organica",
+  "number": "4/2000",
+  "date": "2000-01-11",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "10",
+    "date": "2000-01-12",
+    "url": "https://www.boe.es/eli/es/lo/2000/01/11/4",
+    "pdfUrl": "https://www.boe.es/boe/dias/2000/01/12/pdfs/A01139-01150.pdf"
+  },
+  "title": "Llei Orgànica 4/2000, d'11 de gener, sobre drets i llibertats dels estrangers a Espanya i la seua integració social",
+  "titleShort": "LO 4/2000 - Drets de les persones estrangeres",
+  "category": "alumnado_familias",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, RDL 2/2025)",
+    "effectiveDate": "2000-02-01",
+    "lastModifiedDate": "2025-03-20"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE només n'ha publicat en català la redacció original, en un suplement en PDF.]\n\nJUAN CARLOS I\n\nREY DE ESPAÑA\n\nA todos los que la presente vieren y entendieren.\n\nSabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguiente Ley Orgánica."
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-preliminar",
+      "title": "Título Preliminar. Disposiciones generales",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-1",
+          "number": "1",
+          "title": "Artículo 1. Delimitación del ámbito.",
+          "content": "1. Se consideran extranjeros, a los efectos de la aplicación de la presente Ley, a los que carezcan de la nacionalidad española.\n\n2. Lo dispuesto en esta Ley se entenderá, en todo caso, sin perjuicio de lo establecido en leyes especiales y en los Tratados internacionales en los que España sea parte.\n\n3. Los nacionales de los Estados miembros de la Unión Europea y aquellos a quienes sea de aplicación el régimen comunitario se regirán por las normas que lo regulan, siéndoles de aplicación la presente Ley en aquellos aspectos que pudieran ser más favorables.",
+          "versions": [
+            {
+              "versionId": "v4",
+              "effectiveDate": "2009-12-13",
+              "modifiedBy": {
+                "lawId": "ley-organica-2-2009",
+                "title": "Llei Orgànica 2/2009, d'11 de desembre"
+              },
+              "content": "1. Se consideran extranjeros, a los efectos de la aplicación de la presente Ley, a los que carezcan de la nacionalidad española.\n\n2. Lo dispuesto en esta Ley se entenderá, en todo caso, sin perjuicio de lo establecido en leyes especiales y en los Tratados internacionales en los que España sea parte.\n\n3. Los nacionales de los Estados miembros de la Unión Europea y aquellos a quienes sea de aplicación el régimen comunitario se regirán por las normas que lo regulan, siéndoles de aplicación la presente Ley en aquellos aspectos que pudieran ser más favorables."
+            },
+            {
+              "versionId": "v3",
+              "effectiveDate": "2003-12-21",
+              "modifiedBy": {
+                "lawId": "ley-organica-14-2003",
+                "title": "Llei Orgànica 14/2003, de 20 de novembre"
+              },
+              "content": "1. Se consideran extranjeros, a los efectos de la aplicación de la presente Ley, a los que carezcan de la nacionalidad española.\n\n2. Lo dispuesto en esta Ley se entenderá, en todo caso, sin perjuicio de lo establecido en leyes especiales y en los Tratados internacionales en los que España sea parte.\n\n3. Los nacionales de los Estados miembros de la Unión Europea y aquellos a quienes sea de aplicación el régimen comunitario se regirán por la legislación de la Unión Europea, siéndoles de aplicación la presente ley en aquellos aspectos que pudieran ser más favorables."
+            },
+            {
+              "versionId": "v2",
+              "effectiveDate": "2001-01-23",
+              "modifiedBy": {
+                "lawId": "ley-organica-8-2000",
+                "title": "Llei Orgànica 8/2000, de 22 de desembre"
+              },
+              "content": "1. Se consideran extranjeros, a los efectos de la aplicación de la presente Ley, a los que carezcan de la nacionalidad española.\n\n2. Lo dispuesto en esta Ley se entenderá, en todo caso, sin perjuicio de lo establecido en leyes especiales y en los Tratados internacionales en los que España sea parte."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "2000-02-01",
+              "modifiedBy": null,
+              "content": "1. Se considera extranjero, a los efectos de la aplicación de la presente Ley, a los que carezcan de la nacionalidad española.\n\n2. Los nacionales de los Estados miembros de la Unión Europea y aquéllos a quienes les sea de aplicación el régimen comunitario se regirán por la legislación de la Unión Europea, siéndoles de aplicación la presente Ley en aquellos aspectos que pudieran ser más favorables."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-2",
+          "number": "2",
+          "title": "Artículo 2. Exclusión del ámbito de la ley.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-2-bis",
+          "number": "2 bis",
+          "title": "Artículo 2 bis. La política inmigratoria.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-2-ter",
+          "number": "2 ter",
+          "title": "Artículo 2 ter. Integración de los inmigrantes.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-i",
+      "title": "Título I. Derechos y libertades de los extranjeros",
+      "content": "",
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-i",
+          "title": "Capítulo I. Derechos y libertades de los extranjeros",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-3",
+              "number": "3",
+              "title": "Artículo 3. Derechos de los extranjeros e interpretación de las normas.",
+              "content": "1. Los extranjeros gozarán en España de los derechos y libertades reconocidos en el Título I de la Constitución en los términos establecidos en los Tratados internacionales, en esta Ley y en las que regulen el ejercicio de cada uno de ellos. Como criterio interpretativo general, se entenderá que los extranjeros ejercitan los derechos que les reconoce esta Ley en condiciones de igualdad con los españoles.\n\n2. Las normas relativas a los derechos fundamentales de los extranjeros serán interpretadas de conformidad con la Declaración Universal de Derechos Humanos y con los tratados y acuerdos internacionales sobre las mismas materias vigentes en España, sin que pueda alegarse la profesión de creencias religiosas o convicciones ideológicas o culturales de signo diverso para justificar la realización de actos o conductas contrarios a las mismas.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2009-12-13",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2009",
+                    "title": "Llei Orgànica 2/2009, d'11 de desembre"
+                  },
+                  "content": "1. Los extranjeros gozarán en España de los derechos y libertades reconocidos en el Título I de la Constitución en los términos establecidos en los Tratados internacionales, en esta Ley y en las que regulen el ejercicio de cada uno de ellos. Como criterio interpretativo general, se entenderá que los extranjeros ejercitan los derechos que les reconoce esta Ley en condiciones de igualdad con los españoles.\n\n2. Las normas relativas a los derechos fundamentales de los extranjeros serán interpretadas de conformidad con la Declaración Universal de Derechos Humanos y con los tratados y acuerdos internacionales sobre las mismas materias vigentes en España, sin que pueda alegarse la profesión de creencias religiosas o convicciones ideológicas o culturales de signo diverso para justificar la realización de actos o conductas contrarios a las mismas."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2001-01-23",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2000",
+                    "title": "Llei Orgànica 8/2000, de 22 de desembre"
+                  },
+                  "content": "1. Los extranjeros gozarán en España de los derechos y libertades reconocidos en el Título I de la Constitución en los términos establecidos en los Tratados internacionales, en esta Ley y en las que regulen el ejercicio de cada uno de ellos. Como criterio interpretativo general, se entenderá que los extranjeros ejercitan los derechos que les reconoce esta Ley en condiciones de igualdad con los españoles.\n\n2. Las normas relativas a los derechos fundamentales de los extranjeros se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y con los Tratados y Acuerdos internacionales sobre las mismas materias vigentes en España, sin que pueda alegarse la profesión de creencias religiosas o convicciones ideológicas o culturales de signo diverso para justificar la realización de actos o conductas contrarios a las mismas."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "2000-02-01",
+                  "modifiedBy": null,
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 3. Igualdad con los españoles e interpretación de las normas.».]\n\n1. Los extranjeros gozarán en España, en igualdad de condiciones que los españoles, de los derechos y libertades reconocidos en el Título I de la Constitución y en sus leyes de desarrollo, en los términos establecidos en esta Ley Orgánica.\n\n2. Las normas relativas a los derechos fundamentales de los extranjeros se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y con los Tratados y Acuerdos internacionales sobre las mismas materias vigentes en España, sin que pueda alegarse la profesión de creencias religiosas o convicciones ideológicas o culturales de signo diverso para justificar la realización de actos o conductas contrarios a las mismas."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-4",
+              "number": "4",
+              "title": "Artículo 4. Derecho a la documentación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-5",
+              "number": "5",
+              "title": "Artículo 5. Derecho a la libertad de circulación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-6",
+              "number": "6",
+              "title": "Artículo 6. Participación pública.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-7",
+              "number": "7",
+              "title": "Artículo 7. Libertades de reunión y manifestación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-8",
+              "number": "8",
+              "title": "Artículo 8. Libertad de asociación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-9",
+              "number": "9",
+              "title": "Artículo 9. Derecho a la educación.",
+              "content": "1. Los extranjeros menores de dieciséis años tienen el derecho y el deber a la educación, que incluye el acceso a una enseñanza básica, gratuita y obligatoria. Los extranjeros menores de dieciocho años también tienen derecho a la enseñanza posobligatoria.\n\nEste derecho incluye la obtención de la titulación académica correspondiente y el acceso al sistema público de becas y ayudas en las mismas condiciones que los españoles.\n\nEn caso de alcanzar la edad de dieciocho años en el transcurso del curso escolar, conservarán ese derecho hasta su finalización.\n\n2. Los extranjeros mayores de dieciocho años que se hallen en España tienen derecho a la educación de acuerdo con lo establecido en la legislación educativa. En todo caso, los extranjeros residentes mayores de dieciocho años tienen el derecho a acceder a las demás etapas educativas posobligatorias, a la obtención de las titulaciones correspondientes, y al sistema público de becas en las mismas condiciones que los españoles.\n\n3. Los poderes públicos promoverán que los extranjeros puedan recibir enseñanzas para su mejor integración social.\n\n4. Los extranjeros residentes que tengan en España menores a su cargo en edad de escolarización obligatoria, deberán acreditar dicha escolarización, mediante informe emitido por las autoridades autonómicas competentes, en las solicitudes de renovación de su autorización o en su solicitud de residencia de larga duración.\n\n[Nota de Legis CPMDEM: els ensenyaments professionals de música i dansa no són obligatoris. Un menor estranger hi entra en les mateixes condicions que un d'espanyol, i té dret al títol i a les beques, amb independència de la seua situació administrativa. Qui complix 18 anys durant el curs conserva el dret fins que acabe. Els majors de 18 residents també hi entren en igualtat amb els espanyols. Els que no tenen residència tenen dret a l'educació segons la legislació educativa, però la llei no els assegura la igualtat de condicions, tampoc en les beques (Sentència 155/2015 del Tribunal Constitucional). No cal demanar el permís de residència d'un menor per a matricular-lo. És una lectura de Legis, sense suport escrit.]",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2009-12-13",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2009",
+                    "title": "Llei Orgànica 2/2009, d'11 de desembre"
+                  },
+                  "content": "1. Los extranjeros menores de dieciséis años tienen el derecho y el deber a la educación, que incluye el acceso a una enseñanza básica, gratuita y obligatoria. Los extranjeros menores de dieciocho años también tienen derecho a la enseñanza posobligatoria.\n\nEste derecho incluye la obtención de la titulación académica correspondiente y el acceso al sistema público de becas y ayudas en las mismas condiciones que los españoles.\n\nEn caso de alcanzar la edad de dieciocho años en el transcurso del curso escolar, conservarán ese derecho hasta su finalización.\n\n2. Los extranjeros mayores de dieciocho años que se hallen en España tienen derecho a la educación de acuerdo con lo establecido en la legislación educativa. En todo caso, los extranjeros residentes mayores de dieciocho años tienen el derecho a acceder a las demás etapas educativas posobligatorias, a la obtención de las titulaciones correspondientes, y al sistema público de becas en las mismas condiciones que los españoles.\n\n3. Los poderes públicos promoverán que los extranjeros puedan recibir enseñanzas para su mejor integración social.\n\n4. Los extranjeros residentes que tengan en España menores a su cargo en edad de escolarización obligatoria, deberán acreditar dicha escolarización, mediante informe emitido por las autoridades autonómicas competentes, en las solicitudes de renovación de su autorización o en su solicitud de residencia de larga duración.\n\n[Nota de Legis CPMDEM: els ensenyaments professionals de música i dansa no són obligatoris. Un menor estranger hi entra en les mateixes condicions que un d'espanyol, i té dret al títol i a les beques, amb independència de la seua situació administrativa. Qui complix 18 anys durant el curs conserva el dret fins que acabe. Els majors de 18 residents també hi entren en igualtat amb els espanyols. Els que no tenen residència tenen dret a l'educació segons la legislació educativa, però la llei no els assegura la igualtat de condicions, tampoc en les beques (Sentència 155/2015 del Tribunal Constitucional). No cal demanar el permís de residència d'un menor per a matricular-lo. És una lectura de Legis, sense suport escrit.]"
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2001-01-23",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2000",
+                    "title": "Llei Orgànica 8/2000, de 22 de desembre"
+                  },
+                  "content": "1. Todos los extranjeros menores de dieciocho años tienen derecho y deber a la educación en las mismas condiciones que los españoles, derecho que comprende el acceso a una enseñanza básica, gratuita y obligatoria, a la obtención de la titulación académica correspondiente y al acceso al sistema público de becas y ayudas.\n\n2. En el caso de la educación infantil, que tiene carácter voluntario, las Administraciones públicas garantizarán la existencia de un número de plazas suficientes para asegurar la escolarización de la población que lo solicite.\n\n3. Los extranjeros residentes tendrán derecho a la educación de naturaleza no obligatoria en las mismas condiciones que los españoles. En concreto, tendrán derecho a acceder a los niveles de educación y enseñanza no previstos en el apartado anterior y a la obtención de las titulaciones que correspondan a cada caso, y al acceso al sistema público de becas y ayudas.\n\n4. Los poderes públicos promoverán que los extranjeros residentes que lo necesiten puedan recibir una enseñanza para su mejor integración social, con reconocimiento y respeto a su identidad cultural.\n\n5. Los extranjeros residentes podrán acceder al desempeño de actividades de carácter docente o de investigación científica de acuerdo con lo establecido en las disposiciones vigentes. Asimismo podrán crear y dirigir centros de acuerdo con lo establecido en las disposiciones vigentes.\n\n[Nota de Legis CPMDEM: la Sentència 236/2007 del Tribunal Constitucional, publicada en el BOE el 10 de desembre de 2007, va anul·lar la paraula «residentes» de l'apartat 3.]"
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "2000-02-01",
+                  "modifiedBy": null,
+                  "content": "1. Todos los extranjeros menores de dieciocho años tienen derecho a la educación en las mismas condiciones que los españoles, derecho que comprende el acceso a una enseñanza básica, gratuita y obligatoria, a la obtención de la titulación académica correspondiente y al acceso al sistema público de becas y ayudas.\n\n2. Los extranjeros tendrán derecho a la educación de naturaleza no obligatoria en las mismas condiciones que los españoles. En concreto, tendrán derecho a acceder a los niveles de educación infantil y superiores a la enseñanza básica y a la obtención de las titulaciones que correspondan a cada caso, y al acceso al sistema público de becas y ayudas.\n\n3. Los extranjeros residentes podrán acceder al desempeño de actividades de carácter docente o de investigación científica de acuerdo con lo establecido en las disposiciones vigentes. Asimismo podrán crear y dirigir centros de acuerdo con lo establecido en las disposiciones vigentes."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-10",
+              "number": "10",
+              "title": "Artículo 10. Derecho al trabajo y a la Seguridad Social.",
+              "content": "1. Los extranjeros residentes que reúnan los requisitos previstos en esta Ley Orgánica y en las disposiciones que la desarrollen tienen derecho a ejercer una actividad remunerada por cuenta propia o ajena, así como a acceder al sistema de la Seguridad Social, de conformidad con la legislación vigente.\n\n2. Los extranjeros podrán acceder al empleo público en los términos previstos en la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.\n\n[Nota de Legis CPMDEM: la Llei 7/2007 està derogada: hui l'accés de persones estrangeres a l'ocupació pública es regix per l'art. 57 del text refós de l'Estatut Bàsic de l'Empleat Públic (Reial Decret Legislatiu 5/2015). És una lectura de Legis, sense suport escrit.]",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2009-12-13",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2009",
+                    "title": "Llei Orgànica 2/2009, d'11 de desembre"
+                  },
+                  "content": "1. Los extranjeros residentes que reúnan los requisitos previstos en esta Ley Orgánica y en las disposiciones que la desarrollen tienen derecho a ejercer una actividad remunerada por cuenta propia o ajena, así como a acceder al sistema de la Seguridad Social, de conformidad con la legislación vigente.\n\n2. Los extranjeros podrán acceder al empleo público en los términos previstos en la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público.\n\n[Nota de Legis CPMDEM: la Llei 7/2007 està derogada: hui l'accés de persones estrangeres a l'ocupació pública es regix per l'art. 57 del text refós de l'Estatut Bàsic de l'Empleat Públic (Reial Decret Legislatiu 5/2015). És una lectura de Legis, sense suport escrit.]"
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2001-01-23",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2000",
+                    "title": "Llei Orgànica 8/2000, de 22 de desembre"
+                  },
+                  "content": "1. Los extranjeros que reúnan los requisitos previstos en esta Ley Orgánica y en las disposiciones que la desarrollen tendrán derecho a ejercer una actividad remunerada por cuenta propia o ajena, así como al acceso al sistema de la Seguridad Social, de conformidad con la legislación vigente.\n\n2. Los extranjeros residentes en España podrán acceder, en igualdad de condiciones que los nacionales de los Estados miembros de la Unión Europea, como personal laboral al servicio de las Administraciones públicas, de acuerdo con los principios constitucionales de igualdad, mérito y capacidad, así como el de publicidad. A tal efecto podrán presentarse a las ofertas de empleo público que convoquen las Administraciones públicas."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "2000-02-01",
+                  "modifiedBy": null,
+                  "content": "1. Los extranjeros tendrán derecho a ejercer una actividad remunerada por cuenta propia o ajena, así como al acceso al Sistema de la Seguridad Social, en los términos previstos en esta Ley Orgánica y en las disposiciones que la desarrollen.\n\n2. Los extranjeros podrán acceder como personal laboral al servicio de las Administraciones públicas, de acuerdo con los principios constitucionales de igualdad, mérito, capacidad y publicidad. A tal efecto, podrán presentarse a las ofertas públicas de empleo que convoquen las Administraciones públicas."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-11",
+              "number": "11",
+              "title": "Artículo 11. Libertad de sindicación y huelga.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-12",
+              "number": "12",
+              "title": "Artículo 12. Derecho a la asistencia sanitaria.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-13",
+              "number": "13",
+              "title": "Artículo 13. Derechos en materia de vivienda.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-14",
+              "number": "14",
+              "title": "Artículo 14. Derecho a la Seguridad Social y a los servicios sociales.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-15",
+              "number": "15",
+              "title": "Artículo 15. Sujeción de los extranjeros a los mismos impuestos que los españoles.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-ii",
+          "title": "Capítulo II. Reagrupación familiar",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-16",
+              "number": "16",
+              "title": "Artículo 16. Derecho a la intimidad familiar.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-17",
+              "number": "17",
+              "title": "Artículo 17. Familiares reagrupables.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-18",
+              "number": "18",
+              "title": "Artículo 18. Requisitos para la reagrupación familiar.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-18-bis",
+              "number": "18 bis",
+              "title": "Artículo 18 bis. Procedimiento para la reagrupación familiar.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-19",
+              "number": "19",
+              "title": "Artículo 19. Efectos de la reagrupación familiar en circunstancias especiales.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-iii",
+          "title": "Capítulo III. Garantías jurídicas",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-20",
+              "number": "20",
+              "title": "Artículo 20. Derecho a la tutela judicial efectiva.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-21",
+              "number": "21",
+              "title": "Artículo 21. Derecho al recurso contra los actos administrativos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-22",
+              "number": "22",
+              "title": "Artículo 22. Derecho a la asistencia jurídica gratuita.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-i-cap-iv",
+          "title": "Capítulo IV. De las medidas antidiscriminatorias",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-23",
+              "number": "23",
+              "title": "Artículo 23. Actos discriminatorios.",
+              "content": "1. A los efectos de esta Ley, representa discriminación todo acto que, directa o indirectamente, conlleve una distinción, exclusión, restricción o preferencia contra un extranjero basada en la raza, el color, la ascendencia o el origen nacional o étnico, las convicciones y prácticas religiosas, y que tenga como fin o efecto destruir o limitar el reconocimiento o el ejercicio, en condiciones de igualdad, de los derechos humanos y de las libertades fundamentales en el campo político, económico, social o cultural.\n\n2. En cualquier caso, constituyen actos de discriminación:\n\na) Los efectuados por la autoridad o funcionario público o personal encargado de un servicio público, que en el ejercicio de sus funciones, por acción u omisión, realice cualquier acto discriminatorio prohibido por la ley contra un extranjero sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nb) Todos los que impongan condiciones más gravosas que a los españoles, o que impliquen resistencia a facilitar a un extranjero bienes o servicios ofrecidos al público, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nc) Todos los que impongan ilegítimamente condiciones más gravosas que a los españoles o restrinjan o limiten el acceso al trabajo, a la vivienda, a la educación, a la formación profesional y a los servicios sociales y socioasistenciales, así como a cualquier otro derecho reconocido en la presente Ley Orgánica, al extranjero que se encuentre regularmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nd) Todos los que impidan, a través de acciones u omisiones, el ejercicio de una actividad económica emprendida legítimamente por un extranjero residente legalmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\ne) Constituye discriminación indirecta todo tratamiento derivado de la adopción de criterios que perjudiquen a los trabajadores por su condición de extranjeros o por pertenecer a una determinada raza, religión, etnia o nacionalidad.",
+              "versions": [
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2009-12-13",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2009",
+                    "title": "Llei Orgànica 2/2009, d'11 de desembre"
+                  },
+                  "content": "1. A los efectos de esta Ley, representa discriminación todo acto que, directa o indirectamente, conlleve una distinción, exclusión, restricción o preferencia contra un extranjero basada en la raza, el color, la ascendencia o el origen nacional o étnico, las convicciones y prácticas religiosas, y que tenga como fin o efecto destruir o limitar el reconocimiento o el ejercicio, en condiciones de igualdad, de los derechos humanos y de las libertades fundamentales en el campo político, económico, social o cultural.\n\n2. En cualquier caso, constituyen actos de discriminación:\n\na) Los efectuados por la autoridad o funcionario público o personal encargado de un servicio público, que en el ejercicio de sus funciones, por acción u omisión, realice cualquier acto discriminatorio prohibido por la ley contra un extranjero sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nb) Todos los que impongan condiciones más gravosas que a los españoles, o que impliquen resistencia a facilitar a un extranjero bienes o servicios ofrecidos al público, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nc) Todos los que impongan ilegítimamente condiciones más gravosas que a los españoles o restrinjan o limiten el acceso al trabajo, a la vivienda, a la educación, a la formación profesional y a los servicios sociales y socioasistenciales, así como a cualquier otro derecho reconocido en la presente Ley Orgánica, al extranjero que se encuentre regularmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nd) Todos los que impidan, a través de acciones u omisiones, el ejercicio de una actividad económica emprendida legítimamente por un extranjero residente legalmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\ne) Constituye discriminación indirecta todo tratamiento derivado de la adopción de criterios que perjudiquen a los trabajadores por su condición de extranjeros o por pertenecer a una determinada raza, religión, etnia o nacionalidad."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2001-01-23",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2000",
+                    "title": "Llei Orgànica 8/2000, de 22 de desembre"
+                  },
+                  "content": "1. A los efectos de esta Ley, representa discriminación todo acto que, directa o indirectamente, conlleve una distinción, exclusión, restricción o preferencia contra un extranjero basada en la raza, el color, la ascendencia o el origen nacional o étnico, las convicciones y prácticas religiosas, y que tenga como fin o efecto destruir o limitar el reconocimiento o el ejercicio, en condiciones de igualdad, de los derechos humanos y de las libertades fundamentales en el campo político, económico, social o cultural.\n\n2. En cualquier caso, constituyen actos de discriminación:\n\na) Los efectuados por la autoridad o funcionario público o personal encargados de un servicio público, que en el ejercicio de sus funciones, por acción u omisión, realice cualquier acto discriminatorio prohibido por la ley contra un ciudadano extranjero sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nb) Todos los que impongan condiciones más gravosas que a los españoles, o que impliquen resistencia a facilitar a un extranjero bienes o servicios ofrecidos al público, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nc) Todos los que impongan ilegítimamente condiciones más gravosas que a los españoles o restrinjan o limiten el acceso al trabajo, a la vivienda, a la educación, a la formación profesional y a los servicios sociales y socioasistenciales, así como a cualquier otro derecho reconocido en la presente Ley Orgánica, al extranjero que se encuentre regularmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\nd) Todos los que impidan, a través de acciones u omisiones, el ejercicio de una actividad económica emprendida legítimamente por un extranjero residente legalmente en España, sólo por su condición de tal o por pertenecer a una determinada raza, religión, etnia o nacionalidad.\n\ne) Constituye discriminación indirecta todo tratamiento derivado de la adopción de criterios que perjudiquen a los trabajadores por su condición de extranjeros o por pertenecer a una determinada raza, religión, etnia o nacionalidad."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "2000-02-01",
+                  "modifiedBy": null,
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 23. Requisitos para la entrada en territorio español.».]\n\n1. El extranjero que pretenda entrar en España deberá hacerlo por los puestos habilitados al efecto, hallarse provisto del pasaporte o documento de viaje que acredite su identidad, que se considere válido para tal fin en virtud de convenios internacionales suscritos por España y acreditar medios de vida suficientes para el tiempo que pretenda permanecer en España.\n\n2. Salvo en los casos en que se establezca lo contrario en los convenios internacionales suscritos por España será preciso, además, un visado. No será exigible el visado cuando el extranjero sea titular de una autorización de residencia en España o documento análogo que le permita la entrada en territorio español.\n\n3. Lo dispuesto en los párrafos anteriores no será de aplicación a los extranjeros que soliciten acogerse al derecho de asilo en el momento de su entrada en España, cuya concesión se regirá por lo dispuesto en su normativa específica.\n\n4. Se podrá autorizar la entrada en España de los extranjeros que no reúnan los requisitos establecidos en los párrafos anteriores cuando existan razones excepcionales de índole humanitaria, interés público o cum plimiento de compromisos adquiridos por España. En estos casos, se procederá a hacer entrega al extranjero de la documentación que se establezca reglamentariamente."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-24",
+              "number": "24",
+              "title": "Artículo 24. Aplicabilidad del procedimiento sumario.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-ii",
+      "title": "Título II. Régimen jurídico de los extranjeros",
+      "content": "",
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-i",
+          "title": "Capítulo I. De la entrada y salida del territorio español",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-25",
+              "number": "25",
+              "title": "Artículo 25. Requisitos para la entrada en territorio español.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-25-bis",
+              "number": "25 bis",
+              "title": "Artículo 25 bis. Tipos de visado.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-26",
+              "number": "26",
+              "title": "Artículo 26. Prohibición de entrada en España.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-27",
+              "number": "27",
+              "title": "Artículo 27. Expedición del visado.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-28",
+              "number": "28",
+              "title": "Artículo 28. De la salida de España.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-ii",
+          "title": "Capítulo II. De la Autorización de estancia y de residencia",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-29",
+              "number": "29",
+              "title": "Artículo 29. Enumeración de las situaciones.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-30",
+              "number": "30",
+              "title": "Artículo 30. Situación de estancia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-30-bis",
+              "number": "30 bis",
+              "title": "Artículo 30 bis. Situación de residencia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-31",
+              "number": "31",
+              "title": "Artículo 31. Situación de residencia temporal.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-31-bis",
+              "number": "31 bis",
+              "title": "Artículo 31 bis. Residencia temporal y trabajo de mujeres extranjeras víctimas de violencia de género o de violencias sexuales.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-32",
+              "number": "32",
+              "title": "Artículo 32. Residencia de larga duración.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-33",
+              "number": "33",
+              "title": "Artículo 33. Régimen de admisión a efectos de estudios, intercambio de alumnos, prácticas no laborales o servicios de voluntariado.",
+              "content": "1. Podrá ser autorizado, en régimen de estancia, conforme a lo dispuesto en la presente ley, el extranjero que tenga como fin único o principal realizar una de las siguientes actividades de carácter no laboral:\n\na) Cursar o ampliar estudios.\n\nb) Realizar actividades de investigación o formación, sin perjuicio del régimen especial de los investigadores.\n\nc) Participar en programas de intercambio de alumnos en cualesquiera centros docentes o científicos, públicos o privados, oficialmente reconocidos.\n\nd) Realizar prácticas no laborales.\n\ne) Realizar servicios de voluntariado.\n\n2. La vigencia de la autorización coincidirá con la duración del curso para el que esté matriculado, de los trabajos de investigación, del intercambio de alumnos, de las prácticas o del servicio de voluntariado. En el caso de los estudios superiores, en los supuestos en los que el solicitante vaya a estudiar más de un curso académico, la vigencia de la autorización coincidirá con la duración oficial de los estudios en las condiciones que reglamentariamente se determinen, que incluirán el mantenimiento y comprobación de los requisitos que dieron lugar al otorgamiento de la autorización.\n\n3. La autorización se prorrogará con el límite de un año en cada prórroga en los términos y con los periodos de cada actividad de conformidad con su legislación específica siempre y cuando el titular demuestre que sigue reuniendo las condiciones requeridas en la autorización inicial y que cumple los requisitos exigidos con carácter general y los específicos de cada una de ellas.\n\n4. Los extranjeros admitidos con fines de estudio, prácticas no laborales o voluntariado podrán ser autorizados para ejercer una actividad retribuida por cuenta propia o ajena, en la medida en que ello no limite la prosecución de los estudios o actividad asimilada, en los términos que reglamentariamente se determinen.\n\n5. La realización de trabajo en una familia para compensar la estancia y mantenimiento en la misma, mientras se mejoran los conocimientos lingüísticos o profesionales se regulará de acuerdo con lo dispuesto en los acuerdos internacionales sobre colocación «au pair».\n\n6. Se facilitará la entrada y permanencia en España, en los términos establecidos reglamentariamente, de los estudiantes extranjeros que participen en programas de la Unión Europea destinados a favorecer la movilidad con destino a la Unión o en la misma.\n\n7. Todo extranjero, admitido en calidad de estudiante en otro Estado miembro de la Unión Europea, que solicite cursar parte de sus estudios ya iniciados o completar éstos en España podrá solicitar una autorización de estancia por estudios y obtenerla, si reúne los requisitos reglamentarios para ello, no siendo exigible el visado.\n\nA fin de que todo extranjero admitido en calidad de estudiante en España pueda solicitar cursar parte de sus estudios ya iniciados o completar éstos en otro Estado miembro de la Unión Europea, las Autoridades españolas facilitarán la información oportuna sobre la permanencia de aquél en España, a instancia de las Autoridades competentes de dicho Estado miembro.\n\n8. Se someten al régimen de estancia previsto en este artículo los extranjeros que cursen en España estudios de formación sanitaria especializada de acuerdo con la Ley 44/2003, de 11 de noviembre, de profesiones sanitarias, salvo que ya contaran con una autorización de residencia previamente al inicio de los mismos, en cuyo caso podrán continuar en dicha situación.\n\n[Nota de Legis CPMDEM: interessa a qui ve de fora de la Unió Europea per a estudiar ací. Quins estudis donen dret a esta autorització, i amb quines hores, ho concreta el reglament (Reial Decret 1155/2024), que no està en Legis: que servisca una matrícula en un conservatori professional cal consultar-ho en l'Oficina d'Estrangeria. És una lectura de Legis, sense suport escrit.]",
+              "versions": [
+                {
+                  "versionId": "v5",
+                  "effectiveDate": "2023-04-12",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2023",
+                    "title": "Llei Orgànica 2/2023, de 22 de març"
+                  },
+                  "content": "1. Podrá ser autorizado, en régimen de estancia, conforme a lo dispuesto en la presente ley, el extranjero que tenga como fin único o principal realizar una de las siguientes actividades de carácter no laboral:\n\na) Cursar o ampliar estudios.\n\nb) Realizar actividades de investigación o formación, sin perjuicio del régimen especial de los investigadores.\n\nc) Participar en programas de intercambio de alumnos en cualesquiera centros docentes o científicos, públicos o privados, oficialmente reconocidos.\n\nd) Realizar prácticas no laborales.\n\ne) Realizar servicios de voluntariado.\n\n2. La vigencia de la autorización coincidirá con la duración del curso para el que esté matriculado, de los trabajos de investigación, del intercambio de alumnos, de las prácticas o del servicio de voluntariado. En el caso de los estudios superiores, en los supuestos en los que el solicitante vaya a estudiar más de un curso académico, la vigencia de la autorización coincidirá con la duración oficial de los estudios en las condiciones que reglamentariamente se determinen, que incluirán el mantenimiento y comprobación de los requisitos que dieron lugar al otorgamiento de la autorización.\n\n3. La autorización se prorrogará con el límite de un año en cada prórroga en los términos y con los periodos de cada actividad de conformidad con su legislación específica siempre y cuando el titular demuestre que sigue reuniendo las condiciones requeridas en la autorización inicial y que cumple los requisitos exigidos con carácter general y los específicos de cada una de ellas.\n\n4. Los extranjeros admitidos con fines de estudio, prácticas no laborales o voluntariado podrán ser autorizados para ejercer una actividad retribuida por cuenta propia o ajena, en la medida en que ello no limite la prosecución de los estudios o actividad asimilada, en los términos que reglamentariamente se determinen.\n\n5. La realización de trabajo en una familia para compensar la estancia y mantenimiento en la misma, mientras se mejoran los conocimientos lingüísticos o profesionales se regulará de acuerdo con lo dispuesto en los acuerdos internacionales sobre colocación «au pair».\n\n6. Se facilitará la entrada y permanencia en España, en los términos establecidos reglamentariamente, de los estudiantes extranjeros que participen en programas de la Unión Europea destinados a favorecer la movilidad con destino a la Unión o en la misma.\n\n7. Todo extranjero, admitido en calidad de estudiante en otro Estado miembro de la Unión Europea, que solicite cursar parte de sus estudios ya iniciados o completar éstos en España podrá solicitar una autorización de estancia por estudios y obtenerla, si reúne los requisitos reglamentarios para ello, no siendo exigible el visado.\n\nA fin de que todo extranjero admitido en calidad de estudiante en España pueda solicitar cursar parte de sus estudios ya iniciados o completar éstos en otro Estado miembro de la Unión Europea, las Autoridades españolas facilitarán la información oportuna sobre la permanencia de aquél en España, a instancia de las Autoridades competentes de dicho Estado miembro.\n\n8. Se someten al régimen de estancia previsto en este artículo los extranjeros que cursen en España estudios de formación sanitaria especializada de acuerdo con la Ley 44/2003, de 11 de noviembre, de profesiones sanitarias, salvo que ya contaran con una autorización de residencia previamente al inicio de los mismos, en cuyo caso podrán continuar en dicha situación.\n\n[Nota de Legis CPMDEM: interessa a qui ve de fora de la Unió Europea per a estudiar ací. Quins estudis donen dret a esta autorització, i amb quines hores, ho concreta el reglament (Reial Decret 1155/2024), que no està en Legis: que servisca una matrícula en un conservatori professional cal consultar-ho en l'Oficina d'Estrangeria. És una lectura de Legis, sense suport escrit.]"
+                },
+                {
+                  "versionId": "v4",
+                  "effectiveDate": "2009-12-13",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-2-2009",
+                    "title": "Llei Orgànica 2/2009, d'11 de desembre"
+                  },
+                  "content": "1. Podrá ser autorizado, en régimen de estancia, el extranjero que tenga como fin único o principal realizar una de las siguientes actividades de carácter no laboral:\n\na) Cursar o ampliar estudios.\n\nb) Realizar actividades de investigación o formación, sin perjuicio del régimen especial de los investigadores regulado en el artículo 38 bis de esta Ley.\n\nc) Participar en programas de intercambio de alumnos en cualesquiera centros docentes o científicos, públicos o privados, oficialmente reconocidos.\n\nd) Realizar prácticas.\n\ne) Realizar servicios de voluntariado.\n\n2. La vigencia de la autorización coincidirá con la duración del curso para el que esté matriculado, de los trabajos de investigación, del intercambio de alumnos, de las prácticas o del servicio de voluntariado.\n\n3. La autorización se prorrogará anualmente si el titular demuestra que sigue reuniendo las condiciones requeridas para la expedición de la autorización inicial y que cumple los requisitos exigidos, bien por el centro de enseñanza o científico al que asiste, habiéndose verificado la realización de los estudios o los trabajos de investigación, bien por el programa de intercambio o voluntariado, o centro donde realice las prácticas.\n\n4. Los extranjeros admitidos con fines de estudio, prácticas no laborales o voluntariado podrán ser autorizados para ejercer una actividad retribuida por cuenta propia o ajena, en la medida en que ello no limite la prosecución de los estudios o actividad asimilada, en los términos que reglamentariamente se determinen.\n\n5. La realización de trabajo en una familia para compensar la estancia y mantenimiento en la misma, mientras se mejoran los conocimientos lingüísticos o profesionales se regulará de acuerdo con lo dispuesto en los acuerdos internacionales sobre colocación «au pair».\n\n6. Se facilitará la entrada y permanencia en España, en los términos establecidos reglamentariamente, de los estudiantes extranjeros que participen en programas de la Unión Europea destinados a favorecer la movilidad con destino a la Unión o en la misma.\n\n7. Todo extranjero, admitido en calidad de estudiante en otro Estado miembro de la Unión Europea, que solicite cursar parte de sus estudios ya iniciados o completar éstos en España podrá solicitar una autorización de estancia por estudios y obtenerla, si reúne los requisitos reglamentarios para ello, no siendo exigible el visado.\n\nA fin de que todo extranjero admitido en calidad de estudiante en España pueda solicitar cursar parte de sus estudios ya iniciados o completar éstos en otro Estado miembro de la Unión Europea, las Autoridades españolas facilitarán la información oportuna sobre la permanencia de aquél en España, a instancia de las Autoridades competentes de dicho Estado miembro.\n\n8. Se someten al régimen de estancia previsto en este artículo los extranjeros que cursen en España estudios de formación sanitaria especializada de acuerdo con la Ley 44/2003, de 11 de noviembre, de profesiones sanitarias, salvo que ya contaran con una autorización de residencia previamente al inicio de los mismos, en cuyo caso podrán continuar en dicha situación."
+                },
+                {
+                  "versionId": "v3",
+                  "effectiveDate": "2003-12-21",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-14-2003",
+                    "title": "Llei Orgànica 14/2003, de 20 de novembre"
+                  },
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 33. Régimen especial de los estudiantes.».]\n\n1. Tendrá la consideración de estudiante el extranjero cuya venida a España tenga como fin único o principal el cursar o ampliar estudios o realizar trabajos de investigación o formación, no remunerados laboralmente, en cualesquiera centros docentes o científicos españoles, públicos o privados, oficialmente reconocidos.\n\n2. La situación del extranjero en régimen de estudiante será la de estancia y la duración de la autorización será igual a la del curso para el que esté matriculado.\n\n3. La autorización se prorrogará anualmente si el titular demuestra que sigue reuniendo las condiciones requeridas para la expedición de la autorización inicial y que cumple los requisitos exigidos por el centro de enseñanza al que asiste, habiéndose verificado la realización de los estudios.\n\n4. Los extranjeros admitidos con fines de estudio no estarán autorizados para ejercer una actividad retribuida por cuenta propia ni ajena. Sin embargo, en la medida en que ello no limite la prosecución de los estudios, y en los términos que reglamentariamente se determinen, podrán ejercer actividades remuneradas a tiempo parcial o de duración determinada.\n\n5. La realización de trabajo en una familia para compensar la estancia y mantenimiento en la misma mientras se mejoran los conocimientos lingüísticos o profesionales se regularán de acuerdo con lo dispuesto en los acuerdos internacionales sobre colocación \"au pair\"."
+                },
+                {
+                  "versionId": "v2",
+                  "effectiveDate": "2001-01-23",
+                  "modifiedBy": {
+                    "lawId": "ley-organica-8-2000",
+                    "title": "Llei Orgànica 8/2000, de 22 de desembre"
+                  },
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 33. Régimen especial de los estudiantes.».]\n\n1. Tendrá la consideración de estudiante el extranjero cuya venida a España tenga como fin único o principal el cursar o ampliar estudios o realizar trabajos de investigación o formación, no remunerados laboralmente, en cualesquiera centros docentes o científicos españoles, públicos o privados, oficialmente reconocidos.\n\n2. La duración de la autorización de estancia por el Ministerio del Interior será igual a la del curso para el que esté matriculado.\n\n3. La autorización se prorrogará anualmente si el titular demuestra que sigue reuniendo las condiciones requeridas para la expedición de la autorización inicial y que cumple los requisitos exigidos por el centro de enseñanza al que asiste, habiéndose verificado la realización de los estudios.\n\n4. Los extranjeros admitidos con fines de estudio no estarán autorizados para ejercer una actividad retribuida por cuenta propia ni ajena. Sin embargo, en la medida en que ello no limite la prosecución de los estudios, y en los términos que reglamentariamente se determinen, podrán ejercer actividades remuneradas a tiempo parcial o de duración determinada.\n\nNo obstante lo dispuesto en el artículo 10.2 de esta Ley, los extranjeros admitidos con fines de estudio podrán ser contratados como personal laboral al servicio de las Administraciones públicas en los términos y condiciones previstos en este artículo.\n\n5. La realización de trabajo en una familia para compensar la estancia y mantenimiento en la misma mientras se mejoran los conocimientos lingüísticos o profesionales se regularán de acuerdo con lo dispuesto en los acuerdos internacionales sobre colocación \"au pair\"."
+                },
+                {
+                  "versionId": "v1",
+                  "effectiveDate": "2000-02-01",
+                  "modifiedBy": null,
+                  "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Artículo 33. Autorización para la realización de actividades lucrativas.».]\n\n1. Los extranjeros mayores de dieciséis años que deseen ejercer cualquier actividad lucrativa laboral o profesional en España deberán obtener una autorización administrativa para trabajar o el permiso de trabajo.\n\n2. Cuando el extranjero se propusiera trabajar por cuenta propia o ajena, ejerciendo una profesión para la que se exija una titulación especial, la concesión del permiso se condicionará a la tenencia y, en su caso, homologación del título correspondiente. También se condicionará a la colegiación, si las leyes así lo exigiesen.\n\n3. Los empleadores que contraten a un trabajador extranjero deberán solicitar y obtener autorización previa del Ministerio de Trabajo y Asuntos Sociales. La carencia de la correspondiente autorización para contratos por parte del empleador, sin perjuicio de las responsabilidades a que dé lugar, no invalidará el contrato de trabajo respecto a los derechos del trabajador extranjero."
+                }
+              ]
+            },
+            {
+              "type": "articulo",
+              "id": "art-34",
+              "number": "34",
+              "title": "Artículo 34. Residencia de apátridas, indocumentados y refugiados.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35",
+              "number": "35",
+              "title": "Artículo 35. Menores no acompañados.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35-bis",
+              "number": "35 bis",
+              "title": "Artículo 35 bis. Contingencia migratoria extraordinaria para la protección del interés superior de la infancia y la adolescencia migrante no acompañada.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35-ter",
+              "number": "35 ter",
+              "title": "Artículo 35 ter. Modelo de gestión de contingencias migratorias extraordinarias para la infancia y la adolescencia migrante no acompañada.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35-quater",
+              "number": "35 quater",
+              "title": "Artículo 35 quáter. Plan de respuesta solidaria ante la situación de contingencia migratoria extraordinaria para la protección del interés superior de la infancia y la adolescencia migrante no acompañada.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35-quinquies",
+              "number": "35 quinquies",
+              "title": "Artículo 35 quinquies. Criterios de aplicación del Plan de respuesta solidaria ante la situación de contingencia migratoria extraordinaria para la infancia y la adolescencia migrante no acompañada.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-iii",
+          "title": "Capítulo III. De las autorizaciones para la realización de actividades lucrativas",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-36",
+              "number": "36",
+              "title": "Artículo 36. Autorización de residencia y trabajo.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-37",
+              "number": "37",
+              "title": "Artículo 37. Autorización de residencia y trabajo por cuenta propia.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-38",
+              "number": "38",
+              "title": "Artículo 38. Autorización de residencia y trabajo por cuenta ajena.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-38-bis",
+              "number": "38 bis",
+              "title": "Artículo 38 bis. Régimen especial de los investigadores.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-38-ter",
+              "number": "38 ter",
+              "title": "Artículo 38 ter. Residencia y trabajo de profesionales altamente cualificados.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-39",
+              "number": "39",
+              "title": "Artículo 39. Gestión colectiva de contrataciones en origen.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-40",
+              "number": "40",
+              "title": "Artículo 40. Supuestos específicos de exención de la situación nacional de empleo.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-41",
+              "number": "41",
+              "title": "Artículo 41. Excepciones a la autorización de trabajo.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-42",
+              "number": "42",
+              "title": "Artículo 42. Régimen especial de los trabajadores de temporada.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-43",
+              "number": "43",
+              "title": "Artículo 43. Trabajadores transfronterizos y prestación transnacional de servicios.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-ii-cap-iv",
+          "title": "Capítulo IV. De las tasas por autorizaciones administrativas y por tramitación de las solicitudes de visado y de los precios públicos",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-44",
+              "number": "44",
+              "title": "Artículo 44. Hecho imponible.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-45",
+              "number": "45",
+              "title": "Artículo 45. Devengo.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-46",
+              "number": "46",
+              "title": "Artículo 46. Sujetos pasivos.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-47",
+              "number": "47",
+              "title": "Artículo 47. Exención.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-48",
+              "number": "48",
+              "title": "Artículo 48. Cuantía de las tasas.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-49",
+              "number": "49",
+              "title": "Artículo 49. Gestión, recaudación y autoliquidación.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-iii",
+      "title": "Título III. De las infracciones en materia de extranjería y su régimen sancionador",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-50",
+          "number": "50",
+          "title": "Artículo 50. La potestad sancionadora.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-51",
+          "number": "51",
+          "title": "Artículo 51. Tipos de infracciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-52",
+          "number": "52",
+          "title": "Artículo 52. Infracciones leves.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-53",
+          "number": "53",
+          "title": "Artículo 53. Infracciones graves.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-54",
+          "number": "54",
+          "title": "Artículo 54. Infracciones muy graves.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-55",
+          "number": "55",
+          "title": "Artículo 55. Sanciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-56",
+          "number": "56",
+          "title": "Artículo 56. Prescripción de las infracciones y de las sanciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-57",
+          "number": "57",
+          "title": "Artículo 57. Expulsión del territorio.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-58",
+          "number": "58",
+          "title": "Artículo 58. Efectos de la expulsión y devolución.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-59",
+          "number": "59",
+          "title": "Artículo 59. Colaboración contra redes organizadas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-59-bis",
+          "number": "59 bis",
+          "title": "Artículo 59 bis. Víctimas de la trata de seres humanos.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-60",
+          "number": "60",
+          "title": "Artículo 60. Efectos de la denegación de entrada.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-61",
+          "number": "61",
+          "title": "Artículo 61. Medidas cautelares.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62",
+          "number": "62",
+          "title": "Artículo 62. Ingreso en centros de internamiento.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62-bis",
+          "number": "62 bis",
+          "title": "Artículo 62 bis. Derechos de los extranjeros internados.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62-ter",
+          "number": "62 ter",
+          "title": "Artículo 62 ter. Deberes de los extranjeros internados.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62-quater",
+          "number": "62 quater",
+          "title": "Artículo 62 quáter. Información y reclamaciones.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62-quinquies",
+          "number": "62 quinquies",
+          "title": "Artículo 62 quinquies. Medidas de seguridad.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-62-sexies",
+          "number": "62 sexies",
+          "title": "Artículo 62 sexies. Funcionamiento y régimen interior de los centros de internamiento de extranjeros.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-63",
+          "number": "63",
+          "title": "Artículo 63. Procedimiento preferente.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-63-bis",
+          "number": "63 bis",
+          "title": "Artículo 63 bis. Procedimiento ordinario.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-64",
+          "number": "64",
+          "title": "Artículo 64. Ejecución de la expulsión.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-65",
+          "number": "65",
+          "title": "Artículo 65. Carácter recurrible de las resoluciones sobre extranjeros.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-66",
+          "number": "66",
+          "title": "Artículo 66. Obligaciones de los transportistas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-iv",
+      "title": "Título IV. Coordinación de los poderes públicos",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-67",
+          "number": "67",
+          "title": "Artículo 67. Coordinación de los órganos de la Administración del Estado.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-68",
+          "number": "68",
+          "title": "Artículo 68. Coordinación de las Administraciones Públicas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-69",
+          "number": "69",
+          "title": "Artículo 69. Apoyo al movimiento asociativo de los inmigrantes.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-70",
+          "number": "70",
+          "title": "Artículo 70. El Foro para la Integración Social de los Inmigrantes.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-71",
+          "number": "71",
+          "title": "Artículo 71. Observatorio Español del Racismo y la Xenofobia.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-72",
+          "number": "72",
+          "title": "Artículo 72. Comisión Laboral Tripartita de Inmigración.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Plazo máximo para resolución de expedientes.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Subcomisiones de Cooperación.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Lugares de presentación de las solicitudes y exigencia de comparecencia personal.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Acceso a la información, colaboración entre Administraciones públicas y gestión informática de los procedimientos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-6",
+      "title": "Disposición adicional sexta. Acuerdos de readmisión.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-7",
+      "title": "Disposición adicional séptima. Delimitación del Espacio Schengen.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-8",
+      "title": "Disposición adicional octava. Ayudas al retorno voluntario.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-9",
+      "title": "Disposición adicional novena. Autorizaciones autonómicas de trabajo en origen.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-10",
+      "title": "Disposición adicional décima. Régimen especial de Ceuta y Melilla.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-11",
+      "title": "Disposición adicional undécima. Capacidad ordinaria de los sistemas para la adecuada protección y tutela de las personas menores de edad extranjeras no acompañadas.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-12",
+      "title": "Disposición adicional duodécima. Alcance de las decisiones de la Administración General del Estado sobre la capacidad de los sistemas de protección y tutela de personas menores de edad extranjeras no acompañadas.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Regularización de extranjeros que se encuentren en España.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Validez de las autorizaciones vigentes.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-3",
+      "title": "Disposición transitoria tercera. Normativa aplicable a procedimientos en curso.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Modificación del artículo 312 del Código Penal.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Inclusión de un nuevo Título XV bis en el Código Penal.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Modificaciones en los artículos 515, 517 y 518 del Código Penal.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-4",
+      "title": "Disposición final cuarta. Preceptos no orgánicos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-5",
+      "title": "Disposición final quinta. Apoyo al sistema de información de Schengen.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-5-bis",
+      "title": "Disposición final quinta bis.Código Comunitario de Visados.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-6",
+      "title": "Disposición final sexta. Reglamento de la Ley.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-7",
+      "title": "Disposición final séptima. Información sobre la Ley a organismos y organizaciones interesados.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-8",
+      "title": "Disposición final octava. Habilitación de créditos.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-9",
+      "title": "Disposición final novena. Entrada en vigor.",
+      "content": "Esta Ley Orgánica entrará en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Constitució Espanyola, art. 13",
+        "relationship": "habilitante"
+      },
+      {
+        "title": "Constitució Espanyola, art. 149.1.2.ª",
+        "relationship": "habilitante"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "ley-organica-8-2000",
+        "title": "Llei Orgànica 8/2000, de 22 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-1",
+          "art-3",
+          "art-5",
+          "art-6",
+          "art-7",
+          "art-8",
+          "art-9",
+          "art-10",
+          "art-11",
+          "art-13",
+          "art-15",
+          "art-16",
+          "art-17",
+          "art-18",
+          "art-19",
+          "art-20",
+          "art-21",
+          "art-22",
+          "art-23",
+          "art-24",
+          "art-25",
+          "art-26",
+          "art-27",
+          "art-28",
+          "art-29",
+          "art-30",
+          "art-31",
+          "art-32",
+          "art-33",
+          "art-34",
+          "art-35",
+          "art-36",
+          "art-37",
+          "art-38",
+          "art-39",
+          "art-40",
+          "art-41",
+          "art-42",
+          "art-43",
+          "art-44",
+          "art-45",
+          "art-46",
+          "art-47",
+          "art-48",
+          "art-49",
+          "art-50",
+          "art-51",
+          "art-52",
+          "art-53",
+          "art-54",
+          "art-55",
+          "art-56",
+          "art-57",
+          "art-58",
+          "art-59",
+          "art-60",
+          "art-61",
+          "art-62",
+          "art-63",
+          "art-64",
+          "art-65",
+          "art-66",
+          "art-67",
+          "art-68",
+          "art-69",
+          "art-70",
+          "da-1",
+          "da-2"
+        ],
+        "date": "2000-12-22"
+      },
+      {
+        "lawId": "resolucion-22-10-2001-euros-interior",
+        "title": "Resolució de 22 d'octubre de 2001, de la Subsecretaria del Ministeri de l'Interior (conversió a euros)",
+        "type": "modifica",
+        "articles": [
+          "art-55"
+        ],
+        "date": "2001-10-22"
+      },
+      {
+        "lawId": "ley-organica-11-2003",
+        "title": "Llei Orgànica 11/2003, de 29 de setembre",
+        "type": "modifica",
+        "articles": [
+          "art-57",
+          "art-61",
+          "art-62"
+        ],
+        "date": "2003-09-29"
+      },
+      {
+        "lawId": "ley-organica-14-2003",
+        "title": "Llei Orgànica 14/2003, de 20 de novembre",
+        "type": "modifica",
+        "articles": [
+          "art-1",
+          "art-2",
+          "art-4",
+          "art-17",
+          "art-18",
+          "art-19",
+          "art-25",
+          "art-25-bis",
+          "art-27",
+          "art-29",
+          "art-30",
+          "art-30-bis",
+          "art-31",
+          "art-33",
+          "art-34",
+          "art-36",
+          "art-37",
+          "art-39",
+          "art-40",
+          "art-41",
+          "art-42",
+          "art-44",
+          "art-45",
+          "art-46",
+          "art-47",
+          "art-48",
+          "art-49",
+          "art-52",
+          "art-53",
+          "art-54",
+          "art-55",
+          "art-58",
+          "art-62-bis",
+          "art-62-ter",
+          "art-62-quater",
+          "art-62-quinquies",
+          "art-62-sexies",
+          "art-63",
+          "art-64",
+          "art-66",
+          "art-67",
+          "art-68",
+          "art-71",
+          "da-3",
+          "da-4",
+          "da-5",
+          "da-6",
+          "da-7",
+          "da-8",
+          "dt-1",
+          "dt-2"
+        ],
+        "date": "2003-11-20"
+      },
+      {
+        "lawId": "stc-236-2007",
+        "title": "Sentència 236/2007, de 7 de novembre, del Tribunal Constitucional",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-7",
+          "art-8",
+          "art-9",
+          "art-11",
+          "art-22"
+        ],
+        "date": "2007-11-07",
+        "description": "Anul·la que només els estrangers residents tingueren dret a l'ensenyament no obligatori (art. 9.3)"
+      },
+      {
+        "lawId": "stc-259-2007",
+        "title": "Sentència 259/2007, de 19 de desembre, del Tribunal Constitucional",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-7",
+          "art-8",
+          "art-11"
+        ],
+        "date": "2007-12-19"
+      },
+      {
+        "lawId": "ley-organica-2-2009",
+        "title": "Llei Orgànica 2/2009, d'11 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-1",
+          "art-2",
+          "art-2-bis",
+          "art-2-ter",
+          "art-3",
+          "art-4",
+          "art-5",
+          "art-6",
+          "art-7",
+          "art-8",
+          "art-9",
+          "art-10",
+          "art-11",
+          "art-12",
+          "art-13",
+          "art-14",
+          "art-15",
+          "art-17",
+          "art-18",
+          "art-18-bis",
+          "art-19",
+          "art-22",
+          "art-23",
+          "art-25",
+          "art-25-bis",
+          "art-27",
+          "art-28",
+          "art-29",
+          "art-30",
+          "art-30-bis",
+          "art-31",
+          "art-31-bis",
+          "art-32",
+          "art-33",
+          "art-35",
+          "art-36",
+          "art-37",
+          "art-38",
+          "art-38-bis",
+          "art-38-ter",
+          "art-39",
+          "art-40",
+          "art-41",
+          "art-42",
+          "art-43",
+          "art-44",
+          "art-45",
+          "art-46",
+          "art-47",
+          "art-48",
+          "art-49",
+          "art-52",
+          "art-53",
+          "art-54",
+          "art-55",
+          "art-57",
+          "art-58",
+          "art-59",
+          "art-59-bis",
+          "art-60",
+          "art-61",
+          "art-62",
+          "art-62-bis",
+          "art-62-ter",
+          "art-63",
+          "art-63-bis",
+          "art-64",
+          "art-66",
+          "art-68",
+          "art-70",
+          "art-72",
+          "da-1",
+          "da-3",
+          "da-4",
+          "da-5",
+          "da-6",
+          "da-9",
+          "df-4",
+          "df-5-bis"
+        ],
+        "date": "2009-12-11",
+        "description": "Reforma general: dret a l'educació (art. 9) i estada per estudis (art. 33)"
+      },
+      {
+        "lawId": "ley-organica-10-2011",
+        "title": "Llei Orgànica 10/2011, de 27 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-31-bis",
+          "art-59-bis"
+        ],
+        "date": "2011-07-27"
+      },
+      {
+        "lawId": "real-decreto-ley-16-2012",
+        "title": "Reial Decret llei 16/2012, de 20 d'abril",
+        "type": "modifica",
+        "articles": [
+          "art-12"
+        ],
+        "date": "2012-04-20"
+      },
+      {
+        "lawId": "ley-2-2012",
+        "title": "Llei 2/2012, de 29 de juny",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2012-06-29"
+      },
+      {
+        "lawId": "ley-17-2012",
+        "title": "Llei 17/2012, de 27 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2012-12-27"
+      },
+      {
+        "lawId": "stc-17-2013",
+        "title": "Sentència 17/2013, de 31 de gener, del Tribunal Constitucional",
+        "type": "deroga_parcial",
+        "articles": [
+          "art-58"
+        ],
+        "date": "2013-01-31"
+      },
+      {
+        "lawId": "ley-organica-4-2013",
+        "title": "Llei Orgànica 4/2013, de 28 de juny",
+        "type": "modifica",
+        "articles": [
+          "art-32",
+          "art-57"
+        ],
+        "date": "2013-06-28"
+      },
+      {
+        "lawId": "ley-22-2013",
+        "title": "Llei 22/2013, de 23 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2013-12-23"
+      },
+      {
+        "lawId": "ley-36-2014",
+        "title": "Llei 36/2014, de 26 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2014-12-26"
+      },
+      {
+        "lawId": "sts-10-02-2015-extranjeria",
+        "title": "Sentència de 10 de febrer de 2015, de la Sala Tercera del Tribunal Suprem",
+        "type": "modifica",
+        "articles": [
+          "art-62-bis"
+        ],
+        "date": "2015-02-10"
+      },
+      {
+        "lawId": "ley-organica-4-2015",
+        "title": "Llei Orgànica 4/2015, de 30 de març",
+        "type": "modifica",
+        "articles": [
+          "da-10",
+          "df-4"
+        ],
+        "date": "2015-03-30"
+      },
+      {
+        "lawId": "ley-organica-8-2015",
+        "title": "Llei Orgànica 8/2015, de 22 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-59-bis"
+        ],
+        "date": "2015-07-22"
+      },
+      {
+        "lawId": "ley-48-2015",
+        "title": "Llei 48/2015, de 29 d'octubre",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2015-10-29"
+      },
+      {
+        "lawId": "ley-3-2017",
+        "title": "Llei 3/2017, de 27 de juny",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2017-06-27"
+      },
+      {
+        "lawId": "ley-6-2018",
+        "title": "Llei 6/2018, de 3 de juliol",
+        "type": "modifica",
+        "articles": [
+          "art-2-ter"
+        ],
+        "date": "2018-07-03"
+      },
+      {
+        "lawId": "real-decreto-ley-11-2018",
+        "title": "Reial Decret llei 11/2018, de 31 d'agost",
+        "type": "modifica",
+        "articles": [
+          "art-38-bis"
+        ],
+        "date": "2018-08-31"
+      },
+      {
+        "lawId": "ley-organica-10-2022",
+        "title": "Llei Orgànica 10/2022, de 6 de setembre",
+        "type": "modifica",
+        "articles": [
+          "art-31-bis"
+        ],
+        "date": "2022-09-06"
+      },
+      {
+        "lawId": "ley-organica-2-2023",
+        "title": "Llei Orgànica 2/2023, de 22 de març",
+        "type": "modifica",
+        "articles": [
+          "art-33",
+          "art-44",
+          "da-3"
+        ],
+        "date": "2023-03-22",
+        "description": "Estada per estudis (art. 33)"
+      },
+      {
+        "lawId": "ley-11-2023",
+        "title": "Llei 11/2023, de 8 de maig",
+        "type": "modifica",
+        "articles": [
+          "art-38-ter"
+        ],
+        "date": "2023-05-08"
+      },
+      {
+        "lawId": "real-decreto-ley-2-2025",
+        "title": "Reial Decret llei 2/2025, de 18 de març",
+        "type": "modifica",
+        "articles": [
+          "art-35-bis",
+          "art-35-ter",
+          "art-35-quater",
+          "art-35-quinquies",
+          "art-52",
+          "da-11",
+          "da-12"
+        ],
+        "date": "2025-03-18"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "ley-organica-7-1985",
+        "title": "Llei Orgànica 7/1985, d'1 de juliol",
+        "type": "deroga"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "real-decreto-104-1988",
+        "title": "RD 104/1988 - Estudis estrangers no universitaris: homologar i convalidar",
+        "description": "Estudis estrangers: homologar i convalidar"
+      },
+      {
+        "lawId": "orden-14-03-1988-estudios-extranjeros",
+        "title": "O 14/03/1988 - Estudis estrangers: documents i matrícula condicional",
+        "description": "Estudis estrangers: inscripció mentre es tramiten"
+      },
+      {
+        "lawId": "real-decreto-1721-2007",
+        "title": "RD 1721/2007 - Beques i ajudes a l'estudi",
+        "description": "Beques per a l'alumnat estranger (art. 9 de la LO 4/2000)"
+      },
+      {
+        "lawId": "ley-organica-2-2006",
+        "title": "LOE - Llei Orgànica d'Educació",
+        "description": "Alumnat estranger (disposició addicional 19a de la LOE)"
+      },
+      {
+        "lawId": "ley-organica-1-1996",
+        "title": "LO 1/1996 - Protecció jurídica del menor",
+        "description": "Dret del menor estranger a l'educació (art. 10 de la LO 1/1996)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-5-2015",
+        "title": "EBEP - Estatut Bàsic de l'Empleat Públic (RDLeg 5/2015)",
+        "description": "Accés a l'ocupació pública de persones estrangeres (art. 57 de l'Estatut Bàsic)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2000-01-11",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "José María Aznar López",
+        "role": "President del Govern"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

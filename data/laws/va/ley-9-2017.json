@@ -1195,6 +1195,16 @@
         "date": "2022-12-23"
       },
       {
+        "lawId": "ley-4-2023",
+        "title": "Llei 4/2023, de 28 de febrer",
+        "type": "modifica",
+        "articles": [
+          "art-71",
+          "art-122"
+        ],
+        "date": "2023-02-28"
+      },
+      {
         "lawId": "ley-11-2023",
         "title": "Llei 11/2023, de 8 de maig",
         "type": "modifica",

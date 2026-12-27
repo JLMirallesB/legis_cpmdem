@@ -1,5 +1,63 @@
 [
   {
+    "version": "2.36.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Ley 15/2022, de igualdad de trato: no discriminar en la admisión ni en la permanencia, también en las escuelas de música."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 4/2023, de personas trans y derechos LGTBI: nombre del alumnado, títulos y certificados nuevos, y contenidos en los proyectos de dirección."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 193/2023, de accesibilidad: adaptaciones en la admisión, las pruebas y la evaluación, y atención al público."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 1/2004, de violencia de género, y Ley Orgánica 10/2022, de libertad sexual: lo que toca a los centros, al alumnado y a las docentes víctimas."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 3/2007, de igualdad de mujeres y hombres: presencia equilibrada en los órganos del conservatorio y definición de acoso."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley Orgánica 4/2000, de extranjería: derecho a la educación y a las becas del alumnado extranjero, y estancia por estudios."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Llei 15/2022, d'igualtat de tracte: no discriminar en l'admissió ni en la permanència, també en les escoles de música."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 4/2023, de persones trans i drets LGTBI: nom de l'alumnat, títols i certificats nous, i continguts en els projectes de direcció."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 193/2023, d'accessibilitat: adaptacions en l'admissió, les proves i l'avaluació, i atenció al públic."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 1/2004, de violència de gènere, i Llei Orgànica 10/2022, de llibertat sexual: el que toca als centres, a l'alumnat i a les docents víctimes."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 3/2007, d'igualtat de dones i hòmens: presència equilibrada en els òrgans del conservatori i definició d'assetjament."
+        },
+        {
+          "type": "nou",
+          "description": "Llei Orgànica 4/2000, d'estrangeria: dret a l'educació i a les beques de l'alumnat estranger, i estada per estudis."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.35.0",
     "date": "2026-12-27",
     "entries": {

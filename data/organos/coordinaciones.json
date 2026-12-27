@@ -22,7 +22,7 @@
     "coordinacio de",
     "figures de coordinacio"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "decreto-193-2025",
@@ -1394,6 +1394,21 @@
         "da-1#a"
       ],
       "reason": "Coordinación preventiva entre empresas, que designa el empresario titular: no es una coordinación docente del centro"
+    },
+    {
+      "law": "ley-4-2023",
+      "items": [
+        "preambulo#0"
+      ],
+      "reason": "Preámbulo: no trata de las coordinaciones del centro"
+    },
+    {
+      "law": "ley-organica-1-2004",
+      "items": [
+        "preambulo#0",
+        "art-2#c"
+      ],
+      "reason": "Servicios sociales y preámbulo: no tratan de las coordinaciones del centro"
     }
   ],
   "titleTerms": [
