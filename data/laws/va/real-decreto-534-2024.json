@@ -1,0 +1,651 @@
+{
+  "id": "real-decreto-534-2024",
+  "slug": "real-decreto-534-2024",
+  "type": "real_decreto",
+  "number": "534/2024",
+  "date": "2024-06-11",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "142",
+    "date": "2024-06-12",
+    "url": "https://www.boe.es/eli/es/rd/2024/06/11/534",
+    "pdfUrl": "https://www.boe.es/boe/dias/2024/06/12/pdfs/BOE-A-2024-11858.pdf"
+  },
+  "title": "Reial Decret 534/2024, d'11 de juny, pel qual es regulen els requisits d'accés als ensenyaments universitaris oficials de Grau, les característiques bàsiques de la prova d'accés i la normativa bàsica dels procediments d'admissió",
+  "titleShort": "RD 534/2024 - Prova d'accés a la universitat",
+  "category": "titulaciones",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, RD 535/2026)",
+    "effectiveDate": "2024-06-13",
+    "lastModifiedDate": "2026-07-22"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE només n'ha publicat en català la redacció original, en un suplement en PDF.]\n\nLa Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece en la nueva redacción del artículo 38 que, para acceder a los estudios universitarios, el alumnado que esté en posesión del título de Bachiller deberá superar una prueba que, junto con las calificaciones obtenidas en Bachillerato, valorará, con carácter objetivo, la madurez académica y los conocimientos adquiridos en la etapa, así como la capacidad para seguir con éxito los estudios universitarios. Asimismo, señala que el Gobierno, previa consulta a las comunidades autónomas, deberá establecer las características básicas de dicha prueba, previa consulta a la Conferencia General de Política Universitaria y con informe previo del Consejo de Universidades y del Consejo Escolar del Estado.\n\nCon relación a la admisión en las distintas universidades, la nueva redacción del apartado 6 de ese mismo artículo determina que corresponderá al Gobierno el establecimiento de la normativa básica que permita a las universidades fijar los procedimientos de admisión de quienes hayan superado la prueba de acceso mencionada anteriormente.\n\nAsimismo, la disposición adicional trigésima tercera del texto modificado señala que quedarán exentos de la realización de esta prueba quienes hayan obtenido un título de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño o de Técnico Deportivo Superior, así como aquellos que se encuentren en posesión del título de Bachillerato Europeo o del Diploma del Bachillerato Internacional, o que procedan de sistemas educativos de Estados miembros de la Unión Europea o de otros Estados con los que se hayan suscrito acuerdos internacionales aplicables en esta materia, en régimen de reciprocidad, siempre que cumplan los requisitos académicos exigidos en sus sistemas educativos para acceder a sus universidades.\n\nA su vez, la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario señala, en su artículo 31.2, que corresponde al Gobierno, previo informe de la Conferencia General de Política Universitaria y del Consejo de Estudiantes Universitario, mediante real decreto, establecer las normas básicas para el acceso del estudiantado a las enseñanzas universitarias oficiales, siempre con respeto a los principios de igualdad, mérito y capacidad y, en todo caso, de acuerdo con el artículo 38 de la Ley Orgánica 2/2006, de 3 de mayo, así como con el resto de normas de carácter básico que le sean de aplicación.\n\nPor otro lado, de acuerdo con el calendario de implantación establecido en la disposición final quinta de la Ley Orgánica 3/2020, de 29 de diciembre, las modificaciones introducidas en el artículo 38 relativas al acceso y admisión a la universidad habrían de aplicarse en el mismo curso escolar en el que se implantase el segundo curso de Bachillerato. No obstante, antes de que diese comienzo dicha implantación, la publicación del Real Decreto 400/2023, de 29 de mayo, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones, y la entrada en vigor del Real Decreto 695/2023, de 24 de julio, por el que se declara el cese de los miembros del Gobierno, supuso la entrada en funciones de este, limitando su gestión al despacho ordinario de los asuntos públicos al que se refiere el artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno. En esta circunstancia, de acuerdo con la doctrina jurisprudencial, se determinó que resultaba improcedente la regulación de la nueva prueba de acceso. En consecuencia, con objeto de evitar los perjuicios que se hubieran derivado del aplazamiento de dicha regulación hasta la formación del nuevo Gobierno, se dictó la Orden PJC/39/2024, de 24 de enero, por la que se determinan las características, el diseño y el contenido de la evaluación de Bachillerato para el acceso a la universidad, y las fechas máximas de realización y de resolución de los procedimientos de revisión de las calificaciones obtenidas, en el curso 2023-2024, que mantenía lo establecido en la disposición transitoria segunda de la Ley Orgánica 3/2020, de 29 de diciembre, con las adaptaciones mínimas necesarias para ajustar lo que se venía haciendo hasta el momento a la ordenación y a los currículos derivados de dicha ley.\n\nUna vez constituido el nuevo gobierno, en cumplimiento de las previsiones legales citadas, procede ahora, en primer lugar, regular los requisitos que deberán cumplir quienes deseen acceder a las enseñanzas universitarias oficiales de Grado, en función de la titulación que posean, del sistema educativo del que procedan, o de cualquiera otra de las circunstancias singulares que se establecen como vías de acceso.\n\nAsimismo, es preciso definir las características básicas de la prueba que, a tal efecto, deberá superar el alumnado que esté en posesión del título de Bachiller y que, en coherencia con el modelo curricular desarrollado a partir de la Ley Orgánica 3/2020, de 29 de diciembre, deberá necesariamente tener como referente los criterios de evaluación previstos en los currículos establecidos conforme a lo dispuesto en el Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato. Dichos criterios permiten la evaluación de las competencias específicas de cada materia, que, a su vez, se han diseñado y concretado teniendo como marco referencial los descriptores operativos de cada una de las competencias clave. La vinculación entre los descriptores operativos y las competencias específicas garantiza que la evaluación de estas últimas, a través de los criterios de evaluación, implique la valoración del grado de adquisición de las competencias clave esperado al término de la etapa. La regulación de este aspecto tiene la finalidad de establecer las previsiones necesarias para garantizar la homogeneidad de la prueba y, con ella, la igualdad de oportunidades de quienes participen en ella, pero debe, al mismo tiempo llevarse a cabo respetando escrupulosamente el sistema constitucional de reparto de competencias entre el Estado y las comunidades autónomas. De acuerdo con la jurisprudencia esto implica que, si bien corresponde al Estado el diseño de una prueba con una estructura y unos parámetros comunes, ello no conlleva la identidad absoluta de las características y los contenidos de la prueba, cuya concreción corresponde a las comunidades autónomas.\n\nPor último, es necesario establecer la normativa básica que permita a las respectivas universidades fijar los procedimientos de admisión para quienes hayan superado dicha prueba, así como los que podrán ser de aplicación en los restantes casos en los que se cumplan los requisitos de acceso, con objeto de garantizar la homogeneidad del sistema y la igualdad y la seguridad jurídica de quienes participen en dichos procedimientos, preservando, al mismo tiempo, la autonomía que la ley reconoce a las universidades en esta materia.\n\nDe conformidad con lo anterior, este real decreto recoge los requisitos que, en cada caso, y en función de la titulación que se posea, se exigirán para acceder a las enseñanzas universitarias oficiales de Grado, y prevé, además, otras vías de acceso para quienes, no estando en posesión de ninguno de los títulos previstos en la norma, cumplan determinados criterios de edad y experiencia laboral o profesional. Asimismo, regula las características, la estructura y la calificación de la prueba prevista para quienes estén en posesión del título de Bachiller, y establece el procedimiento para el cálculo de la calificación de acceso y la puntuación mínima requerida. Se fijan, además, el número y los plazos de resolución de las convocatorias que tendrán lugar cada curso, y la composición y las funciones de las comisiones organizadoras y los tribunales calificadores, y se prevén medidas de accesibilidad para el alumnado con necesidad específica de apoyo educativo. Con relación a los procedimientos de admisión, el real decreto establece la normativa básica que será de aplicación en el caso de quienes hayan superado la prueba de acceso, y, al mismo tiempo hace extensiva la posibilidad de participar en esos mismos procedimientos al alumnado exento de realizarla, si bien prevé otros procedimientos de admisión que podrán ser de aplicación en cada caso, conforme a su titulación. Además, prevé la posibilidad de que el Gobierno, en determinadas circunstancias y previo acuerdo de la Conferencia General de Política Universitaria, establezca límites máximos de admisión en determinados estudios, y sienta las bases para que las universidades públicas regulen sus procedimientos de admisión, los plazos de preinscripción y períodos de matriculación, y el orden de prelación que seguirán en la adjudicación de plazas. Se incluyen también en este real decreto los criterios específicos de acceso y admisión que serán de aplicación para las personas mayores de 25 años, para las personas mayores de 40 años que acrediten experiencia laboral o profesional relacionada con una enseñanza determinada y para las personas mayores de 45 años. Finalmente, se determinan algunos criterios específicos que serán de aplicación en el momento de la adjudicación de plazas, entre los que se incluyen los porcentajes de reserva que habrán de respetarse para diferentes colectivos.\n\nSe incluyen también once disposiciones adicionales. La primera prevé la posibilidad de adaptar a situaciones excepcionales el procedimiento de realización de la prueba y de los exámenes para mejorar la nota de admisión. La segunda alude al acceso del alumnado con varias modalidades de Bachillerato. Las cinco siguientes se refieren, respectivamente, al acceso y admisión de quienes hayan superado las enseñanzas acogidas al acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat; procedan de sistemas educativos extranjeros y deban realizar una prueba de acceso; estén en posesión de títulos de ordenaciones de sistemas educativos anteriores; hayan superado las pruebas de acceso correspondientes a dichas ordenaciones; o tengan un Título de Grado en Enseñanzas Artísticas Superiores. La disposición adicional octava aclara que, en el caso de la Universidad Nacional de Educación a Distancia, corresponderá al Ministerio de Ciencia, Innovación y Universidades asumir las funciones atribuidas con carácter general a las administraciones educativas, y las tres últimas se refieren, respectivamente, a los Centros Universitarios de la Defensa, al Centro Universitario de la Guardia Civil y al Centro Universitario de la Policía Nacional.\n\nEn esta norma se recoge, además, una disposición final modificatoria del Real Decreto 102/2010, de 5 de febrero, por el que se regula la ordenación de las enseñanzas acogidas al acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles, para adecuar lo previsto en su disposición adicional única, acerca de la expedición del título de Bachiller al alumnado de la opción internacional del baccalauréat, a los cambios introducidos por la Enmienda al Acuerdo internacional administrativo entre la Ministra de Educación y Formación Profesional del Reino de España y el Ministro de Educación Nacional, Juventud y Deporte de la República Francesa relativo a las secciones españolas en Francia y en los centros docentes franceses de enseñanza francesa en el extranjero, firmado en París y Madrid el 15 de marzo de 2021, hecho en Barcelona el 19 de enero de 2023.\n\nEl presente real decreto se adecúa a los principios de buena regulación previstos en el artículo 129 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En primer lugar, se ajusta a los principios de necesidad y eficacia, ya que se trata de una norma que persigue el interés general, asegurando la igualdad de oportunidades y la no discriminación en el ejercicio del derecho a la educación, y cumple estrictamente el mandato establecido en el artículo 38 de la Ley Orgánica 2/2006, de 3 de mayo, y en el artículo 31 de la Ley Orgánica 2/2023, de 22 de marzo. De acuerdo con el principio de proporcionalidad, contiene la regulación imprescindible, según lo previsto en las leyes citadas. Conforme a los principios de seguridad jurídica y eficiencia, resulta coherente con el ordenamiento jurídico al adecuar la normativa que regula el acceso y la admisión a las enseñanzas universitarias oficiales de Grado a lo previsto en la Ley Orgánica 3/2020, de 29 de diciembre, y en la Ley Orgánica 2/2023, de 22 de marzo, y no impone cargas administrativas innecesarias o accesorias a los ciudadanos y ciudadanas. Cumple también con el principio de transparencia, ya que identifica claramente su propósito y, durante el procedimiento de elaboración de la norma, se ha permitido la participación activa de los potenciales destinatarios y destinatarias a través de los trámites de consulta pública previa y de audiencia e información pública. Además, como prevé el artículo 129.5 de la Ley 39/2015, de 1 de octubre, se ha posibilitado el acceso sencillo, universal y actualizado a la normativa en vigor y a los documentos propios de su proceso de elaboración.\n\nEl presente real decreto tiene carácter de norma básica y se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.\n\nDe acuerdo con la jurisprudencia del Tribunal Constitucional, procede en este caso establecer la extensión del carácter básico a una norma reglamentaria, ya que, conforme a la excepcionalidad admitida por dicho tribunal, entre otras, en las STC 25/1983, de 7 de abril, 32/1983, de 28 de abril, y 48/1988, de 22 de marzo, «resulta complemento indispensable en determinados supuestos para asegurar el mínimo común denominador establecido en las normas legales básicas».\n\nEn el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas en el seno de la Conferencia Sectorial de Educación y de la Conferencia General de Política Universitaria, y han emitido informe el Consejo Escolar del Estado, el Consejo de Universidades, el Consejo de Estudiantes Universitario del Estado y el Ministerio de Política Territorial y Memoria Democrática.\n\nEn su virtud, a propuesta de la Ministra de Educación, Formación Profesional y Deportes y de la Ministra de Ciencia, Innovación y Universidades, con la aprobación previa del Ministro para la Transformación Digital y de la Función Pública, de acuerdo con el Consejo de Estado, y previa deliberación del Consejo de Ministros en su reunión del día 11 de junio de 2024,\n\nDISPONGO:"
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-i",
+      "title": "Capítulo I. Disposiciones generales",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-1",
+          "number": "1",
+          "title": "Artículo 1. Objeto.",
+          "content": "El presente real decreto tiene por objeto establecer:\n\na) Los requisitos de acceso a las enseñanzas universitarias oficiales de Grado en función de los diversos supuestos previstos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.\n\nb) Las características básicas de la prueba de acceso a la universidad para quienes estén en posesión del título de Bachiller.\n\nc) La normativa básica que permita a las universidades fijar los procedimientos de admisión."
+        },
+        {
+          "type": "articulo",
+          "id": "art-2",
+          "number": "2",
+          "title": "Artículo 2. Definiciones.",
+          "content": "A efectos de este real decreto, se entenderá por:\n\na) Requisitos de acceso: conjunto de requisitos necesarios para cursar enseñanzas universitarias oficiales de Grado en universidades españolas. Su cumplimiento es previo a la admisión a la universidad.\n\nb) Admisión: adjudicación de las plazas ofrecidas por las universidades españolas para cursar enseñanzas universitarias oficiales de Grado entre quienes las han solicitado y cumplen los requisitos de acceso. La admisión puede hacerse de forma directa, previa solicitud de plaza, o a través de un procedimiento de admisión.\n\nc) Procedimientos de admisión: conjunto de actuaciones que tienen como objetivo la adjudicación de las plazas ofrecidas por las universidades españolas para cursar enseñanzas universitarias oficiales de Grado entre quienes las han solicitado y cumplen los requisitos de acceso."
+        },
+        {
+          "type": "articulo",
+          "id": "art-3",
+          "number": "3",
+          "title": "Artículo 3. Principios generales del acceso y la admisión a las enseñanzas universitarias oficiales de Grado.",
+          "content": "1. El acceso y la admisión a las enseñanzas universitarias oficiales de Grado se realizará con respeto a los principios de igualdad, mérito y capacidad.\n\n2. Las administraciones educativas determinarán las medidas necesarias para que, en todos los procedimientos de acceso y admisión a las enseñanzas universitarias oficiales de Grado, se aseguren la igualdad de oportunidades, la no discriminación del alumnado con necesidad específica de apoyo educativo y la accesibilidad universal.\n\nSiempre que dichos procedimientos impliquen la realización de una prueba, estas medidas podrán consistir en la adaptación de los tiempos, la elaboración de modelos especiales de examen y la puesta a disposición del alumnado de los medios materiales y humanos, y de las asistencias y los productos de apoyo que precise para la realización de las evaluaciones y pruebas que procedan en cada caso, así como en la garantía de accesibilidad tanto de la información y la comunicación de los procedimientos, como la del recinto o espacio físico donde estos se desarrollen. La determinación de dichas medidas se realizará, en su caso, en función de las medidas de apoyo educativo o de las adaptaciones que se aplicaron al alumno o alumna en la etapa educativa anterior, para cuyo conocimiento las administraciones educativas y los centros docentes deberán prestar colaboración. Ninguna de las medidas consideradas podrá ser tenida en cuenta para minorar las calificaciones obtenidas.\n\n3. Las universidades garantizarán una información transparente y accesible sobre los procedimientos de admisión, y deberán disponer de sistemas de orientación al estudiantado. Asimismo, asegurarán que tanto el acceso a dicha información como los procedimientos de admisión tengan en cuenta a quienes presenten necesidades específicas de apoyo educativo, y dispondrán de servicios de apoyo y asesoramiento adecuados.\n\n4. Quienes reúnan los requisitos regulados en la normativa vigente para el acceso a las enseñanzas universitarias oficiales de Grado podrán solicitar plaza en las universidades españolas de su elección.\n\n5. El alumnado que, habiendo comenzado sus estudios universitarios en un centro determinado, tenga superados, al menos, seis créditos del Sistema Europeo de Transferencia de Créditos (ECTS) y haya abandonado temporalmente dichos estudios, podrá continuarlos en el mismo centro sin necesidad de volver a participar en procedimiento de admisión alguno, sin perjuicio de las normas de permanencia que la universidad pueda tener establecidas."
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-ii",
+      "title": "Capítulo II. Requisitos de acceso a las enseñanzas universitarias oficiales de Grado",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-4",
+          "number": "4",
+          "title": "Artículo 4. Alumnado en posesión del título de Bachiller o equivalente.",
+          "content": "Podrán acceder a las enseñanzas universitarias oficiales de Grado en las universidades españolas quienes, estando en posesión del título de Bachiller del Sistema Educativo Español o equivalente, superen la prueba de acceso a la universidad prevista en el artículo 38 de la Ley Orgánica 2/2006, de 3 de mayo, y regulada en el capítulo III de este real decreto."
+        },
+        {
+          "type": "articulo",
+          "id": "art-5",
+          "number": "5",
+          "title": "Artículo 5. Alumnado con títulos de Técnico Superior de Formación Profesional, de Técnico Superior de Artes Plásticas y Diseño y de Técnico Deportivo Superior.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-6",
+          "number": "6",
+          "title": "Artículo 6. Alumnado de sistemas educativos extranjeros que pueden acceder a la universidad sin necesidad de realizar la prueba de acceso.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-7",
+          "number": "7",
+          "title": "Artículo 7. Alumnado con estudios universitarios.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-8",
+          "number": "8",
+          "title": "Artículo 8. Otras vías de acceso.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iii",
+      "title": "Capítulo III. Prueba de acceso a la universidad",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-9",
+          "number": "9",
+          "title": "Artículo 9. Finalidad de la prueba.",
+          "content": "La prueba de acceso a la universidad a la que se refiere el artículo 4 tiene como finalidad valorar con carácter objetivo, junto con las calificaciones obtenidas en Bachillerato, la madurez académica y los conocimientos adquiridos en la etapa, así como la capacidad para seguir con éxito los estudios universitarios."
+        },
+        {
+          "type": "articulo",
+          "id": "art-10",
+          "number": "10",
+          "title": "Artículo 10. Participación en la prueba.",
+          "content": "1. Podrán participar en la prueba de acceso a la universidad regulada en este capítulo quienes estén en posesión del título de Bachiller al que se refiere el artículo 37 de la Ley Orgánica 2/2006, de 3 de mayo, con independencia de la modalidad y, en su caso, vía cursadas.\n\n2. El alumnado realizará la prueba, tanto en la convocatoria ordinaria como en la extraordinaria, en el ámbito territorial de la administración educativa en la que haya finalizado los estudios que le permitan acceder a la prueba y en los términos que determine cada administración educativa. Quienes se presenten en sucesivas convocatorias con objeto de superar la prueba o mejorar la calificación obtenida podrán hacerlo en el ámbito de gestión de la administración educativa en la que residan o en la que finalizaron sus estudios."
+        },
+        {
+          "type": "articulo",
+          "id": "art-11",
+          "number": "11",
+          "title": "Artículo 11. Características generales de la prueba.",
+          "content": "1. La prueba versará sobre las materias comunes y las materias específicas obligatorias de modalidad de segundo curso de Bachillerato.\n\n2. Las administraciones educativas y las universidades, en el seno de sus respectivos órganos de cooperación y participación, podrán establecer procedimientos para coordinar el desarrollo de lo previsto en este real decreto, tanto en lo relativo a las características de los ejercicios como en lo concerniente a los criterios de corrección y calificación, con el fin de asegurar su equiparación entre los distintos territorios."
+        },
+        {
+          "type": "articulo",
+          "id": "art-12",
+          "number": "12",
+          "title": "Artículo 12. Estructura de la prueba.",
+          "content": "1. La prueba de acceso constará de cuatro o, en el caso de comunidades autónomas con lengua cooficial, cinco ejercicios que versarán sobre las siguientes materias:\n\na) Lengua Castellana y Literatura II y, si la hubiere, Lengua Cooficial y Literatura II.\n\nb) Historia de España o Historia de la Filosofía, a elección del alumnado.\n\nc) Lengua Extranjera II. A efectos de organización de la prueba, el alumnado indicará en su solicitud de inscripción la lengua extranjera de la que se examinará, pudiendo elegir entre alemán, francés, inglés, italiano y portugués.\n\nd) La materia específica obligatoria de segundo curso de Bachillerato de la modalidad y, en su caso, vía cursada.\n\n2. De conformidad con lo previsto en los artículos 10, 11, 12 y 13 del Real Decreto 243/2022, de 5 de abril, por el que se establecen la ordenación y las enseñanzas mínimas del Bachillerato, la materia específica obligatoria de modalidad a la que se hace referencia en el apartado anterior será:\n\na) Para la modalidad de Artes:\n\n1.º En la vía de Artes Plásticas, Imagen y Diseño: Dibujo Artístico II.\n\n2.º En la vía de Música y Artes Escénicas: Análisis Musical II o Artes Escénicas II, a elección del alumnado.\n\nb) Para la modalidad de Ciencias y Tecnología: Matemáticas II o Matemáticas Aplicadas a las Ciencias Sociales II, a elección del alumnado.\n\nc) Para la modalidad General: Ciencias Generales.\n\nd) Para la modalidad de Humanidades y Ciencias Sociales: Latín II o Matemáticas Aplicadas a las Ciencias Sociales II, a elección del alumnado.\n\n3. En aquellas comunidades autónomas que posean más de una lengua oficial de acuerdo con sus Estatutos, las administraciones educativas regularán las condiciones por las que el alumnado podrá estar exento de realizar el ejercicio correspondiente a la materia de Lengua Cooficial y Literatura II.\n\n4. Cuando el título de Bachiller se haya obtenido de acuerdo con lo establecido en el artículo 23 del Real Decreto 243/2022, de 5 de abril, el alumnado se examinará de la materia que no hubiera escogido previamente al optar, conforme al apartado 1.b), entre Historia de España e Historia de la Filosofía. No obstante, podrá sustituir esta materia por:\n\na) Ciencias Generales, si el título obtenido es el de Técnico o Técnica de Formación Profesional.\n\nb) Dibujo Artístico II, si el título obtenido es el de Técnico o Técnica en Artes Plásticas y Diseño.\n\nc) Análisis Musical II o Artes Escénicas II, a elección del alumnado, si el título obtenido es el de Enseñanzas Profesionales de Música o de Danza.\n\n5. A efectos de organización de la prueba, el alumnado indicará en su solicitud de inscripción las materias de las que se examinará.\n\n[Nota de Legis CPMDEM: l'apartat 4 és el de l'alumnat que ha obtingut el Batxiller amb el títol professional de música o de dansa i les matèries comunes. S'examina de les matèries comunes i, en lloc de la de modalitat, de la d'història que no haja triat, o bé d'Anàlisi Musical II o Arts Escèniques II. A la Comunitat Valenciana hi ha a més un exercici de valencià. És una lectura de Legis, sense suport escrit.]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-13",
+          "number": "13",
+          "title": "Artículo 13. Características básicas de los ejercicios de los que consta la prueba.",
+          "content": "1. Los ejercicios tendrán un diseño competencial que permitirá comprobar el grado de consecución de las competencias específicas de las materias a las que se refiere el artículo anterior a través de la aplicación de los criterios de evaluación previstos en los currículos establecidos conforme a lo dispuesto en el Real Decreto 243/2022, de 5 de abril.\n\n2. Los ejercicios requerirán del alumnado creatividad y capacidad de pensamiento crítico, reflexión y madurez en la resolución por escrito de una serie de preguntas o tareas adecuadas a las competencias específicas evaluadas. El formato de respuesta deberá garantizar la aplicación de los criterios objetivos de corrección y calificación previamente aprobados.\n\n3. En consonancia con la definición de las competencias clave establecida en el anexo I del Real Decreto 243/2022, de 5 de abril, las preguntas o tareas se contextualizarán en entornos artísticos, científicos, humanísticos y tecnológicos y, preferentemente, en entornos próximos a la vida del alumnado.\n\n4. Cada uno de los ejercicios mencionados tendrá una duración de noventa minutos. Se establecerá un descanso entre pruebas consecutivas de, como mínimo, treinta minutos. No se computará como periodo de descanso el utilizado para ampliar el tiempo de realización de las pruebas del alumnado con necesidades específicas de apoyo educativo a quienes se les haya prescrito dicha medida.\n\n5. Tanto los elementos curriculares objeto de evaluación, como el número y el tipo de preguntas o tareas, se adecuarán a la duración del ejercicio. A tal fin, se tendrá en cuenta que el alumnado necesitará dedicar un tiempo significativo tanto a la lectura y al análisis de la posible documentación aportada, como al diseño de la estrategia para la resolución de las preguntas o tareas planteadas.\n\n6. Los ejercicios podrán estar estructurados en diferentes apartados, que, a su vez, podrán contener una o varias preguntas o tareas. Estas podrán requerir respuestas cerradas, semiconstruidas o abiertas, siempre que en cada uno de los ejercicios la puntuación asignada al total de preguntas o tareas de respuesta abierta y semiconstruida alcance como mínimo el 70 por ciento.\n\n7. En cada materia se hará entrega de un único modelo de ejercicio. Sin embargo, si se estima conveniente, en algunos apartados, se podrá incluir la posibilidad de elegir entre varias preguntas o tareas. Esta elección no podrá implicar en ningún caso la disminución del número de competencias específicas objeto de evaluación.\n\n8. Los ejercicios de las materias Lengua Castellana y Literatura II, Lengua Cooficial y Literatura II y Lengua Extranjera II deberán ofrecerse y responderse en la lengua correspondiente. Para el resto de los ejercicios, las administraciones educativas asegurarán al alumnado la posibilidad de elección entre las lenguas oficiales de sus territorios.\n\n9. En caso de que las preguntas o tareas lo requieran, para la realización de los ejercicios de las diferentes materias, el alumnado podrá hacer uso de documentos o herramientas auxiliares, tales como diccionarios, calculadoras, formularios o tablas. El uso de este material estará, en todo caso, condicionado a las características de cada materia y a los criterios de evaluación aplicables. A tal efecto, las comisiones organizadoras de la prueba establecerán los materiales de los que el alumnado podrá hacer uso, y, en su caso, el material que, en ningún caso, podrá ser utilizado.\n\n10. En todos los ejercicios se incluirá información para el alumnado sobre los criterios de corrección y calificación. Estos criterios incluirán, entre otros, parámetros que permitan valorar los siguientes aspectos:\n\na) la adecuación a lo solicitado en el enunciado,\n\nb) la coherencia, la cohesión, la corrección gramatical, léxica y ortográfica de los textos producidos, así como su presentación.\n\nEn aquellos ejercicios en los que las preguntas o tareas propuestas requieran la producción de textos por parte del alumnado, la valoración correspondiente a los aspectos contemplados en el apartado b) no podrá ser inferior a un 10 por ciento de la calificación de la correspondiente pregunta o tarea. No obstante, la aplicación de estos parámetros podrá flexibilizarse en el caso del alumnado con necesidad específica de apoyo educativo."
+        },
+        {
+          "type": "articulo",
+          "id": "art-14",
+          "number": "14",
+          "title": "Artículo 14. Calificación de la prueba de acceso.",
+          "content": "1. Cada uno de los ejercicios que comprenden la prueba de acceso se calificará de 0 a 10 puntos, con dos cifras decimales.\n\n2. La calificación de la prueba de acceso será la media aritmética de las calificaciones obtenidas en cada uno de los ejercicios. La media se expresará en una escala de 0 a 10 puntos con tres cifras decimales, redondeada a la milésima más próxima y, en caso de equidistancia, a la superior. Esta calificación deberá ser igual o superior a cuatro puntos para que pueda ser tenida en cuenta en el acceso a las enseñanzas universitarias oficiales de Grado."
+        },
+        {
+          "type": "articulo",
+          "id": "art-15",
+          "number": "15",
+          "title": "Artículo 15. Cálculo de la calificación de acceso a la universidad.",
+          "content": "1. La calificación de acceso a la universidad se calculará mediante la media ponderada del 60 por ciento de la nota media de Bachillerato, calculada sin tomar en cuenta la calificación de la materia de Religión, y del 40 por ciento de la calificación de la prueba de acceso. La calificación obtenida por este procedimiento se expresará con tres cifras decimales, redondeada a la milésima más próxima y, en caso de equidistancia, a la superior.\n\n2. Se entenderá que se reúnen los requisitos de acceso a la universidad cuando la calificación ponderada descrita en el apartado anterior sea igual o superior a 5 puntos.\n\n3. La calificación obtenida en el acceso a la universidad tendrá validez indefinida para el acceso a las distintas enseñanzas universitarias oficiales de Grado, sin perjuicio de lo recogido en el artículo 16.2.\n\n[Nota de Legis CPMDEM: per a qui obté el Batxiller amb el títol professional segons el Reial Decret 243/2022 (des del curs 2023-2024), la nota del Batxiller ix en un 60 % de les matèries comunes i en un 40 % de la nota mitjana dels ensenyaments professionals (art. 23.4). Si no hi ha nota mitjana, perquè els estudis es van homologar o es van declarar equivalents, eixa part compta com un 5 (afegit pel Reial Decret 535/2026). Als títols de Batxiller anteriors se'ls va aplicar la regla del seu moment. És una lectura de Legis, sense suport escrit.]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-16",
+          "number": "16",
+          "title": "Artículo 16. Convocatorias.",
+          "content": "1. Anualmente se celebrarán dos convocatorias de la prueba de acceso a la universidad regulada en este capítulo: una ordinaria y otra extraordinaria. El Ministerio de Educación, Formación Profesional y Deportes y el Ministerio de Ciencia, Innovación y Universidades fijarán cada año, mediante resolución, los plazos máximos para la realización de cada una de las convocatorias, que comprenderán, en todo caso, un periodo único para la convocatoria ordinaria y dos, alternativos entre sí, para la convocatoria extraordinaria, debiendo cada administración educativa optar por el que mejor se adecúe a la planificación académica para su ámbito territorial. Los plazos que se establezcan para la convocatoria ordinaria tendrán en cuenta tanto las exigencias curriculares del segundo curso de Bachillerato como los plazos de los procedimientos de admisión e ingreso en las universidades.\n\n2. Quienes deseen mejorar la calificación obtenida en la prueba de acceso podrán volver a presentarse, tanto en la convocatoria extraordinaria de ese mismo curso escolar, como en convocatorias sucesivas. En todos los casos, deberá realizarse la prueba completa y se tomará en consideración la calificación de acceso más alta de las obtenidas."
+        },
+        {
+          "type": "articulo",
+          "id": "art-17",
+          "number": "17",
+          "title": "Artículo 17. Organización de la prueba.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-18",
+          "number": "18",
+          "title": "Artículo 18. Comisiones organizadoras.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-19",
+          "number": "19",
+          "title": "Artículo 19. Tribunales calificadores.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-20",
+          "number": "20",
+          "title": "Artículo 20. Revisión de las calificaciones.",
+          "content": "1. Una vez publicadas las calificaciones, cada alumno o alumna, o sus padres, madres, tutores o tutoras legales en caso de quienes fuesen menores de edad, podrá presentar ante la presidencia del tribunal calificador una solicitud de revisión de los ejercicios en los que se considere que se ha podido producir una aplicación incorrecta de los criterios generales de evaluación y específicos de corrección y calificación. El plazo de presentación de las solicitudes de revisión será de tres días hábiles contados a partir del día siguiente al de la publicación de las calificaciones.\n\n2. Los ejercicios sobre los que se haya presentado la solicitud de revisión serán corregidos por un profesor o profesora especialista diferente al que realizó la primera corrección. Este llevará a cabo una revisión inicial con el objeto de verificar que todas las cuestiones han sido evaluadas y que no existen errores materiales o aritméticos en el proceso del cálculo de la calificación final. Si procede, se rectificará la calificación, que no podrá ser inferior a la otorgada en la primera corrección.\n\nA continuación, se procederá a una segunda corrección completa del ejercicio con el objeto de verificar que se han aplicado correctamente los criterios generales de evaluación y específicos de calificación y corrección. La calificación final del ejercicio será la media aritmética entre la calificación otorgada tras la primera corrección o, en su caso, la rectificada, y la calificación otorgada en la segunda corrección. En el supuesto de que existiera una diferencia de dos o más puntos entre estas dos calificaciones, dos personas distintas a las anteriores efectuarán de oficio una tercera corrección. La calificación final será la consensuada por estas dos personas.\n\nEste procedimiento deberá efectuarse en el plazo máximo de cinco días hábiles, contados a partir del día siguiente al de la finalización del plazo establecido para la presentación de la solicitud de revisión.\n\n3. Una vez finalizado el proceso de revisión, la comisión organizadora adoptará la resolución que establezca las calificaciones definitivas y la notificará a las personas reclamantes. La resolución pondrá fin a la vía administrativa.\n\n4. La resolución podrá ser recurrida potestativamente en reposición ante el órgano que las dictó, de acuerdo con lo dispuesto en los artículos 123 y 124 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, o ser impugnadas directamente ante el orden jurisdiccional contencioso administrativo, de acuerdo con lo dispuesto en los artículos 9.1 y 46 de la Ley 29/1998, de 13 de julio, reguladora del mismo.\n\n5. El alumno o alumna tendrá derecho a ver los ejercicios revisados una vez finalizado en su totalidad el proceso de revisión establecido en este artículo, en el plazo de diez días hábiles desde el día siguiente al de la notificación de la resolución de la revisión."
+        },
+        {
+          "type": "articulo",
+          "id": "art-21",
+          "number": "21",
+          "title": "Artículo 21. Medidas de accesibilidad para alumnado con necesidad específica de apoyo educativo.",
+          "content": "1. Las comisiones organizadoras, de acuerdo con la regulación específica de la prueba de acceso que establezcan las administraciones educativas en su ámbito de gestión, adoptarán las medidas necesarias para asegurar la igualdad de oportunidades, la no discriminación del alumnado con necesidad específica de apoyo educativo y la accesibilidad universal de las personas con discapacidad que se presenten, teniendo en cuenta lo dispuesto en el artículo 3.\n\n2. Los tribunales calificadores podrán requerir informes, pautas de actuación sobre diferentes necesidades específicas de apoyo educativo y la colaboración de los órganos técnicos competentes de las administraciones educativas, así como de los centros donde haya cursado la etapa anterior el alumnado al que se refiere este artículo."
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-iv",
+      "title": "Capítulo IV. Normativa básica de los procedimientos de admisión",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-22",
+          "number": "22",
+          "title": "Artículo 22. Procedimientos de admisión de quienes hayan superado la prueba de acceso.",
+          "content": "1. Quienes realicen la prueba de acceso y deseen mejorar su nota de admisión podrán examinarse en la misma convocatoria de hasta tres materias de segundo curso de Bachillerato, comunes o de modalidad, distintas a aquellas de las que se hubieran examinado en la prueba de acceso. Asimismo, podrán examinarse de una segunda lengua extranjera distinta de la que hubieran elegido en dicha prueba. Las características básicas de los ejercicios correspondientes a estas materias se ajustarán a lo establecido en el artículo 13.\n\nA efectos de organización de la prueba, quienes se acojan a esta posibilidad indicarán, en la solicitud de inscripción en la prueba de acceso, las materias de las que se examinarán.\n\n2. En sus procedimientos de admisión, las universidades deberán tener en cuenta las calificaciones obtenidas en, al menos, dos materias. Estas materias serán seleccionadas por las universidades de entre todas las susceptibles de ser evaluadas en la prueba de acceso o en los procedimientos a los que se refiere el apartado anterior.\n\n3. La nota de admisión se calculará sumando a la calificación de acceso a la universidad, obtenida conforme a lo establecido en el artículo 15.1, las calificaciones ponderadas de las materias que cada universidad determine. Para ello se seleccionarán de entre estas las que resulten más favorables para cada estudiante. Dicha nota se expresará con tres cifras decimales, redondeada a la milésima más próxima y en caso de equidistancia a la superior.\n\n4. Las universidades públicas darán a conocer, al inicio de cada curso en el que se celebre la prueba, los parámetros de ponderación que aplicarán sobre las calificaciones vinculadas a sus procedimientos de admisión.\n\n5. Las calificaciones obtenidas por el alumnado en los ejercicios de las materias a las que se refiere el apartado 1 tendrán validez durante el curso que se inicie inmediatamente después de la superación de la prueba y los dos cursos académicos siguientes a este. No obstante, para mejorar las calificaciones obtenidas, el alumnado podrá presentarse en sucesivas convocatorias a cualquiera de las materias a las que se refiere el apartado 1, tomándose en consideración la calificación más favorable.\n\n6. De forma excepcional, las universidades podrán establecer condiciones o pruebas especiales para determinadas enseñanzas. Estas condiciones o pruebas especiales deberán ser incluidas por las universidades en la memoria del correspondiente plan de estudios verificado y autorizado."
+        },
+        {
+          "type": "articulo",
+          "id": "art-23",
+          "number": "23",
+          "title": "Artículo 23. Procedimientos de admisión del alumnado al que hace referencia la disposición adicional trigésima tercera de la Ley Orgánica 2/2006, de 3 de mayo.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-24",
+          "number": "24",
+          "title": "Artículo 24. Límites máximos de plazas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-25",
+          "number": "25",
+          "title": "Artículo 25. Establecimiento de procedimientos de admisión, de los plazos de preinscripción y períodos de matriculación, y de las reglas para establecer el orden de prelación en la adjudicación de plazas en universidades públicas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-26",
+          "number": "26",
+          "title": "Artículo 26. Coordinación entre universidades.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-v",
+      "title": "Capítulo V. Procedimientos específicos de acceso y admisión",
+      "content": "",
+      "children": [
+        {
+          "type": "seccion",
+          "id": "cap-v-sec-1",
+          "title": "Sección 1.ª Personas mayores de 25 años",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-27",
+              "number": "27",
+              "title": "Artículo 27. Acceso a las enseñanzas universitarias oficiales de Grado para personas mayores de 25 años.",
+              "content": "Las personas mayores de 25 años de edad que no posean ninguna titulación académica que dé acceso a la universidad por otras vías podrán acceder a las enseñanzas universitarias oficiales de Grado mediante la superación de una prueba de acceso. Solo podrán concurrir a dicha prueba de acceso quienes cumplan o hayan cumplido los 25 años de edad en el año natural en que se celebre dicha prueba."
+            },
+            {
+              "type": "articulo",
+              "id": "art-28",
+              "number": "28",
+              "title": "Artículo 28. Prueba de acceso a la universidad para personas mayores de 25 años.",
+              "content": "1. La prueba de acceso a la universidad para personas mayores de 25 años se estructurará en dos fases, una general y otra específica.\n\n2. La fase general de la prueba tendrá como objetivo apreciar la idoneidad de las personas candidatas para seguir con éxito estudios universitarios, así como su capacidad de razonamiento y de expresión escrita. Comprenderá tres ejercicios referidos a los siguientes ámbitos:\n\na) Comentario de texto o desarrollo de un tema general de actualidad.\n\nb) Lengua castellana.\n\nc) Lengua extranjera, a elegir entre alemán, francés, inglés, italiano o portugués.\n\n3. En aquellas comunidades autónomas que posean más de una lengua oficial de acuerdo con sus Estatutos, podrá establecerse la obligatoriedad de un cuarto ejercicio referido a la lengua cooficial.\n\n4. La fase específica de la prueba tiene por finalidad valorar las habilidades, capacidades y aptitudes de las personas candidatas para cursar con éxito las diferentes enseñanzas universitarias. Para ello la fase específica de la prueba se estructurará en cinco opciones: opción A (artes y humanidades); opción B (ciencias); opción C (ciencias de la salud); opción D (ciencias sociales y jurídicas) y opción E (ingeniería y arquitectura).\n\n5. El establecimiento de las líneas generales de la metodología, el desarrollo y los contenidos de los ejercicios que integran tanto la fase general como la fase específica, así como el establecimiento de los criterios y fórmulas de valoración de estas, se realizará por cada administración educativa, previo informe de las universidades de su ámbito de gestión.\n\n6. La organización de las pruebas de acceso para personas mayores de 25 años corresponderá a las universidades públicas, en el marco establecido por las administraciones educativas. La persona candidata podrá realizar la prueba de acceso en tantas universidades como estime oportuno.\n\n7. La persona candidata podrá realizar la fase específica en la opción u opciones de su elección, y tendrá preferencia en la admisión en la universidad o universidades en las que haya realizado la prueba de acceso y en las titulaciones oficiales de Grado a las que cada universidad vincule la opción elegida.\n\n8. Para la realización de los ejercicios, las personas candidatas podrán utilizar, a su elección, cualquiera de las lenguas oficiales de la comunidad autónoma en la que se examinen. No obstante, los ejercicios correspondientes a lengua castellana, lengua cooficial de la comunidad autónoma y lengua extranjera deberán desarrollarse en las respectivas lenguas.\n\n9. En el momento de efectuar la inscripción para la realización de la prueba de acceso, las personas candidatas deberán manifestar la lengua extranjera elegida para el correspondiente ejercicio de la fase general, así como la opción u opciones elegidas en la fase específica.\n\n[Nota de Legis CPMDEM: esta prova interessa als conservatoris perquè també dona accés als ensenyaments superiors de música i de dansa sense tindre el Batxiller, sempre que se supere a més la prova específica (art. 7.1 de la Llei 1/2024 i art. 18.g del Reial Decret 1050/2026, que s'aplicarà a l'accés al curs 2028-2029). Per a entrar en els ensenyaments professionals no cal. És una lectura de Legis, sense suport escrit.]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-29",
+              "number": "29",
+              "title": "Artículo 29. Convocatoria de la prueba de acceso para personas mayores de 25 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-30",
+              "number": "30",
+              "title": "Artículo 30. Calificación de la prueba de acceso para personas mayores de 25 años.",
+              "content": "1. La calificación de la prueba de acceso, y de cada uno de sus ejercicios, se realizará por la universidad, de conformidad con los criterios y fórmulas de valoración establecidos por la administración educativa, oídas las universidades. La calificación final vendrá determinada por la media aritmética de las calificaciones obtenidas en la fase general y la fase específica, calificada de 0 a 10 y expresada con tres cifras decimales, redondeada a la milésima más próxima y, en caso de equidistancia, a la superior.\n\n2. Se entenderá que la persona candidata ha superado la prueba de acceso cuando obtenga un mínimo de cinco puntos en la calificación final, no pudiéndose, en ningún caso, promediar cuando no se obtenga una puntuación mínima de cuatro puntos tanto en la fase general como en la fase específica.\n\n3. Tras la publicación de las calificaciones, y de conformidad con los plazos y procedimientos que determine cada comunidad autónoma, las personas candidatas podrán presentar reclamación mediante escrito razonado dirigido a la universidad correspondiente."
+            },
+            {
+              "type": "articulo",
+              "id": "art-31",
+              "number": "31",
+              "title": "Artículo 31. Comisión organizadora de la prueba de acceso para personas mayores de 25 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-v-sec-2",
+          "title": "Sección 2.ª Personas mayores de 40 años",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-32",
+              "number": "32",
+              "title": "Artículo 32. Acceso para personas mayores de 40 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        },
+        {
+          "type": "seccion",
+          "id": "cap-v-sec-3",
+          "title": "Sección 3.ª Personas mayores de 45 años",
+          "content": "",
+          "children": [
+            {
+              "type": "articulo",
+              "id": "art-33",
+              "number": "33",
+              "title": "Artículo 33. Acceso para personas mayores de 45 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-34",
+              "number": "34",
+              "title": "Artículo 34. Convocatoria de la prueba de acceso para personas mayores de 45 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-35",
+              "number": "35",
+              "title": "Artículo 35. Calificación de la prueba de acceso para personas mayores de 45 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            },
+            {
+              "type": "articulo",
+              "id": "art-36",
+              "number": "36",
+              "title": "Artículo 36. Comisión organizadora de la prueba de acceso para personas mayores de 45 años.",
+              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "capitulo",
+      "id": "cap-vi",
+      "title": "Capítulo VI. Criterios específicos para la adjudicación de plazas por las universidades públicas",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-37",
+          "number": "37",
+          "title": "Artículo 37. Establecimiento por las universidades públicas del orden de prelación.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-38",
+          "number": "38",
+          "title": "Artículo 38. Porcentajes de reserva de plazas.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-39",
+          "number": "39",
+          "title": "Artículo 39. Plazas reservadas para personas mayores de 25 años.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-40",
+          "number": "40",
+          "title": "Artículo 40. Plazas reservadas para personas mayores de 45 años y para personas mayores de 40 años que acrediten experiencia laboral o profesional.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-41",
+          "number": "41",
+          "title": "Artículo 41. Plazas reservadas a estudiantes con discapacidad.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-42",
+          "number": "42",
+          "title": "Artículo 42. Plazas reservadas a deportistas de alto nivel y de alto rendimiento.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-43",
+          "number": "43",
+          "title": "Artículo 43. Plazas reservadas a estudiantes con titulación universitaria o equivalente.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-44",
+          "number": "44",
+          "title": "Artículo 44. Cambio de universidad o de estudios universitarios oficiales españoles.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        },
+        {
+          "type": "articulo",
+          "id": "art-45",
+          "number": "45",
+          "title": "Artículo 45. Admisión de estudiantes con estudios universitarios.",
+          "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+        }
+      ]
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Adaptación a situaciones excepcionales.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Alumnado con varias modalidades de Bachillerato.",
+      "content": "Quienes hayan obtenido varias modalidades de Bachillerato deberán decidir, en el momento de la inscripción en la prueba, cuál de ellas harán valer a efectos del cálculo de la calificación de acceso a la universidad. Esta elección determinará la materia específica obligatoria de modalidad y, en su caso, vía de la que deberán examinarse."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Alumnado de las enseñanzas acogidas al acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Alumnado de sistemas educativos extranjeros que deben superar una prueba de acceso.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-5",
+      "title": "Disposición adicional quinta. Alumnado procedente de ordenaciones educativas anteriores.",
+      "content": "1. Podrán acceder a las enseñanzas universitarias oficiales de Grado superando la prueba de acceso regulada en el capítulo III quienes estén en posesión de cualquiera de los títulos o certificados, correspondientes a planes de estudios de ordenaciones educativas anteriores, que se indican a continuación:\n\na) Título de Bachiller correspondiente a la ordenación del sistema educativo regulada por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.\n\nb) Certificado acreditativo de haber superado el Curso de Orientación Universitaria.\n\nc) Certificado acreditativo de haber superado el Curso Preuniversitario.\n\nd) Cualquier otro título que el Ministerio de Educación, Formación Profesional y Deportes declare equivalente, a efectos académicos, al título de Bachiller regulado por la Ley Orgánica 2/2006, de 3 de mayo.\n\n2. El alumnado al que se refiere el apartado anterior, realizará la prueba de acceso en el ámbito de gestión de la administración educativa en la que residan o en la que finalizaron sus estudios.\n\n3. Este alumnado podrá elegir, para la prueba de acceso, la materia específica obligatoria de cualquiera de las modalidades y vías de Bachillerato. Además, podrá mejorar su nota de admisión participando en los procedimientos de admisión fijados por las universidades, según lo dispuesto en el artículo 22."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-6",
+      "title": "Disposición adicional sexta. Alumnado con la prueba de acceso superada según normativas anteriores.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-7",
+      "title": "Disposición adicional séptima. Título de Grado en Enseñanzas Artísticas Superiores.",
+      "content": "Todos los reconocimientos que a efectos de acceso y admisión se otorgan en este real decreto a los títulos universitarios oficiales de Grado se extenderán también a los Títulos de Grado en Enseñanzas Artísticas Superiores."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-8",
+      "title": "Disposición adicional octava. Universidad Nacional de Educación a Distancia.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-9",
+      "title": "Disposición adicional novena. Admisión a las enseñanzas universitarias oficiales de Grado que se impartan en el sistema de Centros Universitarios de la Defensa.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-10",
+      "title": "Disposición adicional décima. Admisión a las enseñanzas universitarias oficiales de Grado que se impartan en el Centro Universitario de la Guardia Civil.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-11",
+      "title": "Disposición adicional undécima. Admisión a las enseñanzas universitarias oficiales de Grado que se impartan en el Centro Universitario de Formación de la Policía Nacional.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-unica",
+      "title": "Disposición transitoria única. Transitoriedad normativa.",
+      "content": "1. En las pruebas de acceso a la universidad para el curso 2023-2024, seguirá siendo de aplicación lo dispuesto en el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato.\n\nEn los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso 2024-2025 seguirá siendo de aplicación lo dispuesto en el Real Decreto 412/2014, de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado.\n\n2. Asimismo, para el alumnado al que se refiere la disposición adicional trigésima sexta de la Ley Orgánica 2/2006, de 3 de mayo, seguirá siendo de aplicación lo dispuesto con relación a este alumnado en los artículos 3, 4, 9 y 10 del Real Decreto 412/2014, de 6 de junio, hasta que se apruebe la regulación prevista en la disposición adicional cuarta de este real decreto.",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2025-06-19",
+          "modifiedBy": {
+            "lawId": "real-decreto-482-2025",
+            "title": "Reial Decret 482/2025, de 17 de juny"
+          },
+          "content": "1. En las pruebas de acceso a la universidad para el curso 2023-2024, seguirá siendo de aplicación lo dispuesto en el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato.\n\nEn los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso 2024-2025 seguirá siendo de aplicación lo dispuesto en el Real Decreto 412/2014, de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado.\n\n2. Asimismo, para el alumnado al que se refiere la disposición adicional trigésima sexta de la Ley Orgánica 2/2006, de 3 de mayo, seguirá siendo de aplicación lo dispuesto con relación a este alumnado en los artículos 3, 4, 9 y 10 del Real Decreto 412/2014, de 6 de junio, hasta que se apruebe la regulación prevista en la disposición adicional cuarta de este real decreto."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "2024-06-13",
+          "modifiedBy": null,
+          "content": "En las pruebas de acceso a la universidad para el curso 2023-2024, seguirá siendo de aplicación lo dispuesto en el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato.\n\nEn los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso 2024-2025 seguirá siendo de aplicación lo dispuesto en el Real Decreto 412/2014, de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Derogación normativa.",
+      "content": "1. Queda derogado el Real Decreto 310/2016, de 29 de julio, por el que se regulan las evaluaciones finales de Educación Secundaria Obligatoria y de Bachillerato, con los efectos y alcances establecidos en la disposición transitoria única y en la disposición final cuarta.\n\n2. Queda derogado el Real Decreto 412/2014, de 6 de junio, por el que se establece la normativa básica de los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado, con los efectos y alcances establecidos en la disposición transitoria única y en la disposición final cuarta.\n\n3. Asimismo, quedan derogadas las demás normas de igual o inferior rango en cuanto se opongan a lo establecido en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Modificación del Real Decreto 102/2010, de 5 de febrero, por el que se regula la ordenación de las enseñanzas acogidas al acuerdo entre el Gobierno de España y el Gobierno de Francia relativo a la doble titulación de Bachiller y de Baccalauréat en centros docentes españoles.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Título competencial.",
+      "content": "El presente real decreto tiene carácter básico y se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Habilitación para el desarrollo y ejecución.",
+      "content": "Se faculta a las personas titulares del Ministerio de Educación, Formación Profesional y Deportes y del Ministerio de Ciencia, Innovación y Universidades a dictar, en el ámbito de sus respectivas competencias, cuantas disposiciones sean precisas para el desarrollo y ejecución de lo dispuesto en este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-4",
+      "title": "Disposición final cuarta. Calendario de implantación.",
+      "content": "Sin perjuicio de lo establecido en la disposición adicional cuarta, lo dispuesto en este real decreto se aplicará:\n\na) A las pruebas de acceso a la universidad que se realicen a partir del curso académico 2024-2025.\n\nb) A los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso académico 2025-2026 y siguientes.",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2025-06-19",
+          "modifiedBy": {
+            "lawId": "real-decreto-482-2025",
+            "title": "Reial Decret 482/2025, de 17 de juny"
+          },
+          "content": "Sin perjuicio de lo establecido en la disposición adicional cuarta, lo dispuesto en este real decreto se aplicará:\n\na) A las pruebas de acceso a la universidad que se realicen a partir del curso académico 2024-2025.\n\nb) A los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso académico 2025-2026 y siguientes."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "2024-06-13",
+          "modifiedBy": null,
+          "content": "Lo dispuesto en este real decreto se aplicará:\n\na) A las pruebas de acceso a la universidad que se realicen a partir del curso académico 2024-2025.\n\nb) A los procedimientos de admisión a las enseñanzas universitarias oficiales de Grado para el curso académico 2025-2026 y siguientes."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-5",
+      "title": "Disposición final quinta. Entrada en vigor.",
+      "content": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "lawId": "ley-organica-2-2006",
+        "title": "Llei Orgànica 2/2006, de 3 de maig, d'Educació",
+        "articles": [
+          "art-38"
+        ],
+        "relationship": "desarrollo"
+      },
+      {
+        "title": "Llei Orgànica 2/2023, de 22 de març, del Sistema Universitari (art. 31)",
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-482-2025",
+        "title": "Reial Decret 482/2025, de 17 de juny",
+        "type": "modifica",
+        "articles": [
+          "dt-unica",
+          "df-4"
+        ],
+        "date": "2025-06-17",
+        "description": "Calendari dels nous procediments d'admissió"
+      },
+      {
+        "lawId": "real-decreto-535-2026",
+        "title": "Reial Decret 535/2026, de 30 de juny",
+        "type": "modifica",
+        "articles": [
+          "art-23"
+        ],
+        "date": "2026-06-30",
+        "description": "Qualificació d'accés de qui té un títol de Tècnic Superior (art. 23.2)"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "real-decreto-310-2016",
+        "title": "Reial Decret 310/2016, de 29 de juliol",
+        "type": "deroga",
+        "description": "Avaluacions finals d'ESO i de Batxillerat"
+      },
+      {
+        "lawId": "real-decreto-412-2014",
+        "title": "Reial Decret 412/2014, de 6 de juny",
+        "type": "deroga",
+        "description": "Procediments d'admissió a la universitat anteriors"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "decreto-108-2022",
+        "title": "Decret 108/2022 - Ordenació i currículum de Batxillerat",
+        "description": "Del Batxiller obtingut amb el títol professional a la prova d'accés (art. 12.4)"
+      },
+      {
+        "lawId": "real-decreto-243-2022",
+        "title": "Reial Decret 243/2022 - Ordenació i ensenyaments mínims del Batxillerat",
+        "description": "Batxiller obtingut amb el títol professional: art. 23 del RD 243/2022 i art. 12.4 del RD 534/2024"
+      },
+      {
+        "lawId": "real-decreto-1050-2026",
+        "title": "RD 1050/2026 - Ensenyances artístiques superiors",
+        "description": "La prova per a majors de 25 anys dona accés als superiors (art. 18.g)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2024-06-11",
+    "signatories": [
+      {
+        "name": "Felipe VI",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Félix Bolaños García",
+        "role": "Ministre de la Presidència, Justícia i Relacions amb les Corts"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

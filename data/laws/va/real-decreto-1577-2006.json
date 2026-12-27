@@ -471,6 +471,11 @@
         "lawId": "real-decreto-806-2006",
         "title": "RD 806/2006 - Pas dels cursos LOGSE a la LOE",
         "description": "Calendari d'implantació i equivalències amb el pla LOGSE"
+      },
+      {
+        "lawId": "real-decreto-272-2022",
+        "title": "RD 272/2022 - Nivell dels títols a Espanya i Europa (MECU)",
+        "description": "Nivell 4A: el títol professional de música"
       }
     ]
   },

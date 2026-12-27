@@ -131,7 +131,10 @@
         "lawId": "real-decreto-534-2024",
         "title": "Reial Decret 534/2024, d'11 de juny (accés a la universitat)",
         "type": "modifica",
-        "description": "Art. dotzé: nova redacció de l'art. 23.2 (qualificació d'accés de qui té un títol de Tècnic Superior); norma no ingressada"
+        "description": "Art. dotzé: nova redacció de l'art. 23.2 (qualificació d'accés de qui té un títol de Tècnic Superior)",
+        "articles": [
+          "art-23"
+        ]
       }
     ],
     "posteriorAffectations": [],

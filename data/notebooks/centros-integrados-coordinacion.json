@@ -743,6 +743,61 @@
         "dt-1#0"
       ],
       "reason": "Expedición de títulos: no trata de los centros integrados"
+    },
+    {
+      "law": "real-decreto-733-1995",
+      "items": [
+        "art-5#1"
+      ],
+      "reason": "Registro central de títulos del Ministerio: no trata de los centros integrados"
+    },
+    {
+      "law": "real-decreto-104-1988",
+      "items": [
+        "preambulo#0",
+        "art-1#2",
+        "art-3#0",
+        "art-4#0",
+        "art-5#1",
+        "art-6#0",
+        "art-6#c",
+        "art-7#1",
+        "art-9#2",
+        "art-11#0",
+        "art-12#0",
+        "art-13#1",
+        "art-13#3",
+        "art-14#0",
+        "art-15#1",
+        "art-15#2",
+        "dt-1#0",
+        "dd-unica#1"
+      ],
+      "reason": "Convalidación de estudios extranjeros: no trata de los centros integrados"
+    },
+    {
+      "law": "orden-14-03-1988-estudios-extranjeros",
+      "items": [
+        "preambulo#0",
+        "art-1#0",
+        "art-2#c",
+        "art-3#0",
+        "art-4#2",
+        "art-4#2.a",
+        "art-4#3",
+        "art-5#0",
+        "art-10#1",
+        "art-10#5.b",
+        "art-10#6",
+        "art-11#0",
+        "art-11#c",
+        "art-12#0",
+        "art-13#1",
+        "art-14#0",
+        "art-15#0",
+        "art-16#0"
+      ],
+      "reason": "Convalidación de estudios extranjeros: no trata de los centros integrados"
     }
   ]
 }

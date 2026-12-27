@@ -828,6 +828,16 @@
         "lawId": "real-decreto-611-2025",
         "title": "Real Decreto 611/2025 - Calendario de la Ley 1/2024",
         "description": "Fijaba el plazo para aprobar esta norma (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-272-2022",
+        "title": "RD 272/2022 - Nivel de los títulos en España y Europa (MECU)",
+        "description": "Marco de cualificaciones que cita el art. 3"
+      },
+      {
+        "lawId": "real-decreto-534-2024",
+        "title": "RD 534/2024 - Prueba de acceso a la universidad",
+        "description": "Prueba para mayores de 25 años que cita el art. 18"
       }
     ]
   },

@@ -238,13 +238,14 @@
     ],
     "concordances": [
       {
-        "title": "Real Decreto 733/1995, de 5 de mayo",
-        "description": "Expedición de los títulos LOGSE; mantiene esta orden para los anteriores (transitoria primera)"
-      },
-      {
         "lawId": "real-decreto-1850-2009",
         "title": "RD 1850/2009 - Expedición de títulos",
         "description": "Títulos anteriores a la LOGSE (disposición adicional 2.ª del RD 1850/2009)"
+      },
+      {
+        "lawId": "real-decreto-733-1995",
+        "title": "RD 733/1995 - Expedición de los títulos LOGSE",
+        "description": "Títulos LOGSE, por el RD 733/1995; los anteriores, por la Orden de 1988 (disposición transitoria primera)"
       }
     ]
   },

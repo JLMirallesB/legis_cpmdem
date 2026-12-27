@@ -462,6 +462,11 @@
         "lawId": "orden-24-08-1988-titulos",
         "title": "O 24/08/1988 - Expedició de títols de plans antics",
         "description": "Títols anteriors a la LOGSE (disposició addicional 2a del RD 1850/2009)"
+      },
+      {
+        "lawId": "real-decreto-733-1995",
+        "title": "RD 733/1995 - Expedició dels títols LOGSE",
+        "description": "Títols LOGSE, pel RD 733/1995; els actuals, pel RD 1850/2009 (disposició addicional 2a)"
       }
     ]
   },

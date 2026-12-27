@@ -1,5 +1,63 @@
 [
   {
+    "version": "2.35.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 733/1995: expedición de los títulos LOGSE, también los profesionales de música y danza."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 272/2022: nivel de los títulos en el marco español de cualificaciones; los profesionales de música y danza están en el 4A."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 534/2024: prueba de acceso a la universidad, con la regla para quien tiene el Bachiller con el título profesional de música o danza, y la prueba para mayores de 25 años, que da acceso a las superiores."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 104/1988 y Orden de 14 de marzo de 1988: homologar y convalidar estudios extranjeros, y cuándo no hace falta para entrar en un conservatorio."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto 303/2010: se quita del artículo 26 una frase que era del título del capítulo siguiente."
+        },
+        {
+          "type": "correccion",
+          "description": "Real Decreto-ley 42/2026: consta que el Congreso lo convalidó. Real Decreto 628/2022: aviso de que el Real Decreto 1614/2009 está derogado."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Reial Decret 733/1995: expedició dels títols LOGSE, també els professionals de música i dansa."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 272/2022: nivell dels títols en el marc espanyol de qualificacions; els professionals de música i dansa estan en el 4A."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 534/2024: prova d'accés a la universitat, amb la regla per a qui té el Batxiller amb el títol professional de música o dansa, i la prova per a majors de 25 anys, que dona accés als superiors."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 104/1988 i Orde de 14 de març de 1988: homologar i convalidar estudis estrangers, i quan no cal per a entrar en un conservatori."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret 303/2010: es lleva de l'article 26 una frase que era del títol del capítol següent."
+        },
+        {
+          "type": "correccio",
+          "description": "Reial Decret llei 42/2026: consta que el Congrés el va convalidar. Reial Decret 628/2022: avís que el Reial Decret 1614/2009 està derogat."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.34.0",
     "date": "2026-12-27",
     "entries": {

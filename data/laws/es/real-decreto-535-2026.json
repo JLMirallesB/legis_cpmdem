@@ -131,7 +131,10 @@
         "lawId": "real-decreto-534-2024",
         "title": "Real Decreto 534/2024, de 11 de junio (acceso a la universidad)",
         "type": "modifica",
-        "description": "Art. duodécimo: nueva redacción del art. 23.2 (calificación de acceso de quien tiene un título de Técnico Superior); norma no ingresada"
+        "description": "Art. duodécimo: nueva redacción del art. 23.2 (calificación de acceso de quien tiene un título de Técnico Superior)",
+        "articles": [
+          "art-23"
+        ]
       }
     ],
     "posteriorAffectations": [],

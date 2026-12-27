@@ -1,0 +1,473 @@
+{
+  "id": "orden-14-03-1988-estudios-extranjeros",
+  "slug": "orden-14-03-1988-estudios-extranjeros",
+  "type": "orden",
+  "number": "14/03/1988",
+  "date": "1988-03-14",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "66",
+    "date": "1988-03-17",
+    "url": "https://www.boe.es/eli/es/o/1988/03/14/(2)",
+    "pdfUrl": "https://www.boe.es/boe/dias/1988/03/17/pdfs/A08409-08412.pdf"
+  },
+  "title": "Orde de 14 de març de 1988 per a l'aplicació del que disposa el Reial Decret 104/1988, de 29 de gener, sobre homologació i convalidació de títols i estudis estrangers d'educació no universitària",
+  "titleShort": "O 14/03/1988 - Estudis estrangers: documents i matrícula condicional",
+  "category": "convalidaciones",
+  "vigpiracy": {
+    "status": "vigente_parcial",
+    "statusLabel": "Vigent amb modificacions (l'última, Orde ECD/3305/2002)",
+    "effectiveDate": "1988-03-18",
+    "lastModifiedDate": "2003-02-28"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nLa aprobación del Real Decreto 104/1988, de 29 de enero («Boletín Oficial del Estado» de 17 de febrero), sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitaria introduce, entre otras, la novedad de reducir a un procedimiento único las distintas formas de tramitación de los expedientes que la normativa anterior comportaba, según se tratase del régimen general o del específico de los emigrantes españoles y, dentro de este segundo supuesto, según se tratase de estudios de Educación General Básica y Bachillerato o de Formación Profesional. Por otro lado, buena parte de la gestión que se realizaba en la Secretaría General Técnica del Departamento se desconcentra con la nueva norma, de modo que el ciudadano puede tramitar sus solicitudes en el ámbito territorial de su propio domicilio. Resulta necesario, en consecuencia, desarrollar lo establecido por el Real Decreto mencionado, en materia de tramitación de los expedientes de homologación y convalidación de títulos y estudios extranjeros de educación no universitaria.\n\nEn su virtud y en uso de la autorización conferida por la disposición final primera del Real Decreto 104/1988, de 29 de enero,\n\nEste Ministerio ha dispuesto:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Primero.",
+      "content": "La tramitación de los expedientes de homologación y convalidación de títulos y estudios extranjeros de educación no universitaria se regirá por lo dispuesto en el REAL Decreto 104/1988, de 29 de enero, y en la presente Orden."
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Segundo.",
+      "content": "Los expedientes a que se refiere el número anterior podrán responder a alguno de los siguientes supuestos:\n\na) Homologación de un título o diploma extranjero al título español que corresponda.\n\nb) Homologación de estudios extranjeros a un título español.\n\nc) Convalidación de estudios extranjeros por los correspondientes españoles, con objeto de continuar, en el sistema educativo español, estudios previos a la obtención de un determinado título.\n\nNo deberán realizar trámite alguno de convalidación de estudios los alumnos procedentes de sistemas educativos extranjeros que deseen incorporarse a cualquiera de los cursos que integran en España la Educación Primaria o la Educación Secundaria Obligatoria. Tampoco procederá la convalidación para realizar estudios en cualquier nivel, curso o modalidad del sistema educativo español para cuyo acceso no sea requisito previo la obtención del título de Graduado en Educación Secundaria.\n\nLa incorporación de dichos alumnos al curso que corresponda se efectuará por el centro español en el que el interesado vaya a continuar sus estudios, según la normativa aplicable al respecto.\n\n[Nota de Legis CPMDEM: per a entrar en els ensenyaments elementals o professionals de música i dansa no s'exigix el títol de l'ESO. Per això, qui arriba d'un altre país no ha de convalidar abans els seus estudis en el Ministeri: l'incorpora el mateix conservatori amb les regles de sempre (prova d'accés i places). Entra sempre per la prova, al curs el nivell del qual demostre. El tràmit del Ministeri servix perquè un títol estranger valga com el títol professional espanyol, o perquè es reconeguen cursos ja fets fora. Els ensenyaments superiors sí que tenen requisits acadèmics previs. És una lectura de Legis, sense suport escrit.]",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2003-02-28",
+          "modifiedBy": {
+            "lawId": "orden-ecd-3305-2002",
+            "title": "Orde ECD/3305/2002, de 16 de desembre"
+          },
+          "content": "Los expedientes a que se refiere el número anterior podrán responder a alguno de los siguientes supuestos:\n\na) Homologación de un título o diploma extranjero al título español que corresponda.\n\nb) Homologación de estudios extranjeros a un título español.\n\nc) Convalidación de estudios extranjeros por los correspondientes españoles, con objeto de continuar, en el sistema educativo español, estudios previos a la obtención de un determinado título.\n\nNo deberán realizar trámite alguno de convalidación de estudios los alumnos procedentes de sistemas educativos extranjeros que deseen incorporarse a cualquiera de los cursos que integran en España la Educación Primaria o la Educación Secundaria Obligatoria. Tampoco procederá la convalidación para realizar estudios en cualquier nivel, curso o modalidad del sistema educativo español para cuyo acceso no sea requisito previo la obtención del título de Graduado en Educación Secundaria.\n\nLa incorporación de dichos alumnos al curso que corresponda se efectuará por el centro español en el que el interesado vaya a continuar sus estudios, según la normativa aplicable al respecto.\n\n[Nota de Legis CPMDEM: per a entrar en els ensenyaments elementals o professionals de música i dansa no s'exigix el títol de l'ESO. Per això, qui arriba d'un altre país no ha de convalidar abans els seus estudis en el Ministeri: l'incorpora el mateix conservatori amb les regles de sempre (prova d'accés i places). Entra sempre per la prova, al curs el nivell del qual demostre. El tràmit del Ministeri servix perquè un títol estranger valga com el títol professional espanyol, o perquè es reconeguen cursos ja fets fora. Els ensenyaments superiors sí que tenen requisits acadèmics previs. És una lectura de Legis, sense suport escrit.]"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1988-03-18",
+          "modifiedBy": null,
+          "content": "Los expedientes a que se refiere el número anterior podrán responder a alguno de los siguientes supuestos:\n\na) Homologación de un título o diploma extranjero al título español que corresponda.\n\nb) Homologación de estudios extranjeros a un título español.\n\nc) Convalidación de estudios extranjeros por los correspondientes españoles, con objeto de continuar, en el sistema educativo español, estudios previos a la obtención de un determinado título."
+        }
+      ]
+    },
+    {
+      "type": "seccion",
+      "id": "sec-1",
+      "title": "Presentación de solicitudes",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-3",
+          "number": "3",
+          "title": "Tercero.",
+          "content": "Las solicitudes de homologación o convalidación se ajustarán al modelo que se publica como anexo I a la presente Orden, y se podrán presentar:\n\na) En las Áreas Funcionales de Alta Inspección de Educación de las Delegaciones del Gobierno en las Comunidades Autónomas o Delegaciones Provinciales del Ministerio de Educación, Cultura y Deporte en Ceuta y Melilla; en el Registro General o Registros Auxiliares del Ministerio de Educación, Cultura y Deporte, o bien en las Consejerías de Educación u Oficinas Consulares de España en el extranjero.\n\nb) En cualquier otro de los lugares señalados en el artículo 38.4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, desarrollado por el artículo 2 del Real Decreto 772/1999, de 7 de mayo, por el que se regula la presentación de solicitudes, escritos y comunicaciones ante la Administración General del Estado.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "Las solicitudes de homologación o convalidación se ajustarán al modelo que se publica como anexo I a la presente Orden, y se podrán presentar:\n\na) En las Áreas Funcionales de Alta Inspección de Educación de las Delegaciones del Gobierno en las Comunidades Autónomas o Delegaciones Provinciales del Ministerio de Educación, Cultura y Deporte en Ceuta y Melilla; en el Registro General o Registros Auxiliares del Ministerio de Educación, Cultura y Deporte, o bien en las Consejerías de Educación u Oficinas Consulares de España en el extranjero.\n\nb) En cualquier otro de los lugares señalados en el artículo 38.4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, desarrollado por el artículo 2 del Real Decreto 772/1999, de 7 de mayo, por el que se regula la presentación de solicitudes, escritos y comunicaciones ante la Administración General del Estado."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "1. El expediente de homologación o convalidación se iniciará mediante instancia del interesado dirigida al Ministro de Educación y Ciencia y ajustada al modelo que se publica como anexo I a la presente orden.\n\n2. Las solicitudes de convalidación de estudios extranjeros para proseguir estudios españoles de Educación General Básica, Bachillerato o Formación Profesional se presentarán en la Dirección Provincial de Educación y Ciencia u Oficina de Educación y Ciencia correspondiente a la provincia donde radique el centro en que se pretenda cursar los mencionados estudios españoles.\n\n3. En cualquier otro supuesto de los mencionados en el párrafo anterior, las solicitudes podrán presentarse tanto en la Dirección Provincial de Educación y Ciencia u Oficina de Educación y Ciencia correspondiente a la provincia donde el solicitante tenga o vaya a tener su residencia habitual, como en la Subdirección General de Títulos, Convalidaciones y Homologaciones del Ministerio de Educación y Ciencia, y, en el caso de los españoles residentes en el extranjero, en la Oficina Consular correspondiente a su lugar de residencia. Todo ello sin perjuicio de lo dispuesto en el artículo 66 de la Ley de Procedimiento Administrativo."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-4",
+          "number": "4",
+          "title": "Cuarto.",
+          "content": "1. Las solicitudes deberán ir acompañadas de los documentos siguientes:\n\na) Título o diploma oficial cuya homologación se solicita o, en su caso, certificación oficial acreditativa de la superación de los exámenes terminales correspondientes.\n\nb) Certificación académica de los cursos realizados, en la que consten las asignaturas cursadas, las calificaciones obtenidas y los años académicos en los que se realizaron los cursos respectivos.\n\nc) Certificación acreditativa de la nacionalidad del solicitante expedida por las autoridades competentes de su país, y, en el caso de los ciudadanos españoles, fotocopia compulsada del documento nacional de identidad o de la pagina correspondiente del libro de familia.\n\n2. Cuando se trate de la homologación o convalidación por estudios españoles de Formación Profesional o de enseñanzas de Régimen Especial, debe acreditarse también:\n\na) Los requisitos académicos previos exigidos en el sistema educativo de procedencia para poder iniciar los estudios cuya homologación o convalidación se solicita, así como los estudios efectivamente realizados por el solicitante.\n\nb) La duración oficial del plan de estudios seguido, así como la carga horaria total de cada una de las materias cursadas.\n\nc) La realización de prácticas preprofesionales o la experiencia laboral, en su caso.\n\n3. En todo caso, el órgano instructor podrá requerir, además, cuantos documentos considere necesarios para la acreditación de la equivalencia entre los estudios extranjeros realizados y el título o estudios españoles con los que se pretende la homologación o convalidación.\n\n[Nota de Legis CPMDEM: l'apartat 2 és el que toca a música i dansa, que són ensenyaments de règim especial: a més dels documents generals, cal acreditar els requisits d'entrada en el país d'origen, la duració del pla d'estudis i les hores de cada assignatura. És una lectura de Legis, sense suport escrit.]",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "1. Las solicitudes deberán ir acompañadas de los documentos siguientes:\n\na) Título o diploma oficial cuya homologación se solicita o, en su caso, certificación oficial acreditativa de la superación de los exámenes terminales correspondientes.\n\nb) Certificación académica de los cursos realizados, en la que consten las asignaturas cursadas, las calificaciones obtenidas y los años académicos en los que se realizaron los cursos respectivos.\n\nc) Certificación acreditativa de la nacionalidad del solicitante expedida por las autoridades competentes de su país, y, en el caso de los ciudadanos españoles, fotocopia compulsada del documento nacional de identidad o de la pagina correspondiente del libro de familia.\n\n2. Cuando se trate de la homologación o convalidación por estudios españoles de Formación Profesional o de enseñanzas de Régimen Especial, debe acreditarse también:\n\na) Los requisitos académicos previos exigidos en el sistema educativo de procedencia para poder iniciar los estudios cuya homologación o convalidación se solicita, así como los estudios efectivamente realizados por el solicitante.\n\nb) La duración oficial del plan de estudios seguido, así como la carga horaria total de cada una de las materias cursadas.\n\nc) La realización de prácticas preprofesionales o la experiencia laboral, en su caso.\n\n3. En todo caso, el órgano instructor podrá requerir, además, cuantos documentos considere necesarios para la acreditación de la equivalencia entre los estudios extranjeros realizados y el título o estudios españoles con los que se pretende la homologación o convalidación.\n\n[Nota de Legis CPMDEM: l'apartat 2 és el que toca a música i dansa, que són ensenyaments de règim especial: a més dels documents generals, cal acreditar els requisits d'entrada en el país d'origen, la duració del pla d'estudis i les hores de cada assignatura. És una lectura de Legis, sense suport escrit.]"
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "Las solicitudes deberán ir acompañadas de los documentos siguientes:\n\na) Título o diploma oficial cuya homologación se solicita o, en su caso, certificación oficial acreditativa de la superación de los exámenes terminales correspondientes.\n\nb) Certificación académica de los cursos realizados, en la que consten las asignaturas cursadas, las calificaciones obtenidas y los años académicos en los que se realizaron los cursos respectivos.\n\nc) Certificación acreditativa de la nacionalidad del solicitante expedida por las autoridades competentes de su país, y, en el caso de los ciudadanos españoles, fotocopia compulsada del documento nacional de identidad o de la pagina correspondiente del libro de familia."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-5",
+          "number": "5",
+          "title": "Quinto.",
+          "content": "En los supuestos de solicitudes de homologación y convalidación de títulos y estudios extranjeros no incluidos en las tablas de equivalencias a las que se refiere el Real Decreto 104/1988, o cuya resolución no deba realizarse en virtud de convenios de cooperación cultural suscritos por España, la documentación especificada en el número anterior de la presente Orden podrá, asimismo, completarse con cuantos documentos de carácter académico puedan contribuir a un mejor análisis y resolución del expediente respectivo."
+        },
+        {
+          "type": "articulo",
+          "id": "art-6",
+          "number": "6",
+          "title": "Sexto.",
+          "content": "En el caso de alumnos procedentes del sistema educativo español, que hubieran continuado estudios en sistemas de otros países, los solicitantes deberán aportar asimismo la documentación académica (libro de escolaridad o certificación académica personal) acreditativa de haber superado, en su totalidad, los estudios españoles previos a su incorporación al sistema extranjero de que se trate."
+        },
+        {
+          "type": "articulo",
+          "id": "art-7",
+          "number": "7",
+          "title": "Séptimo.",
+          "content": "Los documentos expedidos en el extranjero deberán ajustarse a los requisitos siguientes:\n\na) Deberán ser oficiales y estar expedidos por las autoridades competentes para ello, de acuerdo con el ordenamiento jurídico del país de que se trate.\n\nb) Deberán presentarse legalizados por vía diplomática o, en su caso, mediante la apostilla del Convenio de La Haya. Este requisito no se exigirá a los documentos expedidos en los Estados miembros de la Unión Europea o signatarios del Acuerdo sobre el Espacio Económico Europeo por las autoridades competentes de dichos Estados.\n\nc) Deberán ir acompañados, en su caso, de su correspondiente traducción oficial al castellano.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "Los documentos expedidos en el extranjero deberán ajustarse a los requisitos siguientes:\n\na) Deberán ser oficiales y estar expedidos por las autoridades competentes para ello, de acuerdo con el ordenamiento jurídico del país de que se trate.\n\nb) Deberán presentarse legalizados por vía diplomática o, en su caso, mediante la apostilla del Convenio de La Haya. Este requisito no se exigirá a los documentos expedidos en los Estados miembros de la Unión Europea o signatarios del Acuerdo sobre el Espacio Económico Europeo por las autoridades competentes de dichos Estados.\n\nc) Deberán ir acompañados, en su caso, de su correspondiente traducción oficial al castellano."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "Los documentos expedidos en el extranjero deberán estar legalizados por vía diplomática e ir acompañados, en su caso, de su correspondiente traducción oficial al castellano."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-8",
+          "number": "8",
+          "title": "Octavo.",
+          "content": "Los documentos originales podrán presentarse juntamente con fotocopia de los mismos y serán devueltos a los interesados, una vez extendida la diligencia de cotejo. Si las fotocopias estuvieran ya cotejadas y legalizadas ante notario o por las representaciones diplomáticas o consulares de España en el país de donde proceda el documento, no será necesaria la presentación simultanea del original."
+        },
+        {
+          "type": "articulo",
+          "id": "art-9",
+          "number": "9",
+          "title": "Noveno.",
+          "content": "1. El órgano que sea competente para la tramitación, de acuerdo con los criterios señalados en el apartado undécimo de la presente Orden, examinará el expediente y, en el supuesto de que la solicitud y la documentación presentada resultaran incompletas o no reunieran los requisitos establecidos en la presente Orden, requerirán al solicitante para que en un plazo de diez días subsane la deficiencia encontrada, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición.\n\n2. El plazo al que se refiere el párrafo anterior podrá ampliarse hasta tres meses si se trata de documentos que no reunieran los requisitos formales para surtir efectos en España o que, sin tener el carácter de preceptivos, fueran necesarios para la resolución del expediente y hubieran de obtenerse en el extranjero.\n\n3. En todo caso, los plazos que el Real Decreto 104/1988 establece para la resolución de los expedientes comenzarán a contar a partir de la fecha en que la documentación correspondiente a una determinada solicitud esté completa en las condiciones y con los requisitos que la presente Orden establece.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "1. El órgano que sea competente para la tramitación, de acuerdo con los criterios señalados en el apartado undécimo de la presente Orden, examinará el expediente y, en el supuesto de que la solicitud y la documentación presentada resultaran incompletas o no reunieran los requisitos establecidos en la presente Orden, requerirán al solicitante para que en un plazo de diez días subsane la deficiencia encontrada, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición.\n\n2. El plazo al que se refiere el párrafo anterior podrá ampliarse hasta tres meses si se trata de documentos que no reunieran los requisitos formales para surtir efectos en España o que, sin tener el carácter de preceptivos, fueran necesarios para la resolución del expediente y hubieran de obtenerse en el extranjero.\n\n3. En todo caso, los plazos que el Real Decreto 104/1988 establece para la resolución de los expedientes comenzarán a contar a partir de la fecha en que la documentación correspondiente a una determinada solicitud esté completa en las condiciones y con los requisitos que la presente Orden establece."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "1. La Dirección Provincial de Educación y Ciencia, Oficina de Educación y Ciencia, Oficina Consular o Subdirección General de Títulos, Convalidaciones y Homologaciones, en la que se hubiera presentado la solicitud, examinará el expediente y, en el supuesto de que dicha solicitud y la documentación presentada resultaran incompletas o no reunieran los requisitos establecidos en la presente Orden, requerirán al solicitante para que, en un plazo de diez días, subsane la deficiencia encontrada, con apercibimiento de que, si así no lo hiciere, se archivaría el expediente sin más trámite.\n\n2. El plazo al que se refiere el párrafo anterior podrá ampliarse hasta tres meses si se trata de documentos que no reunieran los requisitos formales para surtir efectos en España o que, sin tener el carácter de preceptivos, fueran necesarios para la resolución del expediente y hubieran de obtenerse en el extranjero.\n\n3. En todo caso, los plazos que el Real Decreto 104/1988 establece para la resolución de los expedientes comenzarán a contar a partir de la fecha en que la documentación correspondiente a una determinada solicitud esté completa en las condiciones y con los requisitos que la presente Orden establece."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-10",
+          "number": "10",
+          "title": "Décimo.",
+          "content": "1. Con objeto de hacer posible la inscripción condicional de los solicitantes dentro de los plazos legalmente establecidos, bien en Centros docentes, bien en exámenes oficiales, las solicitudes podrán ir acompañadas de un documento firmado por el interesado o su representante legal y ajustado al modelo que se publica como anexo II a la presente Orden. Este documento, una vez sellado por la Unidad de Registro donde hubiera sido presentada la solicitud correspondiente, tendrá el carácter de volante acreditativo de que tal solicitud ha sido presentada y, dentro del plazo de, vigencia del mismo, permitirá la mencionada inscripción en los mismos términos que si la homologación o convalidación hubiese sido concedida, aunque con carácter condicional y por el plazo en él fijado.\n\n2. El volante al que se refiere el párrafo anterior deberá cumplimentarse por duplicado. La Unidad de Registro donde se presente la solicitud entregará un ejemplar al solicitante y unirá el otro a la solicitud.\n\n3. Para que el volante pueda ser sellado por la Unidad de Registro y entregado al solicitante, éste deberá hacer constar en el mismo los estudios o exámenes para los que pretenda inscribirse.\n\n4. La formalización del volante se realizará bajo la personal responsabilidad del solicitante, o de su representante legal, y no prejuzgará la resolución final del expediente. En el supuesto de que dicha resolución no se produjera en los términos solicitados por el interesado e incluidos como tales en el citado volante, quedarán sin efecto los resultados de los exámenes realizados o de la inscripción producida como consecuencia de la utilización del mismo.\n\n5. Los plazos máximos de vigencia del volante son los siguientes:\n\na) Para la inscripción condicional, seis meses contados a partir de la fecha en que fue sellado por la Unidad de Registro.\n\nb) Una vez realizada la inscripción condicional el volante mantendrá su vigencia únicamente durante el curso académico en el que se haya realizado dicha inscripción, hasta la fecha de la firma del acta de la evaluación final.\n\nNo obstante, cuando hayan transcurrido los plazos previstos en los párrafos anteriores sin que se hubiera producido resolución expresa de la solicitud de homologación o convalidación por causas no imputables al solicitante, el órgano competente para la tramitación del procedimiento podrá expedir un nuevo volante, de oficio o a solicitud del interesado. El nuevo volante será remitido directamente al centro en el que el alumno se encuentre matriculado, consignando en el mismo su plazo de vigencia, que no podrá ser superior a un curso académico.\n\n6. Cuando concurran circunstancias que lo justifiquen, la Secretaría General Técnica del Departamento podrá, a través de las instrucciones a que se refiere la disposición final primera de la presente Orden, ampliar con carácter general los referidos plazos de vigencia del volante, sin necesidad de que se expidan nuevos volantes individuales.\n\n[Nota de Legis CPMDEM: el volant segellat permet inscriure's de manera condicional mentres el Ministeri resol, quan l'homologació o la convalidació és necessària (vegeu el número segon). Si la resolució és contrària, la inscripció i els exàmens queden sense efecte. És una lectura de Legis, sense suport escrit.]",
+          "versions": [
+            {
+              "versionId": "v3",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "1. Con objeto de hacer posible la inscripción condicional de los solicitantes dentro de los plazos legalmente establecidos, bien en Centros docentes, bien en exámenes oficiales, las solicitudes podrán ir acompañadas de un documento firmado por el interesado o su representante legal y ajustado al modelo que se publica como anexo II a la presente Orden. Este documento, una vez sellado por la Unidad de Registro donde hubiera sido presentada la solicitud correspondiente, tendrá el carácter de volante acreditativo de que tal solicitud ha sido presentada y, dentro del plazo de, vigencia del mismo, permitirá la mencionada inscripción en los mismos términos que si la homologación o convalidación hubiese sido concedida, aunque con carácter condicional y por el plazo en él fijado.\n\n2. El volante al que se refiere el párrafo anterior deberá cumplimentarse por duplicado. La Unidad de Registro donde se presente la solicitud entregará un ejemplar al solicitante y unirá el otro a la solicitud.\n\n3. Para que el volante pueda ser sellado por la Unidad de Registro y entregado al solicitante, éste deberá hacer constar en el mismo los estudios o exámenes para los que pretenda inscribirse.\n\n4. La formalización del volante se realizará bajo la personal responsabilidad del solicitante, o de su representante legal, y no prejuzgará la resolución final del expediente. En el supuesto de que dicha resolución no se produjera en los términos solicitados por el interesado e incluidos como tales en el citado volante, quedarán sin efecto los resultados de los exámenes realizados o de la inscripción producida como consecuencia de la utilización del mismo.\n\n5. Los plazos máximos de vigencia del volante son los siguientes:\n\na) Para la inscripción condicional, seis meses contados a partir de la fecha en que fue sellado por la Unidad de Registro.\n\nb) Una vez realizada la inscripción condicional el volante mantendrá su vigencia únicamente durante el curso académico en el que se haya realizado dicha inscripción, hasta la fecha de la firma del acta de la evaluación final.\n\nNo obstante, cuando hayan transcurrido los plazos previstos en los párrafos anteriores sin que se hubiera producido resolución expresa de la solicitud de homologación o convalidación por causas no imputables al solicitante, el órgano competente para la tramitación del procedimiento podrá expedir un nuevo volante, de oficio o a solicitud del interesado. El nuevo volante será remitido directamente al centro en el que el alumno se encuentre matriculado, consignando en el mismo su plazo de vigencia, que no podrá ser superior a un curso académico.\n\n6. Cuando concurran circunstancias que lo justifiquen, la Secretaría General Técnica del Departamento podrá, a través de las instrucciones a que se refiere la disposición final primera de la presente Orden, ampliar con carácter general los referidos plazos de vigencia del volante, sin necesidad de que se expidan nuevos volantes individuales.\n\n[Nota de Legis CPMDEM: el volant segellat permet inscriure's de manera condicional mentres el Ministeri resol, quan l'homologació o la convalidació és necessària (vegeu el número segon). Si la resolució és contrària, la inscripció i els exàmens queden sense efecte. És una lectura de Legis, sense suport escrit.]"
+            },
+            {
+              "versionId": "v2",
+              "effectiveDate": "1996-05-09",
+              "modifiedBy": {
+                "lawId": "orden-30-04-1996-homologacion",
+                "title": "Orde de 30 d'abril de 1996"
+              },
+              "content": "1. Con objeto de hacer posible la inscripción condicional de los solicitantes dentro de los plazos legalmente establecidos, bien en Centros docentes, bien en exámenes oficiales, las solicitudes podrán ir acompañadas de un documento firmado por el interesado o su representante legal y ajustado al modelo que se publica como anexo II a la presente Orden. Este documento, una vez sellado por la Unidad de Registro donde hubiera sido presentada la solicitud correspondiente, tendrá el carácter de volante acreditativo de que tal solicitud ha sido presentada y, dentro del plazo de, vigencia del mismo, permitirá la mencionada inscripción en los mismos términos que si la homologación o convalidación hubiese sido concedida, aunque con carácter condicional y por el plazo en él fijado.\n\n2. El volante al que se refiere el párrafo anterior deberá cumplimentarse por duplicado. La Unidad de Registro donde se presente la solicitud entregará un ejemplar al solicitante y unirá el otro a la solicitud.\n\n3. Para que el volante pueda ser sellado por la Unidad de Registro y entregado al solicitante éste deberá hacer constar en el mismo el Centro docente español en el que desea realizar la inscripción para continuar estudios o para realizar exámenes oficiales. La inscripción condicional sólo podrá realizarse en el Centro que figure en el volante, sin perjuicio de la normativa vigente sobre admisión de alumnos.\n\n4. La formalización del volante se realizará bajo la personal responsabilidad del solicitante, o de su representante legal, y no prejuzgará la resolución final del expediente. En el supuesto de que dicha resolución no se produjera en los términos solicitados por el interesado e incluidos como tales en el citado volante, quedarán sin efecto los resultados de los exámenes realizados o de la inscripción producida como consecuencia de la utilización del mismo.\n\n5. Los plazos máximos de vigencia del volante son los siguientes:\n\na) Para la inscripción condicional, seis meses contados a partir de la fecha en que fue sellado por la Unidad de Registro.\n\nb) Una vez realizada la inscripción condicional el volante mantendrá su vigencia únicamente durante el curso académico en el que se haya realizado dicha inscripción, hasta la fecha de la firma del acta de la evaluación final.\n\nNo obstante, cuando hayan transcurrido los plazos previstos en los párrafos anteriores sin que se hubiera producido resolución expresa de la solicitud de homologación o convalidación por causas no imputables al solicitante, el órgano competente para la tramitación del procedimiento podrá expedir un nuevo volante, de oficio o a solicitud del interesado. El nuevo volante será remitido directamente al centro en el que el alumno se encuentre matriculado, consignando en el mismo su plazo de vigencia, que no podrá ser superior a un curso académico."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "1. Con objeto de hacer posible la inscripción condicional de los solicitantes, dentro de los plazos legalmente establecidos, bien en centros docentes, bien en exámenes oficiales, las solicitudes podrán ir acompañadas de un documento firmado por el interesado y ajustado al modelo que se publica como anexo II a la presente Orden. Este documento, una vez sellado por la unidad de registro donde hubiera sido presentada la solicitud correspondiente, tendrá el carácter de volante acreditativo de que tal solicitud ha sido presentada y permitirá la mencionada inscripción en los mismos términos que si la homologación o convalidación hubiese sido concedida, aunque con carácter condicional.\n\n2. La formalización del volante al que se refiere el párrafo anterior, se realizará bajo la personal responsabilidad del solicitante y no prejuzgará la resolución final del expediente. En el supuesto de que dicha resolución no se produjera en los términos solicitados por el interesado e incluidos como tales en el citado volante, quedarán sin efecto los resultados de los exámenes realizados o de la inscripción producida como consecuencia de la utilización del mismo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "seccion",
+      "id": "sec-2",
+      "title": "Propuesta de resolución",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-11",
+          "number": "11",
+          "title": "Undécimo.",
+          "content": "Cuando los estudios o títulos cuya convalidación u homologación se solicita estén incluidos en una tabla de equivalencias aprobada por Orden del Ministerio de Educación, Cultura y Deporte y, por tanto, la resolución del expediente deba adoptarse de acuerdo con dicha tabla, los órganos competentes para tramitar los expedientes y formular la propuesta de resolución que corresponda, tanto favorable como desfavorable, serán los siguientes:\n\na) Las Áreas de Alta Inspección de Educación en las Comunidades Autónomas y las Direcciones Provinciales del Ministerio de Educación, Cultura y Deporte en Ceuta y Melilla, respecto de todas las solicitudes en las que el domicilio indicado por el interesado esté dentro de su ámbito territorial, con independencia del lugar de presentación.\n\nb) Las Consejerías de Educación y Ciencia de las Embajadas de España en el extranjero, respecto de todas las solicitudes presentadas en su ámbito, con independencia de la nacionalidad del solicitante o del sistema educativo a que se refieran.\n\nc) La Subdirección General de Títulos, Convalidaciones y Homologaciones, dependiente de la Secretaría General Técnica del Ministerio de Educación, Cultura y Deporte, en los demás casos.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "Cuando los estudios o títulos cuya convalidación u homologación se solicita estén incluidos en una tabla de equivalencias aprobada por Orden del Ministerio de Educación, Cultura y Deporte y, por tanto, la resolución del expediente deba adoptarse de acuerdo con dicha tabla, los órganos competentes para tramitar los expedientes y formular la propuesta de resolución que corresponda, tanto favorable como desfavorable, serán los siguientes:\n\na) Las Áreas de Alta Inspección de Educación en las Comunidades Autónomas y las Direcciones Provinciales del Ministerio de Educación, Cultura y Deporte en Ceuta y Melilla, respecto de todas las solicitudes en las que el domicilio indicado por el interesado esté dentro de su ámbito territorial, con independencia del lugar de presentación.\n\nb) Las Consejerías de Educación y Ciencia de las Embajadas de España en el extranjero, respecto de todas las solicitudes presentadas en su ámbito, con independencia de la nacionalidad del solicitante o del sistema educativo a que se refieran.\n\nc) La Subdirección General de Títulos, Convalidaciones y Homologaciones, dependiente de la Secretaría General Técnica del Ministerio de Educación, Cultura y Deporte, en los demás casos."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "1. Cuando los estudios o títulos cuya convalidación u homologación se solicita estén incluidos en una tabla de equivalencias aprobada por Orden y, por tanto, la resolución del expediente deba adoptarse de acuerdo con dicha tabla, la Dirección Provincial o la Subdirección General receptora de la solicitud examinará la documentación pertinente, formulará la propuesta de resolución que corresponda y remitirá dicha propuesta a la Secretaría General Técnica del Departamento.\n\n2. En el caso de las solicitudes recibidas en las Oficinas de Educación y Ciencia o en las Oficinas Consulares y en los supuestos, asimismo, de aplicación de tablas de equivalencias, los expedientes serán remitidos, respectivamente, a los Servicios de Alta Inspección que corresponda y a las Agregadurías de Educación del país respectivo, los cuales formularán las propuestas de resolución pertinentes y las remitirán a la Secretaria General Técnica del Departamento."
+            }
+          ]
+        },
+        {
+          "type": "articulo",
+          "id": "art-12",
+          "number": "12",
+          "title": "Duodécimo.",
+          "content": "Cuando no proceda la aplicación de las tablas a que se refiere el apartado anterior, la tramitación y propuesta de resolución corresponderán, en todo caso, a la Subdirección General de Títulos, Convalidaciones y Homologaciones, dependiente de la Secretaría General Técnica del Ministerio de Educación, Cultura y Deporte.",
+          "versions": [
+            {
+              "versionId": "v2",
+              "effectiveDate": "2003-02-28",
+              "modifiedBy": {
+                "lawId": "orden-ecd-3305-2002",
+                "title": "Orde ECD/3305/2002, de 16 de desembre"
+              },
+              "content": "Cuando no proceda la aplicación de las tablas a que se refiere el apartado anterior, la tramitación y propuesta de resolución corresponderán, en todo caso, a la Subdirección General de Títulos, Convalidaciones y Homologaciones, dependiente de la Secretaría General Técnica del Ministerio de Educación, Cultura y Deporte."
+            },
+            {
+              "versionId": "v1",
+              "effectiveDate": "1988-03-18",
+              "modifiedBy": null,
+              "content": "En los supuestos de expedientes cuya resolución no esté condicionada por el contenido de tablas de equivalencias aprobadas por Orden, los expedientes serán remitidos a la Subdirección General de Títulos, Convalidaciones y Homologaciones, la cual formulará la propuesta de resolución que proceda, de acuerdo con el contenido de los Tratados o Convenios Internacionales que resulten aplicables, con los principios mencionados en el artículo sexto del Real Decreto 104/1988, de 29 de enero, y, en su caso, con los informes de las comisiones de expertos a las que se refiere el artículo diez del citado Real Decreto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "seccion",
+      "id": "sec-3",
+      "title": "Comisiones de expertos",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-13",
+          "number": "13",
+          "title": "Decimotercero.",
+          "content": "1. En los supuestos en que no resulten aplicables Tratados ni Convenios Internacionales en los que España sea parte, ni tablas de equivalencias, la Subdirección General de Títulos, Convalidaciones y Homologaciones podrá someter los expedientes a informe de las Comisiones de expertos previstas en el artículo diez del Real Decreto 104/1988, de 29 de enero, antes de proceder a formular las propuestas de resolución pertinentes.\n\n2. Las Comisiones mencionadas en el párrafo anterior estarán integradas por expertos en las materias propias de los estudios y títulos de que se trate, se constituirán cada vez que su asesoramiento sea necesario para el análisis de los expedientes pendientes de resolución y sus miembros serán designados por el Secretario General Técnico del Departamento.\n\n3. El plazo para la emisión de los informes de las Comisiones de expertos será de un mes como máximo a partir del momento en que la comisión respectiva reciba la correspondiente petición de informe."
+        }
+      ]
+    },
+    {
+      "type": "seccion",
+      "id": "sec-4",
+      "title": "Resolución de los expedientes",
+      "content": "",
+      "children": [
+        {
+          "type": "articulo",
+          "id": "art-14",
+          "number": "14",
+          "title": "Decimocuarto.",
+          "content": "La resolución de los expedientes de homologación o convalidación se realizará mediante Orden del Ministro de Educación y Ciencia, firmada por delegación por el Secretario General Técnico del Departamento. Cada Orden podrá incluir la resolución de uno o de varios expedientes."
+        },
+        {
+          "type": "articulo",
+          "id": "art-15",
+          "number": "15",
+          "title": "Decimoquinto.",
+          "content": "El contenido de las Órdenes de homologación o convalidación se recogerá en credenciales individuales expedidas por la Subdirección General de Títulos, Convalidaciones y Homologaciones, que serán entregadas a los interesados y que surtirán los mismos efectos académicos que la documentación exigible a los alumnos del sistema educativo español para acreditar la superación de los estudios de que se trate o, en su caso, la posesión del título español correspondiente."
+        },
+        {
+          "type": "articulo",
+          "id": "art-16",
+          "number": "16",
+          "title": "Decimosexto.",
+          "content": "La entrega al interesado de la credencial a la que se refiere el número anterior se realizará a través de la dependencia –Subdirección General, Dirección Provincial, Oficina de Educación y Ciencia, Oficina Consular– en la que se hubiera presentado la correspondiente solicitud de convalidación u homologación. Por el mismo conducto se harán llegar a los interesados las resoluciones denegatorias que se produzcan."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria.",
+      "content": "Quedan derogadas las Órdenes de 25 de agosto de 1969 («Boletín Oficial del Estado» de 11 de noviembre); de 19 de febrero de 1979 («Boletín Oficial del Estado» de 3 de marzo), y 20 de marzo de 1981 («Boletín Oficial del Estado» del 28), así como cualquier otra disposición del mismo o de inferior rango que se oponga a lo establecido en la presente Orden."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera.",
+      "content": "Se autoriza a la Secretaría General Técnica del Departamento para dictar las instrucciones que resulten precisas para la aplicación de la presente Orden."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda.",
+      "content": "La presente Orden entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-i",
+      "title": "Anexo I. Modelo de solicitud",
+      "content": "[Nota de Legis CPMDEM: model de formulari. El BOE el publica com a imatge; vegeu el PDF oficial.]",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2003-02-28",
+          "modifiedBy": {
+            "lawId": "orden-ecd-3305-2002",
+            "title": "Orde ECD/3305/2002, de 16 de desembre"
+          },
+          "content": "[Nota de Legis CPMDEM: model de formulari. El BOE el publica com a imatge; vegeu el PDF oficial.]"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1988-03-18",
+          "modifiedBy": null,
+          "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Anexo I. Modelo de solicitud (anverso)».]\n\nDon/doña ..............................................................................................................., natural de .........................................................................................................................., de nacionalidad ................................................................................................................, con domicilio (a efectos de notificación) en calle/plaza ............................................., localidad ..............................., D.P. ..........., Provincia (1) ................... Teléfono ...................\n\nEXPONE que ha realizado los estudios del sistema educativo de .................................................... que se especifican en el reverso de la presente solicitud y cuya superación se acredita mediante los documentos que se adjuntan. Por ello, al amparo de lo dispuesto en el Real Decreto 104/1988, de 29 de enero, sobre homologación y convalidación de títulos y estudios extranjeros de educación no universitario («Boletín Oficial del Estado» de 17 de febrero de 1988),\n\nSOLICITA la convalidación/homologación de los mencionados estudios, y, en su caso, título o diploma por los correspondientes españoles de ................................................................................................................................................................................................ (2)\n\n...................... a ............ de ...................... de 19....\n\nFdo. ................................................\n\n(1) Si se solicita la convalidación para proseguir estudios españoles de EDB, BUP o FP, el domicilio deberá corresponder a la provincia en la que radique el Centro donde el solicitante vaya a cursar dichos estudios.\n\n(2) Especifiquese: Sexto de EGB, séptimo de EGB, título de Graduado Escolar, primero de BUP, segundo de BUP, título de Bachiller, Curso de Orientación Universitaria, título de Bachiller y COU, Formación Profesional de primer grado, Formación Profesional de segundo grado, Enseñanzas Musicales, etc.\n\n(Reverso)\n\n**A. Detalle de los estudios cursados**\n\n| Año académico | Sistema educativo/país | Centro | Cursos realizados | Exámenes oficiales superados | Títulos obtenidos |\n|---|---|---|---|---|---|\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n| 19 / 19 |  |  |  |  |  |\n\n**B. Relación de documentos que se adjuntan (1)**\n\n| Documentos | Presentados | Legalizados | Traducidos |\n|---|---|---|---|\n| Título o diploma/Certificaciones de exámenes terminales (2) | □ | □ | □ |\n| Certificación académica de estudios extranjeros | □ | □ | □ |\n| Libro de escolaridad/Certificación académica personal de estudios españoles (2) | □ | □ | □ |\n| Certificación acreditativa de nacionalidad/DNI/Libro de Familia (2) | □ | □ | □ |\n| Otros documentos de carácter académico | □ | □ | □ |\n\n(1) Esta parte de la solicitud debe ser cumplimentada por la dependencia central o periférica del Ministerio de Educación y Ciencia –o, en su caso, por la Oficina Consular– que recibe la solicitud. Póngase una cruz en el recuado que en cada caso corresponda.\n\n(2) Táchese, en su caso, lo que no proceda."
+        }
+      ]
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-ii",
+      "title": "Anexo II. Volante para la inscripción condicional en Centros docentes o en exámenes oficiales",
+      "content": "[Nota de Legis CPMDEM: model de formulari. El BOE el publica com a imatge; vegeu el PDF oficial.]",
+      "versions": [
+        {
+          "versionId": "v3",
+          "effectiveDate": "2003-02-28",
+          "modifiedBy": {
+            "lawId": "orden-ecd-3305-2002",
+            "title": "Orde ECD/3305/2002, de 16 de desembre"
+          },
+          "content": "[Nota de Legis CPMDEM: model de formulari. El BOE el publica com a imatge; vegeu el PDF oficial.]"
+        },
+        {
+          "versionId": "v2",
+          "effectiveDate": "1996-05-09",
+          "modifiedBy": {
+            "lawId": "orden-30-04-1996-homologacion",
+            "title": "Orde de 30 d'abril de 1996"
+          },
+          "content": "El que suscribe, don/doña, o su representante legal, don/doña ....................... ha presentado en la (1) ............................................................................. solicitud de convalidación/homologación de sus estudios extranjeros cursados en el sistema educativo de (2) .................................................. por los correspondientes españoles de (3) ...................................... y formaliza el presente volante a efectos de su inscripción provisional en el Centro (4) .......................................... como alumno de (5) .........................................en las condiciones establecidas en el número sexto de la Orden de .......... a ...... de.............. de 19.....\n\n(Sello de la Unidad de Registro)\n\n(instrucciones al dorso) Fdo.: ....................................................................\n\nNotas importantes:\n\n1. Plazos de vigencia del presente volante:\n\na) Para la inscripción condicional, seis meses contados a partir de la fecha que figura en el sello de la Unidad de Registro.\n\nb) Una vez realizada la inscripción condicional, el volante mantendrá su vigencia únicamente durante el curso académico en el que la inscripción se haya realizado.\n\n2. La formalización del presente volante no prejuzga la resolución final del expediente. En el supuesto de que dicha resolución no se produjera en los términos solicitados por el interesado e incluidos como tales en este volante, quedarán sin efecto los resultados de los exámenes realizados o de la inscripción producida como consecuencia de la utilización del mismo.\n\n(1) Dirección Provincial de Educación y Ciencia de ......................... Gobierno Civil de ................ Servicio de Alta Inspección de Oficina Consular de ................................ Subdirección General de Títulos, Convalidaciones y Homologaciones.\n\n(2) Indicar el país en el que se han realizado los estudios extranjeros que se pretenden convalidar u homologar.\n\n(3) Indicar los estudios españoles cuya convalidación u homologación desea obtener.\n\n(4) Indicar el nombre y dirección del Centro en el que va a realizar la inscripción provisional. Si solicita inscripción provisional en un Centro distinto del que indique en este volante, el Centro no estará obligado a realizarla.\n\n(5) Indicar el curso o el examen oficial en el que se desea."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1988-03-18",
+          "modifiedBy": null,
+          "content": "[Nota de Legis CPMDEM: en esta redacció, el títol era «Anexo II. Volante para inscripción condicional en Centros docentes o en exámenes oficiales».]\n\nEl que suscribe, don/doña ............................................................................................., ha presentado en la ......................................................................................................... (1) solicitud de convalidación/homologación de sus estudios extranjeros cursados en el sistema educativo de ............................................................................................................ por los correspondientes españoles de ............................................................................... y formaliza el presente volante a efectos de su inscripción provisional en: ................................................................. (2) en las condiciones establecidas en el número décimo de la Orden de ............................................. («Boletín Oficial del Estado» de ............................).\n\n.................................... a .......... de ...................... de 19......\n\n(Sello de la Unidad de Registro) Fdo.: ........................................\n\n(1) Dirección Provincial de Educación y Ciencia de ............................................................................, Oficina de Educación y Ciencia de .................................................................................................................. Oficina Consular de .........................................................................., Subdirección General de Títulos, Convalidaciones y Homologaciones.\n\n(2) Curso del sistema educativo español o exámenes oficiales de que se trate."
+        }
+      ]
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "lawId": "real-decreto-104-1988",
+        "title": "Reial Decret 104/1988, de 29 de gener",
+        "articles": [
+          "art-7",
+          "df-unica"
+        ],
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "orden-30-04-1996-homologacion",
+        "title": "Orde de 30 d'abril de 1996",
+        "type": "modifica",
+        "articles": [
+          "art-10",
+          "anexo-ii"
+        ],
+        "date": "1996-04-30",
+        "description": "Volant d'inscripció condicional: apartat dècim i annex II"
+      },
+      {
+        "lawId": "orden-ecd-3305-2002",
+        "title": "Orde ECD/3305/2002, de 16 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-2",
+          "art-3",
+          "art-4",
+          "art-7",
+          "art-9",
+          "art-10",
+          "art-11",
+          "art-12",
+          "anexo-i",
+          "anexo-ii"
+        ],
+        "date": "2002-12-16",
+        "description": "Documents per als ensenyaments de règim especial, legalització, òrgans que tramiten i models nous"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "orden-25-08-1969-estudios-extranjeros",
+        "title": "Orde de 25 d'agost de 1969",
+        "type": "deroga"
+      },
+      {
+        "lawId": "orden-19-02-1979-estudios-extranjeros",
+        "title": "Orde de 19 de febrer de 1979",
+        "type": "deroga"
+      },
+      {
+        "lawId": "orden-20-03-1981-estudios-extranjeros",
+        "title": "Orde de 20 de març de 1981",
+        "type": "deroga"
+      }
+    ],
+    "concordances": []
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1988-03-14",
+    "signatories": [
+      {
+        "name": "José María Maravall Herrero",
+        "role": "Ministre d'Educació i Ciència"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

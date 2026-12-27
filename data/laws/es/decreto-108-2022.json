@@ -465,6 +465,11 @@
       {
         "title": "Corrección de errores del Decreto 108/2022 (DOGV 9464, 07/11/2022)",
         "description": "Afecta al art. 35.5, la DA 3.ª, las DT 3.ª y 4.ª y varios anexos; no a los artículos transcritos aquí. https://dogv.gva.es/datos/2022/11/07/pdf/2022_10265.pdf"
+      },
+      {
+        "lawId": "real-decreto-534-2024",
+        "title": "RD 534/2024 - Prueba de acceso a la universidad",
+        "description": "Del Bachiller obtenido con el título profesional a la prueba de acceso (art. 12.4)"
       }
     ]
   },

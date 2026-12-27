@@ -483,6 +483,11 @@
         "lawId": "real-decreto-806-2006",
         "title": "RD 806/2006 - Paso de los cursos LOGSE a la LOE",
         "description": "Calendario de implantación y equivalencias con el plan LOGSE"
+      },
+      {
+        "lawId": "real-decreto-272-2022",
+        "title": "RD 272/2022 - Nivel de los títulos en España y Europa (MECU)",
+        "description": "Nivel 4A: el título profesional de danza"
       }
     ]
   },

@@ -289,6 +289,11 @@
       {
         "lawId": "real-decreto-242-2009",
         "title": "Real Decreto 242/2009 - Convalidaciones EEPP Música y Danza con ESO y Bachillerato"
+      },
+      {
+        "lawId": "real-decreto-534-2024",
+        "title": "RD 534/2024 - Prueba de acceso a la universidad",
+        "description": "Bachiller obtenido con el título profesional: art. 23 del RD 243/2022 y art. 12.4 del RD 534/2024"
       }
     ]
   },

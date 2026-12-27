@@ -828,6 +828,16 @@
         "lawId": "real-decreto-611-2025",
         "title": "Reial Decret 611/2025 - Calendari de la Llei 1/2024",
         "description": "Fixava el termini per a aprovar esta norma (art. 5)"
+      },
+      {
+        "lawId": "real-decreto-272-2022",
+        "title": "RD 272/2022 - Nivell dels títols a Espanya i Europa (MECU)",
+        "description": "Marc de qualificacions que cita l'art. 3"
+      },
+      {
+        "lawId": "real-decreto-534-2024",
+        "title": "RD 534/2024 - Prova d'accés a la universitat",
+        "description": "Prova per a majors de 25 anys que cita l'art. 18"
       }
     ]
   },

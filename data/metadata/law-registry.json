@@ -1148,6 +1148,41 @@
       "status": "ingested",
       "category": "convalidaciones",
       "notes": "BOE-A-1988-20875, consolidada; incluye la corrección de erratas de 17/09/1988. Anterior a 1990: excepción. Etiqueta en las adicionales. Nota en el número primero. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-733-1995",
+      "title": "RD 733/1995 - Expedición de los títulos LOGSE",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "BOE-A-1995-13292, consolidado, sin modificaciones. Rige los títulos LOGSE. Etiqueta en las adicionales 1 a 3. Notas en los arts. 1 y 4. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-272-2022",
+      "title": "RD 272/2022 - Nivel de los títulos en España y Europa (MECU)",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "BOE-A-2022-7490, consolidado, sin modificaciones. Nombra los títulos profesionales de música y danza (nivel 4A). Nota en el art. 4. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-534-2024",
+      "title": "RD 534/2024 - Prueba de acceso a la universidad",
+      "status": "ingested",
+      "category": "titulaciones",
+      "notes": "BOE-A-2024-11858, consolidado. Interesa el art. 12.4 (Bachiller con el título profesional). Etiqueta en lo que no toca a ese alumnado. Notas en los arts. 12 y 15. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-104-1988",
+      "title": "RD 104/1988 - Estudios extranjeros no universitarios: homologar y convalidar",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-1988-3987, consolidado. Anterior a 1990: excepción. No nombra las artísticas, pero el Ministerio las tramita por esta vía. Notas en los arts. 1 y 15. Solo en castellano."
+    },
+    {
+      "slug": "orden-14-03-1988-estudios-extranjeros",
+      "title": "O 14/03/1988 - Estudios extranjeros: documentos y matrícula condicional",
+      "status": "ingested",
+      "category": "convalidaciones",
+      "notes": "BOE-A-1988-6938, consolidada. Anterior a 1990: excepción. Arts. 2 (cuándo no hace falta convalidar) y 4.2 (régimen especial). Los anexos vigentes son imagen. La Orden de 30/04/1996 (BOE-A-1996-10210) NO se ingesta: sus tablas son de ESO y Bachillerato; las tres reglas generales se resumen en las concordancias del RD 104/1988. Solo en castellano."
     }
   ]
 }

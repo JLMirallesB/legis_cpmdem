@@ -1,0 +1,210 @@
+{
+  "id": "real-decreto-733-1995",
+  "slug": "real-decreto-733-1995",
+  "type": "real_decreto",
+  "number": "733/1995",
+  "date": "1995-05-05",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "131",
+    "date": "1995-06-02",
+    "url": "https://www.boe.es/eli/es/rd/1995/05/05/733",
+    "pdfUrl": "https://www.boe.es/boe/dias/1995/06/02/pdfs/A16192-16197.pdf"
+  },
+  "title": "Reial Decret 733/1995, de 5 de maig, sobre expedició de títols acadèmics i professionals corresponents als ensenyaments establits per la Llei Orgànica 1/1990, de 3 d'octubre, d'Ordenació General del Sistema Educatiu",
+  "titleShort": "RD 733/1995 - Expedició dels títols LOGSE",
+  "category": "titulaciones",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigent",
+    "effectiveDate": "1995-06-03"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nLa Constitución española establece, en su artículo 149.1.30.ª, como competencia exclusiva del Estado, la regulación de las condiciones de obtención, expedición y homologación de títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en la materia. La Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, en su artículo 4.4, especifica que los títulos académicos y profesionales serán homologados por el Estado y expedidos por las Administraciones educativas en las condiciones previstas en dicha Ley y por las normas básicas y específicas que al efecto se dicten. Para dar cumplimiento a lo dispuesto en el citado artículo, procede aprobar tales normas reguladoras de las condiciones en las que habrá de llevarse a cabo, por las Administraciones educativas competentes, la expedición de los títulos correspondientes a estudios establecidos por la Ley Orgánica 1/1990, de 3 de octubre, garantizando su carácter oficial, a efectos de su validez en todo el territorio español y de su reconocimiento internacional.\n\nEn el proceso de elaboración del presente Real Decreto ha emitido informe el Consejo Escolar del Estado, han sido consultadas las Comunidades Autónomas en el seno de la Conferencia de Educación y el Ministro para las Administraciones Públicas ha dado su aprobación previa.\n\nEn su virtud, a propuesta del Ministro de Educación y Ciencia, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 5 de mayo de 1995,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1. Administración educativa expedidora.",
+      "content": "Los títulos académicos y profesionales acreditativos de la superación de las enseñanzas reguladas en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con validez en todo el territorio español, serán expedidos por la Administración educativa a cuyo ámbito de competencia pertenezca el centro docente en el que se hayan concluido los estudios correspondientes.\n\n[Nota de Legis CPMDEM: esta norma regix els títols del pla LOGSE, també el títol professional de música o de dansa que s'obtenia en acabar el grau mitjà. Els títols de plans anteriors a la LOGSE es regixen pel Reial Decret 1564/1982 i l'Orde de 24 d'agost de 1988 (disposició transitòria primera), i els actuals, pel Reial Decret 1850/2009, que en la disposició addicional segona manté este reial decret per als títols LOGSE. És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2. Modelo general de título.",
+      "content": "1. Los títulos serán expedidos, en nombre del Rey, por el Ministro de Educación y Ciencia o por el órgano correspondiente de la Comunidad Autónoma de que se trate, de acuerdo con el modelo que se incluye como anexo I del presente Real Decreto y con la totalidad de los elementos identificativos que figuran en el mismo. La denominación de los títulos quedará reservada en exclusiva para cada uno de ellos.\n\n2. Los títulos se expedirán en castellano con las especificaciones y diligencias que sobre su texto se establecen en el anexo II y en la cartulina soporte cuyas características mínimas se determinan en el anexo III. Las Comunidades Autónomas con lengua cooficial distinta del castellano podrán expedir los títulos en castellano o en texto bilingüe. En este caso se expedirán en un solo documento redactado en castellano y en la otra lengua oficial de la Comunidad Autónoma, en tipos de letra de igual rango."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo 3. Iniciación del procedimiento.",
+      "content": "1. El procedimiento de expedición de títulos se iniciará a solicitud del interesado y previo pago de los derechos correspondientes, excepto el procedimiento de expedición del título de Graduado en Educación Secundaria que se iniciará de oficio y no estará sujeto al pago de derechos.\n\n2. La propuesta de expedición de un título sólo podrá efectuarse si el interesado ha cumplido previamente los requisitos que para su obtención exigen las normas vigentes y ha abonado, en su caso, los correspondientes derechos."
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Artículo 4. Registros de las Administraciones públicas.",
+      "content": "1. Los títulos quedarán inscritos en un Registro público de titulados que a estos efectos existirá en cada una de las Administraciones educativas competentes.\n\n2. Respecto a la constitución y funcionamiento de estos registros y en particular en el acceso a sus datos, se observarán las previsiones que establece la Ley Orgánica 5/1992, de 29 de octubre, de regulación del tratamiento automatizado de los datos de carácter personal y las contenidas en el artículo 37 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.\n\n3. Sin perjuicio de los criterios de organización y funcionamiento que establezca para su Registro, cada Administración educativa deberá atribuir a cada título una clave identificativa que se imprimirá en el mismo como medida de autenticidad. El Ministerio de Educación y Ciencia, en coordinación con las Administraciones educativas competentes, determinará el contenido de dicha clave.\n\n[Nota de Legis CPMDEM: les lleis que cita este article estan derogades. La protecció de dades es regix hui pel Reglament (UE) 2016/679 i la Llei Orgànica 3/2018, i el procediment, per la Llei 39/2015. És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Artículo 5. Registro central de títulos.",
+      "content": "1. Se crea, en la Subdirección General de Títulos, Convalidaciones y Homologaciones del Ministerio de Educación y Ciencia, un Registro central de títulos.\n\n2. Conforme a lo establecido en el apartado 1, párrafos c) y d) del artículo 4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, los órganos correspondientes de las Administraciones educativas darán traslado de las inscripciones registrales al Registro central, en el plazo de un mes contado desde la fecha del correspondiente asiento registral.\n\n3. El Ministerio de Educación y Ciencia, en coordinación con las Administraciones educativas competentes, podrá establecer que dicho traslado se realice en soporte informático acompañado de listado certificado de su contenido.\n\n4. Al Registro central de títulos le será de aplicación lo dispuesto en el apartado 2 del artículo 4."
+    },
+    {
+      "type": "articulo",
+      "id": "art-6",
+      "number": "6",
+      "title": "Artículo 6. Terminación del procedimiento.",
+      "content": "El plazo máximo para resolver el procedimiento de expedición de los títulos a los que se refiere este Real Decreto será de un año contado desde el día en que la solicitud haya tenido entrada en cualquiera de los Registros del órgano competente. Respecto de los títulos de expedición gratuita, el procedimiento deberá terminarse en igual plazo, contado éste desde la fecha de terminación de los estudios."
+    },
+    {
+      "type": "articulo",
+      "id": "art-7",
+      "number": "7",
+      "title": "Artículo 7. Tasas.",
+      "content": "Las tasas que hayan de abonar los interesados, en los casos y por los conceptos que procedan, constituirán ingresos exigibles por la Administración que expida los títulos."
+    },
+    {
+      "type": "articulo",
+      "id": "art-8",
+      "number": "8",
+      "title": "Artículo 8. Procedimiento de reexpedición.",
+      "content": "1. Los títulos cuya expedición se regula en este Real Decreto son documentos públicos. Cualquier modificación, alteración o enmienda que legalmente proceda efectuar en su contenido exigirá su reexpedición material por procedimiento análogo al seguido para la expedición del original.\n\nProcederá la expedición de duplicado de un título en los casos de extravío, destrucción total o parcial, o rectificación del original. Cuando la expedición de un duplicado se deba a causas atribuibles al interesado, correrá a su cargo el abono de los correspondientes derechos.\n\n2. En el duplicado que se expida deberá figurar impresa la misma clave registral que en el original respectivo."
+    },
+    {
+      "type": "articulo",
+      "id": "art-9",
+      "number": "9",
+      "title": "Artículo 9. Fundamento legal.",
+      "content": "Este Real Decreto, se dicta al amparo de lo dispuesto en el artículo 149.1.30.ª de la Constitución y de acuerdo con lo establecido en el artículo 4.4 de la Ley Orgánica de Ordenación General del Sistema Educativo."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Títulos obtenidos en centros españoles en el extranjero.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Títulos obtenidos en centros incluidos en el Convenio de cooperación con el Ministerio de Defensa.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Títulos obtenidos en Escuelas Oficiales de Idiomas.",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-4",
+      "title": "Disposición adicional cuarta. Medios del Registro central.",
+      "content": "El Ministerio de Educación y Ciencia atenderá, con sus actuales medios personales y materiales, las tareas del Registro central de títulos."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-1",
+      "title": "Disposición transitoria primera. Títulos anteriores a la L.O.G.S.E.",
+      "content": "La expedición de los títulos, diplomas y certificados correspondientes al sistema educativo anterior al establecido por la Ley Orgánica 1/1990, de 3 de octubre, seguirá rigiéndose por el Real Decreto 1564/1982, de 18 de junio, y por sus normas complementarias, sin perjuicio de lo establecido en la disposición adicional tercera del presente Real Decreto."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-2",
+      "title": "Disposición transitoria segunda. Expedición temporal por el Ministerio de Educación y Ciencia.",
+      "content": "Los títulos a los que se refiere el presente Real Decreto, correspondientes a estudios terminados en centros situados en las Comunidades Autónomas que no se encuentran en el pleno ejercicio de sus competencias en materia educativa, se expedirán por el Ministerio de Educación y Ciencia hasta que se efectúen los respectivos traspasos de funciones y servicios."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Medidas complementarias.",
+      "content": "Las Administraciones educativas competentes adoptarán cuantas medidas sean precisas para la aplicación del presente Real Decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Entrada en vigor.",
+      "content": "El presente Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-i",
+      "title": "Anexo I. (Modelo general de texto de título)",
+      "content": "**JUAN CARLOS I, REY DE ESPAÑA**\n\ny en su nombre el/la ........................................................................................................ (1)\n\nConsiderando que, conforme a las disposiciones y circunstancias prevenidas por la legislación vigente,\n\nDon/doña ......................................................................................................................., nacido/a el día ........... de ............................. de ............... en ............................................., de nacionalidad ..................................................., con DNI o pasaporte ................................ha superado los estudios regulados en .................................. (2) y en (3), .........................., en (4) ........................................., en (5) .................................................., con la calificación de (6) ........................................., expide a su favor, el presente\n\nTítulo de .........................................................................................................................en la especialidad, profesión, modalidad, etc. (en su caso) .......................................................................................................................................... con carácter oficial y validez en todo el territorio español que le faculta para ejercer los derechos que a este título otorgan las disposiciones vigentes.\n\n............................................................... a ............. de ................................. de ............\n\nEl/la interesado/a,\nEl/la ................................ (1)\nEl/la Secretario/a general técnico/a, El/la Director/a general de .........................., u Órgano competente de la C.A.\n\n(1) El Ministro de Educación y Ciencia o el Órgano correspondiente de la Comunidad Autónoma respectiva.\n\n(2) Real Decreto por el que se establecen las enseñanzas mínimas.\n\n(3) Norma que aprueba el plan de estudios.\n\n(4) Centro docente donde el alumno finalizó los correspondientes estudios (con expresión de su denominación, número de código, municipio y provincia).\n\n(5) Mes y año de finalización de los estudios o superación de la prueba final.\n\n(6) La expresión «con la calificación de» se incluirá solamente en aquellos supuestos en los que exista tal calificación final, en virtud de una norma de carácter básico."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-ii",
+      "title": "Anexo II. Especificaciones que deben reunir los textos de los títulos académicos y profesionales correspondientes a las enseñanzas establecidas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo",
+      "content": "Los títulos, diplomas y certificados oficiales mencionados serán expedidos de acuerdo con los siguientes requisitos:\n\n**Primero.**\n\na) El soporte de los títulos será del material especificado en el anexo III de este Real Decreto y llevará incorporado determinadas marcas de seguridad. En el proceso de impresión de atributos y en la personalización de los títulos se incorporarán, asimismo, marcas de seguridad contra la falsificación.\n\nPor razones de seguridad, las características básicas de los soportes que se determinan en este Real Decreto podrán ser actualizadas por el Ministerio de Educación y Ciencia en coordinación con las Administraciones educativas competentes.\n\nb) Los soportes llevarán incorporado el Escudo de España con las características definidas por la Ley 33/1981, de 5 de octubre, y el Real Decreto 2964/1981, de 18 de diciembre.\n\nc) Estarán numerados mediante series alfanuméricas cuyo control corresponderá a las unidades responsables del proceso de expedición y contendrán las características que los identifiquen como soporte de un título español de validez general. Asimismo las Comunidades Autónomas podrán incorporar a los títulos que expidan su propio Escudo u otros, de tamaño no superior que el Escudo de España, así como las orlas, colores y grafismos que estimen convenientes.\n\nd) Los títulos llevarán impreso todo su texto así como las firmas de los cargos que tengan la competencia atribuida en la Administración de la Comunidad Autónoma respectiva. Los títulos que corresponde expedir al Ministro de Educación y Ciencia llevarán impresa la firma de dicha Autoridad y la del Secretario general técnico o Director general del Departamento que tengan la competencia atribuida.\n\ne) No se incorporará inscripción alguna no impresa en el anverso, salvo la firma del interesado.\n\nf) Cada Administración expedidora, previamente a la entrega del correspondiente título al interesado, incorporará un sello en seco del motivo de su elección, en todos los títulos que expida. Las Comunidades Autónomas remitirán previamente muestra de dicho motivo al Ministerio de Educación y Ciencia a efectos de conocimiento y garantía de seguridad.\n\n**Segundo.**\n\n1. En el anverso de los títulos, según modelo general del anexo I, deberán figurar, necesariamente, las siguientes menciones:\n\na) Referencia expresa a que el título se expide en nombre del Rey por el Ministro de Educación y Ciencia o autoridad de la Comunidad Autónoma competente en la materia, según corresponda por razón del territorio, con arreglo a la siguiente fórmula: Juan Carlos I, Rey de España, y en su nombre el Ministro de Educación y Ciencia/el Órgano correspondiente de la Comunidad Autónoma. La mención «Juan Carlos I, Rey de España» se imprimirá en la parte superior central del título, en tipo de letra más destacado y exclusivamente en castellano.\n\nb) Expresión de que el título se expide para acreditar la superación de los estudios conducentes a la obtención del título español que proceda, incluida la mención relativa a la especialidad, profesión, modalidad, etc., de acuerdo con lo previsto en el artículo 2 del presente Real Decreto y normas concordantes y con los efectos que otorgan las disposiciones vigentes.\n\nc) Nombre y apellidos –en letra destacada–, lugar y fecha de nacimiento y nacionalidad del interesado, tal como figuren en su documento nacional de identidad, pasaporte, cédula de identidad o documento oficial análogo de su país de origen.\n\nd) Denominación y localización del centro en el que finalizaron los estudios conducentes a la obtención de la titulación correspondiente; mes y año en que el alumno finalizó dichos estudios y, si procede legalmente, calificación final obtenida.\n\ne) Lugar y fecha de expedición del título. Esta última coincidirá con la del pago de los derechos de expedición y, en el caso de que sea gratuito por exención de la tasa, con la fecha de la solicitud. En los títulos que hayan de expedirse de oficio, la fecha de expedición coincidirá con la fecha de la propuesta formulada por el centro docente.\n\nf) Clave identificativa del carácter oficial del título, que estará compuesta por el código del Registro oficial de titulados de la Comunidad Autónoma respectiva.\n\n2. En el anverso de los títulos figurarán tres firmas. En el caso de las Comunidades Autónomas, la del Órgano que corresponda, la del titular del Órgano Directivo responsable del control de la expedición de los títulos de la Comunidad y la del interesado. En los títulos que expida el Ministerio de Educación y Ciencia las firmas serán las del Ministro, Secretario general técnico del Departamento o Director general responsable de la expedición e interesado. En ambos supuestos las dos firmas primeras irán impresas.\n\nEn el anverso deberá figurar, asimismo, la mención a las normas que amparan la oficialidad de los estudios, tanto las de ámbito estatal como las propias de la Comunidad Autónoma, y las que afecten a su eficacia. Si se trata de expedición de un duplicado se hará constar, en su caso, mediante alguna de las diligencias que se incluyen en el apartado tercero de este anexo.\n\nEn el caso de títulos bilingües, dichas diligencias podrán imprimirse en castellano y en la otra lengua cooficial de la Comunidad Autónoma respectiva.\n\n3. En el reverso –ángulo superior izquierdo– se imprimirá, en primer lugar, la diligencia relativa al asiento en el Libro de Registro de recepción y entrega de títulos que se lleve en el centro docente responsable de garantizar su control.\n\nEn la parte inferior del reverso se reservará espacio para las diligencias necesarias (colegiación, legalización, en su caso, para que los títulos puedan surtir efectos en el extranjero...).\n\n**Tercero.**\n\nModelos de diligencias que deberán imprimirse, en cada caso, en la parte inferior izquierda del anverso del título, bajo el lugar destinado a la firma del interesado en los supuestos que se indican:\n\n| Textos de las diligencias | Modelos de tipos de títulos y norma aplicable |\n|---|---|\n| Este título sustituye al expedido con fecha .......... ........................... por ................................... (1) (1) Extravío. Deterioro. Rectificación. Cambio de nombre y/o apellidos, nacionalidad, etc., por causa legal, etc. | Títulos que se expiden con carácter de duplicado. (Artículo 8 del presente Real Decreto.) |\n| Para poder ejercer en España, el poseedor del presente título deberá someterse a las condiciones establecidas en la Ley Orgánica 7/1985, sobre Derechos y Libertades de los extranjeros en España, y en las disposiciones que la desarrollan. | Títulos que se expiden a ciudadanos extranjeros, excepto nacionales de países miembros de la Unión Europea y del Principado de Andorra. Disposición adicional segunda de la Ley Orgánica 7/1985, de 1 de julio, Orden de 30 de julio de 1986, sobre expedición de títulos españoles a ciudadanos de Estados miembros de la CEE («Boletín Oficial del Estado» de 6 de agosto). |\n| Este título/diploma/certificado queda invalidado por fallecimiento del titular. | Títulos cuyo poseedor haya fallecido. |\n| Este título es equivalente al oficial ........................ de .......................... según establece el artículo de ..................................................................... | Títulos a los que se reconoce legalmente la equivalencia con otros oficiales con validez en todo el territorio español. |"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-iii",
+      "title": "Anexo III. Materiales de los soportes, características mínimas de seguridad, formatos y tamaños",
+      "content": "1. Características de los elementos a emplear:\n\na) Papel:\n\n1.º Composición fibrosa: sin pasta mecánica (o similares), ni pasta semiquímica.\n\n2.º Grado de blancura de 80 a 86 por 100 (norma UNE 57-062).\n\n3.º Opacidad: ≥ 93 por 100 (UNE 57-063).\n\n4.º Porosidad: entre 100 y 200 ml/min medido en aparato Bendtsen (UNE 57-066).\n\n5.º Lisura: entre 150 y 300 ml/min medido en aparato Bendtsen (UNE 57-080).\n\n6.º Resistencia mecánica a la rotura (UNE 57-028):\n\nLongitud de rotura en sentido longitudinal ≥ 5,8 km.\n\nLongitud de rotura en sentido transversal ≥ 3 km.\n\n7.º Alargamiento:\n\nEn sentido longitudinal ≥ 2 por 100.\n\nEn sentido transversal ≥ 3,5 por 100.\n\n8.º Estabilidad dimensional, en sentido transversal, ≥ 2 por 100, por inmersión al agua (UNE 57-049).\n\n9.º Llevar perfectamente indicada la dirección de la fibra o sentido máquina.\n\n10. Índice de rasgado: ≥ al 70 media de las medidas en la dirección longitudinal y transversal del papel (UNE 57-033).\n\n11. Tener un gramaje de 160 g/m2 (± 4 por 100) (UNE 57-009).\n\n12. El soporte debe tener un pH entre 7 y 9.\n\n13. Carente de blanqueantes ópticos.\n\nb) Tintas:\n\nLas tintas utilizadas en la impresión han de ser físicoquímicamente estables y de forma especial frente a la abrasión y al efecto decolorante de la luz:\n\n1.º Solidez a la luz: mínimo admisible «5» en la escala de lana.\n\n2.º Tratamiento adicional de protección para elevar la solidez, especialmente en los tonos del entorno del amarillo magenta.\n\n3.º Protección de las tintas metalizadas contra la oxidación.\n\n4.º Las tintas invisibles, especialmente el azul, deben ser anclables y resistentes a la migración y corrimiento.\n\nc) Colores:\n\nEl Escudo de España deberá reunir los requisitos establecidos en la Ley 33/1981, de 5 de octubre, y en el Real Decreto 2964/1981, de 18 de diciembre, si bien el rojo puede obtenerse de masas de magenta y amarillo, y el verde de masas de cian y amarillo, manteniendo los demás colores, al objeto de aminorar la utilización de tintas.\n\nEl texto «Juan Carlos I, Rey de España», irá impreso en azul cian.\n\nEl fondo de la cartela deberá ir estampado en una trama de 133 líneas por centímetro cuadrado, a un 20 por 100 de color amarillo (pantone 130 U).\n\n2. Características mínimas de seguridad:\n\na) Papel:\n\n1.º Atributos luminiscentes incluidos en la masa del soporte en dos colores (a determinar).\n\n2.º Reactivo contra borrado químico.\n\n3.º Marca al agua del Escudo de España de 2,5 centímetros de alto en el ángulo inferior izquierdo de la cartela, que se determina en el siguiente apartado de formatos y tamaños.\n\nb) Impresión:\n\n1.º Tintas luminiscentes visibles.\n\n2.º Tintas luminiscentes invisibles.\n\n3.º Tintas metaméricas con un máximo de un 20 por 100 de diferencia de intensidad.\n\nc) Diseño:\n\n1.º Indiana o trama de fondo.\n\n2.º Orla de seguridad.\n\nd) Atributos:\n\n1.º Control alfanumérico.\n\n2.º Registro Autonómico.\n\n3.º Sello en seco.\n\n4.º Siglas identificativas de las diferentes familias de títulos y de las diferentes administraciones educativas, estampadas en el ángulo inferior izquierdo.\n\n3. Formatos y tamaños:\n\nLa impresión se realizará en un solo tamaño de papel UNE.A-3 (297 × 420 milímetros) y dos modelos (uno para títulos expedidos por el Ministerio de Educación y Ciencia y el otro para los expedidos por las Administraciones de las Comunidades Autónomas competentes en materia educativa) cuya única diferencia es la ubicación del Escudo de España, que en los títulos que expida el Ministerio de Educación y Ciencia irá en el anverso centrado arriba y en el modelo para expedición por las demás Administraciones educativas se situará en el ángulo superior izquierdo para de esta forma dejar espacio análogo en el ángulo superior derecho para que pueda imprimirse, en su caso, el Escudo de la Comunidad Autónoma respectiva como sugieren las imágenes que figuran al final de este anexo. La cartela en ambos modelos irá centrada al eje vertical con un margen superior de 97 milímetros y un margen inferior de 30 milímetros.\n\nContendrá una reserva no impresa en el ángulo inferior izquierdo de la cartela de 4 centímetros de diámetro, a 5 milímetros de su margen izquierdo y a 25 milímetros del inferior. En el ángulo inferior derecho se realizará una reserva análoga destinada a la impresión del sello en seco.\n\n[Nota de Legis CPMDEM: models de títol. El BOE el publica com a imatge; vegeu el PDF oficial.]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [
+      {
+        "title": "Llei Orgànica 1/1990, de 3 d'octubre, d'Ordenació General del Sistema Educatiu (art. 4.4)",
+        "relationship": "desarrollo"
+      }
+    ],
+    "priorAffectations": [],
+    "posteriorAffectations": [],
+    "derogations": [],
+    "concordances": [
+      {
+        "title": "Orde de 30 d'abril de 1996 (BOE-A-1996-10209)",
+        "description": "Desplega els arts. 4.3 i 5: clau dels títols i Registre central"
+      },
+      {
+        "title": "Reial Decret 1564/1982, de 18 de juny",
+        "description": "Títols anteriors a la LOGSE (disposició transitòria primera)"
+      },
+      {
+        "lawId": "orden-24-08-1988-titulos",
+        "title": "O 24/08/1988 - Expedició de títols de plans antics",
+        "description": "Títols LOGSE, pel RD 733/1995; els anteriors, per l'Orde de 1988 (disposició transitòria primera)"
+      },
+      {
+        "lawId": "real-decreto-1850-2009",
+        "title": "RD 1850/2009 - Expedició de títols",
+        "description": "Títols LOGSE, pel RD 733/1995; els actuals, pel RD 1850/2009 (disposició addicional 2a)"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1995-05-05",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Gustavo Suárez Pertierra",
+        "role": "Ministre d'Educació i Ciència"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}
