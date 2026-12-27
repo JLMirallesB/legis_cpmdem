@@ -1549,7 +1549,7 @@
   "legalAnalysis": {
     "enactedPursuantTo": [
       {
-        "title": "Constitució Espanyola, art. 49",
+        "title": "Llei 26/2011, d'1 d'agost, d'adaptació normativa a la Convenció sobre els Drets de les Persones amb Discapacitat (disposició final segona)",
         "relationship": "habilitante"
       }
     ],
@@ -1705,12 +1705,12 @@
       {
         "lawId": "decreto-104-2018",
         "title": "D 104/2018 - Equitat i inclusió educativa",
-        "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21)"
+        "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21 d'esta llei)"
       },
       {
         "lawId": "orden-20-2019",
         "title": "O 20/2019 - Resposta educativa per a la inclusió",
-        "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21)"
+        "description": "Educació inclusiva i ajustos raonables (arts. 18 a 21 d'esta llei)"
       },
       {
         "lawId": "ley-organica-2-2006",

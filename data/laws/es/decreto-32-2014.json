@@ -318,7 +318,7 @@
           "type": "seccion",
           "id": "anexo-5",
           "title": "5. Actividades docentes",
-          "content": "5.A. Establecimientos de uso docente especialmente destinados a personas que no puedan realizar una evacuación por sus propios medios, como:\n\nPersonas discapacitadas físicas o psíquicas (centros de educación especial).\n\nNiños menores de 3 años (escuelas infantiles de primer ciclo).\n\n5.B. Cualquier otro establecimiento de uso docente siempre que disponga una altura de evacuación igual o superior a 28 m, o de una capacidad o aforo igual o superior a 2.000 personas.\n\n[Nota de Legis CPMDEM: un conservatorio entra en la letra B: necesita plan de autoprotección si llega a 2.000 personas de capacidad o a 28 metros de altura de evacuación. Si no llega, tiene que contar igualmente con sus medidas de emergencia (art. 20 de la Ley 31/1995). Es una lectura de Legis, sin respaldo escrito.]"
+          "content": "5.A. Establecimientos de uso docente especialmente destinados a personas que no puedan realizar una evacuación por sus propios medios, como:\n\nPersonas discapacitadas físicas o psíquicas (centros de educación especial).\n\nNiños menores de 3 años (escuelas infantiles de primer ciclo).\n\n5.B. Cualquier otro establecimiento de uso docente siempre que disponga una altura de evacuación igual o superior a 28 m, o de una capacidad o aforo igual o superior a 2.000 personas.\n\n[Nota de Legis CPMDEM: un conservatorio entra en la letra B: este decreto le exige plan de autoprotección si llega a 2.000 personas de capacidad o a 28 metros de altura de evacuación. Hay dos casos más: su auditorio, cuando se usa para espectáculos públicos, entra en el apartado 7.A de este anexo desde 1.000 personas, 28 metros o 5.000 metros cuadrados útiles; y la directriz estatal, la Orden INT/1068/2026 (anexo I, letra D), puede exigirlo por debajo de esas cifras. En cualquier caso, el centro tiene que contar igualmente con sus medidas de emergencia (art. 20 de la Ley 31/1995). Es una lectura de Legis, sin respaldo escrito.]"
         },
         {
           "type": "seccion",
@@ -387,7 +387,7 @@
       {
         "lawId": "protocolo-emergencias-fma",
         "title": "Protocolo de emergencias exteriores por fenómenos meteorológicos adversos (FMA)",
-        "description": "Qué centros valencianos necesitan un plan de autoprotección"
+        "description": "Protocolo de actuación ante emergencias en los centros"
       },
       {
         "lawId": "resolucion-inicio-curso-2026-2027",

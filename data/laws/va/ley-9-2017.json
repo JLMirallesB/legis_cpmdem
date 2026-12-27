@@ -13,7 +13,7 @@
   },
   "title": "Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es transposen a l'ordenament jurídic espanyol les directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014",
   "titleShort": "Llei 9/2017 - Contractes del Sector Públic",
-  "category": "marco_administracion",
+  "category": "economica",
   "vigpiracy": {
     "status": "vigente_parcial",
     "statusLabel": "Vigent amb modificacions (l'última, RDL 40/2026)",
@@ -553,7 +553,7 @@
                           "id": "art-118",
                           "number": "118",
                           "title": "Artículo 118. Expediente de contratación en contratos menores.",
-                          "content": "1. Se consideran contratos menores los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos de obras, o a 15.000 euros, cuando se trate de contratos de suministro o de servicios, sin perjuicio de lo dispuesto en el artículo 229 en relación con las obras, servicios y suministros centralizados en el ámbito estatal.\n\n2. En los contratos menores la tramitación del expediente exigirá la emisión de un informe del órgano de contratación justificando de manera motivada la necesidad del contrato y que no se está alterando su objeto con el fin de evitar la aplicación de los umbrales descritos en el apartado anterior.\n\n3. Asimismo se requerirá la aprobación del gasto y la incorporación al mismo de la factura correspondiente, que deberá reunir los requisitos que las normas de desarrollo de esta Ley establezcan.\n\n4. En el contrato menor de obras, deberá añadirse, además, el presupuesto de las obras, sin perjuicio de que deba existir el correspondiente proyecto cuando sea requerido por las disposiciones vigentes. Deberá igualmente solicitarse el informe de las oficinas o unidades de supervisión a que se refiere el artículo 235 cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra.\n\n5. Lo dispuesto en el apartado 2.º de este artículo no será de aplicación en aquellos contratos cuyo pago se verifique a través del sistema de anticipos de caja fija u otro similar para realizar pagos menores, siempre y cuando el valor estimado del contrato no exceda de 5.000 euros.\n\n6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.\n\n[Nota de Legis CPMDEM: el valor estimat es calcula sense IVA (art. 101). La guia del compte de gestió de la Conselleria demana, a més, no acumular eixes quantitats amb una mateixa empresa i tipus de contracte dins del mateix exercici.]",
+                          "content": "1. Se consideran contratos menores los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos de obras, o a 15.000 euros, cuando se trate de contratos de suministro o de servicios, sin perjuicio de lo dispuesto en el artículo 229 en relación con las obras, servicios y suministros centralizados en el ámbito estatal.\n\n2. En los contratos menores la tramitación del expediente exigirá la emisión de un informe del órgano de contratación justificando de manera motivada la necesidad del contrato y que no se está alterando su objeto con el fin de evitar la aplicación de los umbrales descritos en el apartado anterior.\n\n3. Asimismo se requerirá la aprobación del gasto y la incorporación al mismo de la factura correspondiente, que deberá reunir los requisitos que las normas de desarrollo de esta Ley establezcan.\n\n4. En el contrato menor de obras, deberá añadirse, además, el presupuesto de las obras, sin perjuicio de que deba existir el correspondiente proyecto cuando sea requerido por las disposiciones vigentes. Deberá igualmente solicitarse el informe de las oficinas o unidades de supervisión a que se refiere el artículo 235 cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra.\n\n5. Lo dispuesto en el apartado 2.º de este artículo no será de aplicación en aquellos contratos cuyo pago se verifique a través del sistema de anticipos de caja fija u otro similar para realizar pagos menores, siempre y cuando el valor estimado del contrato no exceda de 5.000 euros.\n\n6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.\n\n[Nota de Legis CPMDEM: el valor estimat es calcula sense IVA (art. 101). La guia del compte de gestió de la Conselleria, de 2019, demana, a més, no acumular eixes quantitats amb una mateixa empresa i tipus de contracte dins del mateix exercici. És anterior a la reforma de febrer de 2020, que va llevar d'este article el límit per empresa.]",
                           "versions": [
                             {
                               "versionId": "v2",
@@ -562,7 +562,7 @@
                                 "lawId": "real-decreto-ley-3-2020",
                                 "title": "Reial Decret llei 3/2020, de 4 de febrer"
                               },
-                              "content": "1. Se consideran contratos menores los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos de obras, o a 15.000 euros, cuando se trate de contratos de suministro o de servicios, sin perjuicio de lo dispuesto en el artículo 229 en relación con las obras, servicios y suministros centralizados en el ámbito estatal.\n\n2. En los contratos menores la tramitación del expediente exigirá la emisión de un informe del órgano de contratación justificando de manera motivada la necesidad del contrato y que no se está alterando su objeto con el fin de evitar la aplicación de los umbrales descritos en el apartado anterior.\n\n3. Asimismo se requerirá la aprobación del gasto y la incorporación al mismo de la factura correspondiente, que deberá reunir los requisitos que las normas de desarrollo de esta Ley establezcan.\n\n4. En el contrato menor de obras, deberá añadirse, además, el presupuesto de las obras, sin perjuicio de que deba existir el correspondiente proyecto cuando sea requerido por las disposiciones vigentes. Deberá igualmente solicitarse el informe de las oficinas o unidades de supervisión a que se refiere el artículo 235 cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra.\n\n5. Lo dispuesto en el apartado 2.º de este artículo no será de aplicación en aquellos contratos cuyo pago se verifique a través del sistema de anticipos de caja fija u otro similar para realizar pagos menores, siempre y cuando el valor estimado del contrato no exceda de 5.000 euros.\n\n6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.\n\n[Nota de Legis CPMDEM: el valor estimat es calcula sense IVA (art. 101). La guia del compte de gestió de la Conselleria demana, a més, no acumular eixes quantitats amb una mateixa empresa i tipus de contracte dins del mateix exercici.]"
+                              "content": "1. Se consideran contratos menores los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos de obras, o a 15.000 euros, cuando se trate de contratos de suministro o de servicios, sin perjuicio de lo dispuesto en el artículo 229 en relación con las obras, servicios y suministros centralizados en el ámbito estatal.\n\n2. En los contratos menores la tramitación del expediente exigirá la emisión de un informe del órgano de contratación justificando de manera motivada la necesidad del contrato y que no se está alterando su objeto con el fin de evitar la aplicación de los umbrales descritos en el apartado anterior.\n\n3. Asimismo se requerirá la aprobación del gasto y la incorporación al mismo de la factura correspondiente, que deberá reunir los requisitos que las normas de desarrollo de esta Ley establezcan.\n\n4. En el contrato menor de obras, deberá añadirse, además, el presupuesto de las obras, sin perjuicio de que deba existir el correspondiente proyecto cuando sea requerido por las disposiciones vigentes. Deberá igualmente solicitarse el informe de las oficinas o unidades de supervisión a que se refiere el artículo 235 cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra.\n\n5. Lo dispuesto en el apartado 2.º de este artículo no será de aplicación en aquellos contratos cuyo pago se verifique a través del sistema de anticipos de caja fija u otro similar para realizar pagos menores, siempre y cuando el valor estimado del contrato no exceda de 5.000 euros.\n\n6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.\n\n[Nota de Legis CPMDEM: el valor estimat es calcula sense IVA (art. 101). La guia del compte de gestió de la Conselleria, de 2019, demana, a més, no acumular eixes quantitats amb una mateixa empresa i tipus de contracte dins del mateix exercici. És anterior a la reforma de febrer de 2020, que va llevar d'este article el límit per empresa.]"
                             },
                             {
                               "versionId": "v1",
@@ -1109,6 +1109,12 @@
       "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
     },
     {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria. Derogación normativa.",
+      "content": "Queda derogado el texto refundido de la Ley de Contratos del Sector Público aprobado por Real Decreto Legislativo 3/2011 de 14 de noviembre, así como cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en la presente Ley."
+    },
+    {
       "type": "seccion",
       "id": "df-1-a-df-16",
       "title": "Disposicions finals 1a a 16a",
@@ -1209,22 +1215,22 @@
       {
         "lawId": "circular-1-2024-contratacion-servicios",
         "title": "Consideracions sobre contractació de serveis en centres docents",
-        "description": "Contracte menor (art. 118)"
+        "description": "Contracte menor (art. 118 d'esta llei)"
       },
       {
         "lawId": "cuenta-gestion-centros-docentes",
         "title": "Compte de Gestió de Centres Docents (Guia)",
-        "description": "Contracte menor i límits per empresa (art. 118)"
+        "description": "Contracte menor i límits per empresa (art. 118 d'esta llei)"
       },
       {
         "lawId": "decreto-80-2025",
         "title": "D 80/2025 - Indemnitzacions per raó del servici",
-        "description": "Contractes per a activitats docents (art. 310)"
+        "description": "Contractes per a activitats docents (art. 310 d'esta llei)"
       },
       {
         "lawId": "resolucion-paf-2026-2027",
         "title": "Convocatòria PAF (Programa anual de formació permanent de centre) curs 2026-2027",
-        "description": "Contractes per a activitats docents (art. 310)"
+        "description": "Contractes per a activitats docents (art. 310 d'esta llei)"
       },
       {
         "lawId": "ley-organica-2-2006",
@@ -1234,22 +1240,22 @@
       {
         "lawId": "resolucion-inicio-curso-2025-2026",
         "title": "Res 29/07/2025 - Instruccions inici de curs 2025-2026",
-        "description": "Contracte menor en els centres (art. 118)"
+        "description": "Contracte menor en els centres (art. 118 d'esta llei)"
       },
       {
         "lawId": "resolucion-inicio-curso-2026-2027",
         "title": "Res 29/07/2026 - Instruccions inici de curs 2026-2027",
-        "description": "Contracte menor en els centres (art. 118)"
+        "description": "Contracte menor en els centres (art. 118 d'esta llei)"
       },
       {
         "lawId": "instruccion-1-2026-confort-termico",
         "title": "Instrucció 1/2026 - Confort tèrmic en centres educatius",
-        "description": "Compres de climatització: contracte menor (art. 118)"
+        "description": "Compres de climatització: contracte menor (art. 118 d'esta llei)"
       },
       {
         "lawId": "instruccion-6-2023-confort-termico",
         "title": "Instrucció 6/2023 - Condicions de confort tèrmic en centres educatius",
-        "description": "Compres de climatització: contracte menor (art. 118)"
+        "description": "Compres de climatització: contracte menor (art. 118 d'esta llei)"
       },
       {
         "lawId": "instruccion-3-2026-ige-gestion-economica",

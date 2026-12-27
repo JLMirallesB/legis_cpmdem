@@ -1549,7 +1549,7 @@
   "legalAnalysis": {
     "enactedPursuantTo": [
       {
-        "title": "Constitución Española, art. 49",
+        "title": "Ley 26/2011, de 1 de agosto, de adaptación normativa a la Convención sobre los Derechos de las Personas con Discapacidad (disposición final segunda)",
         "relationship": "habilitante"
       }
     ],
@@ -1705,12 +1705,12 @@
       {
         "lawId": "decreto-104-2018",
         "title": "D 104/2018 - Equidad e inclusión educativa",
-        "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21)"
+        "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21 de esta ley)"
       },
       {
         "lawId": "orden-20-2019",
         "title": "O 20/2019 - Respuesta educativa para la inclusión",
-        "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21)"
+        "description": "Educación inclusiva y ajustes razonables (arts. 18 a 21 de esta ley)"
       },
       {
         "lawId": "ley-organica-2-2006",

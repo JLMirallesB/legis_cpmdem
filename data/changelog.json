@@ -1,5 +1,47 @@
 [
   {
+    "version": "2.32.1",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "La Ley 9/2017, de Contratos del Sector Público, pasa a la categoría de economía, junto a las circulares de contratación."
+        },
+        {
+          "type": "correccion",
+          "description": "Becas (Real Decreto 1721/2007) y Código Civil: se avisa de dos incisos anulados por el Tribunal Constitucional."
+        },
+        {
+          "type": "correccion",
+          "description": "Decreto 32/2014: la nota sobre los centros docentes incluye el caso del auditorio y la directriz estatal de 2026, y se corrigen las tildes del texto en valenciano."
+        },
+        {
+          "type": "correccion",
+          "description": "Contrato menor: la nota aclara que el límite por empresa viene de la guía de 2019 y ya no está en la ley."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccio",
+          "description": "La Llei 9/2017, de Contractes del Sector Públic, passa a la categoria d'economia, junt amb les circulars de contractació."
+        },
+        {
+          "type": "correccio",
+          "description": "Beques (Reial Decret 1721/2007) i Codi Civil: s'avisa de dos incisos anul·lats pel Tribunal Constitucional."
+        },
+        {
+          "type": "correccio",
+          "description": "Decret 32/2014: la nota sobre els centres docents inclou el cas de l'auditori i la directriu estatal de 2026, i es corregixen els accents del text en valencià."
+        },
+        {
+          "type": "correccio",
+          "description": "Contracte menor: la nota aclarix que el límit per empresa ve de la guia de 2019 i ja no està en la llei."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.32.0",
     "date": "2026-12-26",
     "entries": {
@@ -10,7 +52,7 @@
         },
         {
           "type": "nuevo",
-          "description": "Ley Orgánica 1/1996, de protección jurídica del menor, y Ley General de Discapacidad (Real Decreto Legislativo 1/2013), al día con la reforma de octubre de 2026."
+          "description": "Ley Orgánica 1/1996, de protección jurídica del menor, y Ley General de Discapacidad (Real Decreto Legislativo 1/2013), esta última al día con la reforma de octubre de 2026."
         },
         {
           "type": "nuevo",
@@ -40,7 +82,7 @@
         },
         {
           "type": "nou",
-          "description": "Llei Orgànica 1/1996, de protecció jurídica del menor, i Llei General de Discapacitat (Reial Decret Legislatiu 1/2013), al dia amb la reforma d'octubre de 2026."
+          "description": "Llei Orgànica 1/1996, de protecció jurídica del menor, i Llei General de Discapacitat (Reial Decret Legislatiu 1/2013), esta última al dia amb la reforma d'octubre de 2026."
         },
         {
           "type": "nou",
