@@ -231,3 +231,24 @@ a:hover {
 .editor-note strong {
   color: #975a16;
 }
+
+/* El color dice quién habla. Gris: informativo (notas sin etiqueta). Cálidos: lectura
+   propia de Legis. Fríos: lo que dice alguien de fuera (tribunales, organismos). */
+.editor-note--info { background: #f8fafc; border-color: #e2e8f0; border-left-color: #94a3b8; }
+.editor-note--info strong { color: #475569; }
+.editor-note--pending { background: #fffbeb; border-color: #fde68a; border-left-color: #d69e2e; }
+.editor-note--pending strong { color: #975a16; }
+.editor-note--conflict { background: #fff7ed; border-color: #fed7aa; border-left-color: #ea580c; }
+.editor-note--conflict strong { color: #9a3412; }
+.editor-note--case-law { background: #f5f3ff; border-color: #ddd6fe; border-left-color: #7c3aed; }
+.editor-note--case-law strong { color: #5b21b6; }
+.editor-note--authority { background: #f0fdfa; border-color: #99f6e4; border-left-color: #0d9488; }
+.editor-note--authority strong { color: #115e59; }
+
+/* Artículo sustituido por no tratar de conservatorios: compacto y atenuado */
+.not-relevant {
+  color: var(--color-text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-style: italic;
+}

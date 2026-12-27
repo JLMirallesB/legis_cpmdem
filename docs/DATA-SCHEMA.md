@@ -480,15 +480,24 @@ Un aviso sobre un choque entre normas va dentro del `content` del artículo (y d
 [Nota de Legis CPMDEM · Xoc entre normes: … És una lectura de Legis, no un criteri oficial.]
 ```
 
-| Castellano | Valenciano | Cuándo |
-| --- | --- | --- |
-| Choque entre normas | Xoc entre normes | Dos normas en vigor dicen cosas incompatibles |
-| Pendiente de actualización | Pendent d’actualització | Una norma se ha quedado atrás respecto a otra posterior |
-| Duda sin resolver | Dubte sense resoldre | No está claro qué prevalece |
+El color del recuadro dice quién habla: **gris**, lo informativo; **cálidos**, la lectura propia de Legis; **fríos**, lo que dice alguien de fuera (decidido con José Luis el 27/12/2026). La clase la pone `src/lib/content-renderer.ts` (`NOTE_KINDS`) y los colores están en `src/styles/global.css` (`.editor-note--*`).
+
+| Castellano | Valenciano | Cuándo | Color |
+| --- | --- | --- | --- |
+| (sin etiqueta) | (sin etiqueta) | Nota informativa: procedencia de un artículo, redacción anterior, carácter no básico, aplicación diferida, texto solo en castellano | Gris |
+| Pendiente de actualización | Pendent d’actualització | Una norma se ha quedado atrás respecto a otra posterior | Amarillo |
+| Choque entre normas | Xoc entre normes | Dos normas en vigor dicen cosas incompatibles | Naranja |
+| Duda sin resolver | Dubte sense resoldre | No está claro qué prevalece | Naranja |
+| Jurisprudencia | Jurisprudència | Un tribunal (TC, TS, TSJ, TJUE) interpreta el artículo. Cita el identificador (ECLI); el diseño de las fichas está pendiente (tarea D-07) | Morado |
+| Criterio de un organismo | Criteri d’un organisme | La AEPD, el Consell de Transparència, el Síndic de Greuges o el Consell Jurídic Consultiu fijan un criterio sobre el artículo; se dice si obliga o es una recomendación | Verde azulado |
+
+Una etiqueta nueva se añade a la vez en esta tabla, en `NOTE_KINDS` y en `ETIQUETAS_AVISO` de `scripts/validate.mjs`.
+
+El aviso de artículo sustituido, `[No relativo a conservatorios profesionales de música y danza - ver PDF original]`, no es una nota: ocupa el lugar del texto. Se pinta en gris atenuado y compacto (`.not-relevant`).
 
 - Va solo en el texto vigente, nunca en versiones antiguas, y el mismo número de avisos en los dos idiomas (lo comprueba `npm run validate`).
 - El párrafo no lleva saltos de línea ni corchetes `]` antes del final. La etiqueta no lleva dos puntos.
-- `src/lib/content-renderer.ts` lo pinta en un recuadro y `src/lib/markdown-export.ts` lo exporta como cita destacada.
+- `src/lib/content-renderer.ts` lo pinta en un recuadro del color de su etiqueta y `src/lib/markdown-export.ts` lo exporta como cita destacada.
 - No es texto de la norma: `hashText()` (`src/lib/refs-core.mjs`) lo quita antes de calcular la huella, así que añadirlo o retocarlo no marca como cambiadas las referencias de las fichas. Las notas antiguas sin etiqueta (`[Nota de Legis CPMDEM: …]`) sí cuentan en la huella.
 
 ## Índice de los anexos de currículo (`data/curriculos/asignaturas.json`)

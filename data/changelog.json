@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.39.2",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "mejora",
+          "description": "Los avisos de Legis dentro de los artículos tienen ahora un color según quién habla: gris para las notas informativas, amarillo para lo pendiente de actualización y naranja para los choques entre normas y las dudas sin resolver. Se preparan dos etiquetas nuevas para más adelante: «Jurisprudencia» (morado) y «Criterio de un organismo» (verde azulado)."
+        },
+        {
+          "type": "mejora",
+          "description": "Los artículos que no tratan de conservatorios se muestran en gris atenuado, para que no parezcan texto de la norma."
+        }
+      ],
+      "va": [
+        {
+          "type": "mejora",
+          "description": "Els avisos de Legis dins dels articles tenen ara un color segons qui parla: gris per a les notes informatives, groc per al que està pendent d’actualització i taronja per als xocs entre normes i els dubtes sense resoldre. Es preparen dues etiquetes noves per a més avant: «Jurisprudència» (morat) i «Criteri d’un organisme» (verd blavós)."
+        },
+        {
+          "type": "mejora",
+          "description": "Els articles que no tracten de conservatoris es mostren en gris atenuat, perquè no semblen text de la norma."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.39.1",
     "date": "2026-12-27",
     "entries": {

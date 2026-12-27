@@ -76,9 +76,16 @@ export function renderBlock(block: string): string {
   }
   // Nota editorial del repositorio, no texto de la norma: «[Nota de Legis CPMDEM: …]»
   // o, con etiqueta, «[Nota de Legis CPMDEM · Choque entre normas: …]»
-  const noteMatch = block.match(/^\[(Nota de Legis CPMDEM(?: · [^:\]]+)?):\s*([\s\S]*)\]$/);
+  // El color dice quién habla (docs/DATA-SCHEMA.md, «Avisos con etiqueta»): gris lo
+  // informativo, cálidos la lectura propia de Legis, fríos lo que dice alguien de fuera.
+  const noteMatch = block.match(/^\[(Nota de Legis CPMDEM(?: · ([^:\]]+))?):\s*([\s\S]*)\]$/);
   if (noteMatch) {
-    return `<aside class="editor-note"><strong>${noteMatch[1]}:</strong> ${renderInline(noteMatch[2].replace(/\n/g, '<br>'))}</aside>`;
+    const kind = NOTE_KINDS[(noteMatch[2] || '').trim()] || 'info';
+    return `<aside class="editor-note editor-note--${kind}"><strong>${noteMatch[1]}:</strong> ${renderInline(noteMatch[3].replace(/\n/g, '<br>'))}</aside>`;
+  }
+  // Artículo sustituido en la ingesta por no tratar de conservatorios: no es texto de la norma
+  if (/^\[No relativo a conservatorios[^\]]*\]$/.test(block)) {
+    return `<p class="not-relevant">${renderInline(block.slice(1, -1))}</p>`;
   }
   // A block that is entirely bold = section sub-heading
   if (block.startsWith('**') && block.endsWith('**') && !block.slice(2, -2).includes('**')) {
@@ -87,6 +94,15 @@ export function renderBlock(block: string): string {
   // Preserve single line breaks as <br> within a paragraph
   return `<p>${renderInline(block.replace(/\n/g, '<br>'))}</p>`;
 }
+
+/** Etiqueta del aviso → tipo de recuadro. Sin etiqueta: informativo (gris). */
+const NOTE_KINDS: Record<string, string> = {
+  'Pendiente de actualización': 'pending', 'Pendent d’actualització': 'pending',
+  'Choque entre normas': 'conflict', 'Xoc entre normes': 'conflict',
+  'Duda sin resolver': 'conflict', 'Dubte sense resoldre': 'conflict',
+  'Jurisprudencia': 'case-law', 'Jurisprudència': 'case-law',
+  'Criterio de un organismo': 'authority', 'Criteri d’un organisme': 'authority',
+};
 
 /** Render full content string (paragraphs separated by double newlines) */
 export function renderContent(content: string): string {

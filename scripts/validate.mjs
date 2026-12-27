@@ -195,6 +195,8 @@ function checkTextoCortado(text, file, where) {
 const ETIQUETAS_AVISO = new Set([
   'Choque entre normas', 'Pendiente de actualización', 'Duda sin resolver',
   'Xoc entre normes', 'Pendent d’actualització', 'Dubte sense resoldre',
+  'Jurisprudencia', 'Criterio de un organismo',
+  'Jurisprudència', 'Criteri d’un organisme',
 ]);
 const etiquetasDe = text => [...(text || '').matchAll(/\[Nota de Legis CPMDEM · ([^:\]\n]+):/g)].map(m => m[1]);
 
