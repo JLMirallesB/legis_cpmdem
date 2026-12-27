@@ -57,6 +57,11 @@
         "lawId": "ley-7-2012",
         "title": "Llei 7/2012 - Violència sobre la dona",
         "description": "Escolarització immediata i confidencialitat de les dades (arts. 15 i 25 de la Llei 7/2012)"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Informació als progenitors que no conviuen"
       }
     ]
   },

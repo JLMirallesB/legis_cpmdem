@@ -39,7 +39,7 @@ function groupOf(law: Law, today: string): CenterDocGroupId {
     const expires = law.temporality.expiresDate;
     return expires && expires <= today ? 'historico' : 'curso';
   }
-  return law.territory === 'estatal' ? 'estatal' : 'autonomico';
+  return law.territory === 'autonomico' ? 'autonomico' : 'estatal';
 }
 
 /** La nota de una referencia en el idioma pedido; las antiguas son solo texto. */

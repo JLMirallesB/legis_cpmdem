@@ -4785,6 +4785,21 @@
         "lawId": "ley-organica-4-2000",
         "title": "LO 4/2000 - Drets de les persones estrangeres",
         "description": "Alumnat estranger (disposició addicional 19a de la LOE)"
+      },
+      {
+        "lawId": "ley-4-2019",
+        "title": "Llei 4/2019 - Ràtios, hores lectives i substitucions",
+        "description": "Ràtios i hores lectives: la Llei 4/2019 remet als límits de la LOE (art. 157) i als reglaments"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Llei de Classes Passives - Jubilació del funcionariat anterior a 2011",
+        "description": "Jubilació anticipada del professorat de Classes Passives (disposició transitòria segona de la LOE), que va durar fins al final de la implantació de la llei"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Dades personals de l'alumnat: disposició addicional vint-i-tresena de la LOE"
       }
     ]
   },

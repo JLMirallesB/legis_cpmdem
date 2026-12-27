@@ -186,7 +186,13 @@
         "description": "Regulació anterior de l'exposició al soroll"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Malalties professionals (veu, oïda, mans)",
+        "description": "Soroll en el treball: prevenció (RD 286/2006) i sordesa com a malaltia professional (codi 2A01)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",

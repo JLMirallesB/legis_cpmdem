@@ -37,6 +37,7 @@ const TYPE_LABELS_ES: Record<LawType, string> = {
   real_decreto: 'Real Decreto',
   real_decreto_ley: 'Real Decreto-ley',
   real_decreto_legislativo: 'Real Decreto Legislativo',
+  reglamento_ue: 'Reglamento (UE)',
   decreto: 'Decreto',
   orden: 'Orden',
   resolucion: 'Resolución',
@@ -50,6 +51,7 @@ const TYPE_LABELS_ES: Record<LawType, string> = {
 const JOURNAL_NAMES: Record<string, string> = {
   DOGV: 'Diari Oficial de la Generalitat Valenciana',
   BOE: 'Boletín Oficial del Estado',
+  DOUE: 'Diario Oficial de la Unión Europea',
 };
 
 function formatDateLong(dateStr: string, locale: string): string {

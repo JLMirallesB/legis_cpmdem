@@ -128,7 +128,8 @@
     "enactedPursuantTo": [
       {
         "title": "Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016 (RGPD)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "reglamento-ue-2016-679"
       },
       {
         "title": "Decret 130/2012, de 24 d’agost, del Consell, pel qual s’estableix l’organització de la seguretat de la informació de la Generalitat",
@@ -159,6 +160,11 @@
         "lawId": "ley-organica-1-1982",
         "title": "LO 1/1982 - Honor, intimitat i pròpia imatge",
         "description": "Imatges de l'alumnat en els centres"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Instruccions de la Generalitat per a aplicar el reglament en els centres"
       }
     ]
   },

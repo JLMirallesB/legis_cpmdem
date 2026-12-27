@@ -57,6 +57,11 @@
         "lawId": "ley-7-2012",
         "title": "Ley 7/2012 - Violencia sobre la mujer",
         "description": "Escolarización inmediata y confidencialidad de los datos (arts. 15 y 25 de la Ley 7/2012)"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Información a los progenitores que no conviven"
       }
     ]
   },

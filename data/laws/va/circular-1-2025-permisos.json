@@ -693,6 +693,11 @@
         "lawId": "ley-7-2012",
         "title": "Llei 7/2012 - Violència sobre la dona",
         "description": "Com s'acredita la condició de víctima (art. 9 de la Llei 7/2012)"
+      },
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Malalties professionals (veu, oïda, mans)",
+        "description": "Baixa per malaltia professional i permisos del personal docent"
       }
     ]
   },

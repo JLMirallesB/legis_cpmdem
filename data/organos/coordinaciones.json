@@ -1409,6 +1409,14 @@
         "art-2#c"
       ],
       "reason": "Servicios sociales y preámbulo: no tratan de las coordinaciones del centro"
+    },
+    {
+      "law": "ley-28-2005",
+      "items": [
+        "preambulo#0",
+        "art-22#4"
+      ],
+      "reason": "Coordinación entre administraciones, no las coordinaciones del centro"
     }
   ],
   "titleTerms": [

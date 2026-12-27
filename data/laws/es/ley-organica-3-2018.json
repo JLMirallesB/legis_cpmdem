@@ -1409,6 +1409,16 @@
         "lawId": "ley-organica-1-1982",
         "title": "LO 1/1982 - Honor, intimidad y propia imagen",
         "description": "Consentimiento para captar y publicar la imagen de una persona, también la de un menor (arts. 2 y 3)"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Protección de datos: el reglamento europeo y la ley española que lo completa (14 años para consentir, art. 7)"
+      },
+      {
+        "lawId": "reglamento-ue-2024-1689",
+        "title": "Reglamento europeo de inteligencia artificial",
+        "description": "Protección de datos cuando se usa una IA; la ley española no la nombra"
       }
     ]
   },

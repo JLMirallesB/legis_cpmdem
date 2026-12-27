@@ -213,7 +213,7 @@
               "id": "art-23",
               "number": "23",
               "title": "Artículo 23. Inteligencia Artificial y mecanismos de toma de decisión automatizados.",
-              "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+              "content": "1. En el marco de la Estrategia Nacional de Inteligencia Artificial, de la Carta de Derechos Digitales y de las iniciativas europeas en torno a la Inteligencia Artificial, las administraciones públicas favorecerán la puesta en marcha de mecanismos para que los algoritmos involucrados en la toma de decisiones que se utilicen en las administraciones públicas tengan en cuenta criterios de minimización de sesgos, transparencia y rendición de cuentas, siempre que sea factible técnicamente. En estos mecanismos se incluirán su diseño y datos de entrenamiento, y abordarán su potencial impacto discriminatorio. Para lograr este fin, se promoverá la realización de evaluaciones de impacto que determinen el posible sesgo discriminatorio.\n\n2. Las administraciones públicas, en el marco de sus competencias en el ámbito de los algoritmos involucrados en procesos de toma de decisiones, priorizarán la transparencia en el diseño y la implementación y la capacidad de interpretación de las decisiones adoptadas por los mismos.\n\n3. Las administraciones públicas y las empresas promoverán el uso de una Inteligencia Artificial ética, confiable y respetuosa con los derechos fundamentales, siguiendo especialmente las recomendaciones de la Unión Europea en este sentido.\n\n4. Se promoverá un sello de calidad de los algoritmos."
             },
             {
               "type": "articulo",
@@ -636,6 +636,11 @@
         "lawId": "ley-4-2023",
         "title": "Ley 4/2023 - Personas trans y derechos LGTBI",
         "description": "Igualdad de trato, en general y para las personas LGTBI"
+      },
+      {
+        "lawId": "reglamento-ue-2024-1689",
+        "title": "Reglamento europeo de inteligencia artificial",
+        "description": "No discriminación por algoritmos: art. 23 de la Ley 15/2022"
       }
     ]
   },

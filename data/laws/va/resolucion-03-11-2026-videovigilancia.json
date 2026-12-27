@@ -27,7 +27,8 @@
       },
       {
         "title": "Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016 (Reglament general de protecció de dades)",
-        "relationship": "desarrollo"
+        "relationship": "desarrollo",
+        "lawId": "reglamento-ue-2016-679"
       },
       {
         "title": "Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals (art. 22, tractaments amb fins de videovigilància)",
@@ -60,6 +61,11 @@
         "lawId": "circular-1-2024-contratacion-servicios",
         "title": "Circular 1/2024, de 17 d’abril, de la Direcció General de Centres Docents, sobre contractació de servicis per les direccions dels centres",
         "description": "Contractació de servicis d’alarma i videovigilància per la direcció del centre."
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Càmeres en els centres: base legal i informació"
       }
     ]
   },

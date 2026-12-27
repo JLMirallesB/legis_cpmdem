@@ -693,6 +693,11 @@
         "lawId": "ley-7-2012",
         "title": "Ley 7/2012 - Violencia sobre la mujer",
         "description": "Cómo se acredita la condición de víctima (art. 9 de la Ley 7/2012)"
+      },
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Enfermedades profesionales (voz, oído, manos)",
+        "description": "Baja por enfermedad profesional y permisos del personal docente"
       }
     ]
   },

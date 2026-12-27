@@ -326,6 +326,11 @@
         "lawId": "ley-26-2018",
         "title": "Ley 26/2018 - Infancia y adolescencia",
         "description": "Imagen e intimidad de los menores: art. 188.3 de la Ley 26/2018 y art. 3 de la LO 1/1982"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Imagen y voz: derecho a la propia imagen y protección de datos"
       }
     ]
   },

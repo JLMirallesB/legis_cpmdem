@@ -167,6 +167,21 @@
         "lawId": "decreto-32-2014",
         "title": "Decret 32/2014 - Catàleg d'activitats amb risc (autoprotecció)",
         "description": "Pla d'autoprotecció o mesures d'emergència (apartat 3.2)"
+      },
+      {
+        "lawId": "ley-4-2019",
+        "title": "Llei 4/2019 - Ràtios, hores lectives i substitucions",
+        "description": "Hores lectives del professorat: la recomanació estatal i les 18 hores que aplica la Generalitat (annex 6.1)"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Protecció de dades en el centre (annex 3.2)"
+      },
+      {
+        "lawId": "ley-28-2005",
+        "title": "Llei 28/2005 - Tabac i vapeig en els centres",
+        "description": "Prohibició del tabac en els centres: llei estatal i punt 3 de l'apartat 3.2.9 de l'annex 3.2"
       }
     ]
   },

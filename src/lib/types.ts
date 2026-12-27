@@ -8,6 +8,7 @@ export type LawType =
   | 'real_decreto'
   | 'real_decreto_ley'
   | 'real_decreto_legislativo'
+  | 'reglamento_ue'
   | 'decreto'
   | 'orden'
   | 'resolucion'
@@ -24,7 +25,7 @@ export type VigencyStatus =
   | 'derogada';
 
 export type LawScope = 'general' | 'musica_y_danza' | 'musica' | 'danza' | 'escuelas_musica_artes_escenicas';
-export type LawTerritory = 'estatal' | 'autonomico';
+export type LawTerritory = 'europeo' | 'estatal' | 'autonomico';
 export type LawDocType = 'normativa' | 'documentos';
 
 export interface LawTemporality {
@@ -46,7 +47,7 @@ export type StructureNodeType =
   | 'anexo';
 
 export interface PublicationInfo {
-  source: 'DOGV' | 'BOE' | string;
+  source: 'DOGV' | 'BOE' | 'DOUE' | string;
   number: string;
   date: string; // YYYY-MM-DD
   url: string; // Ficha de la disposición (análisis jurídico) en DOGV/BOE

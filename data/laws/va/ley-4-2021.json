@@ -3540,6 +3540,16 @@
         "lawId": "ley-organica-1-2004",
         "title": "LO 1/2004 - Violència de gènere",
         "description": "Com s'acredita la condició de víctima (art. 23 de la LO 1/2004)"
+      },
+      {
+        "lawId": "ley-70-1978",
+        "title": "Llei 70/1978 - Servicis previs i triennis",
+        "description": "Triennis: quins servicis previs compten (Llei 70/1978) i el seu pagament com a retribució bàsica (art. 86 de la Llei 4/2021)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Llei de Classes Passives - Jubilació del funcionariat anterior a 2011",
+        "description": "Jubilació voluntària segons el règim de cada persona (art. 73 de la Llei 4/2021)"
       }
     ]
   },

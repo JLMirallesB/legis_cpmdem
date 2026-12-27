@@ -45,7 +45,7 @@ Cada ley es un archivo JSON con la siguiente estructura:
 |-------|------|-------------|-------------|
 | id | string | S&iacute; | Identificador &uacute;nico (mismo en ambos idiomas) |
 | slug | string | S&iacute; | Slug para la URL (mismo en ambos idiomas) |
-| type | LawType | S&iacute; | Tipo: ley_organica, ley, real_decreto, decreto, orden, resolucion, circular, instrucciones, documento, acuerdo, correccion_errores |
+| type | LawType | S&iacute; | Tipo: ley_organica, ley, real_decreto, real_decreto_ley, real_decreto_legislativo, reglamento_ue (Unión Europea; con `territory: "europeo"` y fuente DOUE), decreto, orden, resolucion, circular, instrucciones, documento, acuerdo, correccion_errores |
 | number | string | S&iacute; | N&uacute;mero oficial (ej: "158/2007") |
 | date | string | S&iacute; | Fecha de aprobaci&oacute;n (YYYY-MM-DD) |
 | publishedIn | object | S&iacute; | Datos de publicaci&oacute;n oficial |
@@ -412,7 +412,7 @@ vuelva a preguntar por lo mismo. `article: "*"` descarta la ley entera.
 
 | Bloque | Regla |
 |---|---|
-| Marco estatal | `territory: "estatal"` y `temporality: permanente` |
+| Marco estatal y europeo | `territory: "estatal"` o `"europeo"` y `temporality: permanente` |
 | Normativa autonómica | `territory: "autonomico"` y `temporality: permanente` |
 | Este curso | `temporality: anual` con `expiresDate` en el futuro |
 | Cursos anteriores | `temporality: anual` ya vencido — se pliega en un `<details>` |

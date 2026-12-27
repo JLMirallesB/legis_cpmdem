@@ -78,7 +78,18 @@
     "priorAffectations": [],
     "posteriorAffectations": [],
     "derogations": [],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Aplicacions educatives: què han de complir en protecció de dades"
+      },
+      {
+        "lawId": "reglamento-ue-2024-1689",
+        "title": "Reglament europeu d'intel·ligència artificial",
+        "description": "Autorització d'aplicacions en els centres; si porten IA, s'hi suma el reglament europeu (la instrucció no la nomena)"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

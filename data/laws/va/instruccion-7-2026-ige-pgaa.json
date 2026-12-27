@@ -148,7 +148,8 @@
       },
       {
         "title": "Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016, general de protecció de dades (RGPD)",
-        "description": "Article 5.1.b, c i f: principis de limitació de la finalitat, minimització i integritat i confidencialitat (instrucció sexta)"
+        "description": "Article 5.1.b, c i f: principis de limitació de la finalitat, minimització i integritat i confidencialitat (instrucció sexta)",
+        "lawId": "reglamento-ue-2016-679"
       },
       {
         "title": "Orde 2/2019",

@@ -1,0 +1,219 @@
+{
+  "id": "ley-70-1978",
+  "slug": "ley-70-1978",
+  "type": "ley",
+  "number": "70/1978",
+  "date": "1978-12-26",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "9",
+    "date": "1979-01-10",
+    "url": "https://www.boe.es/eli/es/l/1978/12/26/70",
+    "pdfUrl": "https://www.boe.es/boe/dias/1979/01/10/pdfs/A00464-00465.pdf"
+  },
+  "title": "Llei 70/1978, de 26 de desembre, de reconeixement de servicis previs en l'Administració Pública",
+  "titleShort": "Llei 70/1978 - Servicis previs i triennis",
+  "category": "profesorado",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigent amb modificacions (la última, Llei 11/2020, de 30 de desembre)",
+    "effectiveDate": "1982-08-01"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preàmbul",
+      "content": "[El text d'esta norma es mostra en castellà: el BOE no n'ha publicat versió en valencià.]\n\nDe conformidad con la Ley aprobada por las Cortes, vengo en sancionar:"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo primero.",
+      "content": "Uno. Se reconocen a los funcionarios de carrera de la Administración del Estado, de la Local, de la Institucional, de la de Justicia, de la Jurisdicción del Trabajo y de la Seguridad Social la totalidad de los servicios indistintamente prestados por ellos en dichas Administraciones, previos a la constitución de los correspondientes Cuerpos, Escalas o plazas o a su ingreso en ellos, así como el período de prácticas de los funcionarios que hayan superado las pruebas de ingreso en la Administración pública.\n\nDos. Se considerarán servicios efectivos todos los indistintamente prestados a las esferas de la Administración pública señaladas en el párrafo anterior, tanto en calidad de funcionario de empleo (eventual o interino) como los prestados en régimen de contratación administrativa o laboral, se hayan formalizado o no documentalmente dichos contratos.\n\nTres. Los funcionarios de carrera incluidos en el apartado uno tendrán derecho a percibir el importe de los trienios que tuviesen reconocidos por servicios sucesivos prestados, desempeñando plaza o destino en propiedad, en cualquiera de las mencionadas esferas de la Administración, o en la Administración Militar y Cuerpos de la Guardia Civil y Policía Armada.\n\n[Nota de Legis CPMDEM: el temps d'interinitat compta per als triennis una vegada que s'és funcionari de carrera, i també el de contracte laboral amb una Administració. No importa que l'Administració fora una altra: per exemple, un conservatori municipal gestionat per l'ajuntament. No compta el que s'ha treballat per a una associació o una empresa privada, com una escola de música que no siga de titularitat pública. Tampoc el temps de contracte pel qual es va cobrar una indemnització renunciant a altres drets (art. 1 del Reial Decret 1461/1982). Esta llei parla de funcionaris de carrera; el personal interí també cobra triennis, però per l'Estatut Bàsic (art. 25). És una lectura de Legis, sense suport escrit.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo segundo.",
+      "content": "Uno. El devengo de los trienios se efectuará aplicando a los mismos el valor que corresponda a los del Cuerpo, Escala, plantilla o plaza con funciones análogas a las desempeñadas durante el tiempo de servicios prestados que se reconozcan conforme a lo dispuesto en el artículo anterior.\n\nLos servicios prestados en condición distinta a la de funcionario de carrera se valorarán en todo caso y a efectos retributivos, en la misma cuantía que corresponda a los del Cuerpo, Escala, plantilla o plaza con funciones análogas a las prestadas.\n\nDos. Cuando los servicios computables a que se refiere el punto tres del artículo anterior no lleguen a completar un trienio al pasar de una a otra esfera de la Administración pública, serán considerados como prestados en esta última, para así ser tenidos en cuenta, a efectos de trienios, según la legislación que resulte aplicable siguiendo el orden cronológico de la prestación de los servicios sucesivos.\n\n[Nota de Legis CPMDEM: cada trienni es paga segons el cos en què es va fer eixe temps de servici, encara que hui s'estiga en un altre. La regla ve de 1978; des de l'1 de gener de 2021 la llei afig que val en tot cas per al temps d'interí o de contractat. És una lectura de Legis, sense suport escrit.]",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "2021-01-01",
+          "modifiedBy": {
+            "lawId": "ley-11-2020",
+            "title": "Llei 11/2020, de 30 de desembre"
+          },
+          "content": "Uno. El devengo de los trienios se efectuará aplicando a los mismos el valor que corresponda a los del Cuerpo, Escala, plantilla o plaza con funciones análogas a las desempeñadas durante el tiempo de servicios prestados que se reconozcan conforme a lo dispuesto en el artículo anterior.\n\nLos servicios prestados en condición distinta a la de funcionario de carrera se valorarán en todo caso y a efectos retributivos, en la misma cuantía que corresponda a los del Cuerpo, Escala, plantilla o plaza con funciones análogas a las prestadas.\n\nDos. Cuando los servicios computables a que se refiere el punto tres del artículo anterior no lleguen a completar un trienio al pasar de una a otra esfera de la Administración pública, serán considerados como prestados en esta última, para así ser tenidos en cuenta, a efectos de trienios, según la legislación que resulte aplicable siguiendo el orden cronológico de la prestación de los servicios sucesivos.\n\n[Nota de Legis CPMDEM: cada trienni es paga segons el cos en què es va fer eixe temps de servici, encara que hui s'estiga en un altre. La regla ve de 1978; des de l'1 de gener de 2021 la llei afig que val en tot cas per al temps d'interí o de contractat. És una lectura de Legis, sense suport escrit.]"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1982-08-01",
+          "modifiedBy": null,
+          "content": "Uno. El devengo de los trienios se efectuará aplicando a los mismos el valor que corresponda a los del Cuerpo, Escala, plantilla o plaza con funciones análogas a las desempeñadas durante el tiempo de servicios prestados que se reconozcan conforme a lo dispuesto en el artículo anterior.\n\nDos. Cuando los servicios computables a que se refiere el punto tres del artículo anterior no lleguen a completar un trienio al pasar de una a otra esfera de la Administración pública, serán considerados como prestados en esta última, para así ser tenidos en cuenta, a efectos de trienios, según la legislación que resulte aplicable siguiendo el orden cronológico de la prestación de los servicios sucesivos."
+        }
+      ]
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo tercero.",
+      "content": "Lo establecido en la presente Ley será asimismo de aplicación a los funcionarios que como tales hayan causado pensión en el Régimen de Derechos Pasivos, en el Sistema de la Seguridad Social o en cualquier otra Mutualidad obligatoria."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera.",
+      "content": "Los derechos individuales de naturaleza económica que resulten de lo establecido por la presente Ley deberán ser computados por las respectivas Unidades o Jefaturas de Personal a instancia de parte, justificando ésta su pretensión mediante certificación acreditativa de los servicios prestados, que deberán extender las autoridades competentes haciendo constar los años, meses y días de servicios prestados.\n\n[Nota de Legis CPMDEM: no es reconeix sol: cal demanar-ho i aportar el certificat de l'Administració on es va treballar. El procediment i els models són en el Reial Decret 1461/1982.]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda.",
+      "content": "(Derogada)",
+      "versions": [
+        {
+          "versionId": "v2",
+          "effectiveDate": "1984-08-23",
+          "modifiedBy": {
+            "lawId": "ley-30-1984",
+            "title": "Llei 30/1984, de 2 d'agost"
+          },
+          "content": "(Derogada)"
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1979-02-01",
+          "modifiedBy": null,
+          "content": "En todos los concursos o pruebas que se convoquen para cubrir plazas de funcionarios de carrera de la Administración del Estado y demás a que se hace referencia en el artículo primero de la presente Ley deberá reservarse un cupo de hasta un veinticinco por ciento de las plazas a cubrir para el personal eventual, interino o contratado que se encuentre desempeñando plazas de igual categoría a las objeto del concurso.\n\nEn la adjudicación de las plazas asignadas a este cupo se tendrá especialmente en cuenta la circunstancia de que el concursante ingresado hubiere desempeñado ya con anterioridad la misma plaza convocada y en la misma localidad en que corresponda prestar el servicio."
+        }
+      ]
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria.",
+      "content": "Quedan derogadas total o parcialmente todas las disposiciones, cualquiera que sea su rango, que se opongan a lo dispuesto en la presente Ley."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-unica",
+      "title": "Disposición final.",
+      "content": "La presente Ley, a excepción de su artículo tercero y de su disposición adicional segunda, y los derechos económicos que en la misma se establecen entrarán en vigor el día uno del mes de agosto de mil novecientos ochenta y dos.",
+      "versions": [
+        {
+          "versionId": "v3",
+          "effectiveDate": "1980-06-13",
+          "modifiedBy": {
+            "lawId": "ley-28-1980",
+            "title": "Llei 28/1980, de 10 de juny"
+          },
+          "content": "La presente Ley, a excepción de su artículo tercero y de su disposición adicional segunda, y los derechos económicos que en la misma se establecen entrarán en vigor el día uno del mes de agosto de mil novecientos ochenta y dos."
+        },
+        {
+          "versionId": "v2",
+          "effectiveDate": "1979-08-15",
+          "modifiedBy": {
+            "lawId": "real-decreto-ley-12-1979",
+            "title": "Reial Decret llei 12/1979, de 3 d'agost"
+          },
+          "content": "La presente Ley, a excepción de su artículo tercero y de su disposición adicional segunda, y los derechos económicos que en la misma se establecen entrarán en vigor el día primero del mes de agosto de mil novecientos ochenta y dos."
+        },
+        {
+          "versionId": "v1",
+          "effectiveDate": "1979-02-01",
+          "modifiedBy": null,
+          "content": "La presente Ley y los derechos económicos que en la misma se establecen entrarán en vigor el día primero del mes siguiente al de su publicación en el «Boletín Oficial del Estado»."
+        }
+      ]
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-ley-12-1979",
+        "title": "Reial Decret llei 12/1979, de 3 d'agost",
+        "type": "modifica",
+        "articles": [
+          "df-unica"
+        ],
+        "date": "1979-08-03",
+        "description": "Retarda l'entrada en vigor"
+      },
+      {
+        "lawId": "ley-28-1980",
+        "title": "Llei 28/1980, de 10 de juny",
+        "type": "modifica",
+        "articles": [
+          "df-unica"
+        ],
+        "date": "1980-06-10",
+        "description": "Retarda l'entrada en vigor a l'1 d'agost de 1982"
+      },
+      {
+        "lawId": "ley-30-1984",
+        "title": "Llei 30/1984, de 2 d'agost",
+        "type": "modifica",
+        "articles": [
+          "da-2"
+        ],
+        "date": "1984-08-02",
+        "description": "Deroga la disposició addicional segona"
+      },
+      {
+        "lawId": "ley-11-2020",
+        "title": "Llei 11/2020, de 30 de desembre",
+        "type": "modifica",
+        "articles": [
+          "art-2"
+        ],
+        "date": "2020-12-30",
+        "description": "El temps d'interí o contractat es valora sempre segons el cos amb funcions anàlogues"
+      }
+    ],
+    "derogations": [],
+    "concordances": [
+      {
+        "lawId": "ley-4-2021",
+        "title": "Llei 4/2021 - Funció pública valenciana",
+        "description": "Triennis: quins servicis previs compten (Llei 70/1978) i el seu pagament com a retribució bàsica (art. 86 de la Llei 4/2021)"
+      },
+      {
+        "lawId": "real-decreto-legislativo-5-2015",
+        "title": "EBEP - Estatut Bàsic de l'Empleat Públic (RDLeg 5/2015)",
+        "description": "Triennis: arts. 23 i 25 de l'Estatut Bàsic; el temps de servici que compta, en la Llei 70/1978"
+      },
+      {
+        "lawId": "real-decreto-1461-1982",
+        "title": "RD 1461/1982 - Com es demanen els servicis previs",
+        "description": "Desplega la llei: certificats, sol·licitud i còmput"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "1978-12-26",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rei d'Espanya"
+      },
+      {
+        "name": "Antonio Hernández Gil",
+        "role": "President de les Corts"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

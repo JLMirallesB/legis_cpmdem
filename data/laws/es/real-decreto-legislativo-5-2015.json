@@ -1918,6 +1918,21 @@
         "lawId": "ley-organica-4-2000",
         "title": "LO 4/2000 - Derechos de las personas extranjeras",
         "description": "Acceso al empleo público de personas extranjeras (art. 57 del Estatuto Básico)"
+      },
+      {
+        "lawId": "ley-70-1978",
+        "title": "Ley 70/1978 - Servicios previos y trienios",
+        "description": "Trienios: arts. 23 y 25 del Estatuto Básico; el tiempo de servicio que cuenta, en la Ley 70/1978"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Ley de Clases Pasivas - Jubilación del funcionariado anterior a 2011",
+        "description": "Jubilación: el art. 67 del Estatuto Básico remite a los requisitos del régimen de cada persona"
+      },
+      {
+        "lawId": "real-decreto-legislativo-8-2015",
+        "title": "Ley General de la Seguridad Social - Funcionariado desde 2011",
+        "description": "Jubilación de quien ingresó desde el 1 de enero de 2011 (disposición adicional tercera)"
       }
     ]
   },

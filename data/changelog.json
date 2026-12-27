@@ -1,5 +1,87 @@
 [
   {
+    "version": "2.38.0",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "nuevo",
+          "description": "Ley 4/2019: ratios, horas lectivas y sustituciones del profesorado."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 70/1978 y Real Decreto 1461/1982: qué servicios previos cuentan para los trienios y cómo se piden."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley de Clases Pasivas y Ley General de la Seguridad Social (disposición adicional tercera): jubilación del profesorado según haya ingresado antes o después de 2011."
+        },
+        {
+          "type": "nuevo",
+          "description": "Real Decreto 1299/2006, de enfermedades profesionales: voz, oído, hombros, codos y manos."
+        },
+        {
+          "type": "nuevo",
+          "description": "Ley 28/2005, del tabaco: prohibición de fumar y vapear en el centro y carteles de la entrada."
+        },
+        {
+          "type": "nuevo",
+          "description": "Reglamento europeo de protección de datos (RGPD), con sus correcciones incorporadas."
+        },
+        {
+          "type": "nuevo",
+          "description": "Reglamento europeo de inteligencia artificial, con los cambios de julio de 2026: qué está prohibido en un centro y qué será de alto riesgo."
+        },
+        {
+          "type": "nuevo",
+          "description": "Las normas de la Unión Europea tienen su propio tipo y ámbito en la búsqueda."
+        },
+        {
+          "type": "correccion",
+          "description": "Ley 15/2022: se muestra el artículo 23, sobre inteligencia artificial. Enlaces al PDF oficial de la Ley 53/1984 y del Real Decreto 276/2007."
+        }
+      ],
+      "va": [
+        {
+          "type": "nou",
+          "description": "Llei 4/2019: ràtios, hores lectives i substitucions del professorat."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 70/1978 i Reial Decret 1461/1982: quins servicis previs compten per als triennis i com es demanen."
+        },
+        {
+          "type": "nou",
+          "description": "Llei de Classes Passives i Llei General de la Seguretat Social (disposició addicional tercera): jubilació del professorat segons haja ingressat abans o després de 2011."
+        },
+        {
+          "type": "nou",
+          "description": "Reial Decret 1299/2006, de malalties professionals: veu, oïda, muscles, colzes i mans."
+        },
+        {
+          "type": "nou",
+          "description": "Llei 28/2005, del tabac: prohibició de fumar i vapejar en el centre i cartells de l'entrada."
+        },
+        {
+          "type": "nou",
+          "description": "Reglament europeu de protecció de dades (RGPD), amb les seues correccions incorporades."
+        },
+        {
+          "type": "nou",
+          "description": "Reglament europeu d'intel·ligència artificial, amb els canvis de juliol de 2026: què està prohibit en un centre i què serà d'alt risc."
+        },
+        {
+          "type": "nou",
+          "description": "Les normes de la Unió Europea tenen el seu propi tipus i àmbit en la cerca."
+        },
+        {
+          "type": "correccio",
+          "description": "Llei 15/2022: es mostra l'article 23, sobre intel·ligència artificial. Enllaços al PDF oficial de la Llei 53/1984 i del Reial Decret 276/2007."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.37.0",
     "date": "2026-12-27",
     "entries": {

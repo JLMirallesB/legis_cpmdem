@@ -4785,6 +4785,21 @@
         "lawId": "ley-organica-4-2000",
         "title": "LO 4/2000 - Derechos de las personas extranjeras",
         "description": "Alumnado extranjero (disposición adicional 19.ª de la LOE)"
+      },
+      {
+        "lawId": "ley-4-2019",
+        "title": "Ley 4/2019 - Ratios, horas lectivas y sustituciones",
+        "description": "Ratios y horas lectivas: la Ley 4/2019 remite a los límites de la LOE (art. 157) y a los reglamentos"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Ley de Clases Pasivas - Jubilación del funcionariado anterior a 2011",
+        "description": "Jubilación anticipada del profesorado de Clases Pasivas (disposición transitoria segunda de la LOE), que duró hasta el final de la implantación de la ley"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Datos personales del alumnado: disposición adicional vigesimotercera de la LOE"
       }
     ]
   },

@@ -1344,6 +1344,16 @@
         "lawId": "real-decreto-171-2004",
         "title": "RD 171/2004 - Coordinació amb altres empreses en el centre",
         "description": "Desplega l'art. 24: coordinació amb les empreses que treballen en el centre"
+      },
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Malalties professionals (veu, oïda, mans)",
+        "description": "Danys a la salut pel treball: el quadre diu quines malalties són professionals"
+      },
+      {
+        "lawId": "ley-28-2005",
+        "title": "Llei 28/2005 - Tabac i vapeig en els centres",
+        "description": "Tabac en el centre de treball i prevenció de riscos (disposició addicional setena)"
       }
     ]
   },

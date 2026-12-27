@@ -1918,6 +1918,21 @@
         "lawId": "ley-organica-4-2000",
         "title": "LO 4/2000 - Drets de les persones estrangeres",
         "description": "Accés a l'ocupació pública de persones estrangeres (art. 57 de l'Estatut Bàsic)"
+      },
+      {
+        "lawId": "ley-70-1978",
+        "title": "Llei 70/1978 - Servicis previs i triennis",
+        "description": "Triennis: arts. 23 i 25 de l'Estatut Bàsic; el temps de servici que compta, en la Llei 70/1978"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Llei de Classes Passives - Jubilació del funcionariat anterior a 2011",
+        "description": "Jubilació: l'art. 67 de l'Estatut Bàsic remet als requisits del règim de cada persona"
+      },
+      {
+        "lawId": "real-decreto-legislativo-8-2015",
+        "title": "Llei General de la Seguretat Social - Funcionariat des de 2011",
+        "description": "Jubilació de qui va ingressar des de l'1 de gener de 2011 (disposició addicional tercera)"
       }
     ]
   },

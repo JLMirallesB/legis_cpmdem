@@ -460,6 +460,11 @@
         "lawId": "real-decreto-1050-2026",
         "title": "Real Decreto 1050/2026 - Enseñanzas artísticas superiores",
         "description": "Deroga el Real Decreto 1614/2009, al que remiten los arts. 16 y 17 y la disposición transitoria 2.ª"
+      },
+      {
+        "lawId": "ley-4-2019",
+        "title": "Ley 4/2019 - Ratios, horas lectivas y sustituciones",
+        "description": "Obliga a poner los recursos para no superar las ratios máximas que fija este real decreto"
       }
     ]
   },

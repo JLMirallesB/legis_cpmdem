@@ -9,7 +9,7 @@
     "number": "4",
     "date": "1985-01-04",
     "url": "https://www.boe.es/eli/es/l/1984/12/26/53",
-    "pdfUrl": "https://www.boe.es/boe/dias/1985/01/04/pdfs/BOE-A-1985-151.pdf"
+    "pdfUrl": "https://www.boe.es/boe/dias/1985/01/04/pdfs/A00165-00168.pdf"
   },
   "title": "Llei 53/1984, de 26 de desembre, d'Incompatibilitats del personal al servici de les Administracions Públiques",
   "titleShort": "Llei 53/1984 - Incompatibilitats del personal públic",
@@ -749,6 +749,11 @@
         "lawId": "ley-4-2021",
         "title": "Llei 4/2021 - Funció pública valenciana",
         "description": "L'art. 103 diu qui resol la compatibilitat en la Generalitat: per al professorat no universitari, qui dirigix la conselleria d'educació"
+      },
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Llei de Classes Passives - Jubilació del funcionariat anterior a 2011",
+        "description": "Incompatibilitat de la pensió amb un lloc públic: art. 33 de Classes Passives i art. 3.2 de la Llei 53/1984"
       }
     ]
   },

@@ -460,6 +460,11 @@
         "lawId": "real-decreto-1050-2026",
         "title": "Reial Decret 1050/2026 - Ensenyances artístiques superiors",
         "description": "Deroga el Reial Decret 1614/2009, al qual remeten els arts. 16 i 17 i la disposició transitòria 2a"
+      },
+      {
+        "lawId": "ley-4-2019",
+        "title": "Llei 4/2019 - Ràtios, hores lectives i substitucions",
+        "description": "Obliga a posar els recursos per a no superar les ràtios màximes que fixa este reial decret"
       }
     ]
   },

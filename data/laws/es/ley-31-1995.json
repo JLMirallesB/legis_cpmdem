@@ -1344,6 +1344,16 @@
         "lawId": "real-decreto-171-2004",
         "title": "RD 171/2004 - Coordinación con otras empresas en el centro",
         "description": "Desarrolla el art. 24: coordinación con las empresas que trabajan en el centro"
+      },
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Enfermedades profesionales (voz, oído, manos)",
+        "description": "Daños a la salud por el trabajo: el cuadro dice qué enfermedades son profesionales"
+      },
+      {
+        "lawId": "ley-28-2005",
+        "title": "Ley 28/2005 - Tabaco y vapeo en los centros",
+        "description": "Tabaco en el centro de trabajo y prevención de riesgos (disposición adicional séptima)"
       }
     ]
   },

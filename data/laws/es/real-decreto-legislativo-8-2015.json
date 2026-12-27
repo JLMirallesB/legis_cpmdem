@@ -1,0 +1,96 @@
+{
+  "id": "real-decreto-legislativo-8-2015",
+  "slug": "real-decreto-legislativo-8-2015",
+  "type": "real_decreto_legislativo",
+  "number": "8/2015",
+  "date": "2015-10-30",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "261",
+    "date": "2015-10-31",
+    "url": "https://www.boe.es/eli/es/rdlg/2015/10/30/8",
+    "pdfUrl": "https://www.boe.es/boe/dias/2015/10/31/pdfs/BOE-A-2015-11724.pdf"
+  },
+  "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social",
+  "titleShort": "Ley General de la Seguridad Social - Funcionariado desde 2011",
+  "category": "profesorado",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigente con modificaciones (la última, Real Decreto-ley 42/2026, de 24 de noviembre)",
+    "effectiveDate": "2016-01-02"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "El artículo uno.c) de la Ley 20/2014, de 29 de octubre, por la que se delega en el Gobierno la potestad de dictar diversos textos refundidos, en virtud de lo establecido en el artículo 82 y siguientes de la Constitución Española, autorizó al Gobierno para aprobar un texto refundido en el que se integrasen, debidamente regularizadas, aclaradas y armonizadas, el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, y todas las disposiciones legales relacionadas que se enumeran en ese apartado, así como las normas con rango de ley que las hubieren modificado. El plazo para la realización de dicho texto se fijó en doce meses a partir de la entrada en vigor de la citada Ley 20/2014, de 29 de octubre, que tuvo lugar el 31 de octubre de 2014.\n\nEste real decreto legislativo ha sido sometido a consulta de las organizaciones sindicales y empresariales más representativas. Además, ha sido informado por el Consejo Económico y Social.\n\nEn su virtud, a propuesta de la Ministra de Empleo y Seguridad Social, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 30 de octubre de 2015,\n\nDISPONGO:"
+    },
+    {
+      "type": "articulo",
+      "id": "articulado",
+      "title": "Artículos 1 a 373",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1-2",
+      "title": "Disposiciones adicionales primera y segunda",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-3",
+      "title": "Disposición adicional tercera. Inclusión en el Régimen General de la Seguridad Social de los funcionarios públicos y de otro personal de nuevo ingreso.",
+      "content": "1. Con efectos de 1 de enero de 2011, el personal que se relaciona en el artículo 2.1 del texto refundido de la Ley de Clases Pasivas del Estado, aprobado por el Real Decreto Legislativo 670/1987, de 30 de abril, excepción hecha del comprendido en la letra i), estará obligatoriamente incluido, a los exclusivos efectos de lo dispuesto en dicha norma y en sus disposiciones de desarrollo, en el Régimen General de la Seguridad Social siempre que el acceso a la condición de que se trate se produzca a partir de aquella fecha.\n\n2. La inclusión en el Régimen General de la Seguridad Social del personal a que se refiere el apartado anterior respetará, en todo caso, las especificidades de cada uno de los colectivos relativas a la edad de jubilación forzosa, así como, en su caso, las referidas a los tribunales médicos competentes para la declaración de incapacidad o inutilidad del funcionario.\n\nEn particular, la inclusión en el Régimen General de la Seguridad Social del personal militar de carácter no permanente tendrá en cuenta las especificidades previstas respecto de las contingencias no contempladas por figuras equivalentes en la acción protectora de dicho Régimen.\n\nAdemás, la citada inclusión respetará para el personal de las Fuerzas Armadas y Fuerzas y Cuerpos de la Seguridad del Estado, con las adaptaciones que sean precisas, el régimen de las pensiones extraordinarias previsto en la normativa de Clases Pasivas del Estado.\n\n3. El personal incluido en el ámbito personal de cobertura del Régimen de Clases Pasivas a 31 de diciembre de 2010 que, con posterioridad a dicha fecha y sin solución de continuidad, ingrese, cualquiera que sea el sistema de acceso, o reingrese, en otro Cuerpo que hubiera motivado en dicha fecha su encuadramiento en el Régimen de Clases Pasivas, continuará incluido en dicho régimen.\n\n4. Continuarán rigiéndose por la normativa reguladora del Régimen de Clases Pasivas del Estado los derechos pasivos que, en propio favor o en el de sus familiares, cause el personal comprendido en la letra i) del artículo 2.1 del texto refundido de la Ley de Clases Pasivas del Estado.\n\n[Nota de Legis CPMDEM: para el profesorado, la fecha que cuenta es la de acceso a la función pública. Quien ya era funcionario de carrera, o estaba en prácticas pendiente de su incorporación definitiva (art. 2.1.h de Clases Pasivas), antes del 1 de enero de 2011 sigue en Clases Pasivas, aunque después pase sin interrupción a otro cuerpo, por ejemplo de maestros a profesores de música y artes escénicas (apartado 3). Quien ingresó después está en el Régimen General para la jubilación. Esto no cambia la mutualidad: el apartado 1 limita sus efectos a lo que regulan las Clases Pasivas, es decir, las pensiones. Es una lectura de Legis, sin respaldo escrito.]"
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "disposiciones",
+      "title": "Resto de disposiciones adicionales, transitorias y finales",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-ley-42-2026",
+        "title": "Real Decreto-ley 42/2026, de 24 de noviembre",
+        "type": "modifica",
+        "articles": [],
+        "date": "2026-11-24",
+        "description": "Última de las muchas modificaciones de la ley; la disposición adicional tercera conserva su redacción de 2015"
+      }
+    ],
+    "derogations": [],
+    "concordances": [
+      {
+        "lawId": "real-decreto-legislativo-670-1987",
+        "title": "Ley de Clases Pasivas - Jubilación del funcionariado anterior a 2011",
+        "description": "Quién se jubila por Clases Pasivas y quién por la Seguridad Social: la fecha es el 1 de enero de 2011"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2015-10-30",
+    "signatories": [
+      {
+        "name": "Felipe VI",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Fátima Báñez García",
+        "role": "Ministra de Empleo y Seguridad Social"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

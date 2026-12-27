@@ -1,0 +1,195 @@
+{
+  "id": "real-decreto-1299-2006",
+  "slug": "real-decreto-1299-2006",
+  "type": "real_decreto",
+  "number": "1299/2006",
+  "date": "2006-11-10",
+  "publishedIn": {
+    "source": "BOE",
+    "number": "302",
+    "date": "2006-12-19",
+    "url": "https://www.boe.es/eli/es/rd/2006/11/10/1299",
+    "pdfUrl": "https://www.boe.es/boe/dias/2006/12/19/pdfs/A44487-44546.pdf"
+  },
+  "title": "Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social y se establecen criterios para su notificación y registro",
+  "titleShort": "RD 1299/2006 - Enfermedades profesionales (voz, oído, manos)",
+  "category": "prevencion_riesgos",
+  "vigpiracy": {
+    "status": "vigente",
+    "statusLabel": "Vigente con modificaciones (la última, Real Decreto 257/2018, de 4 de mayo)",
+    "effectiveDate": "2007-01-01"
+  },
+  "structure": [
+    {
+      "type": "preambulo",
+      "id": "preambulo",
+      "title": "Preámbulo",
+      "content": "Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social y se establecen criterios para su notificación y registro.\n\nLa Declaración para el Diálogo Social, suscrita en julio de 2004 por el Gobierno, las organizaciones sindicales y las organizaciones empresariales, estableció el marco general de prioridades en el ámbito sociolaboral, dentro de las cuales se presta especial atención al sistema de Seguridad Social.\n\nTras un amplio proceso de diálogo, las partes firmantes de la declaración indicada suscribieron el día 13 de julio de 2006 un Acuerdo sobre medidas en materia de Seguridad Social, entre las cuales se incluye la aprobación de una nueva lista de enfermedades profesionales que, siguiendo la Recomendación 2003/670/CE de la Comisión, de 19 de septiembre de 2003, relativa a la lista europea de enfermedades profesionales, adecue la lista vigente a la realidad productiva actual, así como a los nuevos procesos productivos y de organización. Asimismo, se acordó modificar el sistema de notificación y registro, con la finalidad de hacer aflorar enfermedades profesionales ocultas y evitar la infradeclaración de tales enfermedades.\n\nEn efecto, la información disponible indica que las deficiencias de protección a los trabajadores afectados por esta contingencia profesional se derivan, en gran medida, no sólo de la falta de actualización de la lista de enfermedades profesionales sino muy especialmente de las deficiencias de su notificación, producidas por un procedimiento que se ha demostrado ineficiente, sin una vinculación suficiente con el profesional médico que tiene la competencia para calificar la contingencia o con aquel otro que pueda emitir un diagnóstico de sospecha. En consecuencia, al tratarse de elementos que se consideran decisivos para la configuración de un sistema eficaz de notificación y registro, parece oportuno incluirlos en esta norma.\n\nPor lo que se refiere a la actualización del cuadro de enfermedades profesionales en el sistema de la Seguridad Social, hay que tener en cuenta que el cuadro actualmente en vigor fue aprobado por el Real Decreto 1995/1978, de 12 de mayo, fecha desde la cual se han producido avances considerables en los procesos industriales, con la consiguiente introducción de nuevos elementos y sustancias y, al propio tiempo, las investigaciones y el progreso en el ámbito científico y en el de la medicina permiten un mejor conocimiento de los mecanismos de aparición de algunas enfermedades profesionales y de su vinculación con el trabajo.\n\nPor otra parte, la citada recomendación europea sobre enfermedades profesionales, recomienda a los Estados miembros la introducción en sus disposiciones legislativas, reglamentarias o administrativas de la lista de enfermedades cuyo origen profesional se ha reconocido científicamente, que figura en su anexo I, y que, asimismo, procuren introducir en dichas disposiciones las enfermedades recogidas en el anexo II, que no figuran en la lista del anexo I pero cuyo origen y carácter profesional podrían establecerse en el futuro.\n\nDe igual modo, hay que tener en cuenta la existencia de normas de rango legal, como el artículo 116 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 1/1994, de 20 de junio, que encomienda a las disposiciones de aplicación y desarrollo la aprobación del cuadro de enfermedades profesionales en el ámbito del Régimen General de la Seguridad Social, extensivo a otros regímenes especiales cuya acción protectora comprenda la contingencia de enfermedad profesional. Junto a ella, el artículo 6.1.g) de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, encomienda a las normas reglamentarias de desarrollo el procedimiento de calificación de las enfermedades profesionales, así como los requisitos y procedimientos para la comunicación e información a la autoridad competente de los daños derivados del trabajo, si bien la disposición adicional primera de la propia ley se remite a la normativa de Seguridad Social en cuanto al concepto y régimen jurídico establecido para la contingencia de enfermedad profesional.\n\nTodo ello determina la necesidad de modificar el cuadro de enfermedades profesionales actualmente vigente, para su actualización y acomodación a la recomendación antes citada y para dar cumplimiento a las disposiciones mencionadas, lo que se lleva a cabo a través de este real decreto.\n\nAl propio tiempo, y con el fin de garantizar al máximo la declaración de todos los casos de enfermedad profesional, así como de facilitar su notificación y comunicación, se considera necesario modificar el mecanismo de iniciación actualmente en vigor, atribuyendo a la entidad gestora o colaboradora que diagnostica la enfermedad profesional su puesta en marcha, con la colaboración del empresario, con lo cual se agilizan y se simplifican los trámites, liberándole, además, de las dificultades que entraña la referida puesta en marcha del mecanismo de notificación y comunicación de las enfermedades profesionales, ajeno a su actividad empresarial.\n\nEn la elaboración de este real decreto ha sido oída la Comisión Nacional de Seguridad y Salud en el Trabajo y han sido consultadas las organizaciones sindicales y asociaciones empresariales más representativas.\n\nEn su virtud, a propuesta del Ministro de Trabajo y Asuntos Sociales, de acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 10 de noviembre de 2006.\n\nD I S P O N G O :"
+    },
+    {
+      "type": "articulo",
+      "id": "art-1",
+      "number": "1",
+      "title": "Artículo 1. Aprobación del cuadro de enfermedades profesionales.",
+      "content": "Se aprueba el cuadro de enfermedades profesionales que figura como anexo 1 de este real decreto, así como la lista complementaria de enfermedades cuyo origen profesional se sospecha, que figura como anexo 2, y cuya inclusión en el anexo 1 podría contemplarse en el futuro."
+    },
+    {
+      "type": "articulo",
+      "id": "art-2",
+      "number": "2",
+      "title": "Artículo 2. Actualización del cuadro de enfermedades profesionales.",
+      "content": "1. La modificación del cuadro de enfermedades profesionales a que se refiere el artículo anterior se realizará por el Ministerio de Trabajo y Asuntos Sociales y requerirá el informe previo del Ministerio de Sanidad y Consumo y de la Comisión Nacional de Seguridad y Salud en el Trabajo. El informe científico que soporte la propuesta de modificación deberá ser realizado por una comisión técnica conjunta de ambos ministerios.\n\n2. Las enfermedades no incluidas en el anexo 1 que sean incorporadas como enfermedades profesionales a la lista europea, serán objeto de inclusión por el Ministerio de Trabajo y Asuntos Sociales en el cuadro de enfermedades profesionales que se aprueba por este real decreto, previo informe del Ministerio de Sanidad y Consumo."
+    },
+    {
+      "type": "articulo",
+      "id": "art-3",
+      "number": "3",
+      "title": "Artículo 3. Calificación de las enfermedades profesionales.",
+      "content": "La calificación de las enfermedades como profesionales corresponde a la entidad gestora respectiva, sin perjuicio de su tramitación como tales por parte de las entidades colaboradoras que asuman la protección de las contingencias profesionales, de conformidad con las competencias y sistema de recursos recogidos en el Real Decreto 1300/1995, de 21 de julio, por el que se desarrolla, en materia de incapacidades laborales del sistema de la Seguridad Social, la Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social, y normas de desarrollo.\n\nCorresponde también a la entidad gestora la determinación del carácter profesional de la enfermedad respecto de los trabajadores que no se encuentren en situación de alta.\n\n[Nota de Legis CPMDEM: la entidad gestora es la que paga la prestación, como el Instituto Nacional de la Seguridad Social en el Régimen General. El profesorado de MUFACE tiene su propio procedimiento, que esta norma no regula. Es una lectura de Legis, sin respaldo escrito.]"
+    },
+    {
+      "type": "articulo",
+      "id": "art-4",
+      "number": "4",
+      "title": "Artículo 4. Elaboración y tramitación de los partes de enfermedad profesional.",
+      "content": "1. En caso de enfermedad profesional, y sin perjuicio de las obligaciones empresariales derivadas del artículo 23 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la entidad gestora o colaboradora que asuma la protección de las contingencias profesionales elaborará y tramitará el parte de enfermedad profesional correspondiente, en los términos que establezcan las disposiciones de aplicación y desarrollo.\n\n2. La empresa deberá facilitar a la entidad gestora o colaboradora la información que obre en su poder y que sea requerida para la elaboración del parte indicado en el apartado anterior."
+    },
+    {
+      "type": "articulo",
+      "id": "art-5",
+      "number": "5",
+      "title": "Artículo 5. Comunicación de enfermedades que podrían ser calificadas como profesionales.",
+      "content": "Cuando los facultativos del Sistema Nacional de Salud, con ocasión de sus actuaciones profesionales, tuvieran conocimiento de la existencia de una enfermedad de las incluidas en el anexo 1 que podría ser calificada como profesional, o bien de las recogidas en el anexo 2, y cuyo origen profesional se sospecha, lo comunicarán a los oportunos efectos, a través del organismo competente de cada comunidad autónoma y de las ciudades con Estatuto de Autonomía, a la entidad gestora, a los efectos de calificación previstos en el artículo 3 y, en su caso, a la entidad colaboradora de la Seguridad Social que asuma la protección de las contingencias profesionales. Igual comunicación deberán realizar los facultativos del servicio de prevención, en su caso."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-1",
+      "title": "Disposición adicional primera. Modelo de parte de enfermedad profesional.",
+      "content": "El Ministerio de Trabajo y Asuntos Sociales aprobará el nuevo modelo de parte de enfermedad profesional para que surta efectos a la entrada en vigor de este real decreto. Al propio tiempo, regulará el procedimiento para su tramitación, así como su transmisión por medios electrónicos, de manera que quede garantizada la fluidez de la información entre la entidad gestora o colaboradora, la empresa, la administración laboral, la Inspección de Trabajo y Seguridad Social, los servicios de prevención, en su caso, y demás instituciones afectadas."
+    },
+    {
+      "type": "disposicion_adicional",
+      "id": "da-2",
+      "title": "Disposición adicional segunda. Documentación, registro y análisis de las enfermedades profesionales.",
+      "content": "En la Dirección General de Ordenación de la Seguridad Social del Ministerio de Trabajo y Asuntos Sociales existirá una unidad administrativa encargada de recoger y analizar la documentación relativa a las enfermedades profesionales.\n\nDichas funciones de registro y análisis e investigación de las enfermedades profesionales podrán llevarse a cabo en colaboración con los órganos técnicos de los Ministerios de Trabajo y Asuntos Sociales y de Sanidad y Consumo y los organismos competentes de las comunidades autónomas, en la forma que se determine en las disposiciones de aplicación y desarrollo y sin perjuicio de las competencias que puedan corresponder a otras administraciones públicas."
+    },
+    {
+      "type": "disposicion_transitoria",
+      "id": "dt-unica",
+      "title": "Disposición transitoria única. Aplicación transitoria de la normativa de comunicación y tramitación de las enfermedades profesionales.",
+      "content": "En tanto no se apruebe el nuevo modelo de parte de enfermedad profesional y se regule el procedimiento para su tramitación, será de aplicación respecto a estas materias la normativa en vigor."
+    },
+    {
+      "type": "disposicion_derogatoria",
+      "id": "dd-unica",
+      "title": "Disposición derogatoria única. Normas derogadas.",
+      "content": "Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo establecido en este real decreto. Quedan expresamente derogados el Real Decreto 1995/1978, de 12 de mayo, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social, y la lista de enfermedades profesionales que figura como su anexo, así como el cuadro de enfermedades profesionales y la lista de trabajos con riesgo de producirlas, que figura como anexo al Decreto 3772/1972, de 23 de diciembre, por el que se aprueba el Reglamento general del Régimen Especial Agrario de la Seguridad Social."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-1",
+      "title": "Disposición final primera. Elaboración de criterios técnicos.",
+      "content": "Los órganos técnicos de los Ministerios de Trabajo y Asuntos Sociales y de Sanidad y Consumo elaborarán una guía de los síntomas y patologías relacionados con el agente causante de la enfermedad profesional, que sirva como fuente de información y ayuda para su diagnóstico."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-2",
+      "title": "Disposición final segunda. Facultades de desarrollo.",
+      "content": "Se habilita al Ministro de Trabajo y Asuntos Sociales para dictar las disposiciones de aplicación y desarrollo de este real decreto."
+    },
+    {
+      "type": "disposicion_final",
+      "id": "df-3",
+      "title": "Disposición final tercera. Entrada en vigor.",
+      "content": "El presente real decreto entrará en vigor el día 1 de enero de 2007."
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-1",
+      "title": "Anexo 1. Cuadro de enfermedades profesionales (extracto)",
+      "content": "[Nota de Legis CPMDEM: el cuadro completo ocupa casi dos mil filas. Aquí solo están las del grupo 2 (enfermedades causadas por agentes físicos) que pueden interesar en un conservatorio, con el texto oficial reordenado en tres columnas. El resto, en el PDF.]\n\n| Código | Enfermedad | Actividades capaces de producirla |\n|---|---|---|\n| 2L0101 | Nódulos de las cuerdas vocales a causa de los esfuerzos sostenidos de la voz por motivos profesionales | Actividades en las que se precise uso mantenido y continuo de la voz, como son profesores, cantantes, actores, teleoperadores, locutores. |\n| 2A01 | Sordera profesionales de tipo neurosensorial, frecuencias de 3 a 6 KHz, bilaterial simétrica e irreversible | Trabajos que exponen a ruidos continuos cuyo nivel sonoro diario equivalente (según legislación vigente) sea igual o superior a 80 decibelios A. |\n| 2D0101 | Hombro: patología tendidosa crónica de maguito de los rotadores | Trabajos que se realicen con los codos en posición elevada o que tensen los tendones o bolsa subacromial, asociándose a acciones de levantar y alcanzar; uso continuado del brazo en abducción o flexión, como son pintores, escayolistas, montadores de estructuras. |\n| 2D0201 | Codo y antebrazo: epicondilitis y epitrocleitis | Trabajos que requieran movimientos de impacto o sacudidas, supinación o pronación repetidas del brazo contra resistencia, así como movimientos de flexoextensión forzada de la muñeca, como pueden ser: carniceros, pescaderos, curtidores, deportistas, mecánicos, chapistas, caldereros, albañiles. |\n| 2D0301 | Muñeca y mano: tendinitis del abductor largo y extensor corto del pulgar (T. De Quervain), tenosinovitis estenosante digital (dedo en resorte), tenosinovitis del extensor largo del primer dedo | Trabajos que exijan aprehensión fuerte con giros o desviaciones cubitales y radiales repetidas de la mano, así como movimientos repetidos o mantenidos de extensión de la muñeca |\n| 2F0101 | Síndrome del canal epitrocleo-olecraniano por compresión del nervio cubital en el codo | Trabajos en los que se produzca un apoyo prolongado y repetido de forma directa o indirecta sobre las correderas anatómicas que provocan lesiones nerviosas por compresión. Movimientos extremos de hiperflexión y de hiperextensión. Trabajos que requieran apoyo prolongado en el codo. |\n| 2F0201 | Síndrome del túnel carpiano por compresión del nervio mediano en la muñeca. | Trabajos en los que se produzca un apoyo prolongado y repetido de forma directa o indirecta sobre las correderas anatómicas que provocan lesiones nerviosas por compresión. Movimientos extremos de hiperflexión y de hiperextensión. Trabajos que requieran movimientos repetidos o mantenidos de hiperextensión e hiperflexión de la muñeca, de aprehensión de la mano como lavanderos, cortadores de tejidos y material plástico y similares, trabajos de montaje (electrónica, mecánica), industria textil, mataderos (carniceros, matarifes), hostelería (camareros, cocineros), soldadores, carpinteros, pulidores, pintores. |\n\n[Nota de Legis CPMDEM: la única fila que nombra al profesorado y a cantantes es la 2L0101, los nódulos de las cuerdas vocales por el uso continuado de la voz. Las demás no citan a los músicos; las actividades van como ejemplos («como son», «como pueden ser»), así que hay que probar que el trabajo exige esos movimientos o esa exposición. En la 2A01 el listado de trabajos se ha resumido en su frase inicial. Quien decide si la enfermedad es profesional es la entidad gestora (art. 3), no el centro. Es una lectura de Legis, sin respaldo escrito.]"
+    },
+    {
+      "type": "anexo",
+      "id": "anexo-2",
+      "title": "Anexo 2. Lista complementaria de enfermedades cuyo origen profesional se sospecha",
+      "content": "[No relativo a conservatorios profesionales de música y danza - ver PDF original]"
+    }
+  ],
+  "legalAnalysis": {
+    "enactedPursuantTo": [],
+    "priorAffectations": [],
+    "posteriorAffectations": [
+      {
+        "lawId": "real-decreto-1150-2015",
+        "title": "Real Decreto 1150/2015, de 18 de diciembre",
+        "type": "modifica",
+        "articles": [
+          "anexo-1",
+          "anexo-2"
+        ],
+        "date": "2015-12-18",
+        "description": "Añade el cáncer de laringe por amianto; no cambia las filas del extracto"
+      },
+      {
+        "lawId": "real-decreto-257-2018",
+        "title": "Real Decreto 257/2018, de 4 de mayo",
+        "type": "modifica",
+        "articles": [
+          "anexo-1"
+        ],
+        "date": "2018-05-04",
+        "description": "Añade el cáncer de pulmón por sílice; no cambia las filas del extracto"
+      }
+    ],
+    "derogations": [
+      {
+        "lawId": "real-decreto-1995-1978",
+        "title": "Real Decreto 1995/1978, de 12 de mayo",
+        "type": "deroga"
+      },
+      {
+        "lawId": "decreto-3772-1972",
+        "title": "Decreto 3772/1972, de 23 de diciembre (anexo)",
+        "type": "deroga"
+      }
+    ],
+    "concordances": [
+      {
+        "lawId": "ley-31-1995",
+        "title": "Ley 31/1995 - Prevención de riesgos laborales",
+        "description": "Daños a la salud por el trabajo: el cuadro dice qué enfermedades son profesionales"
+      },
+      {
+        "lawId": "real-decreto-286-2006",
+        "title": "RD 286/2006 - Exposición al ruido en el trabajo",
+        "description": "Ruido en el trabajo: prevención (RD 286/2006) y sordera como enfermedad profesional (código 2A01)"
+      },
+      {
+        "lawId": "circular-1-2025-permisos",
+        "title": "Manual de permisos y licencias del personal docente",
+        "description": "Baja por enfermedad profesional y permisos del personal docente"
+      }
+    ]
+  },
+  "promulgation": {
+    "place": "Madrid",
+    "date": "2006-11-10",
+    "signatories": [
+      {
+        "name": "Juan Carlos I",
+        "role": "Rey de España"
+      },
+      {
+        "name": "Jesús Caldera Sánchez-Capitán",
+        "role": "Ministro de Trabajo y Asuntos Sociales"
+      }
+    ]
+  },
+  "scope": "general",
+  "territory": "estatal",
+  "temporality": {
+    "type": "permanente"
+  },
+  "docType": "normativa"
+}

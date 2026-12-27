@@ -1744,6 +1744,11 @@
         "lawId": "ley-40-2015",
         "title": "Llei 40/2015 - Règim Jurídic del Sector Públic",
         "description": "Norma germana: òrgans, competència, abstenció i recusació"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Dades de les persones en els procediments"
       }
     ]
   },

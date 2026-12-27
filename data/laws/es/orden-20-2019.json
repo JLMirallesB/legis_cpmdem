@@ -707,6 +707,11 @@
         "lawId": "ley-26-2018",
         "title": "Ley 26/2018 - Infancia y adolescencia",
         "description": "Unidades educativas terapéuticas y hospitales de día: art. 50 de la Ley 26/2018 y art. 51 de la Orden 20/2019"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Datos del alumnado con necesidades de apoyo"
       }
     ]
   },

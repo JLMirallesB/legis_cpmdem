@@ -1260,6 +1260,69 @@
       "status": "ingested",
       "category": "orientacion_convivencia",
       "notes": "DOGV 6912, consolidada (BOE-A-2012-14978). Versiones es del BOE y va del DOGV. Decreto 63/2014 (desarrollo) NO ingestado. No confundir con el Decreto Ley 7/2012 (decreto-ley-7-2012)."
+    },
+    {
+      "slug": "ley-4-2019",
+      "title": "Ley 4/2019 - Ratios, horas lectivas y sustituciones",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2019-3307, sin modificaciones. Ratios de «las restantes enseñanzas» y recomendación de 18 h para régimen general. Notas en el art. único y la derogatoria. Solo en castellano."
+    },
+    {
+      "slug": "ley-70-1978",
+      "title": "Ley 70/1978 - Servicios previos y trienios",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-1979-473, consolidado. Anterior a 1990: excepción. Art. 2 cambiado por la Ley 11/2020. Notas en arts. 1 y 2 y da-1. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-1461-1982",
+      "title": "RD 1461/1982 - Cómo se piden los servicios previos",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-1982-16853, sin modificaciones. Anexos en imagen (impresos). Notas en arts. 1, 2 y 4. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-legislativo-670-1987",
+      "title": "Ley de Clases Pasivas - Jubilación del funcionariado anterior a 2011",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-1987-12636, consolidado. Solo arts. 2, 28 a 31 y 33; el resto, agrupado. La da-9 de la Ley 39/2010 condiciona el art. 28.2.b sin cambiar su texto: va en la nota. Solo en castellano."
+    },
+    {
+      "slug": "real-decreto-legislativo-8-2015",
+      "title": "Ley General de la Seguridad Social - Funcionariado desde 2011",
+      "status": "ingested",
+      "category": "profesorado",
+      "notes": "BOE-A-2015-11724, consolidado. Solo la da-3 (frontera del 1/1/2011), intacta desde 2015; el resto, agrupado. Al ingestar una reforma de la LGSS, mirar solo si toca esa disposición."
+    },
+    {
+      "slug": "real-decreto-1299-2006",
+      "title": "RD 1299/2006 - Enfermedades profesionales (voz, oído, manos)",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-2006-22169, consolidado. Anexo 1: extracto de 7 filas del grupo 2 en tabla de tres columnas. Solo en castellano."
+    },
+    {
+      "slug": "ley-28-2005",
+      "title": "Ley 28/2005 - Tabaco y vapeo en los centros",
+      "status": "ingested",
+      "category": "prevencion_riesgos",
+      "notes": "BOE-A-2005-21261, consolidado. Arts. 1-3, 5-7, 18-22, da-3, da-7, da-12. Notas en 5, 7, 19, da-3 y da-12. Solo en castellano."
+    },
+    {
+      "slug": "reglamento-ue-2016-679",
+      "title": "RGPD - Reglamento europeo de protección de datos",
+      "status": "ingested",
+      "category": "tic",
+      "notes": "DOUE-L-2016-80807: el BOE no da consolidado; correcciones de 2018 y 2021 incorporadas a mano. Primera norma europea: tipo reglamento_ue, ámbito europeo, fuente DOUE. Solo en castellano."
+    },
+    {
+      "slug": "reglamento-ue-2024-1689",
+      "title": "Reglamento europeo de inteligencia artificial",
+      "status": "ingested",
+      "category": "tic",
+      "notes": "DOUE-L-2024-81079 más el Reglamento 2026/1744 (DOUE-L-2026-81147), aplicado a mano en 10 artículos con versiones, y dos correcciones. Alto riesgo en educación desde el 2/12/2027. Solo en castellano."
     }
   ]
 }

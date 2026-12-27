@@ -1744,6 +1744,11 @@
         "lawId": "ley-40-2015",
         "title": "Ley 40/2015 - Régimen Jurídico del Sector Público",
         "description": "Norma hermana: órganos, competencia, abstención y recusación"
+      },
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglamento europeo de protección de datos",
+        "description": "Datos de las personas en los procedimientos"
       }
     ]
   },

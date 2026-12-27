@@ -108,7 +108,18 @@
         "description": "Queda sense efecte amb l’aprovació d’aquesta resolució."
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "reglamento-ue-2016-679",
+        "title": "RGPD - Reglament europeu de protecció de dades",
+        "description": "Catàleg d'aplicacions autoritzades"
+      },
+      {
+        "lawId": "reglamento-ue-2024-1689",
+        "title": "Reglament europeu d'intel·ligència artificial",
+        "description": "Ferramentes autoritzades en els centres"
+      }
+    ]
   },
   "promulgation": {
     "place": "València",

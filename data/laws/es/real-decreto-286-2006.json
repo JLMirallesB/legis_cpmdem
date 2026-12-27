@@ -186,7 +186,13 @@
         "description": "Regulación anterior de la exposición al ruido"
       }
     ],
-    "concordances": []
+    "concordances": [
+      {
+        "lawId": "real-decreto-1299-2006",
+        "title": "RD 1299/2006 - Enfermedades profesionales (voz, oído, manos)",
+        "description": "Ruido en el trabajo: prevención (RD 286/2006) y sordera como enfermedad profesional (código 2A01)"
+      }
+    ]
   },
   "promulgation": {
     "place": "Madrid",
