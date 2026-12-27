@@ -1,5 +1,31 @@
 [
   {
+    "version": "2.39.1",
+    "date": "2026-12-27",
+    "entries": {
+      "es": [
+        {
+          "type": "correccion",
+          "description": "Cambio de curso: el cuaderno de evaluación del equipo docente cita ya la resolución del curso 2026-2027, y se añaden siete citas de este curso a las fichas de dirección, jefatura de estudios, tutoría, PEC y proyecto de gestión."
+        },
+        {
+          "type": "correccion",
+          "description": "Los avisos de Legis salen también con su recuadro en las fichas y en los cuadernos, para que no se confundan con el texto de la norma."
+        }
+      ],
+      "va": [
+        {
+          "type": "correccion",
+          "description": "Canvi de curs: el quadern d’avaluació de l’equip docent cita ja la resolució del curs 2026-2027, i s’afigen set citacions d’este curs a les fitxes de direcció, prefectura d’estudis, tutoria, PEC i projecte de gestió."
+        },
+        {
+          "type": "correccion",
+          "description": "Els avisos de Legis ixen també amb el seu requadre en les fitxes i en els quaderns, perquè no es confonguen amb el text de la norma."
+        }
+      ]
+    }
+  },
+  {
     "version": "2.39.0",
     "date": "2026-12-27",
     "entries": {

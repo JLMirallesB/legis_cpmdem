@@ -451,6 +451,16 @@
       "checkedAt": "2026-08-19"
     },
     {
+      "law": "resolucion-inicio-curso-2026-2027",
+      "article": "anexo-8-3",
+      "apartado": "8.3.2.3",
+      "hash": {
+        "es": "a37b6375",
+        "va": "869f2580"
+      },
+      "checkedAt": "2026-12-27"
+    },
+    {
       "law": "resolucion-inicio-curso-2025-2026",
       "article": "anexo-8-3",
       "apartado": "8.3.3.3.a",
@@ -459,6 +469,16 @@
         "va": "f83f41fd"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "resolucion-inicio-curso-2026-2027",
+      "article": "anexo-8-3",
+      "apartado": "8.3.2.4.a",
+      "hash": {
+        "es": "037865f1",
+        "va": "76aece6d"
+      },
+      "checkedAt": "2026-12-27"
     },
     {
       "law": "resolucion-inicio-curso-2025-2026",
@@ -640,6 +660,17 @@
         "va": "1a13f806"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "resolucion-inicio-curso-2026-2027",
+      "article": "anexo-7-2",
+      "apartado": "7.2.1.1",
+      "note": "Convalidaciones delegadas en la dirección",
+      "hash": {
+        "es": "a0dd840d",
+        "va": "81ab1cb4"
+      },
+      "checkedAt": "2026-12-27"
     },
     {
       "law": "instrucciones-plantillas-conservatorios-2026-2027",

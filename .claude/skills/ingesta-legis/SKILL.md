@@ -244,7 +244,7 @@ Cuando llega la edición nueva de una norma anual (inicio de curso, admisión, p
 
 1. **Sacar la lista de citas a la edición anterior:** `npm run validate 2>&1 | grep curso-caducado` y, como el aviso no sale hasta que vence, también `grep -rn '"<slug-anterior>"' data/center-docs data/organos data/notebooks`.
 2. **Buscar el equivalente por el contenido, no por el número:** los apartados se renumeran cada año. Leer los dos textos.
-3. **Decidir cada cita:** *sustituir* si la norma nueva dice lo mismo o lo actualiza; *quitar* si la ficha ya cita el equivalente; *dejar como histórico*, con nota bilingüe que lo diga, si no tiene equivalente y sigue sirviendo. Una regla que desaparece no se da por vigente: se dice al usuario.
+3. **Añadir la cita de la edición nueva; no borrar la vieja.** En `data/center-docs/` y `data/organos/`, lo vencido cae solo al bloque plegado «Cursos anteriores», que se conserva a propósito para consultar qué se pedía entonces. Lo que hay que comprobar es que **cada cita vencida tenga su equivalente de este curso**, y añadirlo si falta. En `data/notebooks/` no hay ese bloque: ahí se **sustituye**. Una regla que desaparece no se da por vigente: se dice al usuario, tras buscarla en todo `data/`. (El 27/12/2026 se propuso por error borrar 71 citas del histórico.)
 4. **Revisar las notas y textos escritos a mano** que hablen de «este curso» o citen la edición anterior: fichas, `data/fichas/marco.json`, avisos con etiqueta y aclaraciones.
 5. Enseñarle la propuesta al usuario, por fichas, antes de aplicarla.
 

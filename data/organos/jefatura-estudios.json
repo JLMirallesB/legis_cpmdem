@@ -21,7 +21,7 @@
     "prefectura d'estudis",
     "cap d'estudis"
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "circular-1-2026-ausencias",
@@ -330,6 +330,16 @@
         "va": "2c5cc1a5"
       },
       "checkedAt": "2026-08-19"
+    },
+    {
+      "law": "resolucion-inicio-curso-2026-2027",
+      "article": "anexo-8-3",
+      "apartado": "8.3.1.1",
+      "hash": {
+        "es": "42229859",
+        "va": "7d411969"
+      },
+      "checkedAt": "2026-12-27"
     },
     {
       "law": "resolucion-inicio-curso-2025-2026",

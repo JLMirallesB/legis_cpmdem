@@ -1025,6 +1025,20 @@
       }
     },
     {
+      "law": "resolucion-pgaa-inspeccion-2026-2027",
+      "article": "anexo-2-1",
+      "checkedAt": "2026-12-27",
+      "effect": "control",
+      "note": {
+        "es": "La Inspección incluye los proyectos, planes y medidas del PEC entre lo que supervisa en el curso 2026-2027, en los centros que selecciona (actuación AP1)",
+        "va": "La Inspecció inclou els projectes, plans i mesures del PEC entre el que supervisa en el curs 2026-2027, en els centres que selecciona (actuació AP1)"
+      },
+      "hash": {
+        "es": "47f1c497",
+        "va": "4eb68298"
+      }
+    },
+    {
       "law": "instruccion-17-2025-ige-supervision-pec",
       "article": "anexo-1-tipo-iii-conservatorios",
       "checkedAt": "2026-11-23",

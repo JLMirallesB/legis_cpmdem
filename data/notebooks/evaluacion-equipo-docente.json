@@ -13,7 +13,7 @@
     "mode": "manual",
     "reason": "Cuaderno temático difuso: se construyó leyendo, no buscando. El término ingenuo («evaluación») da 801 candidatos; afinado a colocaciones baja a 142, pero solo reencuentra 14 de las 37 refs de la ficha, porque la mayoría de los artículos hablan de sesiones de evaluación sin usar ninguna fórmula literal. Un cribado que pierde dos tercios de lo que ya hay no sirve de red."
   },
-  "updatedAt": "2026-04-24",
+  "updatedAt": "2026-12-27",
   "refs": [
     {
       "law": "ley-organica-2-2006",
@@ -276,13 +276,13 @@
       }
     },
     {
-      "law": "resolucion-inicio-curso-2025-2026",
-      "article": "anexo-6-3",
+      "law": "resolucion-inicio-curso-2026-2027",
+      "article": "anexo-6-2",
       "apartado": "1",
-      "checkedAt": "2026-08-19",
+      "checkedAt": "2026-12-27",
       "hash": {
-        "es": "19ebeb09",
-        "va": "d761c6bd"
+        "es": "6bb4d390",
+        "va": "7bc40fda"
       }
     },
     {
@@ -354,33 +354,33 @@
       }
     },
     {
-      "law": "resolucion-inicio-curso-2025-2026",
+      "law": "resolucion-inicio-curso-2026-2027",
       "article": "anexo-7-1",
-      "apartado": "7.1.1",
-      "checkedAt": "2026-11-05",
+      "apartado": "4",
+      "checkedAt": "2026-12-27",
       "hash": {
-        "es": "a4ad6388",
-        "va": "bf98c2fe"
+        "es": "643109e4",
+        "va": "b7056a5e"
       }
     },
     {
-      "law": "resolucion-inicio-curso-2025-2026",
+      "law": "resolucion-inicio-curso-2026-2027",
       "article": "anexo-8-2",
       "apartado": "2",
-      "checkedAt": "2026-08-19",
+      "checkedAt": "2026-12-27",
       "hash": {
-        "es": "dd42aaec",
+        "es": "33130015",
         "va": "fed82922"
       }
     },
     {
-      "law": "resolucion-inicio-curso-2025-2026",
+      "law": "resolucion-inicio-curso-2026-2027",
       "article": "anexo-8-3",
-      "apartado": "8.3.2.1",
-      "checkedAt": "2026-08-19",
+      "apartado": "8.3.1.2",
+      "checkedAt": "2026-12-27",
       "hash": {
-        "es": "e24b2ec3",
-        "va": "7d6f6aa1"
+        "es": "20540ce6",
+        "va": "20ac4260"
       }
     }
   ]
